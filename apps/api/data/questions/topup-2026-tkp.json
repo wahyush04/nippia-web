@@ -11,35 +11,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Melaporkan penolakan dinas mitra tersebut langsung ke pimpinan daerah tanpa mengajak diskusi terlebih dahulu.",
+        "text": "Langsung melaporkan keengganan dinas mitra kepada pimpinan daerah tanpa berdiskusi untuk memahami kendala mereka.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Memicu resistensi dan merusak relasi kerja antarinstansi sebelum komunikasi persuasif dicoba."
       },
       {
         "key": "B",
-        "text": "Mengundang rapat kerja singkat yang fokus memetakan manfaat efisiensi bersama, menyepakati standar API sederhana, serta menawarkan pendampingan teknis agar beban tim mitra justru berkurang.",
+        "text": "Berdiskusi untuk menyepakati format data sederhana serta mendampingi tim mitra agar beban kerjanya berkurang.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Solutif, empatik terhadap kendala mitra, dan membangun kolaborasi berkelanjutan."
       },
       {
         "key": "C",
-        "text": "Tetap menjalankan integrasi hanya dengan dua dinas lain yang sudah bersedia dan meninggalkan satu dinas tersebut.",
+        "text": "Tetap melanjutkan integrasi bersama dua dinas lain yang sudah bersedia dan mengabaikan keikutsertaan dinas tersebut.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Menghindari masalah sehingga tujuan integrasi Satu Data Daerah menjadi pincang."
       },
       {
         "key": "D",
-        "text": "Membuat salinan data dinas mitra secara manual dari situs publik mereka tanpa koordinasi resmi.",
+        "text": "Menyalin data perizinan dinas mitra secara manual dari situs publik mereka tanpa koordinasi maupun validasi resmi.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Tidak sesuai tata kelola data resmi dan berisiko tidak valid."
       },
       {
         "key": "E",
-        "text": "Mengirimkan surat dinas resmi berisi tenggat waktu kewajiban penyerahan format data paling lambat akhir pekan.",
+        "text": "Mengirimkan surat dinas resmi berisi tenggat penyerahan format data paling lambat akhir pekan ini kepada kepala seksi.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Tertib secara administrasi, namun belum menjawab kekhawatiran teknis mitra secara kolaboratif."
@@ -84,35 +84,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Mengirimkan tautan folder berkas lama lewat pesan singkat dan mempersilakan mereka mempelajarinya sendiri.",
+        "text": "Mengirimkan tautan folder seluruh berkas proyek lama lewat pesan singkat dan meminta tim mempelajarinya secara mandiri.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Sudah mau berbagi dokumen, tetapi pendampingan singkat akan jauh lebih efektif."
       },
       {
         "key": "B",
-        "text": "Menolak membantu unit lama karena secara administratif SK Anda sudah berpindah ke unit baru.",
+        "text": "Menolak seluruh permintaan bantuan dari unit lama karena secara administratif SK Anda sudah resmi berpindah tempat.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Memutus silaturahmi profesional dan merugikan kelangsungan kerja organisasi."
       },
       {
         "key": "C",
-        "text": "Meminta unit lama mengajukan surat tugas resmi berbayar terlebih dahulu bila ingin berkonsultasi.",
+        "text": "Meminta unit lama menerbitkan surat tugas resmi beserta honorarium terlebih dahulu apabila ingin berkonsultasi.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Terlalu transaksional untuk alih pengetahuan internal sesama instansi."
       },
       {
         "key": "D",
-        "text": "Menyusun dokumen panduan ringkas serah terima dan menjadwalkan sesi alih pengetahuan daring di luar jam fokus tugas utama unit baru, tetap menjaga batas tanggung jawab resmi.",
+        "text": "Menyusun panduan ringkas serah terima dan sesi alih pengetahuan daring tanpa mengganggu tugas unit baru.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Menjaga hubungan baik lintas unit tanpa melalaikan amanah jabatan baru."
       },
       {
         "key": "E",
-        "text": "Terus mengerjakan seluruh laporan unit lama setiap malam agar mereka tidak perlu belajar sistemnya.",
+        "text": "Tetap mengambil alih pengerjaan laporan unit lama setiap malam supaya mereka tidak perlu mempelajari sistem baru.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Tidak membangun kemandirian tim lama dan berisiko mengganggu kinerja di unit baru."
@@ -157,35 +157,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Menengahi dengan merangkum titik sepakat kedua pihak, meminta kejelasan batasan regulasi keuangan, lalu mengusulkan opsi teknis alternatif yang tetap ramah anggaran dan layak layanan.",
+        "text": "Merangkum titik sepakat kedua pihak, memverifikasi batas regulasi keuangan, lalu mengusulkan opsi teknis yang hemat dan layak.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Objektif, menenangkan suasana, dan mengarahkan diskusi pada solusi praktis sesuai aturan."
       },
       {
         "key": "B",
-        "text": "Mengusulkan rapat dibubarkan saja dan keputusan diserahkan sepenuhnya kepada kepala kantor.",
+        "text": "Mengusulkan penutupan rapat lebih awal dan menyerahkan keputusan skema anggaran sepenuhnya kepada kepala kantor.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Menunda penyelesaian masalah yang sebenarnya bisa dimusyawarahkan."
       },
       {
         "key": "C",
-        "text": "Mengajak kedua pihak beristirahat kopi sejenak lalu melanjutkan pembahasan besok pagi tanpa merumuskan opsi.",
+        "text": "Mengajak kedua bidang rehat sejenak dan menunda pembahasan keesokan pagi tanpa menawarkan opsi jalan tengah.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Meredakan ketegangan itu baik, tetapi lebih kuat jika langsung disertai tawaran titik temu konkret."
       },
       {
         "key": "D",
-        "text": "Memilih diam agar tidak terseret ke dalam konflik dua kepala bidang tersebut.",
+        "text": "Memilih berdiam diri di sudut ruang rapat agar tidak terseret dalam perselisihan kedua kepala bidang tersebut.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Pasif saat tim membutuhkan jembatan solusi."
       },
       {
         "key": "E",
-        "text": "Membela Bidang Perencanaan secara terbuka karena idenya paling menarik bagi masyarakat.",
+        "text": "Membela usulan Bidang Perencanaan secara terbuka karena konsep tendanya paling menarik bagi warga pengunjung.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Berpihak emosional memperuncing konflik."
@@ -230,35 +230,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Menolak tawaran tersebut karena khawatir mahasiswa tidak memahami birokrasi instansi pemerintah.",
+        "text": "Menolak tawaran bantuan mereka karena khawatir para mahasiswa tidak memahami tata kelola birokrasi instansi.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Menutup peluang kolaborasi multipihak (pentahelix) yang sangat bermanfaat."
       },
       {
         "key": "B",
-        "text": "Menerima mereka langsung terjun ke lapangan tanpa pembekalan materi agar cepat selesai.",
+        "text": "Menerima relawan langsung terjun mendampingi UMKM desa tanpa pembekalan materi resmi agar acara cepat selesai.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Kolaboratif, namun berisiko menyampaikan informasi yang tidak seragam kepada masyarakat."
       },
       {
         "key": "C",
-        "text": "Menyambut baik kolaborasi, menyusun pembagian peran yang jelas, memberikan pembekalan materi resmi dan etika layanan, serta mengapresiasi kontribusi mereka lewat sertifikat resmi.",
+        "text": "Menyambut kemitraan dengan membagi peran, membekali materi resmi, dan memberi sertifikat apresiasi.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Mewujudkan kolaborasi pentahelix yang terstruktur, terstandar, dan saling menguntungkan."
       },
       {
         "key": "D",
-        "text": "Hanya menugaskan mahasiswa untuk menjaga meja konsumsi dan dokumentasi foto.",
+        "text": "Membatasi tugas relawan mahasiswa hanya untuk menjaga meja konsumsi serta mengambil foto dokumentasi acara.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Tidak mengoptimalkan potensi mitra akademis untuk tujuan program."
       },
       {
         "key": "E",
-        "text": "Menerima tawaran mereka dengan syarat seluruh jadwal mengikuti jam kosong pegawai kantor saja tanpa koordinasi lanjutan.",
+        "text": "Menerima tawaran mereka dengan syarat seluruh jadwal mengikuti waktu luang pegawai kantor tanpa koordinasi lanjut.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Terbuka berkolaborasi, tetapi kurang merancang mekanisme kerja sama dua arah."
@@ -303,35 +303,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Mengajukan surat permohonan mutasi pulang kampung setelah masa percobaan selesai.",
+        "text": "Mengajukan permohonan pindah tugas kembali ke daerah asal segera setelah masa percobaan CPNS berakhir.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Menyerah beradaptasi sebelum berusaha mengenal budaya setempat."
       },
       {
         "key": "B",
-        "text": "Menunggu warga menyapa lebih dulu sambil bekerja di balik meja komputer.",
+        "text": "Tetap bersikap sopan di balik meja kerja sambil menunggu warga desa menyapa dan memulai percakapan lebih dulu.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Tidak bersikap negatif, namun pasif dalam membangun kedekatan sosial budaya."
       },
       {
         "key": "C",
-        "text": "Tetap berbicara cepat dengan logat kota asal dan meminta warga menyesuaikan diri dengan bahasa formal kantor.",
+        "text": "Tetap berbicara cepat berlogat kota asal serta meminta warga menyesuaikan diri memakai bahasa Indonesia baku.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Menciptakan jarak psikologis yang menghambat keterbukaan warga."
       },
       {
         "key": "D",
-        "text": "Hanya berkomunikasi dengan rekan kantor yang berasal dari pulau yang sama.",
+        "text": "Membatasi pergaulan sehari-hari hanya dengan rekan kerja sesama perantau yang berasal dari pulau yang sama.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Bersikap eksklusif dan gagal beradaptasi di lingkungan sosial baru."
       },
       {
         "key": "E",
-        "text": "Mempelajari kosakata sapaan sopan setempat, menghormati tata krama lokal, bersilaturahmi dengan tokoh masyarakat, serta tetap menjaga profesionalisme layanan.",
+        "text": "Mempelajari sapaan sopan lokal, menghormati tata krama adat, serta bersilaturahmi dengan tokoh warga.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Proaktif berakulturasi dengan rendah hati sekaligus menjaga peran ASN perekat bangsa."
@@ -376,35 +376,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Langsung memarahi kedua rekan tersebut dengan suara keras di tengah kantin.",
+        "text": "Langsung memarahi kedua rekan tersebut dengan nada tinggi di tengah keramaian kantin agar mereka berhenti.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Menolak stereotip itu benar, tetapi konfrontasi kasar di depan umum memperkeruh suasana."
       },
       {
         "key": "B",
-        "text": "Mengalihkan pembicaraan secara elegan saat itu, lalu mengingatkan kedua rekan secara pribadi dengan santun bahwa candaan berbasis suku dapat melukai rekan lain, serta merangkul pegawai baru tersebut.",
+        "text": "Mengalihkan topik secara santun, menegur keduanya secara pribadi, serta merangkul pegawai baru tersebut.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Menjaga keharmonisan sekaligus tegas menghentikan stereotip secara beradab dan empatik."
       },
       {
         "key": "C",
-        "text": "Diam saja lalu melaporkan mereka berdua ke bagian kepegawaian agar diberi sanksi disiplin.",
+        "text": "Memilih diam di kantin lalu langsung melaporkan keduanya ke bagian kepegawaian untuk diberi sanksi disiplin.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Langkah eskalasi terlalu dini sebelum teguran kolegial dilakukan."
       },
       {
         "key": "D",
-        "text": "Menenangkan pegawai baru setelah makan siang tanpa menegur kedua rekan yang bercanda tersebut.",
+        "text": "Menghampiri dan menenangkan pegawai baru setelah makan siang tanpa menegur kedua rekan yang melontarkan candaan.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Berempati pada korban, tetapi belum mengedukasi pelaku agar perilaku tidak berulang."
       },
       {
         "key": "E",
-        "text": "Ikut tertawa agar suasana makan siang tetap santai dan tidak merusak pertemanan.",
+        "text": "Ikut tertawa ringan bersama mereka agar suasana makan siang di kantin tetap santai dan tidak canggung.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Menormalisasi mikroagresi dan stereotip etnis di lingkungan kerja."
@@ -449,35 +449,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Menyerahkan penjadwalan kepada staf termuda tanpa memberi arahan penghormatan waktu ibadah.",
+        "text": "Menyerahkan penentuan jadwal rapat kepada staf termuda tanpa memberi arahan penghormatan waktu ibadah tim.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Kurang menunjukkan kepekaan kepemimpinan terhadap keberagaman."
       },
       {
         "key": "B",
-        "text": "Menetapkan rapat tepat pukul 12.00–13.30 WIB agar segera selesai sebelum jam istirahat habis.",
+        "text": "Menetapkan rapat tetap berlangsung pukul 12.00–13.30 WIB supaya pembahasan tuntas sebelum jam istirahat habis.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Mengabaikan waktu ibadah Salat Jumat bagi peserta Muslim."
       },
       {
         "key": "C",
-        "text": "Menjadwalkan rapat pada hari Minggu pagi saat kantor sepi.",
+        "text": "Menggeser jadwal rapat ke hari Minggu pagi saat suasana gedung kantor sepi agar diskusi berjalan lebih leluasa.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Mengganggu waktu ibadah Minggu dan hari libur keluarga pegawai."
       },
       {
         "key": "D",
-        "text": "Menjadwalkan rapat pada pukul 09.00–11.15 WIB atau pukul 14.00–15.30 WIB hari kerja sehingga seluruh peserta dapat beribadah dengan tenang tanpa hambatan.",
+        "text": "Menjadwalkan rapat pukul 09.00–11.15 atau 14.00–15.30 WIB agar seluruh peserta dapat beribadah dengan tenang.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Inklusif, menghormati hak beribadah seluruh pemeluk agama, dan tetap menjaga efektivitas jam kerja."
       },
       {
         "key": "E",
-        "text": "Tetap mengadakan rapat jam 12.00 dan memperbolehkan yang beribadah untuk tidak ikut serta.",
+        "text": "Tetap menggelar rapat pukul 12.00 WIB dan mengizinkan anggota yang beribadah untuk absen dari pengambilan keputusan.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Menghilangkan hak partisipasi sebagian anggota tim dalam pengambilan keputusan."
@@ -522,14 +522,14 @@
     "options": [
       {
         "key": "A",
-        "text": "Menggandeng tetua adat dan kader lokal untuk berdialog santun, mencari titik temu nilai budaya menjaga kesehatan anak, serta menjelaskan manfaat medis dengan bahasa yang membumi.",
+        "text": "Menggandeng tetua adat dan kader lokal untuk berdialog santun serta menjelaskan manfaat imunisasi dengan bahasa membumi.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Pendekatan kultural persuasif yang menghormati martabat masyarakat sekaligus mencapai tujuan kesehatan publik."
       },
       {
         "key": "B",
-        "text": "Membagikan brosur ilmiah kedokteran berbahasa teknis agar warga sadar sendiri.",
+        "text": "Membagikan brosur ilmiah kedokteran berisi istilah medis teknis agar warga desa memahaminya secara mandiri.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Kurang komunikatif bagi konteks sosial masyarakat adat."
@@ -543,14 +543,14 @@
       },
       {
         "key": "D",
-        "text": "Menyebut adat istiadat warga tersebut sebagai kepercayaan kuno yang harus segera ditinggalkan.",
+        "text": "Menilai adat istiadat warga desa sebagai kepercayaan kuno yang harus segera ditinggalkan demi kemajuan.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Merendahkan budaya lokal dan memicu penolakan keras masyarakat."
       },
       {
         "key": "E",
-        "text": "Menghentikan program posyandu di desa tersebut karena dianggap tidak kooperatif.",
+        "text": "Menghentikan pelaksanaan program posyandu di wilayah desa tersebut karena warganya dinilai tidak kooperatif.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Mengabaikan hak kesehatan masyarakat."
@@ -595,35 +595,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Ikut diam atau langsung keluar dari grup agar tidak ikut terseret polemik.",
+        "text": "Ikut berdiam diri di grup atau langsung keluar dari percakapan agar tidak terseret ke dalam polemik berkepanjangan.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Membiarkan ruang komunikasi resmi kantor menjadi media penyebaran paham intoleran."
       },
       {
         "key": "B",
-        "text": "Mendebatnya dengan kata-kata kasar di dalam grup hingga ia keluar dari percakapan.",
+        "text": "Mendebat argumen rekan tersebut dengan kata-kata keras di dalam grup sampai ia tersinggung dan keluar dari grup.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Memperkeruh suasana grup kerja tanpa edukasi yang konstruktif."
       },
       {
         "key": "C",
-        "text": "Mengingatkan secara santun dan tegas bahwa grup kantor bukan tempat konten intoleran/anti-Pancasila, menghubungi rekan tersebut secara pribadi untuk berdialog, serta melaporkan ke atasan berwenang bila terus berulang.",
+        "text": "Mengingatkan santun di grup, berdialog pribadi secara persuasif, lalu melapor ke atasan bila terus berulang.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Melindungi ruang kerja dari paparan radikalisme melalui pencegahan persuasif dan eskalasi berjenjang sesuai aturan ASN."
       },
       {
         "key": "D",
-        "text": "Menghapus pesan tersebut diam-diam jika Anda admin grup tanpa memberi penjelasan apa pun.",
+        "text": "Menghapus tautan pesan itu diam-diam sebagai admin grup kantor tanpa memberikan teguran atau penjelasan apa pun.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Menghapus konten baik, namun belum memberikan batas etika yang jelas kepada pengirim."
       },
       {
         "key": "E",
-        "text": "Membagikan ulang tautan tersebut ke grup lain sekadar untuk bertanya pendapat orang lain.",
+        "text": "Meneruskan tautan opini tersebut ke grup percakapan lain sekadar untuk meminta tanggapan dari kenalan di luar divisi.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Justru ikut menyebarkan materi intoleransi ke ruang publik lebih luas."
@@ -668,35 +668,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Mengizinkan acara berlangsung lalu membubarkannya di tengah acara bersama satpam jika ada ujaran kebencian.",
+        "text": "Mengizinkan acara tetap berjalan lalu membubarkannya bersama satpam apabila muncul ceramah ujaran kebencian.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Berisiko memicu kericuhan terbuka padahal pencegahan bisa dilakukan sejak verifikasi izin."
       },
       {
         "key": "B",
-        "text": "Menunda menjawab pengajuan hingga hari pelaksanaan agar acara batal dengan sendirinya.",
+        "text": "Menunda-nunda balasan surat pengajuan hingga mendekati hari pelaksanaan agar kegiatan forum batal dengan sendirinya.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Hasilnya batal, namun penolakan tertulis yang jelas jauh lebih profesional dan akuntabel."
       },
       {
         "key": "C",
-        "text": "Tetap mengizinkan pemakaian aula asalkan mereka membayar biaya sewa kebersihan gedung.",
+        "text": "Tetap menyetujui peminjaman aula kantor asalkan pihak panitia bersedia membayar biaya sewa dan kebersihan gedung.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Memfasilitasi penyebaran paham anti-NKRI menggunakan aset negara."
       },
       {
         "key": "D",
-        "text": "Mengizinkan dengan syarat spanduk acara tidak boleh memajang logo instansi pemerintah.",
+        "text": "Memberikan izin pemakaian aula dengan syarat seluruh spanduk acara dilarang memajang logo instansi pemerintah.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Penggunaan fasilitas negara untuk agenda kebencian tetap melanggar prinsip ketahanan ideologi."
       },
       {
         "key": "E",
-        "text": "Menolak permohonan izin penggunaan fasilitas negara secara objektif dan berprosedur berdasarkan rekam jejak ajaran intoleran/anti-NKRI, serta melaporkannya kepada pimpinan unit pengamanan internal.",
+        "text": "Menolak permohonan izin aula secara prosedural dan melaporkannya ke pimpinan unit pengamanan internal.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Tegas melindungi fasilitas publik dari penyebaran radikalisme sambil menjaga prosedur administrasi resmi."
@@ -741,35 +741,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Memberi komentar caci maki di kolom video tersebut agar pembuatnya takut.",
+        "text": "Menulis komentar caci maki di kolom unggahan video tersebut agar akun pembuatnya merasa jera dan ketakutan.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Komentar emosional justru menaikkan algoritma jangkauan konten provokatif."
       },
       {
         "key": "B",
-        "text": "Tidak ikut menyebarkan, memverifikasi sumber video utuh melalui kanal klarifikasi resmi, melaporkan konten melalui fitur aduan platform/Komdigi, dan meluruskan fakta secara tenang di lingkungan terdekat bila ada yang terpengaruh.",
+        "text": "Menahan diri tidak menyebar, memverifikasi video utuh, melaporkannya ke kanal aduan, serta meluruskan fakta.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Memutus mata rantai hoaks radikal dengan literasi digital, pelaporan kanal resmi, dan edukasi sejuk."
       },
       {
         "key": "C",
-        "text": "Menyimpan videonya di ponsel sebagai koleksi pribadi tanpa berkomentar.",
+        "text": "Mengunduh dan menyimpan potongan video provokatif tersebut di ponsel sebagai arsip pribadi tanpa memberi tanggapan.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Tidak menyebarkan, tetapi pasif membiarkan konten provokatif beredar tanpa laporan."
       },
       {
         "key": "D",
-        "text": "Menunggu klarifikasi resmi muncul di televisi nasional tanpa melaporkan akun penyebar provokasi kekerasan.",
+        "text": "Menunggu rilis klarifikasi resmi di media massa nasional tanpa berinisiatif melaporkan akun penyebar provokasi.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Sudah berhati-hati, namun pelaporan konten aktif lebih mencegah dampak luas."
       },
       {
         "key": "E",
-        "text": "Langsung meneruskan video ke grup keluarga agar semua orang berhati-hati.",
+        "text": "Segera meneruskan potongan video itu ke grup keluarga besar dengan pesan agar semua anggota berhati-hati.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Memperkuat rantai penyebaran disinformasi dan provokasi kekerasan."
@@ -814,35 +814,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Langsung menegurnya di hadapan seluruh peserta apel pagi agar jera.",
+        "text": "Menegur sikapnya secara tegas di hadapan seluruh peserta apel pagi kantor agar ia jera dan patuh pada aturan.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Menunjukan ketegasan aturan upacara, namun teguran terbuka tanpa pendampingan psikologis berisiko memicu penolakan keras."
       },
       {
         "key": "B",
-        "text": "Mengucilkannya dari proyek tim supaya ia merasa tersisih dan pindah kerja.",
+        "text": "Mengucilkan staf tersebut dari seluruh kegiatan proyek tim supaya ia merasa tersisih dan segera pindah unit.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Pengucilan justru mendorong individu semakin masuk ke jaringan eksklusif radikal."
       },
       {
         "key": "C",
-        "text": "Membuat gosip di kantor bahwa staf tersebut telah menjadi teroris.",
+        "text": "Menyebarkan rumor di lingkungan kantor bahwa staf junior tersebut telah bergabung dalam jaringan radikal tertutup.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Stigmatisasi tanpa pembinaan melanggar etika dan memperburuk situasi."
       },
       {
         "key": "D",
-        "text": "Menjalin komunikasi empatik secara personal untuk memahami pergulatannya, berdiskusi tentang nilai kebangsaan dan moderasi, serta berkoordinasi secara rahasia dengan atasan/konselor kepegawaian untuk pembinaan lanjutan.",
+        "text": "Mengajaknya berdialog empatik tentang kebangsaan serta berkoordinasi rahasia dengan atasan untuk pembinaan.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Pendekatan deradikalisasi dini yang humanis, tidak mengucilkan, sekaligus melibatkan pembinaan resmi instansi."
       },
       {
         "key": "E",
-        "text": "Membiarkannya tidak ikut upacara terus-menerus karena itu urusan pribadi.",
+        "text": "Membiarkannya terus absen dari upacara bendera kantor dengan anggapan bahwa hal itu merupakan pilihan pribadi.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Mengabaikan kewajiban disiplin ASN dan indikasi awal intoleransi."
@@ -887,7 +887,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Mendampingi langsung dengan sopan, membacakan setiap tahapan formulir secara jelas dan akurat, menuntaskan permohonannya di loket prioritas, serta mengusulkan penambahan fitur screen-reader dan huruf Braille pada kiosk kepada tim pengembang.",
+        "text": "Mendampingi langsung di loket prioritas, membacakan tahapan formulir, lalu mengusulkan fitur suara dan Braille di kiosk.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Menuntaskan layanan secara bermartabat sekaligus memberi perbaikan sistemik jangka panjang bagi disabilitas."
@@ -901,21 +901,21 @@
       },
       {
         "key": "C",
-        "text": "Membantu mengisikan data di kiosk tanpa menjelaskan langkah perbaikan sistem kepada pimpinan.",
+        "text": "Membantu mengisikan data pemohon di layar kiosk namun tidak mengusulkan perbaikan aksesibilitas ke pimpinan.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Sudah melayani dengan baik saat itu, tetapi belum mendorong perbaikan aksesibilitas permanen."
       },
       {
         "key": "D",
-        "text": "Memintanya pulang terlebih dahulu dan datang kembali besok bersama pendamping keluarga.",
+        "text": "Meminta pemohon pulang terlebih dahulu lalu menyuruhnya datang kembali besok pagi bersama pendamping keluarga.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Menolak melayani warga disabilitas secara mandiri dan menghambat hak layanan publik."
       },
       {
         "key": "E",
-        "text": "Menyuruh satpam menekan tombol layar sentuh seadanya tanpa membacakan rincian persetujuan data.",
+        "text": "Menugaskan satpam menekan tombol layar sentuh seadanya tanpa membacakan rincian persetujuan isi data.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Mengabaikan hak informasi dan persetujuan sadar dari pemohon."
@@ -960,35 +960,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Mendukung langkahnya agar pekerjaan tim selesai tiga kali lebih cepat tanpa repot.",
+        "text": "Mendukung penuh rencananya mengunggah daftar penerima bantuan agar laporan tim rampung tiga kali lebih cepat.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Melanggar keamanan siber dan membocorkan data pribadi warga ke server publik pihak ketiga."
       },
       {
         "key": "B",
-        "text": "Melarang penggunaan teknologi AI sama sekali untuk semua jenis pekerjaan kantor selamanya.",
+        "text": "Melarang keras penggunaan teknologi kecerdasan buatan untuk seluruh jenis pekerjaan administrasi kantor selamanya.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Menolak inovasi teknologi alih-alih mengatur penggunaannya secara aman."
       },
       {
         "key": "C",
-        "text": "Mencegah pengunggahan data pribadi tersebut, menjelaskan risiko kebocoran data sesuai UU PDP, lalu menyarankan anonimisasi/penghapusan kolom identitas atau menggunakan olah data terproteksi di lingkungan internal resmi.",
+        "text": "Mencegah unggah data pribadi, menjelaskan risiko UU PDP, lalu menyarankan anonimisasi atau olah data internal.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Menggabungkan ketegasan keamanan data pribadi (UU PDP) dengan pemanfaatan teknologi secara bijak dan aman."
       },
       {
         "key": "D",
-        "text": "Mengizinkannya mengunggah data tersebut asalkan memakai mode penyamaran (incognito) di peramban.",
+        "text": "Mengizinkan pengunggahan berkas data warga asalkan rekan kerja memakai mode penyamaran (incognito) di peramban.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Mode incognito tidak mencegah data yang dikirim tersimpan di server pihak ketiga."
       },
       {
         "key": "E",
-        "text": "Memintanya menghapus riwayat percakapan AI setelah selesai merangkum data warga tersebut.",
+        "text": "Memperbolehkan dengan pesan agar rekan segera menghapus riwayat percakapan AI setelah ringkasan data selesai dibuat.",
         "score": 4,
         "isCorrect": false,
         "rationale": "Skor 4: Tetap berisiko karena data mentah sudah telanjur dikirim keluar jaringan instansi."
@@ -1033,7 +1033,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Meluluskan berkas tersebut secara bersyarat lalu diam-diam menggugurkannya di tahap evaluasi harga.",
+        "text": "Meluluskan berkas perusahaan itu secara bersyarat lalu diam-diam menggugurkannya saat tahap evaluasi harga.",
         "score": 3,
         "isCorrect": false,
         "rationale": "Skor 3: Tidak transparan dan memanipulasi tahapan administrasi."
@@ -1047,21 +1047,21 @@
       },
       {
         "key": "C",
-        "text": "Meluluskan berkas tersebut demi menjaga loyalitas dan keharmonisan hubungan dengan atasan.",
+        "text": "Tetap meluluskan berkas tersebut demi menjaga loyalitas pribadi serta keharmonisan hubungan dengan atasan.",
         "score": 1,
         "isCorrect": false,
         "rationale": "Skor 1: Melanggar integritas, akuntabilitas, dan keadilan pengadaan publik."
       },
       {
         "key": "D",
-        "text": "Mengundurkan diri mendadak dari kepanitiaan hari itu juga tanpa menyelesaikan berita acara.",
+        "text": "Mengundurkan diri secara mendadak dari kepanitiaan pengadaan hari itu juga tanpa menyelesaikan berita acara.",
         "score": 2,
         "isCorrect": false,
         "rationale": "Skor 2: Menghindari tanggung jawab profesional di saat kritis."
       },
       {
         "key": "E",
-        "text": "Menolak permintaan tersebut secara hormat namun tegas dengan menunjukkan aturan syarat administrasi tertulis dalam dokumen lelang, mencatat hasil verifikasi secara objektif pada berita acara, dan membuka masa sanggah resmi yang setara bagi semua peserta.",
+        "text": "Menolak secara santun berdasar aturan tertulis, mencatat hasil objektif di berita acara, dan membuka masa sanggah.",
         "score": 5,
         "isCorrect": true,
         "rationale": "Skor 5: Menjunjung tinggi akuntabilitas, independensi verifikasi, dan kesantunan komunikasi kepada pimpinan."

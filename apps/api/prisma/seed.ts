@@ -181,11 +181,21 @@ async function main() {
             },
           },
         });
-      } else if (existingQ.packageCode !== packageCode) {
-        await prisma.question.update({
-          where: { id: existingQ.id },
-          data: { packageCode },
-        });
+      } else {
+        if (existingQ.packageCode !== packageCode) {
+          await prisma.question.update({
+            where: { id: existingQ.id },
+            data: { packageCode },
+          });
+        }
+        if (process.env.SYNC_QUESTION_OPTIONS === 'true') {
+          for (const o of q.options) {
+            await prisma.questionOption.updateMany({
+              where: { questionId: existingQ.id, optionKey: o.key },
+              data: { text: o.text, optionFeedback: o.rationale },
+            });
+          }
+        }
       }
       totalQuestions++;
     }

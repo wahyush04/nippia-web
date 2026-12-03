@@ -11,35 +11,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Wilayah daratan saja beserta pulau-pulau besar yang berpenduduk tetap",
+        "text": "Wilayah daratan saja beserta pulau-pulau besar yang berpenduduk tetap di Nusantara",
         "score": 0,
         "isCorrect": false,
         "rationale": "Wilayah negara mencakup juga perairan, dasar laut, tanah di bawahnya, serta ruang udara."
       },
       {
         "key": "B",
-        "text": "Wilayah darat, wilayah perairan, dasar laut dan tanah di bawahnya, serta ruang udara di atasnya termasuk seluruh sumber kekayaan yang terkandung di dalamnya",
+        "text": "Darat, perairan, dasar laut dan tanah di bawahnya, serta ruang udara di atasnya",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: kedaulatan wilayah NKRI bersifat utuh tiga dimensi (darat, laut, udara, beserta kekayaan di dalamnya)."
       },
       {
         "key": "C",
-        "text": "Hanya pulau utama tanpa pulau kecil terluar yang tidak berpenghuni",
+        "text": "Hanya pulau-pulau utama tanpa memasukkan pulau kecil terluar yang tidak berpenghuni",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pulau-pulau kecil terluar menjadi titik pangkal penentuan batas maritim NKRI."
       },
       {
         "key": "D",
-        "text": "Wilayah daratan dan perairan sungai saja tanpa zona maritim",
+        "text": "Wilayah daratan dan perairan sungai di pedalaman saja tanpa zona maritim kepulauan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Indonesia adalah negara kepulauan maritim."
       },
       {
         "key": "E",
-        "text": "Ruang udara hanya setinggi bangunan tertinggi di setiap kota",
+        "text": "Ruang udara terbatas hanya setinggi bangunan tertinggi di setiap wilayah perkotaan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Kedaulatan ruang udara mencakup seluruh ruang udara di atas wilayah darat dan perairan NKRI."
@@ -83,35 +83,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Setiap daerah memiliki tujuan hidup yang saling bertentangan satu sama lain",
+        "text": "Setiap daerah memiliki tujuan hidup masyarakat yang saling bertentangan satu sama lain",
         "score": 0,
         "isCorrect": false,
         "rationale": "Nama berbeda namun nilai kebersamaan dan tolong-menolongnya sama."
       },
       {
         "key": "B",
-        "text": "Keberagaman ekspresi budaya lokal justru berakar pada nilai luhur bersama yang mempersatukan bangsa",
+        "text": "Keberagaman budaya lokal berakar pada nilai luhur yang mempersatukan bangsa",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: bentuk/nama budaya beragam (Bhinneka), namun hakikat nilai kebersamaannya tunggal (Tunggal Ika)."
       },
       {
         "key": "C",
-        "text": "Tradisi gotong royong harus dihapus agar seluruh desa memakai satu nama baru",
+        "text": "Tradisi gotong royong daerah harus dihapus agar seluruh desa memakai satu nama baru",
         "score": 0,
         "isCorrect": false,
         "rationale": "Kekayaan istilah daerah tetap lestari sebagai khazanah budaya."
       },
       {
         "key": "D",
-        "text": "Kerja sama warga hanya bisa dilakukan bila berasal dari suku yang sama",
+        "text": "Kerja sama warga di lingkungan majemuk hanya dapat berjalan bila berasal dari satu suku",
         "score": 0,
         "isCorrect": false,
         "rationale": "Gotong royong di lingkungan majemuk memperkuat pembauran lintas suku."
       },
       {
         "key": "E",
-        "text": "Budaya lokal tidak relevan dengan kehidupan masyarakat perkotaan modern",
+        "text": "Budaya gotong royong lokal tidak lagi relevan bagi kehidupan masyarakat perkotaan modern",
         "score": 0,
         "isCorrect": false,
         "rationale": "Nilai gotong royong tetap relevan dalam solidaritas sosial modern."

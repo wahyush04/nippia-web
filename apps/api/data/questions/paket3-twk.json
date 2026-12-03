@@ -11,35 +11,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Budi Utomo",
+        "text": "Organisasi Budi Utomo",
         "score": 0,
         "isCorrect": false,
         "rationale": "Budi Utomo (1908) berfokus pada pendidikan dan kebudayaan Jawa/Madura pada awal berdirinya."
       },
       {
         "key": "B",
-        "text": "Indische Partij",
+        "text": "Indische Partij (IP)",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: didirikan oleh Tiga Serangkai (Douwes Dekker, Tjipto Mangoenkoesoemo, Suwardi Suryaningrat) pada 25 Desember 1912 sebagai partai politik pertama yang mengusung kemerdekaan nasional inklusif."
       },
       {
         "key": "C",
-        "text": "Taman Siswa",
+        "text": "Perguruan Taman Siswa",
         "score": 0,
         "isCorrect": false,
         "rationale": "Taman Siswa didirikan Ki Hadjar Dewantara pada 1922 di bidang pendidikan."
       },
       {
         "key": "D",
-        "text": "Nahdlatul Ulama",
+        "text": "Jamiyah Nahdlatul Ulama",
         "score": 0,
         "isCorrect": false,
         "rationale": "Berdiri tahun 1926 sebagai organisasi keagamaan dan kemasyarakatan."
       },
       {
         "key": "E",
-        "text": "Jong Java",
+        "text": "Perkumpulan Jong Java",
         "score": 0,
         "isCorrect": false,
         "rationale": "Merupakan organisasi kepemudaan bersifat kedaerahan."
@@ -84,7 +84,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Penghapusan adat istiadat setiap provinsi di Indonesia",
+        "text": "Penghapusan seluruh ragam adat istiadat tiap provinsi di Indonesia",
         "score": 0,
         "isCorrect": false,
         "rationale": "Keberagaman budaya daerah tetap dihormati; yang disatukan adalah wadah perjuangan kebangsaan."
@@ -98,21 +98,21 @@
       },
       {
         "key": "C",
-        "text": "Larangan penggunaan nama daerah pada dokumen kependudukan",
+        "text": "Larangan pencantuman nama daerah pada seluruh dokumen kependudukan warga",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak berkaitan dengan administrasi kependudukan."
       },
       {
         "key": "D",
-        "text": "Penyerahan kepemimpinan pemuda kepada pemerintah kolonial Belanda",
+        "text": "Penyerahan kepemimpinan organisasi pemuda kepada pemerintah kolonial Belanda",
         "score": 0,
         "isCorrect": false,
         "rationale": "Justru memperkuat kemandirian pergerakan kemerdekaan."
       },
       {
         "key": "E",
-        "text": "Pembentukan negara bagian berdasarkan pulau besar di Nusantara",
+        "text": "Pembentukan negara bagian berdasarkan pulau-pulau besar di wilayah Nusantara",
         "score": 0,
         "isCorrect": false,
         "rationale": "Cita-cita pemuda justru negara kesatuan nasional."
@@ -157,35 +157,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Melarang warga negara asing mempelajari atau mengenakan budaya Indonesia",
+        "text": "Melarang warga negara asing mempelajari atau mengenakan budaya asli Indonesia",
         "score": 0,
         "isCorrect": false,
         "rationale": "Justru budaya Nusantara menjadi sarana diplomasi damai yang diperkenalkan ke dunia."
       },
       {
         "key": "B",
-        "text": "Kewajiban menjaga keberlanjutan pelestarian, regenerasi perajin/seniman, dan mempromosikannya secara bermartabat",
+        "text": "Menjaga pelestarian berkelanjutan, regenerasi seniman, serta promosi bermartabat",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: pengakuan UNESCO menuntut komitmen nyata pelestarian berkelanjutan (safeguarding) di dalam negeri."
       },
       {
         "key": "C",
-        "text": "Menggantikan seluruh pakaian kerja dinas hanya dengan pakaian adat setiap hari",
+        "text": "Menggantikan seluruh pakaian kerja dinas harian dengan busana adat setiap hari",
         "score": 0,
         "isCorrect": false,
         "rationale": "Penggunaan seragam memiliki pengaturan hari tertentu, bukan kewajiban mutlak setiap hari."
       },
       {
         "key": "D",
-        "text": "Menjadikan seluruh motif batik milik eksklusif perusahaan asing",
+        "text": "Menjadikan seluruh motif batik tradisional milik eksklusif perusahaan swasta asing",
         "score": 0,
         "isCorrect": false,
         "rationale": "Justru melindungi hak kekayaan komunal bangsa Indonesia."
       },
       {
         "key": "E",
-        "text": "Membekukan inovasi desain batik agar tidak berkembang mengikuti zaman",
+        "text": "Membekukan inovasi desain batik modern agar tidak berubah mengikuti perkembangan zaman",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pelestarian juga memberi ruang kreativitas sepanjang menjaga pakem nilai budaya."
@@ -237,7 +237,7 @@
       },
       {
         "key": "B",
-        "text": "Mengembangkan literasi digital kritis, verifikasi fakta, dan narasi pemersatu berbasis prestasi pelayanan publik nyata",
+        "text": "Menguatkan literasi digital, verifikasi fakta, dan narasi pemersatu lewat layanan publik",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: ketahanan nasional modern dibangun melalui nalar kritis warga dan pembuktian kinerja negara yang hadir adil bagi daerah."
@@ -251,7 +251,7 @@
       },
       {
         "key": "D",
-        "text": "Menghindari membahas topik keindonesiaan di ruang publik digital",
+        "text": "Menghindari pembahasan berbagai topik keindonesiaan maupun isu kebangsaan di media digital",
         "score": 0,
         "isCorrect": false,
         "rationale": "Sikap pasif membiarkan ruang publik dikuasai narasi provokatif."
@@ -303,14 +303,14 @@
     "options": [
       {
         "key": "A",
-        "text": "Kemampuan berbicara meyakinkan di depan umum meskipun praktik kerjanya berbeda",
+        "text": "Kemampuan berbicara meyakinkan di depan umum meskipun praktik kerjanya jauh berbeda",
         "score": 0,
         "isCorrect": false,
         "rationale": "Ketidaksesuaian perkataan dan perbuatan justru menunjukkan lemahnya integritas."
       },
       {
         "key": "B",
-        "text": "Konsistensi utuh antara nilai moral yang diyakini, perkataan yang disampaikan, dan tindakan nyata yang dilakukan sekalipun tanpa pengawasan",
+        "text": "Konsistensi utuh antara nilai moral, perkataan, dan tindakan nyata meski tanpa diawasi",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: keutuhan sikap lahir-batin secara konsisten bahkan saat tidak ada yang melihat."
@@ -324,7 +324,7 @@
       },
       {
         "key": "D",
-        "text": "Kecepatan menyelesaikan pekerjaan dengan mengabaikan prosedur audit keuangan",
+        "text": "Kecepatan menyelesaikan pekerjaan harian dengan mengabaikan prosedur audit keuangan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Mengabaikan akuntabilitas melanggar integritas publik."
@@ -383,7 +383,7 @@
       },
       {
         "key": "B",
-        "text": "Mendeklarasikan hubungan keluarga tersebut secara tertulis dan mengundurkan diri (recuse) dari proses evaluasi/penentuan pemenang seleksi tersebut",
+        "text": "Mendeklarasikan hubungan keluarga secara tertulis dan mengundurkan diri (recuse) dari panel seleksi",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: deklarasi konflik kepentingan dan penarikan diri dari pengambilan keputusan menjaga objektivitas hukum."
@@ -404,7 +404,7 @@
       },
       {
         "key": "E",
-        "text": "Mengizinkan adiknya ikut dengan janji tidak akan memenangkan penawarannya",
+        "text": "Mengizinkan adiknya tetap ikut seleksi dengan janji lisan tidak akan memenangkan penawarannya",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak mengikuti prosedur deklarasi dan penarikan diri pejabat terkait."
@@ -449,21 +449,21 @@
     "options": [
       {
         "key": "A",
-        "text": "Karena pegawai dilarang menabung atau memiliki usaha sampingan yang halal",
+        "text": "Karena pegawai dilarang menabung, berinvestasi, atau memiliki usaha sampingan yang halal",
         "score": 0,
         "isCorrect": false,
         "rationale": "Menabung atau berinvestasi secara legal dan tidak menimbulkan benturan kepentingan diperbolehkan."
       },
       {
         "key": "B",
-        "text": "Karena gaya hidup konsumtif dan pamer kemewahan (flexing) berisiko mendorong dorongan memperkaya diri secara tidak sah serta mengikis kepercayaan publik",
+        "text": "Karena gaya hidup konsumtif dan flexing memicu dorongan korupsi serta mengikis kepercayaan",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: kesederhanaan menjaga batas kebutuhan wajar sehingga mengurangi kerentanan suap/korupsi dan menjaga wibawa pelayan publik."
       },
       {
         "key": "C",
-        "text": "Karena pegawai pemerintah wajib selalu hidup serba kekurangan di bawah upah minimum",
+        "text": "Karena pegawai pemerintah wajib selalu hidup serba kekurangan di bawah standar upah minimum",
         "score": 0,
         "isCorrect": false,
         "rationale": "Kesederhanaan bermakna proporsional dan tidak bermewah-mewahan, bukan memiskinkan diri secara artifisial."
@@ -477,7 +477,7 @@
       },
       {
         "key": "E",
-        "text": "Supaya laporan LHKPN tidak perlu diisi secara lengkap setiap tahun",
+        "text": "Supaya laporan harta kekayaan LHKPN tidak perlu diisi secara lengkap dan jujur setiap tahun",
         "score": 0,
         "isCorrect": false,
         "rationale": "LHKPN justru wajib dilaporkan secara jujur dan lengkap."
@@ -521,28 +521,28 @@
     "options": [
       {
         "key": "A",
-        "text": "Menukar diam-diam laptop tersebut dengan unit serupa milik rekan lain yang sedang cuti",
+        "text": "Menukar diam-diam laptop tersebut dengan unit serupa milik rekan kerja lain yang sedang cuti",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tindakan curang yang merugikan rekan kerja."
       },
       {
         "key": "B",
-        "text": "Mengaku jujur dan melaporkan kronologi kejadian kepada pengelola barang/atasan, lalu mengikuti prosedur perbaikan atau ganti rugi sesuai ketentuan Tuntutan Perbendaharaan dan Tuntutan Ganti Rugi (TP-TGR)",
+        "text": "Mengaku jujur kepada pengelola barang dan mengikuti prosedur perbaikan atau ganti rugi TP-TGR",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: jujur mengakui meski tanpa saksi serta bertanggung jawab memulihkan aset negara sesuai prosedur."
       },
       {
         "key": "C",
-        "text": "Menulis laporan berita acara fiktif bahwa laptop rusak dicuri pencopet di perjalanan",
+        "text": "Menulis laporan berita acara fiktif bahwa laptop inventaris rusak dicuri pencopet di perjalanan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Kebohongan dokumen resmi."
       },
       {
         "key": "D",
-        "text": "Mengembalikan laptop ke lemari inventaris tanpa melapor dengan harapan tidak ada yang mengecek dalam waktu dekat",
+        "text": "Mengembalikan laptop ke lemari inventaris tanpa melapor dengan harapan tidak diperiksa pengelola",
         "score": 0,
         "isCorrect": false,
         "rationale": "Menyembunyikan kerusakan aset negara."
@@ -615,7 +615,7 @@
       },
       {
         "key": "D",
-        "text": "Angkatan Darat, Angkatan Laut, dan Angkatan Udara",
+        "text": "Matra Angkatan Darat, Angkatan Laut, dan Angkatan Udara",
         "score": 0,
         "isCorrect": false,
         "rationale": "Ketiganya merupakan matra di dalam Komponen Utama (TNI)."
@@ -666,35 +666,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Militer berupa invasi pasukan bersenjata asing",
+        "text": "Militer berupa invasi langsung pasukan bersenjata asing",
         "score": 0,
         "isCorrect": false,
         "rationale": "Krisis iklim dan ketahanan pangan termasuk ancaman nirmiliter."
       },
       {
         "key": "B",
-        "text": "Nirmiliter di bidang ekonomi, pangan, dan keberlanjutan lingkungan hidup",
+        "text": "Nirmiliter di bidang pangan dan keberlanjutan lingkungan",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: menjaga ketersediaan pangan strategis memperkuat ketahanan nasional terhadap ancaman nirmiliter."
       },
       {
         "key": "C",
-        "text": "Agresi maritim di selat internasional",
+        "text": "Agresi maritim bersenjata di selat pelayaran internasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak berkaitan dengan pertanian darat dan ketahanan pangan."
       },
       {
         "key": "D",
-        "text": "Spionase militer konvensional",
+        "text": "Spionase militer konvensional terhadap instalasi strategis",
         "score": 0,
         "isCorrect": false,
         "rationale": "Bukan konteks spionase."
       },
       {
         "key": "E",
-        "text": "Sabotase perangkat keras pertahanan udara",
+        "text": "Sabotase perangkat keras sistem pertahanan udara nasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak berhubungan dengan ketahanan pangan."
@@ -739,35 +739,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Rela berkorban untuk bangsa dan negara dengan mengesampingkan kenyamanan pribadi demi menolong sesama warga terdampak",
+        "text": "Rela berkorban mengesampingkan kenyamanan pribadi demi sesama",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: merelakan waktu libur, tenaga, dan kenyamanan pribadi demi kemanusiaan serta ketahanan nasional di saat darurat."
       },
       {
         "key": "B",
-        "text": "Kemampuan menggunakan senjata api jarak jauh",
+        "text": "Kemampuan teknis menggunakan senjata api tempur dari jarak jauh",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tindakan ini bersifat kemanusiaan sipil saat bencana alam."
       },
       {
         "key": "C",
-        "text": "Kewajiban memungut sumbangan paksa dari pengguna jalan",
+        "text": "Kewajiban memungut sumbangan dana secara paksa dari pengguna jalan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak ada pemaksaan sumbangan dalam kasus ini."
       },
       {
         "key": "D",
-        "text": "Persaingan antarwilayah demi memperoleh penghargaan gubernur",
+        "text": "Persaingan antarwilayah demi memperoleh penghargaan dari gubernur",
         "score": 0,
         "isCorrect": false,
         "rationale": "Motifnya ketulusan kemanusiaan dan panggilan tugas kebangsaan."
       },
       {
         "key": "E",
-        "text": "Pembatasan peran masyarakat sipil dalam penanggulangan bencana",
+        "text": "Pembatasan peran masyarakat sipil dalam penanggulangan bencana alam",
         "score": 0,
         "isCorrect": false,
         "rationale": "Justru memadukan aparat dan relawan sipil."
@@ -819,7 +819,7 @@
       },
       {
         "key": "B",
-        "text": "Keikutsertaan Komcad bersifat sukarela melalui seleksi bagi warga yang memenuhi syarat, serta hanya dimobilisasi Presiden dengan persetujuan DPR pada kondisi darurat militer/perang",
+        "text": "Keikutsertaan bersifat sukarela dan hanya dimobilisasi Presiden atas izin DPR",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: dua syarat konstitusional Komcad dalam UU PSDN adalah sukarela (voluntary) dan mobilisasi hanya dalam keadaan darurat/perang dengan persetujuan DPR."
@@ -885,7 +885,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Panitia Sembilan dalam Piagam Jakarta",
+        "text": "Panitia Sembilan dalam naskah Piagam Jakarta",
         "score": 0,
         "isCorrect": false,
         "rationale": "Piagam Jakarta (22 Juni 1945) merupakan rancangan awal dengan tujuh kata pada sila pertama yang kemudian disempurnakan demi persatuan nasional."
@@ -899,21 +899,21 @@
       },
       {
         "key": "C",
-        "text": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI) pada 1 Juni 1945",
+        "text": "Sidang BPUPKI pada tanggal 1 Juni tahun 1945",
         "score": 0,
         "isCorrect": false,
         "rationale": "1 Juni 1945 adalah hari lahirnya gagasan nama Pancasila dalam pidato Soekarno di sidang BPUPKI I."
       },
       {
         "key": "D",
-        "text": "Konferensi Meja Bundar di Den Haag tahun 1949",
+        "text": "Konferensi Meja Bundar di Den Haag Belanda 1949",
         "score": 0,
         "isCorrect": false,
         "rationale": "KMB membahas pengakuan kedaulatan RIS oleh Belanda."
       },
       {
         "key": "E",
-        "text": "Komite Nasional Indonesia Pusat (KNIP)",
+        "text": "Komite Nasional Indonesia Pusat di ibu kota",
         "score": 0,
         "isCorrect": false,
         "rationale": "KNIP dibentuk sebagai pembantu Presiden dan cikal bakal parlemen pasca-pengesahan UUD."
@@ -958,35 +958,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Ketuhanan Yang Maha Esa",
+        "text": "Sila ke-1: Ketuhanan Yang Maha Esa serta toleransi ibadah",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: menghormati kebebasan beribadah, membina kerukunan antarumat beragama, dan tidak memaksakan suatu agama/kepercayaan kepada orang lain."
       },
       {
         "key": "B",
-        "text": "Persatuan Indonesia",
+        "text": "Sila ke-3: Persatuan Indonesia dalam kerukunan masyarakat",
         "score": 0,
         "isCorrect": false,
         "rationale": "Meskipun berdampak pada keharmonisan, inti kasus ini berkaitan langsung dengan toleransi ibadah dan kebebasan beragama (Sila ke-1)."
       },
       {
         "key": "C",
-        "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan",
+        "text": "Sila ke-4: Kerakyatan dipimpin oleh hikmat permusyawaratan",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak membahas mekanisme permusyawaratan."
       },
       {
         "key": "D",
-        "text": "Keadilan sosial bagi seluruh rakyat Indonesia",
+        "text": "Sila ke-5: Keadilan sosial bagi seluruh rakyat Indonesia",
         "score": 0,
         "isCorrect": false,
         "rationale": "Fokusnya kebebasan beribadah dan non-paksaan keyakinan."
       },
       {
         "key": "E",
-        "text": "Sentralisasi tradisi keagamaan tunggal",
+        "text": "Paham sentralisasi tradisi keagamaan tunggal nasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Bertentangan dengan kebebasan beragama di Indonesia."
@@ -1031,21 +1031,21 @@
     "options": [
       {
         "key": "A",
-        "text": "Alat propaganda politik sesaat",
+        "text": "Alat propaganda politik sesaat untuk proyek negara",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pancasila adalah dasar filosofis kebijakan berkelanjutan, bukan propaganda."
       },
       {
         "key": "B",
-        "text": "Paradigma pembangunan nasional yang memadukan pertumbuhan fisik dengan keadilan sosial dan kemanusiaan",
+        "text": "Paradigma pembangunan berkeadilan sosial dan manusiawi",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: Pancasila menjadi kerangka nilai penuntun perencanaan dan pelaksanaan pembangunan agar manusiawi dan adil."
       },
       {
         "key": "C",
-        "text": "Pengganti seluruh ilmu teknik sipil dan ekologi",
+        "text": "Pengganti seluruh ilmu teknik sipil dan ekologi sungai",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pancasila menjadi penuntun etik arah pembangunan, bukan menggantikan ilmu teknik."
@@ -1059,7 +1059,7 @@
       },
       {
         "key": "E",
-        "text": "Doktrin ekonomi pasar bebas tanpa peran negara",
+        "text": "Doktrin ekonomi pasar bebas tanpa peran perlindungan negara",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pancasila mengedepankan keadilan sosial dan perlindungan negara atas warga terdampak."
@@ -1104,35 +1104,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Keseimbangan antara hak dan kewajiban serta tanggung jawab sosial bersama",
+        "text": "Keseimbangan hak warga dan kewajiban kontribusi sosial",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: butir pengamalan Sila ke-5 menegaskan perlunya menjaga keseimbangan antara hak dan kewajiban sosial warga."
       },
       {
         "key": "B",
-        "text": "Kebebasan individu memiliki kekayaan tanpa batas",
+        "text": "Kebebasan mutlak individu memiliki kekayaan tanpa batas",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pancasila mengakui hak milik dengan fungsi sosial, bukan egoisme menuntut hak sambil lari dari kewajiban."
       },
       {
         "key": "C",
-        "text": "Pemaksaan kehendak dalam rapat desa",
+        "text": "Pemaksaan kehendak mayoritas dalam forum musyawarah desa",
         "score": 0,
         "isCorrect": false,
         "rationale": "Itu pelanggaran terhadap Sila ke-4."
       },
       {
         "key": "D",
-        "text": "Penolakan terhadap keragaman bahasa daerah",
+        "text": "Penolakan terbuka terhadap keragaman bahasa daerah lokal",
         "score": 0,
         "isCorrect": false,
         "rationale": "Berkaitan dengan Sila ke-3."
       },
       {
         "key": "E",
-        "text": "Larangan berpendapat di ruang terbuka",
+        "text": "Larangan menyampaikan pendapat secara damai di ruang publik",
         "score": 0,
         "isCorrect": false,
         "rationale": "Berkaitan dengan hak konstitusional Sila ke-4 / UUD 1945."
@@ -1184,28 +1184,28 @@
       },
       {
         "key": "B",
-        "text": "Lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan",
+        "text": "Lima tahun dan sesudahnya dapat dipilih kembali hanya untuk satu kali masa jabatan",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: maksimal 2 periode (10 tahun) dalam jabatan yang sama."
       },
       {
         "key": "C",
-        "text": "Empat tahun dan maksimal tiga kali masa jabatan",
+        "text": "Empat tahun dan maksimal menjabat hingga tiga kali masa jabatan berturut-turut",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak sesuai Pasal 7 UUD 1945."
       },
       {
         "key": "D",
-        "text": "Tujuh tahun untuk satu kali masa jabatan tanpa perpanjangan",
+        "text": "Tujuh tahun untuk satu kali masa jabatan saja tanpa perpanjangan periode",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak sesuai Pasal 7 UUD 1945."
       },
       {
         "key": "E",
-        "text": "Enam tahun atas penetapan sidang umum MPR",
+        "text": "Enam tahun masa jabatan atas penetapan langsung dalam sidang umum MPR",
         "score": 0,
         "isCorrect": false,
         "rationale": "Presiden/Wapres dipilih langsung oleh rakyat (Pasal 6A) untuk 5 tahun dan maks 2 periode (Pasal 7)."
@@ -1271,14 +1271,14 @@
       },
       {
         "key": "D",
-        "text": "Dibagi rata kepemilikannya menjadi aset privat kepala daerah",
+        "text": "Dibagi rata kepemilikannya menjadi aset privat milik para kepala daerah",
         "score": 0,
         "isCorrect": false,
         "rationale": "Melanggar prinsip kekayaan negara untuk kemakmuran rakyat."
       },
       {
         "key": "E",
-        "text": "Dikelola hanya apabila memperoleh pinjaman bank asing",
+        "text": "Dikelola secara terbatas hanya apabila memperoleh pinjaman dari bank asing",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak ada ketentuan semacam itu dalam Pasal 33."
@@ -1323,35 +1323,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Mahkamah Konstitusi (MK)",
+        "text": "Mahkamah Konstitusi Republik Indonesia",
         "score": 0,
         "isCorrect": false,
         "rationale": "MK menguji Undang-Undang terhadap UUD 1945 (Pasal 24C ayat 1), bukan peraturan di bawah UU."
       },
       {
         "key": "B",
-        "text": "Mahkamah Agung (MA)",
+        "text": "Mahkamah Agung Republik Indonesia",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: Pasal 24A ayat (1) menetapkan MA berwenang menguji peraturan perundang-undangan di bawah undang-undang (PP, Perpres, Perda) terhadap undang-undang."
       },
       {
         "key": "C",
-        "text": "Komisi Yudisial (KY)",
+        "text": "Komisi Yudisial Republik Indonesia",
         "score": 0,
         "isCorrect": false,
         "rationale": "KY berwenang mengusulkan pengangkatan hakim agung dan menjaga kehormatan/perilaku hakim."
       },
       {
         "key": "D",
-        "text": "Badan Pemeriksa Keuangan (BPK)",
+        "text": "Badan Pemeriksa Keuangan (BPK) RI",
         "score": 0,
         "isCorrect": false,
         "rationale": "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara."
       },
       {
         "key": "E",
-        "text": "Majelis Permusyawaratan Rakyat (MPR)",
+        "text": "Majelis Permusyawaratan Rakyat RI",
         "score": 0,
         "isCorrect": false,
         "rationale": "MPR berwenang mengubah dan menetapkan UUD, melantik Presiden/Wapres, dan memutus usul pemberhentian."
@@ -1396,7 +1396,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Usul perubahan pasal-pasal UUD dapat diagendakan apabila diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota MPR.",
+        "text": "Usul perubahan pasal UUD dapat diagendakan bila diajukan minimal 1/3 dari jumlah anggota MPR.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Benar sesuai Pasal 37 ayat (1)."
@@ -1410,14 +1410,14 @@
       },
       {
         "key": "C",
-        "text": "Putusan untuk mengubah pasal-pasal UUD dilakukan dengan persetujuan sekurang-kurangnya 50% ditambah satu anggota dari seluruh anggota MPR.",
+        "text": "Putusan mengubah pasal UUD memerlukan persetujuan minimal 50% ditambah satu dari anggota MPR.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Benar sesuai Pasal 37 ayat (4)."
       },
       {
         "key": "D",
-        "text": "Bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+        "text": "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan apa pun.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Benar sesuai Pasal 37 ayat (5)."
@@ -1483,7 +1483,7 @@
       },
       {
         "key": "C",
-        "text": "Negara Serikat berbentuk Presidensial",
+        "text": "Negara Serikat berbentuk sistem Presidensial",
         "score": 0,
         "isCorrect": false,
         "rationale": "Indonesia tidak menggunakan bentuk negara serikat (federal), melainkan kesatuan."
@@ -1556,7 +1556,7 @@
       },
       {
         "key": "C",
-        "text": "Menghapus kewenangan otonomi daerah menjadi sentralisasi mutlak di ibu kota",
+        "text": "Menghapus kewenangan otonomi daerah menjadi sentralisasi kekuasaan mutlak di ibu kota",
         "score": 0,
         "isCorrect": false,
         "rationale": "Otonomi daerah justru memperkuat pelayanan dan integrasi dalam bingkai NKRI."
@@ -1570,7 +1570,7 @@
       },
       {
         "key": "E",
-        "text": "Menjadikan satu provinsi tertentu sebagai pusat budaya tunggal nasional",
+        "text": "Menjadikan budaya dari satu provinsi tertentu sebagai pusat budaya tunggal secara nasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Wawasan Nusantara merayakan keragaman budaya Nusantara sebagai satu kesatuan kekayaan bangsa."
@@ -1621,7 +1621,7 @@
       },
       {
         "key": "B",
-        "text": "Mengakomodasi keunikan sejarah, budaya, atau peran strategis daerah tertentu agar keadilan dan integrasi NKRI semakin kokoh",
+        "text": "Mengakomodasi kekhasan sejarah dan peran wilayah agar integrasi NKRI makin kokoh",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: desentralisasi asimetris menjaga keutuhan NKRI dengan menghargai kekhasan daerah."
@@ -1635,14 +1635,14 @@
       },
       {
         "key": "D",
-        "text": "Menghapus keberadaan Dewan Perwakilan Daerah di tingkat nasional",
+        "text": "Menghapus keberadaan lembaga Dewan Perwakilan Daerah di tingkat pemerintahan pusat",
         "score": 0,
         "isCorrect": false,
         "rationale": "DPD tetap ada sebagai representasi daerah di pusat."
       },
       {
         "key": "E",
-        "text": "Membatalkan fungsi pemerintah pusat di bidang pertahanan dan politik luar negeri di daerah istimewa",
+        "text": "Membatalkan fungsi pusat di bidang pertahanan dan luar negeri di daerah istimewa",
         "score": 0,
         "isCorrect": false,
         "rationale": "Urusan absolut pusat tetap berlaku penuh di seluruh daerah istimewa/khusus."
@@ -1687,35 +1687,35 @@
     "options": [
       {
         "key": "A",
-        "text": "Tidak ada kebenaran atau pengabdian yang mendua; walau beraneka ragam, bangsa tetap bersatu dalam cita-cita luhur bersama",
+        "text": "Tiada pengabdian yang mendua; meski beragam, bangsa bersatu dalam cita-cita",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: secara harfiah berarti \"berbeda-beda tetapi tetap satu jua, tidak ada pengabdian/kebenaran yang mendua.\""
       },
       {
         "key": "B",
-        "text": "Hanya boleh ada satu adat istiadat daerah yang dijadikan aturan nasional",
+        "text": "Hanya boleh ada satu adat istiadat daerah yang dijadikan sebagai aturan nasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Bertentangan dengan pengakuan keberagaman."
       },
       {
         "key": "C",
-        "text": "Keberagaman budaya harus dilebur total agar tidak ada identitas suku lagi",
+        "text": "Keberagaman budaya harus dilebur total agar tidak tersisa identitas suku lagi",
         "score": 0,
         "isCorrect": false,
         "rationale": "Bukan asimilasi paksa, melainkan persatuan dalam perbedaan."
       },
       {
         "key": "D",
-        "text": "Setiap warga wajib menguasai minimal lima bahasa daerah sebelum bekerja",
+        "text": "Setiap warga wajib menguasai minimal lima bahasa daerah sebelum mulai bekerja",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak ada kewajiban seperti itu."
       },
       {
         "key": "E",
-        "text": "Persatuan baru tercapai apabila tidak ada perbedaan pandangan sama sekali",
+        "text": "Persatuan bangsa baru tercapai apabila tidak ada perbedaan pandangan sama sekali",
         "score": 0,
         "isCorrect": false,
         "rationale": "Perbedaan wajar dan dirawat dalam persatuan."
@@ -1767,28 +1767,28 @@
       },
       {
         "key": "B",
-        "text": "Memicu primordialisme sempit, memecah belah kohesi sosial, dan mencederai kesetaraan hak politik warga negara",
+        "text": "Memicu primordialisme sempit dan mencederai kesetaraan hak warga",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: mengutamakan ikatan suku secara eksklusif merusak persatuan nasional dan prinsip kesetaraan warga negara."
       },
       {
         "key": "C",
-        "text": "Mengurangi jumlah pemilih pemula yang datang ke TPS",
+        "text": "Mengurangi jumlah partisipasi pemilih pemula yang datang ke TPS",
         "score": 0,
         "isCorrect": false,
         "rationale": "Bukan bahaya substansial utama terhadap nilai kebangsaan."
       },
       {
         "key": "D",
-        "text": "Mempercepat proses penghitungan suara elektronik",
+        "text": "Mempercepat proses penghitungan suara elektronik secara nasional",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak berhubungan dengan penghitungan suara."
       },
       {
         "key": "E",
-        "text": "Meningkatkan netralitas aparatur sipil negara",
+        "text": "Meningkatkan netralitas aparatur sipil negara di setiap instansi",
         "score": 0,
         "isCorrect": false,
         "rationale": "Politik identitas justru mengancam netralitas dan objektivitas."
@@ -1833,14 +1833,14 @@
     "options": [
       {
         "key": "A",
-        "text": "Asimilasi paksa dengan menghapus tradisi pendatang",
+        "text": "Asimilasi paksa dengan menghapus seluruh tradisi warga pendatang",
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak menghapus tradisi mana pun."
       },
       {
         "key": "B",
-        "text": "Integrasi sosial inklusif melalui dialog setara, keadilan aturan bersama, dan saling menghormati antarwarga",
+        "text": "Integrasi inklusif lewat dialog setara dan keadilan aturan bersama",
         "score": 5,
         "isCorrect": true,
         "rationale": "Tepat: mempertemukan kepentingan secara setara dengan menjunjung aturan adil dan komunikasi budaya."
@@ -1861,7 +1861,7 @@
       },
       {
         "key": "E",
-        "text": "Pengabaian konflik hingga salah satu pihak mengalah pergi",
+        "text": "Pengabaian konflik sosial hingga salah satu pihak mengalah pergi",
         "score": 0,
         "isCorrect": false,
         "rationale": "Pemerintah hadir sebagai fasilitator adil."
@@ -1906,7 +1906,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Berkas pengajuan sudah di serahkan kepada petugas loket di depan aula.",
+        "text": "Berkas pengajuan sudah di serahkan kepada petugas loket di depan aula utama.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah: \"di serahkan\" adalah kata kerja pasif berimbuhan (bisa diubah menyerahkan) sehingga harus dirangkai \"diserahkan\"."
@@ -1920,7 +1920,7 @@
       },
       {
         "key": "C",
-        "text": "Rapat koordinasi di selenggarakan didesa sebelah mulai pukul 09.00 WIB.",
+        "text": "Rapat koordinasi resmi di selenggarakan didesa sebelah mulai pukul 09.00 WIB.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Terbalik: seharusnya \"diselenggarakan\" (serangkai) dan \"di desa\" (dipisah)."
@@ -1994,21 +1994,21 @@
       },
       {
         "key": "C",
-        "text": "Bapak Ahmad bertugas sejak ulang tahun kantor yang ke VIII bulan lalu.",
+        "text": "Bapak Ahmad sudah bertugas sebagai kepala seksi sejak ulang tahun kantor yang ke VIII bulan lalu.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah: bilangan tingkat harus ditulis \"ke-8\" atau \"VIII\" tanpa \"ke-\", atau dieja \"kedelapan\"."
       },
       {
         "key": "D",
-        "text": "Surat undangan dikirimkan kepada Yth. Sdr Rahmat Hidayat, S.E sebelum rapat dimulai.",
+        "text": "Surat undangan resmi dikirimkan kepada Yth. Sdr Rahmat Hidayat, S.E sebelum rapat dimulai.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah: singkatan \"Sdr.\" dan gelar \"S.E.\" harus diakhiri tanda titik."
       },
       {
         "key": "E",
-        "text": "Sebanyak 15 orang pegawai mengikuti pelatihan tingkat ke 3 di Jakarta.",
+        "text": "Sebanyak 15 orang pegawai instansi mengikuti pelatihan manajemen tingkat ke 3 di Jakarta.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah: bilangan tingkat harus memakai tanda hubung \"ke-3\" atau dieja \"ketiga\"."
@@ -2135,7 +2135,7 @@
       },
       {
         "key": "B",
-        "text": "Generator diesel tidak lagi diperlukan sama sekali setelah pemasangan panel surya.",
+        "text": "Generator diesel tidak lagi diperlukan sama sekali di puskesmas setelah pemasangan panel surya.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Teks menyatakan biaya bahan bakar ditekan 55%, bukan meniadakan generator 100%."
@@ -2156,7 +2156,7 @@
       },
       {
         "key": "E",
-        "text": "Kerak garam laut hanya terjadi apabila suhu ruang baterai terlalu dingin.",
+        "text": "Kerak garam laut pada sel surya hanya terjadi apabila suhu ruang baterai menjadi terlalu dingin.",
         "score": 0,
         "isCorrect": false,
         "rationale": "Kerak garam laut menempel di sel surya akibat udara laut, berbeda dari kontrol suhu ruang baterai."
