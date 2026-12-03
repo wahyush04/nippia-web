@@ -156,7 +156,7 @@ examRouter.post(
           403,
           'Kuota 1× Simulasi CAT Mini 30 Soal gratis Anda telah digunakan. Upgrade ke Nippia Pro untuk Simulasi CAT 110 Soal tanpa batas!',
           'PRO_REQUIRED',
-          { feature: 'MINI_CAT_QUOTA', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'MINI_CAT_QUOTA', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
     }
@@ -173,7 +173,7 @@ examRouter.post(
     }
 
     const prefs = await prisma.userPreference.findUnique({ where: { userId } });
-    const useDisabilityTime = entitlement.isPro ? (prefs?.disabilityExtraTime ?? false) : false;
+    const useDisabilityTime = prefs?.disabilityExtraTime ?? false;
 
     const twkNeed = body.mode === 'MINI' ? 8 : config.twkQuestionCount;
     const tiuNeed = body.mode === 'MINI' ? 10 : config.tiuQuestionCount;
@@ -208,7 +208,9 @@ examRouter.post(
 
     const durationMins =
       body.mode === 'MINI'
-        ? 30
+        ? useDisabilityTime
+          ? 39
+          : 30
         : useDisabilityTime
           ? config.disabilityMins
           : config.durationMinutes;

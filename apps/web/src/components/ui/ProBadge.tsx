@@ -27,8 +27,8 @@ export function ProBadge({
 
 export function ProUpgradeBanner({
   title = 'Buka Akses Penuh dengan Nippia Pro',
-  description = 'Nikmati seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT 110 soal unlimited, Live Akbar Premium, Buku Kesalahan lengkap, dan Jadwal 14 Hari hanya Rp 29.000/bulan.',
-  ctaLabel = 'Upgrade Pro — Rp 29.000/bln',
+  description = 'Nikmati seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT 110 soal unlimited, Live Akbar Premium, Buku Kesalahan lengkap, dan Jadwal 14 Hari hanya Rp 25.000/bulan.',
+  ctaLabel = 'Upgrade Pro — Rp 25.000/bln',
   compact = false,
   className,
 }: {
@@ -50,7 +50,7 @@ export function ProUpgradeBanner({
         <div className="flex flex-wrap items-center gap-2">
           <ProBadge />
           <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-200">
-            <Sparkles className="h-3.5 w-3.5" /> Hanya Rp 29.000 / bulan
+            <Sparkles className="h-3.5 w-3.5" /> Hanya Rp 25.000 / bulan
           </span>
         </div>
         <h3 className={cn('font-bold text-white', compact ? 'text-sm' : 'text-base')}>{title}</h3>

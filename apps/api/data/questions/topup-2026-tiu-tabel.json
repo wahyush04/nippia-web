@@ -1,0 +1,4344 @@
+[
+  {
+    "id": "TIU-TAB-001",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Kuadrat Bergeser",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan tabel pasangan nomor suku dan nilainya berikut ini. Nilai suku ke-23 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          5,
+          34
+        ],
+        [
+          7,
+          62
+        ],
+        [
+          10,
+          119
+        ],
+        [
+          14,
+          223
+        ],
+        [
+          19,
+          398
+        ],
+        [
+          23,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "574",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai memenuhi rumus (n + 1)² − 2. Untuk n = 23 -> (23 + 1)² − 2 = 24² − 2 = 576 − 2 = 574."
+      },
+      {
+        "key": "B",
+        "text": "576",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa mengurangkan 2 setelah menghitung 24² = 576."
+      },
+      {
+        "key": "C",
+        "text": "578",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan +2 alih-alih mengurangkan 2."
+      },
+      {
+        "key": "D",
+        "text": "570",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kurang 4 akibat salah mengurangkan konstanta pada (n+1)²."
+      },
+      {
+        "key": "E",
+        "text": "572",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 24² sebagai 574."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pola kuadrat bergeser f(n) = (n + 1)² − 2 pada tabel indeks melompat.",
+      "stepByStep": [
+        "Amati kedekatan nilai dengan bilangan kuadrat: 2 (+2=4), 14 (+2=16), 34 (+2=36), 62 (+2=64), 119 (+2=121), 223 (+2=225), 398 (+2=400).",
+        "Kuadrat tersebut adalah 2², 4², 6², 8², 11², 15², 20², masing-masing tepat sama dengan (n + 1)².",
+        "Rumus suku ke-n: Nilai = (n + 1)² − 2.",
+        "Untuk n = 23 -> 24² − 2 = 576 − 2 = 574."
+      ],
+      "correctReason": "Nilai(23) = (23 + 1)² − 2 = 576 − 2 = 574.",
+      "distractorAnalysis": {
+        "D": "Kurang 4 akibat salah mengurangkan konstanta pada (n+1)².",
+        "E": "Salah menghitung 24² sebagai 574.",
+        "B": "Lupa mengurangkan 2 setelah menghitung 24² = 576.",
+        "C": "Menambahkan +2 alih-alih mengurangkan 2."
+      },
+      "quickTrick": "Pada soal deret tabel dengan nomor suku melompat, JANGAN cari selisih antarbaris! Cari hubungan langsung kolom kiri (n) ke kolom kanan (Nilai) dengan menguji kedekatan terhadap n².",
+      "commonMistakes": "Menghitung selisih antarbaris (14−2=12, 34−14=20) tanpa sadar lompatan indeks n-nya berbeda-beda.",
+      "studyMaterialTip": "Tambahkan/kurangkan bilangan kecil (1, 2, 3) pada kolom Nilai untuk melihat apakah muncul barisan kuadrat sempurna (4, 16, 36, 64, 121, ...)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-002",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Fungsi Kuadrat 2n² + 1",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Berdasarkan pola hubungan antara nomor suku dan nilainya pada tabel di bawah ini, nilai suku ke-15 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          33
+        ],
+        [
+          6,
+          73
+        ],
+        [
+          9,
+          163
+        ],
+        [
+          12,
+          289
+        ],
+        [
+          15,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "449",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangi 1 alih-alih menambah 1 setelah 2 × 225."
+      },
+      {
+        "key": "B",
+        "text": "451",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola memenuhi Nilai = 2n² + 1. Untuk n = 15 -> 2 × 15² + 1 = 2 × 225 + 1 = 451."
+      },
+      {
+        "key": "C",
+        "text": "450",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa menambahkan konstanta +1."
+      },
+      {
+        "key": "D",
+        "text": "453",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan +3 alih-alih +1."
+      },
+      {
+        "key": "E",
+        "text": "361",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menggunakan rumus 19² tanpa mengalikan n² dengan 2."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola kuadrat berkoefisien f(n) = 2n² + 1 pada tabel indeks tak berurutan.",
+      "stepByStep": [
+        "Kurangi 1 dari setiap nilai: 2, 8, 32, 72, 162, 288.",
+        "Bagi hasil tersebut dengan 2: 1, 4, 16, 36, 81, 144 -> tepat 1², 2², 4², 6², 9², 12² = n²!",
+        "Rumus: Nilai = 2n² + 1.",
+        "Untuk n = 15 -> 2(225) + 1 = 451."
+      ],
+      "correctReason": "2 × 15² + 1 = 450 + 1 = 451.",
+      "distractorAnalysis": {
+        "A": "Mengurangi 1 alih-alih menambah 1 setelah 2 × 225.",
+        "C": "Lupa menambahkan konstanta +1.",
+        "D": "Menambahkan +3 alih-alih +1.",
+        "E": "Menggunakan rumus 19² tanpa mengalikan n² dengan 2."
+      },
+      "quickTrick": "Kurangi 1 lalu bagi 2: (9−1)/2 = 4 (= 2²), (33−1)/2 = 16 (= 4²), (289−1)/2 = 144 (= 12²)!",
+      "commonMistakes": "Salah menghitung 15² = 215.",
+      "studyMaterialTip": "Jika Nilai membesar sekitar dua kali lipat dari kuadrat n, uji pola 2n² ± c."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-003",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Perkalian Faktor n(n + 3)",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Amati pola pasangan indeks suku dan hasilnya pada tabel berikut. Bilangan pengganti tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          28
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          10,
+          130
+        ],
+        [
+          13,
+          208
+        ],
+        [
+          18,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "396",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 18 × 22."
+      },
+      {
+        "key": "B",
+        "text": "360",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 18 × 20 (rumus n(n+2) keliru)."
+      },
+      {
+        "key": "C",
+        "text": "378",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai mengikuti pola n × (n + 3): 1×4=4, 2×5=10, 4×7=28, 7×10=70, 10×13=130, 13×16=208. Maka 18 × (18 + 3) = 18 × 21 = 378."
+      },
+      {
+        "key": "D",
+        "text": "380",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kesalahan penjumlahan saat menghitung 18 × 21."
+      },
+      {
+        "key": "E",
+        "text": "342",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 18 × 19."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola faktorisasi f(n) = n(n + k).",
+      "stepByStep": [
+        "Bagi setiap Nilai dengan nomor sukunya n: 4/1 = 4, 10/2 = 5, 28/4 = 7, 70/7 = 10, 130/10 = 13, 208/13 = 16.",
+        "Bandingkan hasil bagi (4, 5, 7, 10, 13, 16) dengan n (1, 2, 4, 7, 10, 13): masing-masing selalu lebih besar +3 dari n!",
+        "Jadi Nilai = n × (n + 3) -> 18 × 21 = 378."
+      ],
+      "correctReason": "18 × (18 + 3) = 18 × 21 = 378.",
+      "distractorAnalysis": {
+        "B": "Menghitung 18 × 20 (rumus n(n+2) keliru).",
+        "D": "Kesalahan penjumlahan saat menghitung 18 × 21.",
+        "E": "Menghitung 18 × 19.",
+        "A": "Menghitung 18 × 22."
+      },
+      "quickTrick": "Jika seluruh Nilai habis dibagi n, bagi saja Nilai/n lalu cari selisihnya dengan n!",
+      "commonMistakes": "Menggunakan pola tingkat dua tanpa memperhatikan celah loncatan nomor suku.",
+      "studyMaterialTip": "Uji keterbagian Nilai oleh n adalah teknik paling cepat menemukan pola polinomial tanpa konstanta."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-004",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Kubik Bergeser n³ + 2",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan tabel berikut yang memuat daftar suku dan nilainya. Nilai pada suku ke-10 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          29
+        ],
+        [
+          5,
+          127
+        ],
+        [
+          6,
+          218
+        ],
+        [
+          8,
+          514
+        ],
+        [
+          10,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "731",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 9³ + 2 bukan 10³ + 2."
+      },
+      {
+        "key": "B",
+        "text": "998",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangkan 2 alih-alih menambah 2 pada 10³."
+      },
+      {
+        "key": "C",
+        "text": "1.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa menambahkan konstanta +2 pada 10³."
+      },
+      {
+        "key": "D",
+        "text": "1.002",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai bernilai n³ + 2 (1³+2=3, 2³+2=10, 5³+2=127, 8³+2=514). Maka suku ke-10 = 10³ + 2 = 1.002."
+      },
+      {
+        "key": "E",
+        "text": "1.004",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan +4 pada 10³."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola pangkat tiga (kubik) f(n) = n³ + 2 pada tabel indeks melompat.",
+      "stepByStep": [
+        "Kenali angka-angka di dekat bilangan kubik: 10 (dekat 8), 29 (dekat 27), 127 (dekat 125), 218 (dekat 216), 514 (dekat 512).",
+        "Seluruhnya tepat lebih 2 dari n³ -> Nilai = n³ + 2.",
+        "Untuk n = 10 -> 10³ + 2 = 1.000 + 2 = 1.002."
+      ],
+      "correctReason": "10³ + 2 = 1.002.",
+      "distractorAnalysis": {
+        "B": "Mengurangkan 2 alih-alih menambah 2 pada 10³.",
+        "C": "Lupa menambahkan konstanta +2 pada 10³.",
+        "E": "Menambahkan +4 pada 10³.",
+        "A": "Menghitung 9³ + 2 bukan 10³ + 2."
+      },
+      "quickTrick": "Jika n = 8 sudah bernilai 514, pertumbuhan jauh melampaui n² (64), pasti pangkat tiga (n³ = 512)!",
+      "commonMistakes": "Mengira pola bersifat linier atau kuadrat karena melihat 1->3 dan 2->10 di dua baris awal.",
+      "studyMaterialTip": "Langsung cek baris bernomor n = 5 atau 6 (125, 216) untuk memastikan apakah polanya kuadrat atau kubik."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-005",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Kuadrat Linear (3n² − 2n)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Tentukan nilai suku ke-11 berdasarkan pola hubungan antara kolom Suku ke- dan Nilai pada tabel di bawah ini.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          40
+        ],
+        [
+          5,
+          65
+        ],
+        [
+          7,
+          133
+        ],
+        [
+          9,
+          225
+        ],
+        [
+          11,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "352",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengalikan 11 × 32."
+      },
+      {
+        "key": "B",
+        "text": "363",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung 3n² = 3 × 121 tanpa mengurangkan 2n."
+      },
+      {
+        "key": "C",
+        "text": "319",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menggunakan rumus 3n² − 4n."
+      },
+      {
+        "key": "D",
+        "text": "330",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengurangkan 33 alih-alih 22."
+      },
+      {
+        "key": "E",
+        "text": "341",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: bagi setiap Nilai dengan n -> 1/1=1, 8/2=4, 40/4=10, 65/5=13, 133/7=19, 225/9=25. Hasil bagi ini memenuhi 3n − 2. Jadi Nilai = n(3n − 2) = 3n² − 2n -> 11 × (33 − 2) = 11 × 31 = 341."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Faktorisasi kuadrat tanpa konstanta Nilai = n(3n − 2).",
+      "stepByStep": [
+        "Cek apakah Nilai habis dibagi n: 1:1=1, 8:2=4, 40:4=10, 65:5=13, 133:7=19, 225:9=25.",
+        "Bandingkan rasio (1, 4, 10, 13, 19, 25) terhadap n (1, 2, 4, 5, 7, 9): naik +3 tiap kenaikan Δn = 1 -> rasio = 3n − 2.",
+        "Untuk n = 11 -> rasio = 3(11) − 2 = 31 -> Nilai = 11 × 31 = 341."
+      ],
+      "correctReason": "11 × (3(11) − 2) = 11 × 31 = 341.",
+      "distractorAnalysis": {
+        "C": "Menggunakan rumus 3n² − 4n.",
+        "D": "Salah mengurangkan 33 alih-alih 22.",
+        "A": "Salah mengalikan 11 × 32.",
+        "B": "Hanya menghitung 3n² = 3 × 121 tanpa mengurangkan 2n."
+      },
+      "quickTrick": "Selalu uji \"Nilai dibagi n\" bila kolom Nilai mudah dibagi n! Begitu keluar rasio linier 3n − 2, selesai dalam 15 detik!",
+      "commonMistakes": "Menghabiskan waktu memakai sistem eliminasi 3 persamaan kuadrat an²+bn+c.",
+      "studyMaterialTip": "Trik perkalian 11: 11 × 31 = 3|(3+1)|1 = 341."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-006",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Aritmetika Linear Indeks Besar",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut menunjukkan beberapa suku terpilih dari suatu barisan aritmetika. Berapakah nilai suku ke-32?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          19
+        ],
+        [
+          4,
+          40
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          13,
+          103
+        ],
+        [
+          19,
+          145
+        ],
+        [
+          25,
+          187
+        ],
+        [
+          32,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "236",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: beda per kenaikan 1 indeks = (40 − 19) / (4 − 1) = 21/3 = 7. Rumus Uₙ = 7n + 12 (atau dari n=25 ke 32 naik 7 langkah -> 187 + 7×7 = 236)."
+      },
+      {
+        "key": "B",
+        "text": "243",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Naik 8 langkah alih-alih 7 langkah dari suku ke-25."
+      },
+      {
+        "key": "C",
+        "text": "224",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung 7 × 32 tanpa suku awal/konstanta."
+      },
+      {
+        "key": "D",
+        "text": "229",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menambah hanya 6 × 32."
+      },
+      {
+        "key": "E",
+        "text": "234",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 187 + 47."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Menentukan beda b barisan aritmetika dari selisih dua suku yang berjauhan: b = (U_m - U_k)/(m - k).",
+      "stepByStep": [
+        "Hitung beda per 1 nomor suku: b = (40 − 19) / (4 − 1) = 21 / 3 = 7.",
+        "Verifikasi: dari n=4 ke n=8 (+4) naik 4×7=28 -> 40+28=68 (cocok!).",
+        "Dari n = 25 ke n = 32 (+7 indeks): 187 + 7 × 7 = 187 + 49 = 236."
+      ],
+      "correctReason": "187 + (32 − 25) × 7 = 187 + 49 = 236.",
+      "distractorAnalysis": {
+        "D": "Salah menambah hanya 6 × 32.",
+        "E": "Salah menjumlahkan 187 + 47.",
+        "B": "Naik 8 langkah alih-alih 7 langkah dari suku ke-25.",
+        "C": "Hanya menghitung 7 × 32 tanpa suku awal/konstanta."
+      },
+      "quickTrick": "Tak perlu mencari rumus Uₙ dari nol jika barisan aritmetika: langsung ambil loncatan Δn dari baris terdekat (32 − 25 = 7, lalu 187 + 7×7 = 236)!",
+      "commonMistakes": "Mengalikan beda 21 langsung ke baris terakhir tanpa membaginya dengan Δn.",
+      "studyMaterialTip": "Rasio ΔNilai / Δn yang selalu konstan menandakan pola garis lurus (barisan aritmetika)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-007",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Eksponensial (2ⁿ + n)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Cermati pola hubungan nilai terhadap nomor sukunya pada tabel berikut. Nilai suku ke-10 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          37
+        ],
+        [
+          6,
+          70
+        ],
+        [
+          8,
+          264
+        ],
+        [
+          10,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1.032",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 1.024 + 8."
+      },
+      {
+        "key": "B",
+        "text": "1.034",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai memenuhi 2ⁿ + n (2¹+1=3, 2²+2=6, 2³+3=11, 2⁵+5=37, 2⁸+8=264). Untuk n = 10 -> 2¹⁰ + 10 = 1.024 + 10 = 1.034."
+      },
+      {
+        "key": "C",
+        "text": "522",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 2⁹ + 10."
+      },
+      {
+        "key": "D",
+        "text": "1.044",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambah +20 alih-alih +10."
+      },
+      {
+        "key": "E",
+        "text": "1.024",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung 2¹⁰ tanpa menambahkan n = 10."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola eksponensial campuran f(n) = 2ⁿ + n.",
+      "stepByStep": [
+        "Amati pertumbuhan tajam di suku kecil: n=5 memberi 37 (dekat 2⁵=32, selisih 5), n=6 memberi 70 (dekat 2⁶=64, selisih 6), n=8 memberi 264 (dekat 2⁸=256, selisih 8).",
+        "Rumus terkonfirmasi: Nilai = 2ⁿ + n.",
+        "Untuk n = 10 -> 2¹⁰ + 10 = 1.024 + 10 = 1.034."
+      ],
+      "correctReason": "2¹⁰ + 10 = 1.024 + 10 = 1.034.",
+      "distractorAnalysis": {
+        "E": "Hanya menghitung 2¹⁰ tanpa menambahkan n = 10.",
+        "A": "Salah menjumlahkan 1.024 + 8.",
+        "C": "Menghitung 2⁹ + 10.",
+        "D": "Menambah +20 alih-alih +10."
+      },
+      "quickTrick": "Kurangi Nilai dengan n (37−5=32, 70−6=64, 264−8=256) maka langsung muncul deret pangkat dua sempurna!",
+      "commonMistakes": "Mengira pola masih kuadrat di tiga baris awal (3, 6, 11) padahal 11 tidak diikuti 18 di n=4.",
+      "studyMaterialTip": "Hafalkan nilai 2¹ sampai 2¹⁰ (2, 4, 8, 16, 32, 64, 128, 256, 512, 1.024)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-008",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Bilangan Segitiga Bergeser",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan tabel pasangan suku ke-n dan nilainya berikut ini. Nilai pada suku ke-18 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          6,
+          26
+        ],
+        [
+          8,
+          41
+        ],
+        [
+          10,
+          60
+        ],
+        [
+          14,
+          110
+        ],
+        [
+          18,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "171",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa menambahkan konstanta +5 setelah menghitung bilangan segitiga ke-18."
+      },
+      {
+        "key": "B",
+        "text": "175",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 171 + 4."
+      },
+      {
+        "key": "C",
+        "text": "176",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola memenuhi bilangan segitiga ditambah 5, yakni n(n+1)/2 + 5. Untuk n = 18 -> (18 × 19)/2 + 5 = 171 + 5 = 176."
+      },
+      {
+        "key": "D",
+        "text": "181",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung (18 × 19)/2 + 10."
+      },
+      {
+        "key": "E",
+        "text": "167",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangi 5 setelah menghitung 172."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Barisan bilangan segitiga bergeser: Uₙ = n(n + 1)/2 + c.",
+      "stepByStep": [
+        "Kurangi 5 dari setiap Nilai: 1, 6, 21, 36, 55, 105.",
+        "Kenali angka 1, 6, 21, 36, 55, 105 sebagai bilangan segitiga Tₙ = n(n+1)/2 untuk n = 1, 3, 6, 8, 10, 14!",
+        "Untuk n = 18 -> (18 × 19)/2 + 5 = 9 × 19 + 5 = 171 + 5 = 176."
+      ],
+      "correctReason": "(18 × 19)/2 + 5 = 171 + 5 = 176.",
+      "distractorAnalysis": {
+        "A": "Lupa menambahkan konstanta +5 setelah menghitung bilangan segitiga ke-18.",
+        "B": "Salah menjumlahkan 171 + 4.",
+        "D": "Menghitung (18 × 19)/2 + 10.",
+        "E": "Mengurangi 5 setelah menghitung 172."
+      },
+      "quickTrick": "Pertumbuhan bernilai sekitar setengah n² (misal n=10 -> 60, n=14 -> 110) selalu mengindikasikan pola n(n+1)/2!",
+      "commonMistakes": "Salah menghitung 9 × 19 = 161.",
+      "studyMaterialTip": "Jika pertumbuhan berada di sekitar 0,5 × n², hampir pasti melibatkan pembagi 2 seperti rumus bilangan segitiga."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-009",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Bilangan Pecahan Rasional",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel berikut menyajikan nilai pecahan pada beberapa suku tertentu. Nilai suku ke-16 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          "3/5"
+        ],
+        [
+          2,
+          "4/7"
+        ],
+        [
+          4,
+          "6/11"
+        ],
+        [
+          6,
+          "8/15"
+        ],
+        [
+          9,
+          "11/21"
+        ],
+        [
+          12,
+          "14/27"
+        ],
+        [
+          16,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "18/37",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 32 + 3 menjadi 37."
+      },
+      {
+        "key": "B",
+        "text": "17/33",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Memakai rumus (n+1)/(2n+1) bukan (n+2)/(2n+3)."
+      },
+      {
+        "key": "C",
+        "text": "18/33",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Penyebut hanya bertambah +6 dari 27 untuk Δn = 4 (harusnya +8)."
+      },
+      {
+        "key": "D",
+        "text": "18/35",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pembilang = n + 2 (1->3, 2->4, 12->14) dan penyebut = 2n + 3 (1->5, 2->7, 12->27). Untuk n = 16 -> (16+2)/(2×16+3) = 18/35."
+      },
+      {
+        "key": "E",
+        "text": "19/37",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung untuk n = 17 bukan n = 16."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola terpisah pada pembilang dan penyebut terhadap indeks suku n.",
+      "stepByStep": [
+        "Amati pembilang terhadap n: 1->3, 2->4, 4->6, 6->8, 9->11, 12->14 -> selalu n + 2 -> untuk n=16 pembilang = 18.",
+        "Amati penyebut terhadap n: 1->5, 2->7, 4->11, 6->15, 9->21, 12->27 -> selalu 2n + 3 -> untuk n=16 penyebut = 2(16)+3 = 35.",
+        "Atau lihat hubungan antarunsur pecahan: penyebut = 2 × pembilang − 1 -> 2(18) − 1 = 35."
+      ],
+      "correctReason": "Pembilang (16 + 2 = 18) dan penyebut (2×16 + 3 = 35) menghasilkan pecahan sederhana 18/35.",
+      "distractorAnalysis": {
+        "B": "Memakai rumus (n+1)/(2n+1) bukan (n+2)/(2n+3).",
+        "C": "Penyebut hanya bertambah +6 dari 27 untuk Δn = 4 (harusnya +8).",
+        "E": "Menghitung untuk n = 17 bukan n = 16.",
+        "A": "Salah menjumlahkan 32 + 3 menjadi 37."
+      },
+      "quickTrick": "Pisahkan pembilang dan penyebut sebagai dua tabel kecil terhadap n, tidak perlu diubah ke desimal!",
+      "commonMistakes": "Menyamakan penyebut pecahan secara manual.",
+      "studyMaterialTip": "Cek relasi internal (pembilang ke penyebut) maupun relasi eksternal (n ke pembilang & penyebut) untuk verifikasi ganda."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-010",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Paritas Ganjil–Genap",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pola nilai suku pada tabel berikut yang bergantung pada sifat bilangan indeks sukunya. Nilai suku ke-12 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          26
+        ],
+        [
+          6,
+          35
+        ],
+        [
+          9,
+          82
+        ],
+        [
+          12,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "141",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangi 3 alih-alih 1."
+      },
+      {
+        "key": "B",
+        "text": "122",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung nilai suku ke-11 (11² + 1) bukan ke-12."
+      },
+      {
+        "key": "C",
+        "text": "145",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Memakai aturan suku ganjil (n² + 1) padahal 12 adalah bilangan genap."
+      },
+      {
+        "key": "D",
+        "text": "144",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa mengurangkan 1 pada 12²."
+      },
+      {
+        "key": "E",
+        "text": "143",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: untuk n ganjil berlaku n² + 1 (1->2, 3->10, 5->26, 9->82), sedangkan untuk n genap berlaku n² − 1 (2->3, 4->15, 6->35). Karena 12 genap -> 12² − 1 = 143."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Pola bersyarat paritas: n² + 1 (ganjil) dan n² − 1 (genap), atau n² − (−1)ⁿ.",
+      "stepByStep": [
+        "Bandingkan tiap nilai dengan n²: 1²(+1)=2, 2²(−1)=3, 3²(+1)=10, 4²(−1)=15, 5²(+1)=26, 6²(−1)=35, 9²(+1)=82.",
+        "Polanya berselang-seling: n ganjil (+1), n genap (−1).",
+        "Karena 12 adalah bilangan genap -> 12² − 1 = 144 − 1 = 143."
+      ],
+      "correctReason": "Pada indeks genap n = 12 berlaku aturan n² − 1 = 143.",
+      "distractorAnalysis": {
+        "C": "Memakai aturan suku ganjil (n² + 1) padahal 12 adalah bilangan genap.",
+        "D": "Lupa mengurangkan 1 pada 12².",
+        "A": "Mengurangi 3 alih-alih 1.",
+        "B": "Menghitung nilai suku ke-11 (11² + 1) bukan ke-12."
+      },
+      "quickTrick": "Saat nilai kadang +1 dari n² dan kadang −1 dari n², cek segera apakah n ganjil vs genap memicu selisih tanda tersebut!",
+      "commonMistakes": "Hanya melihat baris sebelumnya (9 -> 82 = 9² + 1) lalu langsung menerapkan +1 pada n = 12.",
+      "studyMaterialTip": "Wajib memeriksa minimal 4 baris (termasuk ganjil dan genap) sebelum menyimpulkan rumus tabel."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-011",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Horizontal Mencari Nomor Suku (Invers)",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan tabel horizontal berikut ini. Nomor suku yang memiliki nilai tepat 404 pada posisi bertanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Suku ke-",
+          2,
+          4,
+          6,
+          9,
+          12,
+          15,
+          "?"
+        ],
+        [
+          "Nilai",
+          8,
+          20,
+          40,
+          85,
+          148,
+          229,
+          404
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "20",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola tabel memenuhi Nilai = n² + 4 (2²+4=8, 4²+4=20, 9²+4=85, 15²+4=229). Untuk Nilai = 404 -> n² + 4 = 404 -> n² = 400 -> n = 20."
+      },
+      {
+        "key": "B",
+        "text": "21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "21² + 4 = 445."
+      },
+      {
+        "key": "C",
+        "text": "22",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "22² + 4 = 488."
+      },
+      {
+        "key": "D",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "18² + 4 = 328, belum mencapai 404."
+      },
+      {
+        "key": "E",
+        "text": "19",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "19² + 4 = 365."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Penarikan nomor suku n dari nilai yang diketahui (persamaan invers kuadrat).",
+      "stepByStep": [
+        "Temukan aturan dari baris atas (n) ke bawah (Nilai): 2->8, 4->20, 6->40, 9->85 -> masing-masing n² + 4.",
+        "Substitusikan Nilai = 404 -> n² + 4 = 404 -> n² = 400.",
+        "Karena nomor suku positif -> n = √400 = 20."
+      ],
+      "correctReason": "20² + 4 = 404.",
+      "distractorAnalysis": {
+        "D": "18² + 4 = 328, belum mencapai 404.",
+        "E": "19² + 4 = 365.",
+        "B": "21² + 4 = 445.",
+        "C": "22² + 4 = 488."
+      },
+      "quickTrick": "Kurangkan 4 dari 404 -> 400 = 20², sehingga langsung ketemu nomor sukunya 20!",
+      "commonMistakes": "Tidak sadar yang ditanya adalah nomor sukunya (baris atas), bukan nilai suku ke-404.",
+      "studyMaterialTip": "Baca posisi tanda tanya (?) pada tabel dengan cermat sebelum mulai menghitung."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-012",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Horizontal Dua Sel Hilang (a + b)",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Perhatikan tabel berikut. Jika nilai pada suku ke-3 dan ke-21 masing-masing dilambangkan a dan b, berapakah nilai a + b?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Suku ke-",
+          1,
+          3,
+          6,
+          10,
+          15,
+          21
+        ],
+        [
+          "Nilai",
+          8,
+          "a",
+          23,
+          35,
+          50,
+          "b"
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "79",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan a dan b."
+      },
+      {
+        "key": "B",
+        "text": "82",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: relasi linear memenuhi Nilai = 3n + 5 (1->8, 6->23, 10->35, 15->50). Jadi a = 3(3)+5 = 14 dan b = 3(21)+5 = 68 -> a + b = 14 + 68 = 82."
+      },
+      {
+        "key": "C",
+        "text": "84",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira b = 70."
+      },
+      {
+        "key": "D",
+        "text": "76",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menggunakan konstanta +2 bukan +5."
+      },
+      {
+        "key": "E",
+        "text": "86",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 3 × 24 = 72."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Menentukan dua suku terpisah (a dan b) dari tabel linear lalu menjumlahkannya.",
+      "stepByStep": [
+        "Cek laju kenaikan antara n=6 (23) dan n=10 (35): naik 12 untuk Δn = 4 -> beda per suku = 3.",
+        "Uji n=1: 3(1) + 5 = 8; n=15: 3(15) + 5 = 50 -> rumus Nilai = 3n + 5 valid.",
+        "Hitung a = 3(3) + 5 = 14 dan b = 3(21) + 5 = 68 -> a + b = 82."
+      ],
+      "correctReason": "a = 14 dan b = 68, sehingga a + b = 82.",
+      "distractorAnalysis": {
+        "A": "Salah menjumlahkan a dan b.",
+        "C": "Mengira b = 70.",
+        "D": "Menggunakan konstanta +2 bukan +5.",
+        "E": "Mengalikan 3 × 24 = 72."
+      },
+      "quickTrick": "Trik aljabar cepat: karena f(n) = 3n + 5 linier, f(3) + f(21) = 3(3 + 21) + 10 = 72 + 10 = 82 tanpa menghitung a dan b terpisah!",
+      "commonMistakes": "Lupa bahwa satuannya melompat tidak rata (1, 3, 6, 10, 15, 21) lalu mengira nilai di tengah tinggal dirata-rata.",
+      "studyMaterialTip": "Sifat linearitas f(p)+f(q) = b(p+q)+2c amat menghemat waktu saat diminta jumlah dua sel."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-013",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Horizontal Pola Kuadrat n(n − 1) + 10",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Cermati pola pasangan baris Posisi (n) dan Nilai pada tabel horizontal berikut. Nilai untuk posisi n = 16 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Posisi (n)",
+          1,
+          2,
+          4,
+          7,
+          11,
+          16
+        ],
+        [
+          "Nilai",
+          10,
+          12,
+          22,
+          52,
+          120,
+          "?"
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "240",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung 16 × 15 tanpa menambah konstanta 10."
+      },
+      {
+        "key": "B",
+        "text": "248",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 240 + 8."
+      },
+      {
+        "key": "C",
+        "text": "250",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai memenuhi n(n − 1) + 10: 1(0)+10=10, 2(1)+10=12, 4(3)+10=22, 7(6)+10=52, 11(10)+10=120. Maka untuk n = 16 -> 16 × 15 + 10 = 240 + 10 = 250."
+      },
+      {
+        "key": "D",
+        "text": "256",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung 16² = 256."
+      },
+      {
+        "key": "E",
+        "text": "266",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 16² + 10 = 266 (lupa mengurangkan n)."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola pronic number bergeser: f(n) = n(n − 1) + 10 = n² − n + 10.",
+      "stepByStep": [
+        "Kurangkan 10 dari seluruh Nilai: 0, 2, 12, 42, 110.",
+        "Faktorkan terhadap posisi n: 1×0, 2×1, 4×3, 7×6, 11×10 -> selalu n × (n − 1)!",
+        "Untuk n = 16 -> 16 × 15 + 10 = 240 + 10 = 250."
+      ],
+      "correctReason": "16 × 15 + 10 = 250.",
+      "distractorAnalysis": {
+        "A": "Hanya menghitung 16 × 15 tanpa menambah konstanta 10.",
+        "B": "Salah menjumlahkan 240 + 8.",
+        "D": "Hanya menghitung 16² = 256.",
+        "E": "Menghitung 16² + 10 = 266 (lupa mengurangkan n)."
+      },
+      "quickTrick": "Begitu melihat baris pertama bernilai 10 untuk n=1, coba kurangkan 10 pada semua kolom: langsung muncul 0, 2, 12, 42, 110!",
+      "commonMistakes": "Menggunakan selisih antarkolom +2, +10, +30, +68 tanpa melihat jarak n (+1, +2, +3, +4, +5).",
+      "studyMaterialTip": "Perkalian dua bilangan berurutan (bilangan pronik: 0, 2, 6, 12, 20, 30, 42, 56, 72, 90, 110) adalah bentuk sangat umum di soal tabel TIU."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-014",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Horizontal Mencari Selisih Dua Suku (y − x)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Pada tabel horizontal di bawah ini, nilai suku ke-5 dan ke-12 berturut-turut dimisalkan x dan y. Nilai dari y − x adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Suku ke-",
+          2,
+          3,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          "Nilai",
+          5,
+          15,
+          "x",
+          125,
+          197,
+          "y"
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "285",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "285 adalah nilai y saja, belum dikurangi x."
+      },
+      {
+        "key": "B",
+        "text": "240",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 2 × 119 = 238 lalu ditambah 2."
+      },
+      {
+        "key": "C",
+        "text": "234",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengurangkan 285 − 51."
+      },
+      {
+        "key": "D",
+        "text": "238",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola memenuhi 2n² − 3 (2(4)−3=5, 2(9)−3=15, 2(64)−3=125, 2(100)−3=197). Maka x = 2(25)−3 = 47 dan y = 2(144)−3 = 285 -> y − x = 285 − 47 = 238."
+      },
+      {
+        "key": "E",
+        "text": "242",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung x = 43."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Selisih dua nilai tersembunyi pada tabel kuadrat f(n) = 2n² − 3.",
+      "stepByStep": [
+        "Tambahkan 3 pada seluruh nilai yang diketahui: 5+3=8, 15+3=18, 125+3=128, 197+3=200.",
+        "Bagi 2 hasil tersebut: 4 (=2²), 9 (=3²), 64 (=8²), 100 (=10²) -> tepat n²!",
+        "Jadi Nilai = 2n² − 3 -> x = 2(5²) − 3 = 47, y = 2(12²) − 3 = 285.",
+        "y − x = 285 − 47 = 238."
+      ],
+      "correctReason": "y − x = 285 − 47 = 238.",
+      "distractorAnalysis": {
+        "C": "Salah mengurangkan 285 − 51.",
+        "E": "Salah menghitung x = 43.",
+        "A": "285 adalah nilai y saja, belum dikurangi x.",
+        "B": "Salah menghitung 2 × 119 = 238 lalu ditambah 2."
+      },
+      "quickTrick": "Trik selisih tanpa menghitung konstanta (−3): y − x = 2(12² − 5²) = 2(144 − 25) = 2 × 119 = 238!",
+      "commonMistakes": "Menghitung x dan y terpisah tetapi ceroboh mengurangkan puluhan/satuan.",
+      "studyMaterialTip": "Pada selisih f(q) − f(p), konstanta penambah/pengurang (−3) selalu saling menghilangkan!"
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-015",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Horizontal Dua Larik Berselang-Seling",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Perhatikan tabel berikut untuk suku ke-1 hingga ke-8 secara berurutan. Berapakah nilai dari x + y?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Suku ke-",
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          "Nilai",
+          5,
+          60,
+          10,
+          52,
+          20,
+          44,
+          "x",
+          "y"
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "78",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengurangi 44 − 8 menjadi 38."
+      },
+      {
+        "key": "B",
+        "text": "80",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira y tetap 40."
+      },
+      {
+        "key": "C",
+        "text": "66",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira x bertambah +10 menjadi 30."
+      },
+      {
+        "key": "D",
+        "text": "72",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengurangi larik genap dengan −12."
+      },
+      {
+        "key": "E",
+        "text": "76",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: indeks ganjil (5, 10, 20) dikali 2 -> x = 40; indeks genap (60, 52, 44) dikurangi 8 -> y = 36. Jadi x + y = 40 + 36 = 76."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Deret dua larik berindeks berurutan dalam tampilan tabel horizontal.",
+      "stepByStep": [
+        "Pisahkan posisi ganjil (1, 3, 5, 7): 5, 10, 20, x -> rasio ×2 -> x = 40.",
+        "Pisahkan posisi genap (2, 4, 6, 8): 60, 52, 44, y -> beda −8 -> y = 36.",
+        "Jumlahkan: 40 + 36 = 76."
+      ],
+      "correctReason": "x = 40 dan y = 36 -> x + y = 76.",
+      "distractorAnalysis": {
+        "C": "Mengira x bertambah +10 menjadi 30.",
+        "D": "Salah mengurangi larik genap dengan −12.",
+        "A": "Salah mengurangi 44 − 8 menjadi 38.",
+        "B": "Mengira y tetap 40."
+      },
+      "quickTrick": "Bila baris atas berurutan 1, 2, 3, ... sedangkan nilai di bawah naik-turun, baca selang satu kolom (1-3-5-7 dan 2-4-6-8).",
+      "commonMistakes": "Mencari rumus terhadap n saat polanya sebenarnya dua larik berurutan.",
+      "studyMaterialTip": "Periksa dulu apakah nomor sukunya berurutan 1–8 atau melompat!"
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-016",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Jumlah Kuadrat (X² + Y²)",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Setiap baris pada tabel berikut mengikuti aturan aritmetika yang sama. Nilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "X",
+        "Y",
+        "Hasil"
+      ],
+      "rows": [
+        [
+          2,
+          3,
+          13
+        ],
+        [
+          4,
+          5,
+          41
+        ],
+        [
+          3,
+          6,
+          45
+        ],
+        [
+          5,
+          7,
+          74
+        ],
+        [
+          6,
+          8,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "100",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola tiap baris adalah Hasil = X² + Y² (2²+3²=13, 4²+5²=41, 3²+6²=45, 5²+7²=74). Untuk X=6 dan Y=8 -> 6² + 8² = 36 + 64 = 100."
+      },
+      {
+        "key": "B",
+        "text": "112",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 6×8 + 64."
+      },
+      {
+        "key": "C",
+        "text": "196",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung (X + Y)² = 14² = 196."
+      },
+      {
+        "key": "D",
+        "text": "96",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 6×8×2 = 96 (keliru di baris lain)."
+      },
+      {
+        "key": "E",
+        "text": "98",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 6² + 8²."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Relasi biner tiga kolom: Hasil = X² + Y².",
+      "stepByStep": [
+        "Uji baris 1: 2² + 3² = 4 + 9 = 13.",
+        "Uji baris 2: 4² + 5² = 16 + 25 = 41.",
+        "Uji baris 3 & 4: 9 + 36 = 45; 25 + 49 = 74.",
+        "Baris 5: 6² + 8² = 36 + 64 = 100."
+      ],
+      "correctReason": "6² + 8² = 36 + 64 = 100.",
+      "distractorAnalysis": {
+        "D": "Menghitung 6×8×2 = 96 (keliru di baris lain).",
+        "E": "Salah menghitung 6² + 8².",
+        "B": "Menghitung 6×8 + 64.",
+        "C": "Menghitung (X + Y)² = 14² = 196."
+      },
+      "quickTrick": "Kenali 2-3->13 dan 6-8->100 sebagai penjumlahan kuadrat (mirip kuadrat sisi miring Pythagoras 6²+8² = 10² = 100).",
+      "commonMistakes": "Mengira (X + Y)² yang bernilai 196.",
+      "studyMaterialTip": "Uji aturan minimal pada tiga baris pertama sebelum menghitung baris target."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-017",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Operasi Gabungan (P + Q) × Q",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola operasi bilangan pada ketiga kolom berikut. Bilangan pengganti tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "P",
+        "Q",
+        "Hasil"
+      ],
+      "rows": [
+        [
+          4,
+          2,
+          12
+        ],
+        [
+          6,
+          3,
+          27
+        ],
+        [
+          5,
+          4,
+          36
+        ],
+        [
+          7,
+          2,
+          18
+        ],
+        [
+          8,
+          5,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "55",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 8 + 5 = 11."
+      },
+      {
+        "key": "B",
+        "text": "65",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi Hasil = (P + Q) × Q -> (4+2)×2=12, (6+3)×3=27, (5+4)×4=36, (7+2)×2=18. Maka baris terakhir = (8 + 5) × 5 = 13 × 5 = 65."
+      },
+      {
+        "key": "C",
+        "text": "64",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 8²."
+      },
+      {
+        "key": "D",
+        "text": "104",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan (P + Q) × P alih-alih × Q."
+      },
+      {
+        "key": "E",
+        "text": "45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung P×Q + 5 = 45 (tidak cocok untuk baris lain)."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Aturan perkalian jumlah dua kolom dengan salah satu kolom: (P + Q) × Q.",
+      "stepByStep": [
+        "Bagi kolom Hasil dengan Q: 12/2=6 (=4+2), 27/3=9 (=6+3), 36/4=9 (=5+4), 18/2=9 (=7+2).",
+        "Hasil pembagian oleh Q selalu tepat sama dengan P + Q!",
+        "Baris 5: (8 + 5) × 5 = 13 × 5 = 65."
+      ],
+      "correctReason": "(8 + 5) × 5 = 65.",
+      "distractorAnalysis": {
+        "E": "Menghitung P×Q + 5 = 45 (tidak cocok untuk baris lain).",
+        "A": "Salah menjumlahkan 8 + 5 = 11.",
+        "C": "Menghitung 8².",
+        "D": "Mengalikan (P + Q) × P alih-alih × Q."
+      },
+      "quickTrick": "Saat Hasil selalu kelipatan Q (12 kelipatan 2, 27 kelipatan 3, 36 kelipatan 4), langsung bagi Hasil dengan Q!",
+      "commonMistakes": "Mengalikan dengan P pada baris terakhir sehingga mendapat 104.",
+      "studyMaterialTip": "Pecah bilangan Hasil menjadi faktor pembentuk (misal 36 = 9×4, 27 = 9×3) untuk melihat hubungan dengan P dan Q."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-018",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Tripel Pythagoras",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut menyajikan pasangan panjang dua sisi siku-siku A dan B serta nilai C. Nilai C yang tepat untuk baris terakhir adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rows": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          12,
+          13
+        ],
+        [
+          8,
+          15,
+          17
+        ],
+        [
+          7,
+          24,
+          25
+        ],
+        [
+          9,
+          12,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menjumlahkan 9 + 12."
+      },
+      {
+        "key": "B",
+        "text": "14",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bukan akar dari 81 + 144."
+      },
+      {
+        "key": "C",
+        "text": "15",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi tripel Pythagoras C = √(A² + B²). Baris terakhir (9, 12) adalah kelipatan 3 dari (3, 4, 5) -> √(81 + 144) = √225 = 15."
+      },
+      {
+        "key": "D",
+        "text": "16",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menaksir √225."
+      },
+      {
+        "key": "E",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bukan bagian tripel Pythagoras 9 dan 12."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola akar jumlah kuadrat (Tripel Pythagoras) pada tabel 3 kolom.",
+      "stepByStep": [
+        "Kenali baris 1–4 sebagai tripel Pythagoras klasik: (3,4,5), (5,12,13), (8,15,17), (7,24,25).",
+        "Baris 5: √(9² + 12²) = √(81 + 144) = √225 = 15 (kelipatan 3 dari tripel 3-4-5)."
+      ],
+      "correctReason": "√(9² + 12²) = 15.",
+      "distractorAnalysis": {
+        "B": "Bukan akar dari 81 + 144.",
+        "D": "Salah menaksir √225.",
+        "E": "Bukan bagian tripel Pythagoras 9 dan 12.",
+        "A": "Hanya menjumlahkan 9 + 12."
+      },
+      "quickTrick": "Sederhanakan rasio (9 : 12) dibagi 3 menjadi (3 : 4) -> pasangan Pythagoras-nya pasti 5 -> kalikan kembali 3 = 15!",
+      "commonMistakes": "Mengira polanya hanya A + B − selisih tertentu yang tidak konsisten di semua baris.",
+      "studyMaterialTip": "Hafalkan 4 tripel Pythagoras dasar beserta kelipatannya."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-019",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Mencari Nilai Kolom Tengah",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap baris pada tabel berikut menerapkan aturan operasi linear yang sama antara Bilangan I, Bilangan II, dan Hasil. Nilai Bilangan II yang hilang (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Bilangan I",
+        "Bilangan II",
+        "Hasil"
+      ],
+      "rows": [
+        [
+          6,
+          4,
+          10
+        ],
+        [
+          8,
+          5,
+          14
+        ],
+        [
+          10,
+          3,
+          24
+        ],
+        [
+          7,
+          6,
+          9
+        ],
+        [
+          12,
+          "?",
+          22
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika B = 9, 3(12) − 2(9) = 18."
+      },
+      {
+        "key": "B",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika B = 5, 3(12) − 2(5) = 26."
+      },
+      {
+        "key": "C",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika B = 6, 3(12) − 2(6) = 24."
+      },
+      {
+        "key": "D",
+        "text": "7",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola memenuhi Hasil = 3(Bilangan I) − 2(Bilangan II): 3(6)−2(4)=10, 3(8)−2(5)=14, 3(10)−2(3)=24, 3(7)−2(6)=9. Untuk baris akhir: 3(12) − 2B = 22 -> 36 − 2B = 22 -> 2B = 14 -> B = 7."
+      },
+      {
+        "key": "E",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika B = 8, 3(12) − 2(8) = 20."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kombinasi linear tiga kolom aA − bB = Hasil dan penyelesaian aljabar balik.",
+      "stepByStep": [
+        "Amati pengaruh kenaikan Bilangan II vs Bilangan I: saat A=6, B=4 -> 10; saat A=7, B=6 -> 9 (A naik 1, B naik 2 membuat hasil turun 1!).",
+        "Uji pA − qB = Hasil -> p(1) − q(2) = −1 -> coba p=3, q=2: 3(6)−2(4)=10, 3(8)−2(5)=14, 3(10)−2(3)=24 (cocok!).",
+        "Selesaikan baris 5: 3(12) − 2(?) = 22 -> 36 − 22 = 2(?) -> ? = 7."
+      ],
+      "correctReason": "3(12) − 2(7) = 36 − 14 = 22.",
+      "distractorAnalysis": {
+        "B": "Jika B = 5, 3(12) − 2(5) = 26.",
+        "C": "Jika B = 6, 3(12) − 2(6) = 24.",
+        "E": "Jika B = 8, 3(12) − 2(8) = 20.",
+        "A": "Jika B = 9, 3(12) − 2(9) = 18."
+      },
+      "quickTrick": "Bila A=10 & B=3 menghasilkan 24 (jauh lebih besar dari 10+3), berarti koefisien A minimal 3 (3×10 = 30, lalu dikurangi 2×3 = 6 menjadi 24)!",
+      "commonMistakes": "Mengira pola bersifat simetris antara Bilangan I dan II.",
+      "studyMaterialTip": "Lihat baris dengan B kecil dan A besar (10, 3 -> 24) untuk langsung menaksir pengali kolom I."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-020",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Setengah Perkalian + Konstanta",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola operasi pada tabel tiga kolom berikut ini. Angka yang tepat untuk mengisi tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "A",
+        "B",
+        "Hasil"
+      ],
+      "rows": [
+        [
+          4,
+          6,
+          13
+        ],
+        [
+          5,
+          8,
+          21
+        ],
+        [
+          6,
+          7,
+          22
+        ],
+        [
+          9,
+          4,
+          19
+        ],
+        [
+          10,
+          7,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "37",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan +2."
+      },
+      {
+        "key": "B",
+        "text": "71",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung A × B + 1 tanpa dibagi 2."
+      },
+      {
+        "key": "C",
+        "text": "34",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangi 1 alih-alih menambah 1."
+      },
+      {
+        "key": "D",
+        "text": "35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa menambahkan +1 setelah (10 × 7)/2."
+      },
+      {
+        "key": "E",
+        "text": "36",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi Hasil = (A × B)/2 + 1 -> (4×6)/2 + 1 = 13, (5×8)/2 + 1 = 21, (6×7)/2 + 1 = 22, (9×4)/2 + 1 = 19. Jadi (10 × 7)/2 + 1 = 35 + 1 = 36."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi perkalian dan pembagian dua kolom.",
+      "stepByStep": [
+        "Bandingkan A×B dengan Hasil: 24 vs 13, 40 vs 21, 42 vs 22, 36 vs 19.",
+        "Setiap Hasil adalah tepat setengah dari (A × B) ditambah 1.",
+        "Baris 5: (10 × 7)/2 + 1 = 35 + 1 = 36."
+      ],
+      "correctReason": "(10 × 7) / 2 + 1 = 36.",
+      "distractorAnalysis": {
+        "C": "Mengurangi 1 alih-alih menambah 1.",
+        "D": "Lupa menambahkan +1 setelah (10 × 7)/2.",
+        "A": "Menambahkan +2.",
+        "B": "Menghitung A × B + 1 tanpa dibagi 2."
+      },
+      "quickTrick": "Kalikan A×B terlebih dahulu di kepala (24, 40, 42, 36) lalu bandingkan dengan Hasil (13, 21, 22, 19) -> langsung terlihat pola setengahnya + 1!",
+      "commonMistakes": "Lupa menambahkan +1 setelah membagi dua.",
+      "studyMaterialTip": "Selalu hitung (A+B), (A×B), dan selisihnya sebagai langkah diagnostik pertama pada tabel 3 kolom."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-021",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Pangkat Berbeda (A³ + B²)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Setiap baris pada tabel berikut menggunakan pola perpangkatan yang konsisten dari kolom Kode dan Faktor untuk memperoleh Nilai. Nilai pada baris terakhir adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Kode",
+        "Faktor",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          2,
+          3,
+          17
+        ],
+        [
+          3,
+          2,
+          31
+        ],
+        [
+          1,
+          5,
+          26
+        ],
+        [
+          4,
+          1,
+          65
+        ],
+        [
+          3,
+          4,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "43",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi Nilai = Kode³ + Faktor² (2³+3²=8+9=17, 3³+2²=27+4=31, 1³+5²=1+25=26, 4³+1²=64+1=65). Untuk (3, 4) -> 3³ + 4² = 27 + 16 = 43."
+      },
+      {
+        "key": "B",
+        "text": "73",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tertukar menghitung Kode² + Faktor³ (9 + 64 = 73)."
+      },
+      {
+        "key": "C",
+        "text": "91",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menjumlahkan 3³ + 4³ = 27 + 64."
+      },
+      {
+        "key": "D",
+        "text": "25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 3² + 4² = 25 (tidak cocok pada baris ke-2 dan ke-4)."
+      },
+      {
+        "key": "E",
+        "text": "35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 3³ = 19."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Operasi asimetris berpola pangkat tiga dan pangkat dua (A³ + B²).",
+      "stepByStep": [
+        "Lihat baris paling sederhana (1, 5 -> 26) dan (4, 1 -> 65): 1 dan 25 (=5²); 64 (=4³) dan 1!",
+        "Cek baris lain dengan Kode³ + Faktor²: 2³+3² = 8+9=17; 3³+2² = 27+4=31 (cocok!).",
+        "Baris 5: 3³ + 4² = 27 + 16 = 43."
+      ],
+      "correctReason": "3³ + 4² = 27 + 16 = 43.",
+      "distractorAnalysis": {
+        "D": "Menghitung 3² + 4² = 25 (tidak cocok pada baris ke-2 dan ke-4).",
+        "E": "Salah menghitung 3³ = 19.",
+        "B": "Tertukar menghitung Kode² + Faktor³ (9 + 64 = 73).",
+        "C": "Menjumlahkan 3³ + 4³ = 27 + 64."
+      },
+      "quickTrick": "Cari baris yang memuat angka 1 (seperti 4, 1 -> 65 atau 1, 5 -> 26)! Angka 1 tetap 1 berapapun pangkatnya sehingga langsung membongkar pangkat pasangan kolom lainnya!",
+      "commonMistakes": "Tertukar antara A³ + B² dan A² + B³ jika tidak mengecek baris asimetris (2,3->17 vs 3,2->31).",
+      "studyMaterialTip": "Baris yang mengandung angka 0 atau 1 adalah \"pembuka kunci\" terbaik pada tabel relasi antar kolom."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-022",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Pembagian dan Penjumlahan (X/Y + Y)",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tentukan bilangan pengganti tanda tanya (?) berdasarkan pola yang berlaku pada tabel tiga kolom berikut.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "X",
+        "Y",
+        "Hasil"
+      ],
+      "rows": [
+        [
+          48,
+          6,
+          14
+        ],
+        [
+          63,
+          7,
+          16
+        ],
+        [
+          54,
+          9,
+          15
+        ],
+        [
+          72,
+          8,
+          17
+        ],
+        [
+          81,
+          9,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya membagi 81 : 9 tanpa menjumlahkan Y = 9."
+      },
+      {
+        "key": "B",
+        "text": "18",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi Hasil = (X : Y) + Y -> 48:6 + 6 = 14, 63:7 + 7 = 16, 54:9 + 9 = 15, 72:8 + 8 = 17. Maka 81:9 + 9 = 9 + 9 = 18."
+      },
+      {
+        "key": "C",
+        "text": "17",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira Hasil selalu naik +1 tiap baris ke bawah."
+      },
+      {
+        "key": "D",
+        "text": "19",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 81 : 9 = 10."
+      },
+      {
+        "key": "E",
+        "text": "27",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 9 × 3."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kombinasi pembagian X/Y ditambah Y.",
+      "stepByStep": [
+        "Perhatikan X selalu habis dibagi Y: 48/6=8, 63/7=9, 54/9=6, 72/8=9.",
+        "Tambahkan hasil bagi dengan Y: 8+6=14, 9+7=16, 6+9=15, 9+8=17.",
+        "Baris 5: (81 : 9) + 9 = 9 + 9 = 18."
+      ],
+      "correctReason": "(81 / 9) + 9 = 18.",
+      "distractorAnalysis": {
+        "A": "Hanya membagi 81 : 9 tanpa menjumlahkan Y = 9.",
+        "C": "Mengira Hasil selalu naik +1 tiap baris ke bawah.",
+        "D": "Salah menghitung 81 : 9 = 10.",
+        "E": "Mengalikan 9 × 3."
+      },
+      "quickTrick": "Begitu melihat kolom pertama selalu kelipatan pas dari kolom kedua (48 & 6, 63 & 7, 54 & 9), uji operasi bagi X : Y terlebih dahulu.",
+      "commonMistakes": "Terjebak membaca urutan kolom Hasil (14, 16, 15, 17, ...) secara vertikal tanpa memeriksa X dan Y.",
+      "studyMaterialTip": "Pada tabel 3 kolom tanpa kolom \"Suku ke-\", relasi berlaku horizontal antar kolom di tiap baris."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-023",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel 3 Kolom: Operasi Persentase X + Y%·X",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola perhitungan antara nilai Awal, Indeks, dan Total pada tabel di bawah ini. Nilai Total pada baris terakhir adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Awal",
+        "Indeks",
+        "Total"
+      ],
+      "rows": [
+        [
+          200,
+          15,
+          230
+        ],
+        [
+          400,
+          10,
+          440
+        ],
+        [
+          300,
+          20,
+          360
+        ],
+        [
+          500,
+          12,
+          560
+        ],
+        [
+          250,
+          16,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "266",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Sekadar menjumlahkan 250 + 16."
+      },
+      {
+        "key": "B",
+        "text": "285",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 16% dari 250."
+      },
+      {
+        "key": "C",
+        "text": "290",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: Total = Awal + (Indeks% × Awal). 200+15%(200)=230, 400+10%(400)=440, 300+20%(300)=360, 500+12%(500)=560. Maka 250 + 16%×250 = 250 + 40 = 290."
+      },
+      {
+        "key": "D",
+        "text": "300",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira kenaikannya 20% dari 250."
+      },
+      {
+        "key": "E",
+        "text": "275",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung kenaikan 10% dari 250."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Penerapan persen majemuk sederhana dalam pola tabel numerik.",
+      "stepByStep": [
+        "Cek selisih Total − Awal: +30 dari 200 (=15%), +40 dari 400 (=10%), +60 dari 300 (=20%), +60 dari 500 (=12%).",
+        "Ternyata kolom Indeks menyatakan persentase kenaikan terhadap Awal!",
+        "16% × 250 = (16 × 250) / 100 = 40 -> Total = 250 + 40 = 290."
+      ],
+      "correctReason": "250 + (16% × 250) = 250 + 40 = 290.",
+      "distractorAnalysis": {
+        "A": "Sekadar menjumlahkan 250 + 16.",
+        "B": "Salah menghitung 16% dari 250.",
+        "D": "Mengira kenaikannya 20% dari 250.",
+        "E": "Menghitung kenaikan 10% dari 250."
+      },
+      "quickTrick": "Trik persen komutatif: 16% dari 250 sama persis dengan 250% dari 16 = 2,5 × 16 = 40!",
+      "commonMistakes": "Sekadar menjumlahkan atau mengalikan langsung kolom Indeks.",
+      "studyMaterialTip": "Sifat x% × y = y% × x sangat membantu ketika y lebih mudah dijadikan kelipatan 100 atau 250."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-024",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Matriks 3×4 Vertikal (Baris1² + Baris2)",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap kolom pada tabel matriks angka 3×4 berikut mengikuti pola operasi vertikal yang sama. Angka pengganti tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          4,
+          7,
+          5,
+          9
+        ],
+        [
+          6,
+          3,
+          8,
+          2
+        ],
+        [
+          22,
+          52,
+          33,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "20",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 9 × 2 + 2 (tidak berlaku pada kolom 1–3)."
+      },
+      {
+        "key": "B",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 9 + 2² = 13 (terbalik baris yang dikuadratkan)."
+      },
+      {
+        "key": "C",
+        "text": "81",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa menjumlahkan angka tengah (2) setelah menguadratkan 9."
+      },
+      {
+        "key": "D",
+        "text": "83",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pada tiap kolom berlaku (Baris 1)² + Baris 2 = Baris 3 -> 4²+6=22, 7²+3=52, 5²+8=33. Maka kolom 4: 9² + 2 = 81 + 2 = 83."
+      },
+      {
+        "key": "E",
+        "text": "85",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menguadratkan Baris 2 (4) lalu ditambah lagi."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola vertikal antarkolom pada matriks tabel angka.",
+      "stepByStep": [
+        "Cek kolom 1: 4² + 6 = 16 + 6 = 22.",
+        "Cek kolom 2: 7² + 3 = 49 + 3 = 52.",
+        "Cek kolom 3: 5² + 8 = 25 + 8 = 33.",
+        "Kolom 4: 9² + 2 = 81 + 2 = 83."
+      ],
+      "correctReason": "9² + 2 = 83.",
+      "distractorAnalysis": {
+        "C": "Lupa menjumlahkan angka tengah (2) setelah menguadratkan 9.",
+        "E": "Menguadratkan Baris 2 (4) lalu ditambah lagi.",
+        "A": "Mengalikan 9 × 2 + 2 (tidak berlaku pada kolom 1–3).",
+        "B": "Menghitung 9 + 2² = 13 (terbalik baris yang dikuadratkan)."
+      },
+      "quickTrick": "Saat baris ke-3 nilainya jauh lebih besar dari dua baris di atasnya (52 vs 7 & 3), cek kuadrat elemen baris atas!",
+      "commonMistakes": "Mencari pola mendatar dari 4 -> 7 -> 5 -> 9 padahal pola mengarah vertikal per kolom.",
+      "studyMaterialTip": "Pada matriks angka tanpa judul kolom, uji dua arah (horizontal antar-kolom atau vertikal antar-baris) tergantung di baris/kolom mana angka besar terkumpul."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-025",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Matriks 3×3 Selisih Kuadrat",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola bilangan mendatar tiap baris pada tabel 3×3 berikut. Bilangan pengganti tanda tanya (?) adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          5,
+          3,
+          16
+        ],
+        [
+          7,
+          4,
+          33
+        ],
+        [
+          9,
+          6,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 9 × 6 = 54."
+      },
+      {
+        "key": "B",
+        "text": "36",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira selisihnya 6²."
+      },
+      {
+        "key": "C",
+        "text": "117",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menjumlahkan 9² + 6² = 81 + 36."
+      },
+      {
+        "key": "D",
+        "text": "27",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 3 × 9 atau hanya (9−6)×9."
+      },
+      {
+        "key": "E",
+        "text": "45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: tiap baris memenuhi Kolom 1² − Kolom 2² = Kolom 3 -> 5²−3² = 25−9 = 16; 7²−4² = 49−16 = 33. Baris ketiga: 9² − 6² = 81 − 36 = 45."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Selisih dua kuadrat a² − b² = (a + b)(a − b) dalam tabel matriks.",
+      "stepByStep": [
+        "Baris 1: 5² − 3² = 25 − 9 = 16.",
+        "Baris 2: 7² − 4² = 49 − 16 = 33.",
+        "Baris 3: 9² − 6² = 81 − 36 = 45 (atau (9+6)(9−6) = 15 × 3 = 45)."
+      ],
+      "correctReason": "9² − 6² = 45.",
+      "distractorAnalysis": {
+        "D": "Menghitung 3 × 9 atau hanya (9−6)×9.",
+        "A": "Mengalikan 9 × 6 = 54.",
+        "B": "Mengira selisihnya 6².",
+        "C": "Menjumlahkan 9² + 6² = 81 + 36."
+      },
+      "quickTrick": "Pakai identitas (a + b)(a − b): (5+3)(5−3)=8×2=16; (7+4)(7−4)=11×3=33; (9+6)(9−6)=15×3 = 45!",
+      "commonMistakes": "Menggunakan pola kelipatan selisih 5−3=2 -> 16 (×8) lalu salah menerapkannya ke baris berikut.",
+      "studyMaterialTip": "Identitas a² − b² sangat kerap dijadikan pola matriks 3×3."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-026",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Matriks 3×3 Operasi Linear",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tentukan bilangan pengganti tanda tanya (?) yang sesuai dengan pola tetap setiap baris pada tabel 3×3 berikut.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          4,
+          7,
+          15
+        ],
+        [
+          6,
+          9,
+          21
+        ],
+        [
+          11,
+          5,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "27",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap baris memenuhi Kolom 3 = (2 × Kolom 1) + Kolom 2 -> 2(4)+7=15, 2(6)+9=21. Maka baris ketiga: 2(11) + 5 = 22 + 5 = 27."
+      },
+      {
+        "key": "B",
+        "text": "32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 2(Kolom 1 + Kolom 2)."
+      },
+      {
+        "key": "C",
+        "text": "23",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 22 + 1."
+      },
+      {
+        "key": "D",
+        "text": "21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan Kolom 2 dengan 2 bukan Kolom 1 (11 + 10 = 21)."
+      },
+      {
+        "key": "E",
+        "text": "26",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menjumlahkan 2 × 11 + 4."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kombinasi linier sederhana 2A + B = C pada matriks 3×3.",
+      "stepByStep": [
+        "Baris 1: 2(4) + 7 = 8 + 7 = 15.",
+        "Baris 2: 2(6) + 9 = 12 + 9 = 21.",
+        "Baris 3: 2(11) + 5 = 22 + 5 = 27."
+      ],
+      "correctReason": "2(11) + 5 = 27.",
+      "distractorAnalysis": {
+        "D": "Mengalikan Kolom 2 dengan 2 bukan Kolom 1 (11 + 10 = 21).",
+        "E": "Menjumlahkan 2 × 11 + 4.",
+        "B": "Menghitung 2(Kolom 1 + Kolom 2).",
+        "C": "Salah menjumlahkan 22 + 1."
+      },
+      "quickTrick": "Kurangi kolom ke-3 dengan kolom ke-2: 15−7=8 (=2×4), 21−9=12 (=2×6), sehingga langsung terlihat hasilnya selalu 2×Kolom 1.",
+      "commonMistakes": "Menggandakan kolom ke-2 bukan kolom ke-1 (11 + 2×5 = 21 juga? Hati-hati! Cek baris 1: 4 + 2×7 = 18 ≠ 15; baris 2: 6 + 2×9 = 24 ≠ 21!).",
+      "studyMaterialTip": "Pastikan rumus bekerja di SEMUA baris, bukan hanya kebetulan menebak satu baris."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-027",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Berpola Fibonacci",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut mencatat indeks unit produksi per bulan secara berurutan dari Bulan ke-1 sampai Bulan ke-9. Nilai indeks pada Bulan ke-9 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Bulan ke-",
+        "Indeks"
+      ],
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          34
+        ],
+        [
+          7,
+          55
+        ],
+        [
+          8,
+          89
+        ],
+        [
+          9,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "134",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan puluhan 55 + 89."
+      },
+      {
+        "key": "B",
+        "text": "144",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: indeks membentuk barisan Fibonacci di mana setiap suku = jumlah dua suku sebelumnya (3+5=8, 5+8=13, ..., 34+55=89). Bulan ke-9 = 55 + 89 = 144."
+      },
+      {
+        "key": "C",
+        "text": "148",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan +4 setelah 55 + 89."
+      },
+      {
+        "key": "D",
+        "text": "155",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan 66 + 89."
+      },
+      {
+        "key": "E",
+        "text": "123",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menambah +34 pada 89."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Barisan rekursif Fibonacci pada tabel berindeks urut.",
+      "stepByStep": [
+        "Cek tiga baris awal: 3 + 5 = 8; 5 + 8 = 13; 8 + 13 = 21.",
+        "Teruskan hingga baris ke-8: 34 + 55 = 89.",
+        "Baris ke-9 = 55 + 89 = 144."
+      ],
+      "correctReason": "55 + 89 = 144.",
+      "distractorAnalysis": {
+        "E": "Hanya menambah +34 pada 89.",
+        "A": "Salah menjumlahkan puluhan 55 + 89.",
+        "C": "Menambahkan +4 setelah 55 + 89.",
+        "D": "Salah menjumlahkan 66 + 89."
+      },
+      "quickTrick": "Ketika indeks tabel berurutan (1..9) dan tiap nilai merupakan jumlah dua baris di atasnya, langsung terapkan aturan Fibonacci!",
+      "commonMistakes": "Salah hitung penjumlahan bersusun 55 + 89.",
+      "studyMaterialTip": "Cek angka satuan: 5 + 9 = 14 (berakhir digit 4), langsung membantu menyaring opsi!"
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-028",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Bilangan Negatif ke Positif",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Perhatikan tabel pasangan suku dan nilainya yang melibatkan bilangan negatif hingga positif berikut. Nilai suku ke-12 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          -4
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          12,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "72",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengurangi terlalu besar pada 12²."
+      },
+      {
+        "key": "B",
+        "text": "80",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung 12 × 7."
+      },
+      {
+        "key": "C",
+        "text": "84",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap nilai memenuhi rumus n² − 5n = n(n − 5): n=1->1(−4)=−4, n=2->2(−3)=−6, n=4->4(−1)=−4, n=5->5(0)=0, n=7->7(2)=14, n=10->10(5)=50. Jadi n=12 -> 12 × (12 − 5) = 12 × 7 = 84."
+      },
+      {
+        "key": "D",
+        "text": "96",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 12 × 8."
+      },
+      {
+        "key": "E",
+        "text": "144",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa mengurangkan 5n = 60."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Barisan kuadrat dengan akar nol di n = 5: f(n) = n(n − 5).",
+      "stepByStep": [
+        "Lihat titik nol paling menonjol di tabel: n = 5 bernilai 0 -> faktor pembentuknya memuat (n − 5)!",
+        "Bagi setiap Nilai dengan n: (−4)/1=−4, (−6)/2=−3, (−4)/4=−1, 0/5=0, 14/7=2, 50/10=5.",
+        "Hasil bagi selalu tepat sama dengan n − 5! Jadi Nilai = n(n − 5).",
+        "Untuk n = 12 -> 12 × (12 − 5) = 12 × 7 = 84."
+      ],
+      "correctReason": "12 × (12 − 5) = 84.",
+      "distractorAnalysis": {
+        "A": "Mengurangi terlalu besar pada 12².",
+        "B": "Salah menghitung 12 × 7.",
+        "D": "Menghitung 12 × 8.",
+        "E": "Lupa mengurangkan 5n = 60."
+      },
+      "quickTrick": "Titik 0 pada n = 5 + simetri nilai (−4 di n=1 dan n=4!) adalah petunjuk emas kurva simetris kuadrat dengan faktor (n − 5)!",
+      "commonMistakes": "Bingung oleh munculnya tanda minus di tiga baris awal lalu mengira polanya tak beraturan.",
+      "studyMaterialTip": "Nilai 0 atau dua baris dengan nilai kembar (−4 pada n=1 dan n=4) selalu menandai parabola kuadrat berporos tengah di (1+4)/2 = 2,5!"
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-029",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Deret Tabel Geometri Eksponensial (5 × 2ⁿ)",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel berikut mencatat perolehan poin kumulatif pada tahap tertentu. Poin pada tahap ke-9 adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tahap ke-",
+        "Poin"
+      ],
+      "rows": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          4,
+          80
+        ],
+        [
+          5,
+          160
+        ],
+        [
+          7,
+          640
+        ],
+        [
+          9,
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "5.120",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan terlalu jauh satu tahap (tahap ke-10)."
+      },
+      {
+        "key": "B",
+        "text": "1.280",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya mengalikan 640 × 2 (itu nilai untuk tahap ke-8, bukan ke-9)."
+      },
+      {
+        "key": "C",
+        "text": "1.920",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 640 × 3."
+      },
+      {
+        "key": "D",
+        "text": "2.560",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: setiap kenaikan 1 tahap poin dikali 2 (5 × 2ⁿ): tahap 7=640 -> tahap 8=1.280 -> tahap 9 = 640 × 2² = 2.560."
+      },
+      {
+        "key": "E",
+        "text": "3.200",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan 640 × 5."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Barisan geometri pada indeks tabel yang melompat.",
+      "stepByStep": [
+        "Cek rasio berdekatan: tahap 1->2 (×2), tahap 4->5 (80->160, ×2).",
+        "Dari tahap 5 ke 7 (+2 langkah): 160 × 2² = 160 × 4 = 640 (terbukti benar!).",
+        "Dari tahap 7 ke 9 (+2 langkah): 640 × 2² = 640 × 4 = 2.560."
+      ],
+      "correctReason": "640 × 2^(9−7) = 640 × 4 = 2.560.",
+      "distractorAnalysis": {
+        "B": "Hanya mengalikan 640 × 2 (itu nilai untuk tahap ke-8, bukan ke-9).",
+        "C": "Mengalikan 640 × 3.",
+        "E": "Mengalikan 640 × 5.",
+        "A": "Mengalikan terlalu jauh satu tahap (tahap ke-10)."
+      },
+      "quickTrick": "Waspada loncatan indeks! Dari tahap 7 ke 9 meloncat DUA tahap, jadi kali 2 sebanyak dua kali (×4), bukan hanya ×2!",
+      "commonMistakes": "Langsung mengalikan 640 × 2 = 1.280 karena lupa melihat selisih tahap 7 ke 9 = 2.",
+      "studyMaterialTip": "Pada deret geometri tabel, rumus lompatan adalah U_m = U_k × r^(m − k)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-030",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Tabel Dual-Pola (Mencari Selisih a − b)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Tabel berikut membandingkan dua barisan X dan Y pada posisi n yang sama. Berdasarkan pola masing-masing kolom, nilai dari a − b adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "n",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          4,
+          17,
+          14
+        ],
+        [
+          6,
+          37,
+          20
+        ],
+        [
+          9,
+          "a",
+          "b"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "55",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira b = 27."
+      },
+      {
+        "key": "B",
+        "text": "49",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira a = 78."
+      },
+      {
+        "key": "C",
+        "text": "111",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung a + b (82 + 29) alih-alih a − b."
+      },
+      {
+        "key": "D",
+        "text": "51",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung a atau b."
+      },
+      {
+        "key": "E",
+        "text": "53",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kolom X mengikuti n² + 1 (1->2, 2->5, 4->17, 6->37 -> a = 9² + 1 = 82); kolom Y mengikuti 3n + 2 (1->5, 2->8, 4->14, 6->20 -> b = 3(9) + 2 = 29). Jadi a − b = 82 − 29 = 53."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Dua barisan independen terhadap indeks n dalam satu tabel terpadu.",
+      "stepByStep": [
+        "Analisis kolom X terhadap n: 1²+1=2, 2²+1=5, 4²+1=17, 6²+1=37 -> untuk n=9, a = 9² + 1 = 82.",
+        "Analisis kolom Y terhadap n: naik +3 tiap Δn = 1 (5, 8, 14, 20) -> rumus 3n + 2 -> untuk n=9, b = 3(9) + 2 = 29.",
+        "Hitung a − b = 82 − 29 = 53."
+      ],
+      "correctReason": "a = 82 dan b = 29 -> a − b = 53.",
+      "distractorAnalysis": {
+        "D": "Salah menghitung a atau b.",
+        "A": "Mengira b = 27.",
+        "B": "Mengira a = 78.",
+        "C": "Menghitung a + b (82 + 29) alih-alih a − b."
+      },
+      "quickTrick": "Selesaikan masing-masing kolom terhadap n secara terpisah sebelum menggabungkan hasilnya ke operasi akhir (a − b).",
+      "commonMistakes": "Mencari hubungan horizontal antara X dan Y padahal keduanya hanya fungsi dari kolom pertama n.",
+      "studyMaterialTip": "Waspadai juga pengecoh penjumlahan a + b = 111; selalu baca ulang tanda kurang (−) pada pertanyaan."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Penalaran Numerik Deret & Pola Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Analisis Barisan Polinomial, Eksponensial, dan Relasi Matriks",
+        "source": "Modul TIU Numerik"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-031",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan Nilai Suku Tabel Kuadrat",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Berdasarkan pola pada tabel di bawah ini, diketahui P adalah nilai suku ke-11 dan Q = 140. Manakah hubungan yang benar antara P dan Q?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Suku ke-",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          6,
+          49
+        ],
+        [
+          9,
+          100
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola memenuhi Nilai = (n + 1)² (1->2²=4, 2->3²=9, 4->5²=25, 6->7²=49, 9->10²=100). Untuk n=11, P = (11 + 1)² = 12² = 144. Karena 144 > 140, maka P > Q."
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Nilai P = 144 lebih besar daripada Q = 140."
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "144 tidak sama dengan 140."
+      },
+      {
+        "key": "D",
+        "text": "P + Q = 261",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "P + Q = 144 + 140 = 284."
+      },
+      {
+        "key": "E",
+        "text": "Informasi tidak cukup untuk menentukan hubungan P dan Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Nilai suku ke-11 bernilai pasti dari pola tunggal tabel."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Evaluasi suku ke-n pada pola tabel kuadrat untuk perbandingan kuantitatif P dan Q.",
+      "stepByStep": [
+        "Amati kolom Nilai: 4, 9, 25, 49, 100 adalah kuadrat dari 2, 3, 5, 7, 10 — yaitu tepat (n + 1)².",
+        "Hitung P untuk n = 11: P = (11 + 1)² = 144.",
+        "Bandingkan P = 144 dan Q = 140 -> P > Q."
+      ],
+      "correctReason": "P = 144 > Q = 140.",
+      "distractorAnalysis": {
+        "B": "Nilai P = 144 lebih besar daripada Q = 140.",
+        "C": "144 tidak sama dengan 140.",
+        "D": "P + Q = 144 + 140 = 284.",
+        "E": "Nilai suku ke-11 bernilai pasti dari pola tunggal tabel."
+      },
+      "quickTrick": "Kenali 4, 9, 25, 49, 100 sebagai kuadrat sempurna lalu bandingkan akarnya (2, 3, 5, 7, 10) dengan n (1, 2, 4, 6, 9) -> selalu n + 1!",
+      "commonMistakes": "Menggunakan 11² = 121 tanpa menambahkan +1 sebelum menguadratkan.",
+      "studyMaterialTip": "Pastikan mengecek minimal 3 baris awal dan baris akhir agar pergeseran +1 pada basis kuadrat tidak terlewat."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Perbandingan Kuantitatif Berbasis Data Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Evaluasi Fungsi Aljabar & Rasio pada Tabel",
+        "source": "Modul Penalaran Kuantitatif"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-032",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Tabel Fungsi Linear & Invers (P vs Q)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Diberikan tabel hubungan linear antara x dan y berikut. Diketahui P adalah nilai y ketika x = 15, sedangkan Q adalah nilai x ketika y = 255. Hubungan antara P dan Q adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "x",
+        "y"
+      ],
+      "rows": [
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          7,
+          31
+        ],
+        [
+          10,
+          43
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kedua nilai P dan Q sama-sama bernilai 63."
+      },
+      {
+        "key": "B",
+        "text": "P = Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola tabel adalah y = 4x + 3. Saat x = 15 -> P = 4(15) + 3 = 63. Saat y = 255 -> 4Q + 3 = 255 -> 4Q = 252 -> Q = 63. Jadi P = Q."
+      },
+      {
+        "key": "C",
+        "text": "P + Q = 120",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "P + Q = 63 + 63 = 126."
+      },
+      {
+        "key": "D",
+        "text": "Informasi tidak cukup untuk menentukan hubungan P dan Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Fungsi linear tunggal menentukan P dan Q secara eksak."
+      },
+      {
+        "key": "E",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kedua nilai P dan Q sama-sama bernilai 63."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Fungsi linear langsung dan fungsi invers dari data tabel.",
+      "stepByStep": [
+        "Cari gradien: Δy/Δx = (19 − 11) / (4 − 2) = 8 / 2 = 4 -> y = 4x + 3.",
+        "Hitung P saat x = 15: P = 4(15) + 3 = 63.",
+        "Hitung Q saat y = 255: 4Q + 3 = 255 -> 4Q = 252 -> Q = 63 -> P = Q."
+      ],
+      "correctReason": "P = 63 dan Q = 63 sehingga P = Q.",
+      "distractorAnalysis": {
+        "E": "Kedua nilai P dan Q sama-sama bernilai 63.",
+        "A": "Kedua nilai P dan Q sama-sama bernilai 63.",
+        "C": "P + Q = 63 + 63 = 126.",
+        "D": "Fungsi linear tunggal menentukan P dan Q secara eksak."
+      },
+      "quickTrick": "Jangan tertukar mana yang diketahui untuk P (diketahui x=15 -> cari y) dan mana untuk Q (diketahui y=255 -> cari x)!",
+      "commonMistakes": "Memasukkan y=255 ke posisi x sehingga memperoleh Q amat besar.",
+      "studyMaterialTip": "Tulis label x dan y di samping P dan Q sebelum melakukan substitusi."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Perbandingan Kuantitatif Berbasis Data Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Evaluasi Fungsi Aljabar & Rasio pada Tabel",
+        "source": "Modul Penalaran Kuantitatif"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-033",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Tabel Perbandingan Berbalik Nilai Tim Pekerja",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel berikut mencatat jumlah pekerja dan lama penyelesaian proyek yang beban totalnya sama untuk empat tim berbeda. Jika Q = 16, hubungan yang benar antara P dan Q adalah ...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tim",
+        "Jumlah Pekerja",
+        "Lama Selesai (hari)"
+      ],
+      "rows": [
+        [
+          "Tim A",
+          6,
+          20
+        ],
+        [
+          "Tim B",
+          8,
+          15
+        ],
+        [
+          "Tim C",
+          10,
+          12
+        ],
+        [
+          "Tim D",
+          "P",
+          8
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Informasi tidak cukup untuk menentukan hubungan P dan Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Beban kerja konstan 120 orang-hari menghasilkan P = 15 secara pasti."
+      },
+      {
+        "key": "B",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Nilai P = 15 lebih kecil daripada Q = 16."
+      },
+      {
+        "key": "C",
+        "text": "P < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: hasil kali Pekerja × Hari selalu tetap sebesar 120 orang-hari (6×20 = 8×15 = 10×12 = 120). Maka P × 8 = 120 -> P = 15. Karena 15 < 16, maka P < Q."
+      },
+      {
+        "key": "D",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "15 tidak sama dengan 16."
+      },
+      {
+        "key": "E",
+        "text": "P − Q = 1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Selisihnya P − Q = 15 − 16 = −1."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Invarian perkalian pada tabel perbandingan berbalik nilai (xy = konstan).",
+      "stepByStep": [
+        "Periksa hasil kali tiap baris: 6×20 = 120, 8×15 = 120, 10×12 = 120.",
+        "Baris keempat: P × 8 = 120 -> P = 120 / 8 = 15.",
+        "Bandingkan P = 15 dengan Q = 16 -> P < Q."
+      ],
+      "correctReason": "P = 15 < Q = 16.",
+      "distractorAnalysis": {
+        "B": "Nilai P = 15 lebih kecil daripada Q = 16.",
+        "D": "15 tidak sama dengan 16.",
+        "E": "Selisihnya P − Q = 15 − 16 = −1.",
+        "A": "Beban kerja konstan 120 orang-hari menghasilkan P = 15 secara pasti."
+      },
+      "quickTrick": "Pada tabel yang salah satu kolomnya naik (6->8->10) dan kolom lain turun (20->15->12), cek apakah hasil perkalian mendatarnya konstan!",
+      "commonMistakes": "Menggunakan perbandingan senilai (10/12 = P/8) yang justru menurunkan jumlah pekerja.",
+      "studyMaterialTip": "Semakin sedikit hari pengerjaan (12 -> 8 hari), jumlah pekerja harus semakin banyak (10 -> 15 pekerja)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Perbandingan Kuantitatif Berbasis Data Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Evaluasi Fungsi Aljabar & Rasio pada Tabel",
+        "source": "Modul Penalaran Kuantitatif"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-034",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Tabel Fungsi Kuadrat dengan Akar Ganda (±)",
+    "questionType": "FIGURAL",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pasangan nilai x dan f(x) pada tabel di bawah ini. Diketahui suatu bilangan k memenuhi f(k) = 38. Jika P = k dan Q = 6, manakah pernyataan yang paling tepat?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "x",
+        -3,
+        2,
+        4,
+        5
+      ],
+      "rows": [
+        "f(x)",
+        11,
+        6,
+        18,
+        27
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Benar hanya jika k = −6, namun salah jika k = +6."
+      },
+      {
+        "key": "B",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Benar hanya jika k = +6, namun k juga bisa bernilai −6 seperti tampak pada x = −3 di tabel."
+      },
+      {
+        "key": "C",
+        "text": "P + Q = 12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya berlaku bila k = +6; bila k = −6 maka P + Q = 0."
+      },
+      {
+        "key": "D",
+        "text": "Informasi tidak cukup untuk menentukan hubungan P dan Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola tabel memenuhi f(x) = x² + 2 ((−3)²+2=11, 2²+2=6, 4²+2=18, 5²+2=27). Dari k² + 2 = 38 -> k² = 36 -> k = +6 (P = Q) atau k = −6 (P < Q). Hubungan P dan Q tidak tunggal."
+      },
+      {
+        "key": "E",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Nilai |k| = 6 tidak pernah lebih besar daripada 6."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Multiplicity dua akar pada fungsi kuadrat tabel tanpa syarat tanda x > 0.",
+      "stepByStep": [
+        "Temukan aturan f(x) = x² + 2 (perhatikan x = −3 memberi (−3)² + 2 = 11, sehingga domain mencakup bilangan negatif!).",
+        "Selesaikan f(k) = 38 -> k² + 2 = 38 -> k² = 36 -> k = +6 atau k = −6.",
+        "Jika k = 6 maka P = Q; jika k = −6 maka P < Q -> tidak dapat ditentukan secara tunggal."
+      ],
+      "correctReason": "Dua solusi sah k = +6 dan k = −6 menghasilkan hubungan berbeda terhadap Q = 6.",
+      "distractorAnalysis": {
+        "E": "Nilai |k| = 6 tidak pernah lebih besar daripada 6.",
+        "A": "Benar hanya jika k = −6, namun salah jika k = +6.",
+        "B": "Benar hanya jika k = +6, namun k juga bisa bernilai −6 seperti tampak pada x = −3 di tabel.",
+        "C": "Hanya berlaku bila k = +6; bila k = −6 maka P + Q = 0."
+      },
+      "quickTrick": "Kolom bernilai negatif (x = −3) di dalam tabel menjadi tanda bahaya bahwa nilai k juga boleh negatif (−6)!",
+      "commonMistakes": "Langsung menyimpulkan k = 6 saja dan menjawab P = Q.",
+      "studyMaterialTip": "Setiap persamaan x² = 36 tanpa batasan x ≥ 0 selalu memiliki dua nilai riil (+6 dan −6)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Perbandingan Kuantitatif Berbasis Data Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Evaluasi Fungsi Aljabar & Rasio pada Tabel",
+        "source": "Modul Penalaran Kuantitatif"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-035",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Tabel Perhitungan Diskon & Harga Akhir",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Perhatikan tabel promo harga dua paket buku berikut. Jika P adalah harga akhir Paket A dan Q adalah harga akhir Paket B, manakah hubungan yang benar?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Paket",
+        "Harga Awal",
+        "Diskon",
+        "Harga Akhir"
+      ],
+      "rows": [
+        [
+          "Paket A",
+          "Rp150.000",
+          "20%",
+          "P"
+        ],
+        [
+          "Paket B",
+          "Rp160.000",
+          "25%",
+          "Q"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Q − P = Rp10.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Selisih harga awal Rp10.000 terimbangi oleh besarnya diskon."
+      },
+      {
+        "key": "B",
+        "text": "Informasi tidak cukup untuk menentukan hubungan P dan Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kedua harga akhir bernilai pasti."
+      },
+      {
+        "key": "C",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Harga akhir keduanya sama-sama Rp120.000."
+      },
+      {
+        "key": "D",
+        "text": "P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Harga akhir keduanya sama-sama Rp120.000."
+      },
+      {
+        "key": "E",
+        "text": "P = Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 80% × Rp150.000 = Rp120.000 dan Q = 75% × Rp160.000 = 3/4 × 160.000 = Rp120.000, sehingga P = Q."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Perhitungan harga setelah persentase diskon dari tabel.",
+      "stepByStep": [
+        "Paket A: bayar 80% × 150.000 = 0,8 × 150.000 = Rp120.000.",
+        "Paket B: bayar 75% × 160.000 = (3/4) × 160.000 = Rp120.000.",
+        "P = Q."
+      ],
+      "correctReason": "P = Rp120.000 dan Q = Rp120.000 -> P = Q.",
+      "distractorAnalysis": {
+        "C": "Harga akhir keduanya sama-sama Rp120.000.",
+        "D": "Harga akhir keduanya sama-sama Rp120.000.",
+        "A": "Selisih harga awal Rp10.000 terimbangi oleh besarnya diskon.",
+        "B": "Kedua harga akhir bernilai pasti."
+      },
+      "quickTrick": "Hitung langsung persentase yang DIBAYAR (80% dan 75%), bukan diskonnya dulu, agar hanya 1 langkah kali!",
+      "commonMistakes": "Salah menghitung 25% × 160.000 atau mengira harga awal lebih besar otomatis tetap lebih mahal.",
+      "studyMaterialTip": "75% = 3/4 dan 80% = 4/5."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Perbandingan Kuantitatif Berbasis Data Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Evaluasi Fungsi Aljabar & Rasio pada Tabel",
+        "source": "Modul Penalaran Kuantitatif"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-036",
+    "subject": "TIU",
+    "topic": "Soal Cerita",
+    "topicSlug": "soal-cerita",
+    "subtopic": "Tabel Distribusi Frekuensi & Persentase Kelulusan",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut menunjukkan hasil nilai ujian kompetensi 30 peserta seleksi. Jika batas nilai kelulusan ditetapkan minimal 80, berapakah persentase peserta yang dinyatakan lulus?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          "Nilai Ujian",
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        [
+          "Banyak Peserta",
+          4,
+          6,
+          12,
+          5,
+          3
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "66,67%",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: peserta bernilai ≥ 80 berjumlah 12 + 5 + 3 = 20 orang dari total 30 peserta -> (20/30) × 100% = 2/3 × 100% ≈ 66,67%."
+      },
+      {
+        "key": "B",
+        "text": "73,33%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung 22/30."
+      },
+      {
+        "key": "C",
+        "text": "33,33%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "33,33% adalah persentase peserta yang TIDAK lulus (10/30)."
+      },
+      {
+        "key": "D",
+        "text": "40,00%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya menghitung peserta bernilai tepat 80 (12/30)."
+      },
+      {
+        "key": "E",
+        "text": "60,00%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan peserta lulus menjadi 18."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Membaca frekuensi kumulatif batas minimal dari tabel distribusi data.",
+      "stepByStep": [
+        "Total peserta = 4 + 6 + 12 + 5 + 3 = 30 orang.",
+        "Peserta nilai ≥ 80 (80, 90, 100) = 12 + 5 + 3 = 20 orang.",
+        "Persentase lulus = (20 / 30) × 100% = 66,67%."
+      ],
+      "correctReason": "20 dari 30 peserta = 2/3 ≈ 66,67%.",
+      "distractorAnalysis": {
+        "D": "Hanya menghitung peserta bernilai tepat 80 (12/30).",
+        "E": "Salah menjumlahkan peserta lulus menjadi 18.",
+        "B": "Menghitung 22/30.",
+        "C": "33,33% adalah persentase peserta yang TIDAK lulus (10/30)."
+      },
+      "quickTrick": "\"Minimal 80\" artinya nilai 80 IKUT dihitung bersama 90 dan 100!",
+      "commonMistakes": "Memilih 33,33% (persentase gagal) atau tidak menyertakan nilai batas 80.",
+      "studyMaterialTip": "Pahami kata kunci ketidaksamaan: \"minimal 80\" (≥ 80) vs \"lebih dari 80\" (> 80)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Numerik Soal Cerita & Interpretasi Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Statistika Deskriptif, Tarif Progresif, dan Kecepatan dari Data Tabel",
+        "source": "Pedoman Latihan CAT SKD"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-037",
+    "subject": "TIU",
+    "topic": "Soal Cerita",
+    "topicSlug": "soal-cerita",
+    "subtopic": "Tabel Produksi Harian & Rata-Rata",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut mencatat hasil produksi unit komponen elektronik selama enam hari kerja. Jika rata-rata produksi selama enam hari tersebut adalah 140 unit per hari, berapakah banyak produksi pada hari Kamis?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Hari",
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu"
+      ],
+      "rows": [
+        [
+          "Produksi (unit)",
+          110,
+          140,
+          125,
+          "?",
+          160,
+          145
+        ]
+      ],
+      "rowHeaderCol": true
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "155 unit",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan lima hari yang diketahui."
+      },
+      {
+        "key": "B",
+        "text": "160 unit",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: target total 6 hari = 6 × 140 = 840 unit. Jumlah 5 hari lainnya = 110 + 140 + 125 + 160 + 145 = 680 unit. Jadi produksi hari Kamis = 840 − 680 = 160 unit."
+      },
+      {
+        "key": "C",
+        "text": "165 unit",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Total menjadi 845 unit."
+      },
+      {
+        "key": "D",
+        "text": "145 unit",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Total 6 hari menjadi 825 (rata-rata 137,5)."
+      },
+      {
+        "key": "E",
+        "text": "150 unit",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Total 6 hari menjadi 830."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Mencari data hilang pada tabel dari nilai rata-rata yang diketahui.",
+      "stepByStep": [
+        "Total target 6 hari = 6 × 140 = 840 unit.",
+        "Jumlah 5 hari tercatat = 110 + 140 + 125 + 160 + 145 = 680 unit.",
+        "Produksi hari Kamis = 840 − 680 = 160 unit."
+      ],
+      "correctReason": "840 − 680 = 160 unit.",
+      "distractorAnalysis": {
+        "D": "Total 6 hari menjadi 825 (rata-rata 137,5).",
+        "E": "Total 6 hari menjadi 830.",
+        "A": "Salah menjumlahkan lima hari yang diketahui.",
+        "C": "Total menjadi 845 unit."
+      },
+      "quickTrick": "Trik simpangan dari rata-rata 140: (−30) + (0) + (−15) + (+20) + (+5) = −20 -> agar seimbang jadi 0, hari Kamis butuh +20 di atas 140 -> 140 + 20 = 160!",
+      "commonMistakes": "Salah menjumlahkan 5 angka ratusan atau membagi dengan 5 bukan 6.",
+      "studyMaterialTip": "Metode deviasi nol terhadap rata-rata (+ / − kecil) membuat penjumlahan jauh lebih ringan dan anti-silap."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Numerik Soal Cerita & Interpretasi Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Statistika Deskriptif, Tarif Progresif, dan Kecepatan dari Data Tabel",
+        "source": "Pedoman Latihan CAT SKD"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-038",
+    "subject": "TIU",
+    "topic": "Soal Cerita",
+    "topicSlug": "soal-cerita",
+    "subtopic": "Tabel Tarif Progresif Ekspedisi",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah jasa pengiriman barang menetapkan tarif berbasis rentang berat paket per kiriman sesuai tabel berikut. Seorang petugas kantor mengirim dua paket terpisah dengan berat masing-masing 14 kg dan 4 kg. Berapakah total biaya pengiriman kedua paket tersebut?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Kategori Berat Paket",
+        "Tarif Pengiriman"
+      ],
+      "rows": [
+        [
+          "0 – 2 kg",
+          "Rp12.000"
+        ],
+        [
+          "> 2 – 5 kg",
+          "Rp20.000"
+        ],
+        [
+          "> 5 – 10 kg",
+          "Rp32.000"
+        ],
+        [
+          "> 10 kg",
+          "Rp32.000 + Rp4.500 per kg kelebihan di atas 10 kg"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp64.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membayar tarif 10 kg untuk paket 14 kg + 4 kg tanpa menghitung kelebihan 4 kg."
+      },
+      {
+        "key": "B",
+        "text": "Rp68.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung tarif 18 kg gabungan sebagai satu paket alih-alih 2 paket terpisah."
+      },
+      {
+        "key": "C",
+        "text": "Rp70.000",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: paket 14 kg masuk kategori >10 kg -> 32.000 + (14−10)×4.500 = 32.000 + 18.000 = Rp50.000; paket 4 kg masuk kategori >2–5 kg -> Rp20.000. Total = Rp50.000 + Rp20.000 = Rp70.000."
+      },
+      {
+        "key": "D",
+        "text": "Rp74.500",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kelebihan menghitung 5 kg untuk paket 14 kg."
+      },
+      {
+        "key": "E",
+        "text": "Rp83.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengalikan seluruh 14 kg dengan Rp4.500 ditambah Rp20.000."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Membaca aturan tarif berjenjang/progresif per kiriman pada tabel.",
+      "stepByStep": [
+        "Paket I (14 kg): kelebihan di atas 10 kg = 14 − 10 = 4 kg -> tarif = Rp32.000 + (4 × Rp4.500) = Rp32.000 + Rp18.000 = Rp50.000.",
+        "Paket II (4 kg): berada pada rentang > 2 – 5 kg -> tarif = Rp20.000.",
+        "Total = Rp50.000 + Rp20.000 = Rp70.000."
+      ],
+      "correctReason": "Rp50.000 + Rp20.000 = Rp70.000.",
+      "distractorAnalysis": {
+        "A": "Membayar tarif 10 kg untuk paket 14 kg + 4 kg tanpa menghitung kelebihan 4 kg.",
+        "B": "Salah menghitung tarif 18 kg gabungan sebagai satu paket alih-alih 2 paket terpisah.",
+        "D": "Kelebihan menghitung 5 kg untuk paket 14 kg.",
+        "E": "Mengalikan seluruh 14 kg dengan Rp4.500 ditambah Rp20.000."
+      },
+      "quickTrick": "Perhatikan syarat \"terpisah per kiriman\"! Jangan menjumlahkan 14 + 4 menjadi 18 kg sebelum membaca tabel.",
+      "commonMistakes": "Menggabungkan berat dua paket menjadi 18 kg (= Rp68.000) padahal soal menegaskan dua paket terpisah.",
+      "studyMaterialTip": "Pada tabel tarif bertingkat (listrik, parkir, taksi, ekspedisi), hitung setiap unit/paket sesuai aturannya baru jumlahkan."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Numerik Soal Cerita & Interpretasi Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Statistika Deskriptif, Tarif Progresif, dan Kecepatan dari Data Tabel",
+        "source": "Pedoman Latihan CAT SKD"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-039",
+    "subject": "TIU",
+    "topic": "Soal Cerita",
+    "topicSlug": "soal-cerita",
+    "subtopic": "Tabel Perbandingan Kecepatan Kurir",
+    "questionType": "FIGURAL",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel di bawah ini mencatat jarak tempuh dan waktu perjalanan empat kurir pengantar logistik. Berapakah selisih kecepatan rata-rata antara kurir tercepat dan kurir paling lambat?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Nama Kurir",
+        "Jarak Tempuh",
+        "Waktu Perjalanan"
+      ],
+      "rows": [
+        [
+          "Andi",
+          "90 km",
+          "1 jam 30 menit"
+        ],
+        [
+          "Budi",
+          "110 km",
+          "2 jam"
+        ],
+        [
+          "Candra",
+          "130 km",
+          "2 jam 30 menit"
+        ],
+        [
+          "Dedi",
+          "126 km",
+          "1 jam 45 menit"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "12 km/jam",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengira Andi tercepat (60 km/jam) bukan Dedi."
+      },
+      {
+        "key": "B",
+        "text": "15 km/jam",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kurang tepat menghitung kecepatan Candra atau Dedi."
+      },
+      {
+        "key": "C",
+        "text": "17 km/jam",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghitung selisih Dedi (72) dan Budi (55) padahal Budi bukan yang paling lambat."
+      },
+      {
+        "key": "D",
+        "text": "20 km/jam",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: v_Andi = 90/1,5 = 60 km/jam; v_Budi = 110/2 = 55 km/jam; v_Candra = 130/2,5 = 52 km/jam (terlambat); v_Dedi = 126/1,75 = 72 km/jam (tercepat). Selisih = 72 − 52 = 20 km/jam."
+      },
+      {
+        "key": "E",
+        "text": "22 km/jam",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengonversi 1 jam 45 menit menjadi 1,45 jam."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Konversi jam-menit ke pecahan/desimal untuk membandingkan laju v = s / t dari tabel.",
+      "stepByStep": [
+        "Andi: 90 / (3/2) = 60 km/jam.",
+        "Budi: 110 / 2 = 55 km/jam.",
+        "Candra: 130 / (5/2) = 52 km/jam (paling lambat).",
+        "Dedi: 126 / (7/4) = 126 × 4 / 7 = 18 × 4 = 72 km/jam (tercepat).",
+        "Selisih = 72 − 52 = 20 km/jam."
+      ],
+      "correctReason": "Dedi (72 km/jam) − Candra (52 km/jam) = 20 km/jam.",
+      "distractorAnalysis": {
+        "B": "Kurang tepat menghitung kecepatan Candra atau Dedi.",
+        "C": "Menghitung selisih Dedi (72) dan Budi (55) padahal Budi bukan yang paling lambat.",
+        "E": "Salah mengonversi 1 jam 45 menit menjadi 1,45 jam.",
+        "A": "Mengira Andi tercepat (60 km/jam) bukan Dedi."
+      },
+      "quickTrick": "Ubah waktu menit ke pecahan biasa: 1 jam 45 menit = 7/4 jam! Maka 126 : (7/4) = (126:7)×4 = 18×4 = 72 tanpa desimal!",
+      "commonMistakes": "Mengubah 1 jam 30 menit menjadi 1,3 jam atau 1 jam 45 menit menjadi 1,45 jam.",
+      "studyMaterialTip": "Pecahan jam wajib dikuasai: 15 mnt = 1/4, 20 mnt = 1/3, 30 mnt = 1/2, 45 mnt = 3/4."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Numerik Soal Cerita & Interpretasi Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Statistika Deskriptif, Tarif Progresif, dan Kecepatan dari Data Tabel",
+        "source": "Pedoman Latihan CAT SKD"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-TAB-040",
+    "subject": "TIU",
+    "topic": "Soal Cerita",
+    "topicSlug": "soal-cerita",
+    "subtopic": "Tabel Pertumbuhan Persentase Gabungan",
+    "questionType": "FIGURAL",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut mencatat total hasil panen padi (dalam ton) di dua kecamatan selama tiga tahun terakhir. Berapakah persentase kenaikan total hasil panen gabungan kedua kecamatan pada tahun 2026 dibandingkan tahun 2024?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Kecamatan",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "rows": [
+        [
+          "Kec. Merpati",
+          40,
+          50,
+          60
+        ],
+        [
+          "Kec. Kenari",
+          60,
+          45,
+          75
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "42,1%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membandingkan tahun 2026 terhadap tahun 2025 (95 ton), bukan tahun 2024."
+      },
+      {
+        "key": "B",
+        "text": "50%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "50% adalah kenaikan Kec. Merpati saja (20/40)."
+      },
+      {
+        "key": "C",
+        "text": "25%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "25% adalah persentase kenaikan Kec. Kenari saja (15/60)."
+      },
+      {
+        "key": "D",
+        "text": "30%",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menjumlahkan total tahun 2026 menjadi 130."
+      },
+      {
+        "key": "E",
+        "text": "35%",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: total panen tahun 2024 = 40 + 60 = 100 ton; total tahun 2026 = 60 + 75 = 135 ton. Kenaikan = (135 − 100)/100 × 100% = 35%."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Menghitung persentase kenaikan agregat dari tabel dua dimensi.",
+      "stepByStep": [
+        "Total gabungan 2024 = 40 + 60 = 100 ton.",
+        "Total gabungan 2026 = 60 + 75 = 135 ton.",
+        "Persentase kenaikan = ((135 − 100) / 100) × 100% = 35%."
+      ],
+      "correctReason": "Dari 100 ton (2024) menjadi 135 ton (2026) naik sebesar 35%.",
+      "distractorAnalysis": {
+        "C": "25% adalah persentase kenaikan Kec. Kenari saja (15/60).",
+        "D": "Salah menjumlahkan total tahun 2026 menjadi 130.",
+        "A": "Membandingkan tahun 2026 terhadap tahun 2025 (95 ton), bukan tahun 2024.",
+        "B": "50% adalah kenaikan Kec. Merpati saja (20/40)."
+      },
+      "quickTrick": "Jangan merata-ratakan persen kenaikan tiap baris (50% & 25% ≠ 37,5%)! Selalu jumlahkan total per tahun dahulu lalu hitung persennya!",
+      "commonMistakes": "Mengambil rata-rata persentase kenaikan Merpati (50%) dan Kenari (25%) menjadi 37,5%.",
+      "studyMaterialTip": "Persentase gabungan wajib dihitung dari rasio total baru terhadap total lama (bukan rata-rata persentase parsial, kecuali bobot awalnya sama persis)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS — Numerik Soal Cerita & Interpretasi Tabel",
+        "source": "PermenPANRB Seleksi CPNS"
+      },
+      {
+        "title": "Statistika Deskriptif, Tarif Progresif, dan Kecepatan dari Data Tabel",
+        "source": "Pedoman Latihan CAT SKD"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

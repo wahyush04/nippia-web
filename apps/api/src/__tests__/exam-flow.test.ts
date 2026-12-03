@@ -88,6 +88,101 @@ describe('End-to-End API Flow & Security', () => {
       });
       expect(sub2.status).toBe(200);
       expect(sub2.json.data.alreadySubmitted).toBe(true);
+
+      // 6. Leaderboard Hide/Private toggle hides user from Papan Peringkat
+      await prisma.userProfile.update({
+        where: { userId },
+        data: { totalXp: 999999 },
+      });
+
+      const lbPublic = await req('/api/v1/dashboard/gamification', {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      expect(lbPublic.status).toBe(200);
+      expect(
+        (lbPublic.json.data.leaderboards.weeklyXp as Array<{ userId: string }>).some(
+          (r) => r.userId === userId,
+        ),
+      ).toBe(true);
+
+      const hideRes = await req('/api/v1/auth/preferences', {
+        method: 'PUT',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ isLeaderboardPublic: false }),
+      });
+      expect(hideRes.status).toBe(200);
+      expect(hideRes.json.data.isLeaderboardPublic).toBe(false);
+
+      const lbPrivate = await req('/api/v1/dashboard/gamification', {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      expect(lbPrivate.status).toBe(200);
+      expect(
+        (lbPrivate.json.data.leaderboards.weeklyXp as Array<{ userId: string }>).some(
+          (r) => r.userId === userId,
+        ),
+      ).toBe(false);
+      expect(
+        (lbPrivate.json.data.leaderboards.simulationScore as Array<{ userId: string }>).some(
+          (r) => r.userId === userId,
+        ),
+      ).toBe(false);
+
+      // 7. Study targets, email reminder preferences, password change, and logout-all session revocation
+      const prefStudy = await req('/api/v1/auth/preferences', {
+        method: 'PUT',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({
+          emailReminders: false,
+          dailyTwkTarget: 15,
+          dailyTiuTarget: 15,
+          dailyTkpTarget: 20,
+          preferredStudyDays: [1, 3, 5],
+        }),
+      });
+      expect(prefStudy.status).toBe(200);
+      expect(prefStudy.json.data.emailReminders).toBe(false);
+      expect(prefStudy.json.data.dailyTwkTarget).toBe(15);
+      expect(prefStudy.json.data.preferredStudyDays).toEqual([1, 3, 5]);
+
+      const profStudy = await req('/api/v1/auth/profile', {
+        method: 'PUT',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({
+          dailyStudyMinutes: 90,
+          targetScore: 460,
+          targetExamDate: '2026-10-15',
+        }),
+      });
+      expect(profStudy.status).toBe(200);
+      expect(profStudy.json.data.dailyStudyMinutes).toBe(90);
+      expect(profStudy.json.data.targetScore).toBe(460);
+
+      const pwdChange = await req('/api/v1/auth/set-password', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({
+          currentPassword: 'PasswordKuat2026!',
+          password: 'PasswordBaru2026!',
+        }),
+      });
+      expect(pwdChange.status).toBe(200);
+
+      const activeTokensBefore = await prisma.refreshToken.count({
+        where: { userId, revokedAt: null },
+      });
+      expect(activeTokensBefore).toBeGreaterThan(0);
+
+      const logoutAllRes = await req('/api/v1/auth/logout-all', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      expect(logoutAllRes.status).toBe(200);
+
+      const activeTokensAfter = await prisma.refreshToken.count({
+        where: { userId, revokedAt: null },
+      });
+      expect(activeTokensAfter).toBe(0);
     } finally {
       await prisma.user.delete({ where: { id: userId } });
     }

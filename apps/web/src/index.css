@@ -134,6 +134,33 @@
   pointer-events: none;
 }
 
+/* Omnidirectional (360-degree) fluid swipe fling off the top of the deck */
+@keyframes cardSwipeFling {
+  0% {
+    transform: translate3d(var(--swipe-from-x, 0px), var(--swipe-from-y, 0px), 24px)
+      scale(1.02)
+      rotateZ(var(--swipe-from-rot, 0deg));
+    z-index: 45;
+    opacity: 1;
+  }
+  55% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(var(--swipe-to-x, 360px), var(--swipe-to-y, -120px), -40px)
+      scale(0.82)
+      rotateZ(var(--swipe-to-rot, 16deg));
+    z-index: 45;
+    opacity: 0;
+  }
+}
+
+.flashcard-swipe-fling {
+  animation: cardSwipeFling 0.46s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
 .flashcard-bring-front {
   animation: cardBringFromBack 0.64s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }

@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react';
+import { type CSSProperties, type PointerEvent as ReactPointerEvent, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import {
+  ArrowRight,
   BookMarked,
   BookOpen,
   Bot,
@@ -174,7 +175,7 @@ export function AiTutorPage() {
               <ProUpgradeBanner
                 compact
                 title="Tutor AI Khusus Anggota Nippia Pro"
-                description="Tanyakan konsep TWK, rumus cepat TIU, trik TKP, dan pembahasan langsung dari soal mana pun dengan Nippia Pro (Rp 29.000/bulan)."
+                description="Tanyakan konsep TWK, rumus cepat TIU, trik TKP, dan pembahasan langsung dari soal mana pun dengan Nippia Pro (Rp 25.000/bulan)."
               />
             )}
             {aiError && (
@@ -328,7 +329,7 @@ export function StudyPlannerPage() {
           <ProUpgradeBanner
             compact
             title="Generator Jadwal Belajar 14 Hari Adaptif Khusus Pro"
-            description="Buat jadwal belajar 14 hari otomatis sesuai target skor, ketersediaan waktu harian, dan topik terlemah Anda dengan Nippia Pro (Rp 29.000/bln)."
+            description="Buat jadwal belajar 14 hari otomatis sesuai target skor, ketersediaan waktu harian, dan topik terlemah Anda dengan Nippia Pro (Rp 25.000/bln)."
           />
         )}
 
@@ -513,7 +514,7 @@ export function ErrorNotebookPage() {
           <ProUpgradeBanner
             compact
             title="Paket Free: Menampilkan Hingga 5 Catatan Kesalahan Aktif Terakhir"
-            description="Upgrade ke Nippia Pro (Rp 29.000/bulan) untuk kapasitas Buku Kesalahan tanpa batas & tombol Latih Ulang Soal Salah otomatis (H+1, H+3, H+7, H+14)."
+            description="Upgrade ke Nippia Pro (Rp 25.000/bulan) untuk kapasitas Buku Kesalahan tanpa batas & tombol Latih Ulang Soal Salah otomatis (H+1, H+3, H+7, H+14)."
           />
         )}
 
@@ -877,6 +878,15 @@ interface FlashcardItem {
   topic: { name: string; subject: { code: string } };
 }
 
+interface SwipeVector {
+  fromX: number;
+  fromY: number;
+  fromRot: number;
+  toX: number;
+  toY: number;
+  toRot: number;
+}
+
 export function FlashcardsPage() {
   const { user } = useAuthStore();
   const isPro = Boolean(user?.isPro);
@@ -885,12 +895,24 @@ export function FlashcardsPage() {
   const [isFlipping, setIsFlipping] = useState(false);
   const [subjectFilter, setSubjectFilter] = useState<'ALL' | 'TWK' | 'TIU' | 'TKP'>('ALL');
   const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
+  const [drag, setDrag] = useState({ active: false, hasMoved: false, dx: 0, dy: 0 });
+  const dragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
+    startTime: number;
+    dx: number;
+    dy: number;
+    hasMoved: boolean;
+  } | null>(null);
+  const suppressClickRef = useRef(false);
   const [submittingReview, setSubmittingReview] = useState(false);
   const [exitingCard, setExitingCard] = useState<{
     card: FlashcardItem;
     wasFlipped: boolean;
     indexLabel: string;
     nonce: number;
+    swipeVector?: SwipeVector;
   } | null>(null);
   const [enteringFromBackId, setEnteringFromBackId] = useState<string | null>(null);
 
@@ -912,15 +934,15 @@ export function FlashcardsPage() {
     setTimeout(() => setIsFlipping(false), 720);
   };
 
-  const animateNext = () => {
+  const animateNext = (swipeVector?: SwipeVector) => {
     if (list.length <= 1) return;
     const current = list[safeIdx];
     const indexLabel = `${String(safeIdx + 1).padStart(2, '0')} / ${String(list.length).padStart(2, '0')}`;
-    setExitingCard({ card: current, wasFlipped: flipped, indexLabel, nonce: Date.now() });
+    setExitingCard({ card: current, wasFlipped: flipped, indexLabel, nonce: Date.now(), swipeVector });
     setFlipped(false);
     setTilt({ rx: 0, ry: 0 });
     setIdx((prev) => (prev + 1) % list.length);
-    setTimeout(() => setExitingCard(null), 650);
+    setTimeout(() => setExitingCard(null), swipeVector ? 490 : 650);
   };
 
   const animatePrev = () => {
@@ -975,6 +997,7 @@ export function FlashcardsPage() {
   };
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (drag.active) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width - 0.5;
     const y = (e.clientY - rect.top) / rect.height - 0.5;
@@ -983,6 +1006,97 @@ export function FlashcardsPage() {
       ry: Number((x * 7).toFixed(2)),
     });
   };
+
+  const handleCardPointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0 && e.pointerType === 'mouse') return;
+    suppressClickRef.current = false;
+    dragRef.current = {
+      pointerId: e.pointerId,
+      startX: e.clientX,
+      startY: e.clientY,
+      startTime: performance.now(),
+      dx: 0,
+      dy: 0,
+      hasMoved: false,
+    };
+    setTilt({ rx: 0, ry: 0 });
+    setDrag({ active: true, hasMoved: false, dx: 0, dy: 0 });
+  };
+
+  const handleCardPointerMove = (e: ReactPointerEvent<HTMLDivElement>) => {
+    const cur = dragRef.current;
+    if (!cur || e.pointerId !== cur.pointerId) return;
+    const dx = e.clientX - cur.startX;
+    const dy = e.clientY - cur.startY;
+    const dist = Math.hypot(dx, dy);
+
+    if (!cur.hasMoved && dist > 8) {
+      cur.hasMoved = true;
+      suppressClickRef.current = true;
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore if pointer capture is unavailable
+      }
+    }
+
+    if (cur.hasMoved) {
+      cur.dx = dx;
+      cur.dy = dy;
+      setDrag({ active: true, hasMoved: true, dx, dy });
+    }
+  };
+
+  const handleCardPointerEnd = (e: ReactPointerEvent<HTMLDivElement>, cancelled = false) => {
+    const cur = dragRef.current;
+    if (!cur || e.pointerId !== cur.pointerId) return;
+    dragRef.current = null;
+
+    try {
+      if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch {
+      // Ignore release errors
+    }
+
+    const dist = Math.hypot(cur.dx, cur.dy);
+    const elapsed = Math.max(16, performance.now() - cur.startTime);
+    const velocity = dist / elapsed;
+    const shouldAdvance =
+      !cancelled &&
+      cur.hasMoved &&
+      list.length > 1 &&
+      (dist >= 72 || (dist >= 28 && velocity >= 0.4));
+
+    if (shouldAdvance) {
+      const safeDist = Math.max(1, dist);
+      const ux = cur.dx / safeDist;
+      const uy = cur.dy / safeDist;
+      const fromRot = Math.max(-14, Math.min(14, cur.dx * 0.045));
+      const toRot = fromRot + (cur.dx >= 0 ? 18 : -18);
+      animateNext({
+        fromX: Math.round(cur.dx),
+        fromY: Math.round(cur.dy),
+        fromRot: Number(fromRot.toFixed(2)),
+        toX: Math.round(cur.dx + ux * 460),
+        toY: Math.round(cur.dy + uy * 400),
+        toRot: Number(toRot.toFixed(2)),
+      });
+    }
+
+    setDrag({ active: false, hasMoved: false, dx: 0, dy: 0 });
+    if (cur.hasMoved) {
+      setTimeout(() => {
+        suppressClickRef.current = false;
+      }, 90);
+    }
+  };
+
+  const dragDistance = drag.hasMoved ? Math.hypot(drag.dx, drag.dy) : 0;
+  const dragProgress = Math.min(1, dragDistance / 72);
+  const dragReady = dragDistance >= 72;
+  const dragAngleDeg = drag.hasMoved ? (Math.atan2(drag.dy, drag.dx) * 180) / Math.PI : 0;
 
   const masteredCount = allCards.filter((c) => c.isMastered).length;
   const visibleStackCount = Math.min(3, list.length);
@@ -1031,7 +1145,7 @@ export function FlashcardsPage() {
                 Kartu Hafalan Lanjutan ({item.topic.subject.code})
               </p>
               <p className="mx-auto max-w-md text-xs text-slate-500">
-                Paket Free membuka 15 kartu dasar (5 per subtes). Upgrade ke Nippia Pro untuk membuka seluruh 45 Kartu Hafalan 3D mencakup 24 topik SKD.
+                Paket Free membuka 15 kartu dasar (5 per subtes). Upgrade ke Nippia Pro untuk membuka seluruh {allCards.length || 75} Kartu Hafalan 3D mencakup 24 topik SKD.
               </p>
             </>
           ) : (
@@ -1131,18 +1245,18 @@ export function FlashcardsPage() {
             )}
           </span>
           <span className="hidden sm:inline text-slate-400">
-            Pintasan: Klik kartu /{' '}
+            Pintasan: Klik /{' '}
             <kbd className="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold">
               Spasi
             </kbd>{' '}
-            untuk balik •{' '}
+            balik •{' '}
             <kbd className="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold">
               ←
             </kbd>{' '}
             <kbd className="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold">
               →
             </kbd>{' '}
-            pindah kartu
+            atau swipe bebas untuk lanjut
           </span>
         </div>
 
@@ -1150,46 +1264,92 @@ export function FlashcardsPage() {
           <div className="space-y-5">
             {/* 3D Interactive Stacked Deck Stage */}
             <div className="relative pt-2 pb-6">
-              <div className="flashcard-scene relative min-h-[340px] sm:min-h-[360px]">
+              <div className="flashcard-scene relative min-h-[340px] sm:min-h-[360px] touch-none">
                 {/* Render stacked cards in reverse so offset 0 sits on top */}
                 {[...stackCards].reverse().map(({ item, offset, itemIdx }) => {
                   const isFront = offset === 0;
                   const zIdx = 30 - offset * 10;
-                  const translateY = offset * 14;
-                  const scale = 1 - offset * 0.04;
+                  const peekFactor = drag.hasMoved ? 1 - dragProgress * 0.72 : 1;
+                  const translateY = offset * 14 * peekFactor;
+                  const scale = 1 - offset * 0.04 * peekFactor;
                   const indexText = `${String(itemIdx + 1).padStart(2, '0')} / ${String(list.length).padStart(2, '0')}`;
                   const isEntering = isFront && enteringFromBackId === item.id;
+                  const frontDragRotZ = Math.max(-14, Math.min(14, drag.dx * 0.045));
+                  const frontDragTiltX = Math.max(-8, Math.min(8, -drag.dy * 0.035));
+                  const frontDragTiltY = Math.max(-8, Math.min(8, drag.dx * 0.035));
 
                   return (
                     <div
                       key={item.id}
-                      onClick={isFront && !item.isLocked ? triggerFlip : undefined}
+                      onClick={() => {
+                        if (suppressClickRef.current) return;
+                        if (isFront && !item.isLocked) triggerFlip();
+                      }}
+                      onPointerDown={isFront ? handleCardPointerDown : undefined}
+                      onPointerMove={isFront ? handleCardPointerMove : undefined}
+                      onPointerUp={isFront ? (e) => handleCardPointerEnd(e, false) : undefined}
+                      onPointerCancel={isFront ? (e) => handleCardPointerEnd(e, true) : undefined}
                       onMouseMove={isFront ? handleMouseMove : undefined}
-                      onMouseLeave={isFront ? () => setTilt({ rx: 0, ry: 0 }) : undefined}
+                      onMouseLeave={isFront && !drag.active ? () => setTilt({ rx: 0, ry: 0 }) : undefined}
                       className={`absolute inset-x-0 top-0 select-none ${
-                        isFront ? 'cursor-pointer' : 'pointer-events-none'
+                        isFront
+                          ? drag.hasMoved
+                            ? 'cursor-grabbing touch-none'
+                            : 'cursor-grab touch-none'
+                          : 'pointer-events-none'
                       } ${isEntering ? 'flashcard-bring-front' : ''}`}
                       style={{
                         zIndex: zIdx,
                         transform: isFront
-                          ? `translate3d(0, 0, 0) scale(1) rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)`
+                          ? drag.hasMoved
+                            ? `translate3d(${drag.dx}px, ${drag.dy}px, 24px) scale(1.02) rotateZ(${frontDragRotZ}deg) rotateX(${frontDragTiltX}deg) rotateY(${frontDragTiltY}deg)`
+                            : `translate3d(0, 0, 0) scale(1) rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)`
                           : `translate3d(0, ${translateY}px, ${-offset * 25}px) scale(${scale})`,
-                        transition: isFront
-                          ? 'transform 450ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms ease'
-                          : 'transform 520ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms ease',
+                        transition: drag.hasMoved
+                          ? 'none'
+                          : isFront
+                            ? 'transform 480ms cubic-bezier(0.22, 1.24, 0.36, 1), opacity 350ms ease'
+                            : 'transform 520ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms ease',
                         opacity: offset === 2 ? 0.85 : 1,
                       }}
                     >
+                      {isFront && drag.hasMoved && dragDistance > 16 && list.length > 1 && (
+                        <div
+                          className={`pointer-events-none absolute -top-3.5 left-1/2 z-50 -translate-x-1/2 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-bold text-white shadow-lg transition-colors ${
+                            dragReady ? 'bg-indigo-600' : 'bg-slate-900/85'
+                          }`}
+                        >
+                          <ArrowRight
+                            className="h-3.5 w-3.5 transition-transform duration-75"
+                            style={{ transform: `rotate(${dragAngleDeg}deg)` }}
+                          />
+                          <span>{dragReady ? 'Lepas untuk lanjut' : 'Geser ke arah mana saja'}</span>
+                        </div>
+                      )}
                       {renderCardFaces(item, isFront ? flipped : false, indexText, isFront)}
                     </div>
                   );
                 })}
 
-                {/* Exiting card animating in 3D arc to the very back of the deck */}
+                {/* Exiting card animating along omnidirectional swipe vector or 3D back arc */}
                 {exitingCard && (
                   <div
                     key={`exit-${exitingCard.card.id}-${exitingCard.nonce}`}
-                    className="flashcard-send-back absolute inset-x-0 top-0 select-none"
+                    className={`${
+                      exitingCard.swipeVector ? 'flashcard-swipe-fling' : 'flashcard-send-back'
+                    } absolute inset-x-0 top-0 select-none`}
+                    style={
+                      exitingCard.swipeVector
+                        ? ({
+                            '--swipe-from-x': `${exitingCard.swipeVector.fromX}px`,
+                            '--swipe-from-y': `${exitingCard.swipeVector.fromY}px`,
+                            '--swipe-from-rot': `${exitingCard.swipeVector.fromRot}deg`,
+                            '--swipe-to-x': `${exitingCard.swipeVector.toX}px`,
+                            '--swipe-to-y': `${exitingCard.swipeVector.toY}px`,
+                            '--swipe-to-rot': `${exitingCard.swipeVector.toRot}deg`,
+                          } as CSSProperties)
+                        : undefined
+                    }
                   >
                     {renderCardFaces(
                       exitingCard.card,
@@ -1207,6 +1367,9 @@ export function FlashcardsPage() {
                   isFlipping || exitingCard ? 'is-flipping' : ''
                 }`}
               />
+              <p className="mt-2 text-center text-[11px] font-medium text-slate-400">
+                Tip: Geser / swipe kartu ke arah mana saja (kiri, kanan, atas, bawah) untuk lanjut ke kartu berikutnya
+              </p>
             </div>
 
             {/* Tactile Controls */}
@@ -1215,10 +1378,10 @@ export function FlashcardsPage() {
                 <Button variant="outline" size="sm" onClick={animatePrev} title="Kartu Sebelumnya">
                   <ChevronLeft className="h-4 w-4" />
                 </Button>
-                <Button variant="outline" size="sm" onClick={triggerFlip}>
+                <Button variant="outline" size="sm" onClick={triggerFlip} disabled={card.isLocked}>
                   <RotateCw className="h-4 w-4" /> Balik Kartu
                 </Button>
-                <Button variant="outline" size="sm" onClick={animateNext} title="Kartu Berikutnya (Pindah ke Belakang)">
+                <Button variant="outline" size="sm" onClick={() => animateNext()} title="Kartu Berikutnya (Pindah ke Belakang)">
                   <ChevronRight className="h-4 w-4" />
                 </Button>
               </div>
@@ -1227,7 +1390,7 @@ export function FlashcardsPage() {
                 {card.isLocked ? (
                   <Link to="/subscription">
                     <Button variant="indigo">
-                      <Crown className="h-4 w-4" /> Buka Semua 45 Kartu Pro
+                      <Crown className="h-4 w-4" /> Buka Semua {allCards.length || 75} Kartu Pro
                     </Button>
                   </Link>
                 ) : (
@@ -1332,8 +1495,8 @@ export function StudyMaterialsPage() {
         {!isPro && (
           <ProUpgradeBanner
             compact
-            title="Paket Free Membuka Paket 1 (6 Modul Inti) • Paket 2 & 3 Khusus Pro"
-            description="Buka seluruh 18 modul Pusat Materi (termasuk rumus cepat TIU, trik Figural Matriks 3×3, dan analisis TKP lengkap) dengan Nippia Pro."
+            title="Paket Free Membuka Paket 1 (9 Modul Inti) • Paket 2–4 Khusus Pro"
+            description="Buka seluruh 24 modul Pusat Materi (termasuk rumus cepat TIU, trik Deret Tabel & Matriks 3×3, peta Amandemen UUD 1945, dan bedah skor TKP lengkap) dengan Nippia Pro."
           />
         )}
 
@@ -1366,11 +1529,11 @@ export function StudyMaterialsPage() {
                         <span>Modul {m.packageLabel} Khusus Anggota Nippia Pro</span>
                       </div>
                       <p className="text-amber-900 leading-relaxed">
-                        Materi mendalam, poin kunci ingatan, dan rumus cepat untuk modul ini tersedia pada paket Nippia Pro (Rp 29.000/bulan).
+                        Materi mendalam, poin kunci ingatan, dan rumus cepat untuk modul ini tersedia pada paket Nippia Pro (Rp 25.000/bulan).
                       </p>
                       <Link to="/subscription" className="inline-block">
                         <Button size="sm" variant="indigo">
-                          <Crown className="h-3.5 w-3.5" /> Buka Semua 18 Modul Pro
+                          <Crown className="h-3.5 w-3.5" /> Buka Semua 24 Modul Pro
                         </Button>
                       </Link>
                     </div>

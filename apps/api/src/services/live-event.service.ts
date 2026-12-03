@@ -929,7 +929,7 @@ export async function finalizeEventAndRankings(eventId: string, actorId: string)
       rank,
       userId: r.userId,
       displayName: maskedName,
-      avatarUrl: r.user.profile?.avatarUrl ?? null,
+      avatarUrl: isPublic ? (r.user.profile?.avatarUrl ?? null) : null,
       levelName: r.user.profile?.levelName ?? 'Peserta',
       twkScore: r.twkScore,
       tiuScore: r.tiuScore,

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import {
   ArrowLeft,
@@ -106,8 +106,12 @@ interface CampaignOverviewPayload {
 
 export function DailyPracticePage() {
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const { user, fetchMe } = useAuthStore();
   const isPro = Boolean(user?.isPro);
+  const initialMode = searchParams.get('mode') === 'adaptive' ? 'adaptive' : 'campaign';
+  const initialTrack = searchParams.get('track');
+  const [activeMode, setActiveMode] = useState<'campaign' | 'adaptive'>(initialMode);
   const [twk, setTwk] = useState(isPro ? (user?.preferences?.dailyTwkTarget ?? 10) : 3);
   const [tiu, setTiu] = useState(isPro ? (user?.preferences?.dailyTiuTarget ?? 10) : 3);
   const [tkp, setTkp] = useState(isPro ? (user?.preferences?.dailyTkpTarget ?? 10) : 4);
@@ -115,9 +119,28 @@ export function DailyPracticePage() {
   const [dailyError, setDailyError] = useState<{ message: string; isProErr?: boolean } | null>(null);
   const [savingPref, setSavingPref] = useState(false);
   const [savedNotice, setSavedNotice] = useState(false);
-  const [activeTrackCode, setActiveTrackCode] = useState<'TWK' | 'TIU' | 'TKP'>('TWK');
+  const [activeTrackCode, setActiveTrackCode] = useState<'TWK' | 'TIU' | 'TKP'>(
+    initialTrack === 'TWK' || initialTrack === 'TIU' || initialTrack === 'TKP' ? initialTrack : 'TWK',
+  );
   const [launchingUnitKey, setLaunchingUnitKey] = useState<string | null>(null);
   const [campaignError, setCampaignError] = useState<string | null>(null);
+
+  const handleSwitchMode = (mode: 'campaign' | 'adaptive') => {
+    setActiveMode(mode);
+    const next = new URLSearchParams(searchParams);
+    if (mode === 'campaign') next.delete('mode');
+    else next.set('mode', 'adaptive');
+    setSearchParams(next, { replace: true });
+  };
+
+  useEffect(() => {
+    const modeParam = searchParams.get('mode') === 'adaptive' ? 'adaptive' : 'campaign';
+    setActiveMode(modeParam);
+    const trackParam = searchParams.get('track');
+    if (trackParam === 'TWK' || trackParam === 'TIU' || trackParam === 'TKP') {
+      setActiveTrackCode(trackParam);
+    }
+  }, [searchParams]);
 
   const { data: campaign, isLoading: loadingCampaign } = useQuery({
     queryKey: ['daily-campaign'],
@@ -197,8 +220,53 @@ export function DailyPracticePage() {
 
   return (
     <AppLayout>
-      <div className="mx-auto max-w-5xl space-y-8">
-        {/* Section 1: Latihan Harian Adaptif */}
+      <div className="mx-auto max-w-5xl space-y-6">
+        {/* Top Mode Switcher: Campaign Belajar Harian (Utama) vs Latihan Harian SKD */}
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xs">
+          <div className="inline-flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-100 p-1">
+            <button
+              type="button"
+              onClick={() => handleSwitchMode('campaign')}
+              className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                activeMode === 'campaign'
+                  ? 'bg-slate-900 text-white shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Trophy className={`h-4 w-4 ${activeMode === 'campaign' ? 'text-amber-400' : 'text-slate-500'}`} />
+              Campaign Belajar Harian
+              <span
+                className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                  activeMode === 'campaign'
+                    ? 'bg-indigo-500/30 text-indigo-100'
+                    : 'bg-indigo-100 text-indigo-700'
+                }`}
+              >
+                Utama
+              </span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleSwitchMode('adaptive')}
+              className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                activeMode === 'adaptive'
+                  ? 'bg-slate-900 text-white shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <SlidersHorizontal className="h-4 w-4" />
+              Latihan Harian SKD
+            </button>
+          </div>
+          <p className="text-xs text-slate-500">
+            {activeMode === 'campaign'
+              ? 'Jalur belajar bertahap 10 soal/unit — atau pindah ke Latihan Harian SKD.'
+              : 'Atur jumlah soal TWK/TIU/TKP sendiri — atau kembali ke Campaign Belajar Harian.'}
+          </p>
+        </div>
+
+        {/* Section 2: Latihan Harian SKD (Adaptif) */}
+        {activeMode === 'adaptive' && (
         <div className="space-y-5">
           <div>
             <Badge variant="indigo">Rutinitas Harian Adaptif</Badge>
@@ -223,7 +291,7 @@ export function DailyPracticePage() {
                     <strong>Paket Free:</strong> Maks. 1 sesi latihan/hari dan hingga 10 soal per sesi (standar acak).
                   </span>
                   <Link to="/subscription" className="font-bold text-indigo-700 hover:underline">
-                    Upgrade Pro (Rp 29rb/bln) →
+                    Upgrade Pro (Rp 25rb/bln) →
                   </Link>
                 </div>
               )}
@@ -293,17 +361,19 @@ export function DailyPracticePage() {
             </CardContent>
           </Card>
         </div>
+        )}
 
-        {/* Section 2: Skema Belajar Harian — Mode Campaign */}
-        <section id="campaign" className="space-y-5 pt-2 border-t border-slate-200/80">
+        {/* Section 1 (Utama): Skema Belajar Harian — Mode Campaign */}
+        {activeMode === 'campaign' && (
+        <section id="campaign" className="space-y-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <Badge variant="navy">
-                <Trophy className="h-3.5 w-3.5 text-amber-400" /> Skema Belajar Bertahap • 10 Soal / Unit
+                <Trophy className="h-3.5 w-3.5 text-amber-400" /> Jalur Utama • Skema Belajar Bertahap 10 Soal / Unit
               </Badge>
-              <h2 className="mt-2 text-xl sm:text-2xl font-bold text-slate-900">
+              <h1 className="mt-2 text-2xl font-bold text-slate-900">
                 Campaign Belajar Harian SKD
-              </h2>
+              </h1>
               <p className="mt-1 text-sm text-slate-600">
                 Taklukkan unit belajar per tipe (TWK, TIU, TKP) secara berurutan. Setiap unit berisi{' '}
                 <strong>10 soal</strong> terkurasi—tuntaskan unit aktif untuk membuka unit berikutnya dan kumpulkan 3 bintang.
@@ -549,7 +619,7 @@ export function DailyPracticePage() {
                             <div className="rounded-xl bg-amber-50 border border-amber-200/80 p-3 text-xs text-amber-950 flex items-center gap-2">
                               <Crown className="h-3.5 w-3.5 shrink-0 text-amber-600" />
                               <span>
-                                Unit 3+ terbuka untuk anggota <strong>Nippia Pro</strong> (Rp 29.000/bulan).
+                                Unit 3+ terbuka untuk anggota <strong>Nippia Pro</strong> (Rp 25.000/bulan).
                               </span>
                             </div>
                           ) : isLocked ? (
@@ -628,6 +698,7 @@ export function DailyPracticePage() {
             </div>
           )}
         </section>
+        )}
       </div>
     </AppLayout>
   );

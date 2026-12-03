@@ -131,8 +131,8 @@ const COMPARISON_ROWS = [
   },
   {
     feature: 'Simulasi CAT SKD',
-    free: '1× kuota Simulasi CAT Mini (30 soal) sebagai baseline awal',
-    pro: 'Simulasi CAT Penuh 110 soal unlimited + riwayat perkembangan + Disabilitas 130 menit',
+    free: '1× kuota Simulasi CAT Mini (30 soal) sebagai baseline awal + mode disabilitas',
+    pro: 'Simulasi CAT Penuh 110 soal unlimited + riwayat perkembangan',
   },
   {
     feature: 'Nippia Live Akbar',
@@ -141,8 +141,8 @@ const COMPARISON_ROWS = [
   },
   {
     feature: 'Kartu Hafalan 3D & Pusat Materi',
-    free: '15 Kartu Hafalan dasar (5 per subtes) & Paket 1 Pusat Materi (6 modul inti)',
-    pro: 'Seluruh 45 Kartu Hafalan 3D (24 topik) & semua 18 Modul Pusat Materi (Paket 1–3)',
+    free: '15 Kartu Hafalan dasar (5 per subtes) & Paket 1 Pusat Materi (9 modul inti)',
+    pro: 'Seluruh 75 Kartu Hafalan 3D (24 topik) & semua 24 Modul Pusat Materi (Paket 1–4)',
   },
   {
     feature: 'Buku Kesalahan & Spaced Repetition',
@@ -517,16 +517,11 @@ export function SubscriptionPage() {
                 <span className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-0.5 text-xs font-medium text-indigo-200">
                   <Sparkles className="h-3.5 w-3.5 text-amber-300" /> Investasi Cerdas Lolos SKD CPNS
                 </span>
-                {midtrans?.enabled && (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-200">
-                    <ShieldCheck className="h-3 w-3" /> Midtrans {midtrans.isProduction ? 'Live' : 'Sandbox'} Aktif
-                  </span>
-                )}
               </div>
               <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
                 {isPro
                   ? 'Akun Anda Sudah Menggunakan Nippia Pro!'
-                  : 'Upgrade ke Nippia Pro — Hanya Rp 29.000 / Bulan'}
+                  : 'Upgrade ke Nippia Pro — Hanya Rp 25.000 / Bulan'}
               </h1>
               <p className="text-sm leading-relaxed text-slate-300">
                 Buka seluruh 41 Unit Campaign, 420+ bank soal 24 Topik termasuk Figural Visual, Simulasi CAT 110 soal tanpa batas, Live Akbar Premium gratis, Jadwal 14 Hari, dan Spaced Repetition penuh.
@@ -723,7 +718,7 @@ export function SubscriptionPage() {
                   <th className="px-5 py-3.5 font-bold">Paket Free (Rp 0)</th>
                   <th className="px-5 py-3.5 font-bold text-indigo-900 bg-indigo-50/70">
                     <span className="inline-flex items-center gap-1.5">
-                      Nippia Pro (Rp 29.000/bln) <ProBadge size="xs" />
+                      Nippia Pro (Rp 25.000/bln) <ProBadge size="xs" />
                     </span>
                   </th>
                 </tr>
@@ -998,7 +993,7 @@ export function SubscriptionPage() {
             {paymentMethod === 'MIDTRANS_SNAP' ? (
               <div className="rounded-xl border border-indigo-200 bg-indigo-50/70 p-3.5 text-xs text-indigo-950 space-y-1">
                 <p className="font-semibold">
-                  Pembayaran Otomatis via Midtrans ({midtrans?.isProduction ? 'Production' : 'Sandbox'})
+                  Pembayaran Otomatis via Midtrans
                 </p>
                 <p>
                   Setelah klik tombol bayar, popup resmi Midtrans Snap akan terbuka. Begitu pembayaran selesai, status Nippia Pro otomatis aktif.

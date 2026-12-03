@@ -32,7 +32,7 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
     }
   }
 
-  it('enforces Free tier limits and unlocks full Pro features after activating Rp 29.000/month Pro subscription', async () => {
+  it('enforces Free tier limits and unlocks full Pro features after activating Rp 25.000/month Pro subscription', async () => {
     const uniqueEmail = `sub_qa_${Date.now()}@nippia.id`;
 
     // 1. Register Free user
@@ -49,13 +49,13 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
     const userId = reg.json.data.user.id as string;
 
     try {
-      // 2. Verify PRO_MONTHLY plan is Rp 29.000 / 30 days
+      // 2. Verify PRO_MONTHLY plan is Rp 25.000 / 30 days
       const plansResp = await req('/api/v1/subscriptions/plans');
       expect(plansResp.status).toBe(200);
       const monthly = (plansResp.json.data as Array<{ code: string; priceIdr: number; durationDays: number }>).find(
         (p) => p.code === 'PRO_MONTHLY',
       );
-      expect(monthly?.priceIdr).toBe(29000);
+      expect(monthly?.priceIdr).toBe(25000);
       expect(monthly?.durationDays).toBe(30);
 
       // 3. Free user: Campaign unit 3+ blocked with PRO_REQUIRED; overview marks unit 3 PRO_LOCKED
@@ -75,7 +75,7 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
       expect(campStart3.status).toBe(403);
       expect(campStart3.json.error.code).toBe('PRO_REQUIRED');
 
-      // 4. Free user: Full CAT (110 soal) blocked with PRO_REQUIRED
+      // 4. Free user: Full CAT (110 soal) blocked with PRO_REQUIRED, but disability extra time works on Free Mini CAT
       const fullCatFree = await req('/api/v1/exams/start', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}` },
@@ -83,6 +83,28 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
       });
       expect(fullCatFree.status).toBe(403);
       expect(fullCatFree.json.error.code).toBe('PRO_REQUIRED');
+
+      const prefDisability = await req('/api/v1/auth/preferences', {
+        method: 'PUT',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ disabilityExtraTime: true }),
+      });
+      expect(prefDisability.status).toBe(200);
+      expect(prefDisability.json.data.disabilityExtraTime).toBe(true);
+
+      const miniCatDisability = await req('/api/v1/exams/start', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ mode: 'MINI', formationType: 'DISABILITAS' }),
+      });
+      expect(miniCatDisability.status).toBe(201);
+      const miniSessionId = miniCatDisability.json.data.sessionId as string;
+      const miniSession = await prisma.examinationSession.findUnique({ where: { id: miniSessionId } });
+      expect(miniSession?.durationSec).toBe(39 * 60);
+      await prisma.examinationSession.update({
+        where: { id: miniSessionId },
+        data: { status: 'ABANDONED' },
+      });
 
       // 5. Free user: 1st daily practice (10 soal) succeeds, 2nd session same day blocked
       const daily1 = await req('/api/v1/practice/daily/start', {
@@ -136,7 +158,7 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
       expect(matList.slice(0, firstLockedIdx).every((m) => !m.isLocked)).toBe(true);
       expect(matList.slice(firstLockedIdx).every((m) => m.isLocked)).toBe(true);
 
-      // 8. Checkout & Activate Nippia Pro Bulanan (Rp 29.000) via instant sandbox fallback
+      // 8. Checkout & Activate Nippia Pro Bulanan (Rp 25.000) via instant sandbox fallback
       const checkout = await req('/api/v1/subscriptions/orders', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}` },
@@ -256,7 +278,7 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
         body: JSON.stringify({
           order_id: orderCode,
           status_code: '200',
-          gross_amount: '29000.00',
+          gross_amount: '25000.00',
           transaction_status: 'settlement',
           signature_key: 'invalid-signature',
         }),
@@ -266,7 +288,7 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
 
       // Valid SHA-512 Midtrans settlement webhook activates Pro immediately
       const statusCode = '200';
-      const grossAmount = '29000.00';
+      const grossAmount = '25000.00';
       const validSig = crypto
         .createHash('sha512')
         .update(`${orderCode}${statusCode}${grossAmount}${env.midtransServerKey}`)
@@ -295,6 +317,68 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
       expect(meAfter.json.data.isPro).toBe(true);
     } finally {
       await prisma.user.delete({ where: { id: userId } });
+    }
+  });
+
+  it('persists admin subscription plan price edits across refetches and checkout orders', async () => {
+    const adminEmail = `admin_plan_${Date.now()}@nippia.id`;
+    const reg = await req('/api/v1/auth/register', {
+      method: 'POST',
+      body: JSON.stringify({
+        name: 'Admin Harga Paket',
+        email: adminEmail,
+        password: 'PasswordKuat2026!',
+      }),
+    });
+    expect(reg.status).toBe(201);
+    const adminUserId = reg.json.data.user.id as string;
+    await prisma.user.update({ where: { id: adminUserId }, data: { role: 'ADMIN' } });
+
+    const login = await req('/api/v1/auth/login', {
+      method: 'POST',
+      body: JSON.stringify({ email: adminEmail, password: 'PasswordKuat2026!' }),
+    });
+    expect(login.status).toBe(200);
+    const adminToken = login.json.data.accessToken as string;
+
+    const initialPlansRes = await req('/api/v1/subscriptions/plans');
+    expect(initialPlansRes.status).toBe(200);
+    const monthlyPlan = (initialPlansRes.json.data as Array<{ id: string; code: string; priceIdr: number }>).find(
+      (p) => p.code === 'PRO_MONTHLY',
+    )!;
+    const originalPrice = monthlyPlan.priceIdr;
+
+    try {
+      const patchRes = await req(`/api/v1/admin/subscriptions/plans/${monthlyPlan.id}`, {
+        method: 'PATCH',
+        headers: { Authorization: `Bearer ${adminToken}` },
+        body: JSON.stringify({ priceIdr: 35000 }),
+      });
+      expect(patchRes.status).toBe(200);
+      expect(patchRes.json.data.priceIdr).toBe(35000);
+
+      // Refetch admin subscriptions and public plans — must NOT revert to 29000
+      const adminList = await req('/api/v1/admin/subscriptions', {
+        headers: { Authorization: `Bearer ${adminToken}` },
+      });
+      expect(adminList.status).toBe(200);
+      const updatedAdminPlan = (adminList.json.data.plans as Array<{ id: string; priceIdr: number }>).find(
+        (p) => p.id === monthlyPlan.id,
+      );
+      expect(updatedAdminPlan?.priceIdr).toBe(35000);
+
+      const publicPlans = await req('/api/v1/subscriptions/plans');
+      expect(publicPlans.status).toBe(200);
+      const updatedPublicPlan = (publicPlans.json.data as Array<{ id: string; priceIdr: number }>).find(
+        (p) => p.id === monthlyPlan.id,
+      );
+      expect(updatedPublicPlan?.priceIdr).toBe(35000);
+    } finally {
+      await prisma.subscriptionPlan.update({
+        where: { id: monthlyPlan.id },
+        data: { priceIdr: originalPrice },
+      });
+      await prisma.user.delete({ where: { id: adminUserId } });
     }
   });
 });

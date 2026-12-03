@@ -58,7 +58,7 @@ export function LandingPage() {
     {
       icon: Layers,
       badge: '45 Dek Kartu 3D',
-      title: 'Kartu Hafalan 3D & 18 Modul Materi',
+      title: 'Kartu Hafalan 3D & 24 Modul Materi',
       desc: 'Hafalkan pasal kunci UUD 1945, 9 nilai antikorupsi, rumus cepat numerik, dan strategi poin 5 TKP melalui flashcard interaktif dan Pusat Materi terstruktur.',
     },
     {
@@ -208,8 +208,8 @@ export function LandingPage() {
                   <p className="text-xs text-slate-500">Kisi-kisi resmi lengkap</p>
                 </div>
                 <div>
-                  <p className="text-xl font-extrabold text-slate-900">45 Kartu</p>
-                  <p className="text-xs text-slate-500">Hafalan 3D + 18 Modul</p>
+                  <p className="text-xl font-extrabold text-slate-900">75 Kartu</p>
+                  <p className="text-xs text-slate-500">Hafalan 3D + 24 Modul</p>
                 </div>
               </div>
             </div>
@@ -438,7 +438,7 @@ export function LandingPage() {
                 </p>
                 <div className="grid gap-3 sm:grid-cols-2 pt-1">
                   <div className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1">
-                    <p className="text-xs font-bold text-slate-900">45 Kartu Hafalan 3D</p>
+                    <p className="text-xs font-bold text-slate-900">75 Kartu Hafalan 3D</p>
                     <p className="text-xs text-slate-600">
                       Mencakup seluruh 24 topik: pasal UUD 1945, rumus cepat TIU, figural, dan sikap skor 5 TKP.
                     </p>
@@ -598,7 +598,7 @@ export function FeaturesPage() {
       title: 'Buku Kesalahan, Kartu Hafalan 3D & Pusat Materi',
       points: [
         'Jawaban keliru otomatis tersimpan ke Buku Kesalahan lengkap dengan pembahasan langkah demi langkah, gambar figural, dan jadwal ulang berjarak.',
-        '45 Kartu Hafalan 3D interaktif serta 18 modul Pusat Materi untuk pasal UUD 1945, rumus cepat TIU, dan prinsip kompetensi TKP.',
+        '75 Kartu Hafalan 3D interaktif serta 24 modul Pusat Materi untuk pasal UUD 1945, rumus cepat TIU, dan prinsip kompetensi TKP.',
         'Setiap soal dilengkapi tombol laporan kesalahan (ikon bendera) yang langsung masuk panel moderasi Admin.',
       ],
     },
@@ -754,7 +754,7 @@ const TERMS_SECTIONS: Array<{
   {
     title: '7. Biaya Langganan, Pembayaran & Kebijakan Pengembalian (Fees & Refund Policy)',
     paragraphs: [
-      'Layanan Nippia menyediakan paket Gratis (Free) serta paket berlangganan digital Nippia Pro (seperti Nippia Pro Bulanan Rp 29.000 / 30 hari dan Nippia Pro 3 Bulan Rp 79.000 / 90 hari sesuai daftar harga terbaru di halaman Langganan).',
+      'Layanan Nippia menyediakan paket Gratis (Free) serta paket berlangganan digital Nippia Pro (seperti Nippia Pro Bulanan Rp 25.000 / 30 hari dan Nippia Pro 2 Bulan Rp 45.000 / 60 hari sesuai daftar harga terbaru di halaman Langganan).',
     ],
     bullets: [
       'Pembayaran online diproses melalui penyedia gerbang pembayaran resmi Midtrans (QRIS, e-wallet, Virtual Account, atau metode resmi lainnya yang tersedia pada halaman checkout) maupun transfer manual terverifikasi ke rekening BCA 6000125057 a.n. Wahyu Syarif Hidayatullah.',

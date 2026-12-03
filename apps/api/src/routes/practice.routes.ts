@@ -152,7 +152,7 @@ practiceRouter.post(
           403,
           'Kuota Paket Free: maksimal 1 sesi latihan (Harian/Topik) per hari sudah digunakan. Upgrade ke Nippia Pro untuk latihan tanpa batas!',
           'PRO_REQUIRED',
-          { feature: 'DAILY_PRACTICE_LIMIT', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'DAILY_PRACTICE_LIMIT', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
       if (body.twkCount !== undefined || body.tiuCount !== undefined || body.tkpCount !== undefined) {
@@ -162,7 +162,7 @@ practiceRouter.post(
             403,
             `Paket Free maksimal ${FREE_LIMITS.MAX_QUESTIONS_PER_SESSION} soal per sesi latihan. Upgrade ke Nippia Pro untuk target soal harian penuh!`,
             'PRO_REQUIRED',
-            { feature: 'DAILY_QUESTION_CAP', upgradeUrl: '/subscription', priceIdr: 29000 },
+            { feature: 'DAILY_QUESTION_CAP', upgradeUrl: '/subscription', priceIdr: 25000 },
           );
         }
       }
@@ -375,7 +375,7 @@ practiceRouter.post(
           403,
           'Kuota Paket Free: maksimal 1 sesi latihan per hari sudah digunakan. Upgrade ke Nippia Pro untuk Drilling 24 Topik tanpa batas!',
           'PRO_REQUIRED',
-          { feature: 'DAILY_PRACTICE_LIMIT', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'DAILY_PRACTICE_LIMIT', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
       if (body.questionCount > FREE_LIMITS.MAX_QUESTIONS_PER_SESSION) {
@@ -383,7 +383,7 @@ practiceRouter.post(
           403,
           `Paket Free maksimal ${FREE_LIMITS.MAX_QUESTIONS_PER_SESSION} soal per sesi. Upgrade ke Nippia Pro untuk hingga 50 soal per sesi.`,
           'PRO_REQUIRED',
-          { feature: 'TOPIC_QUESTION_CAP', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'TOPIC_QUESTION_CAP', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
       if (body.difficulty !== 'MIXED') {
@@ -391,7 +391,7 @@ practiceRouter.post(
           403,
           'Filter tingkat kesulitan spesifik (EASY/MEDIUM/HARD) hanya tersedia pada Nippia Pro.',
           'PRO_REQUIRED',
-          { feature: 'TOPIC_DIFFICULTY_FILTER', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'TOPIC_DIFFICULTY_FILTER', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
       if (body.mode === 'EXAM') {
@@ -399,7 +399,7 @@ practiceRouter.post(
           403,
           'Mode Ujian berwaktu pada Latihan per Topik hanya tersedia pada Nippia Pro.',
           'PRO_REQUIRED',
-          { feature: 'TOPIC_EXAM_MODE', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'TOPIC_EXAM_MODE', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
       if (body.includeWrong || body.avoidRecent) {
@@ -407,7 +407,7 @@ practiceRouter.post(
           403,
           'Opsi prioritaskan soal salah & hindari soal baru dijawab khusus untuk Nippia Pro.',
           'PRO_REQUIRED',
-          { feature: 'TOPIC_SMART_OPTIONS', upgradeUrl: '/subscription', priceIdr: 29000 },
+          { feature: 'TOPIC_SMART_OPTIONS', upgradeUrl: '/subscription', priceIdr: 25000 },
         );
       }
     }

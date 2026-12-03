@@ -1,7 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
-import { Award, CheckCircle2, Crown, Flame, KeyRound, Link2, Lock, Shield, Trophy, Unlink, User } from 'lucide-react';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { Award, Bell, CalendarDays, CheckCircle2, Crown, Eye, EyeOff, Flame, KeyRound, Link2, Lock, LogOut, Shield, SlidersHorizontal, Target, Trophy, Unlink, User } from 'lucide-react';
 import { apiFetch } from '../../lib/api';
 import { useAuthStore } from '../../stores/authStore';
 import { GoogleSignInButton } from '../../components/auth/GoogleSignInButton';
@@ -69,10 +69,30 @@ export function LeaderboardPage() {
               Menampilkan pengguna yang mengaktifkan visibilitas peringkat publik di menu Pengaturan.
             </p>
           </div>
-          {user?.preferences?.isLeaderboardPublic === false && (
-            <Badge variant="warning">Profil Anda sedang disembunyikan (Privat)</Badge>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            {user?.preferences?.isLeaderboardPublic === false && (
+              <Badge variant="warning">
+                <EyeOff className="h-3.5 w-3.5" /> Mode Privat Aktif (Nama Disembunyikan)
+              </Badge>
+            )}
+            <Link to="/settings">
+              <Button size="sm" variant="outline">
+                <SlidersHorizontal className="h-3.5 w-3.5" /> Atur Privasi Peringkat
+              </Button>
+            </Link>
+          </div>
         </div>
+
+        {user?.preferences?.isLeaderboardPublic === false && (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 text-xs text-amber-950">
+            <span>
+              Nama Anda saat ini <strong>disembunyikan (Privat)</strong> dari Papan Peringkat Poin maupun Simulasi CAT, dan disamarkan pada Papan Peringkat Live Akbar.
+            </span>
+            <Link to="/settings" className="font-bold text-indigo-700 hover:underline">
+              Ubah di Pengaturan →
+            </Link>
+          </div>
+        )}
 
         <div className="flex gap-2">
           <button
@@ -294,7 +314,7 @@ export function ProfilePage() {
           <Link to="/subscription">
             <Button variant={user?.isPro ? 'outline' : 'indigo'} size="sm">
               <Crown className="h-4 w-4" />
-              {user?.isPro ? 'Kelola Langganan Pro' : 'Upgrade ke Pro — Rp 29.000/bln'}
+              {user?.isPro ? 'Kelola Langganan Pro' : 'Upgrade ke Pro — Rp 25.000/bln'}
             </Button>
           </Link>
         </div>
@@ -316,7 +336,7 @@ export function ProfilePage() {
                   ? `${user.subscription.planName} • Aktif hingga ${new Date(user.subscription.expiresAt).toLocaleDateString('id-ID', { dateStyle: 'medium' })} (${user.subscription.daysRemaining} hari lagi)`
                   : user?.isPro
                     ? 'Akses Penuh Pro Aktif'
-                    : 'Upgrade ke Nippia Pro (Rp 29.000/bulan) untuk membuka seluruh 41 Unit Campaign, 420+ soal, dan Simulasi CAT unlimited.'}
+                    : 'Upgrade ke Nippia Pro (Rp 25.000/bulan) untuk membuka seluruh 41 Unit Campaign, 420+ soal, dan Simulasi CAT unlimited.'}
               </p>
             </div>
             <Link to="/subscription" className="text-xs font-semibold text-indigo-700 hover:underline">
@@ -367,24 +387,152 @@ export function ProfilePage() {
 
 export function SettingsPage() {
   const { user, fetchMe } = useAuthStore();
+  const queryClient = useQueryClient();
   const [isPublic, setIsPublic] = useState(user?.preferences?.isLeaderboardPublic ?? true);
   const [showTricks, setShowTricks] = useState(user?.preferences?.showQuickTricks ?? true);
   const [disabilityExtraTime, setDisabilityExtraTime] = useState(
     user?.preferences?.disabilityExtraTime ?? false,
   );
+  const [emailReminders, setEmailReminders] = useState(user?.preferences?.emailReminders ?? true);
+
+  // Target & Jadwal Belajar
+  const [dailyTwkTarget, setDailyTwkTarget] = useState(user?.preferences?.dailyTwkTarget ?? 10);
+  const [dailyTiuTarget, setDailyTiuTarget] = useState(user?.preferences?.dailyTiuTarget ?? 10);
+  const [dailyTkpTarget, setDailyTkpTarget] = useState(user?.preferences?.dailyTkpTarget ?? 10);
+  const [preferredStudyDays, setPreferredStudyDays] = useState<number[]>(
+    user?.preferences?.preferredStudyDays ?? [1, 2, 3, 4, 5],
+  );
+  const [dailyStudyMinutes, setDailyStudyMinutes] = useState(user?.profile?.dailyStudyMinutes ?? 45);
+  const [targetScore, setTargetScore] = useState(user?.profile?.targetScore ?? 380);
+  const [targetExamDate, setTargetExamDate] = useState(
+    user?.profile?.targetExamDate ? String(user.profile.targetExamDate).slice(0, 10) : '',
+  );
+
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [savingStudy, setSavingStudy] = useState(false);
+  const [savedStudyMsg, setSavedStudyMsg] = useState<string | null>(null);
+  const [studyError, setStudyError] = useState<string | null>(null);
+  const [togglingPrivacy, setTogglingPrivacy] = useState(false);
+  const [privacyMessage, setPrivacyMessage] = useState<string | null>(null);
+  const [privacyError, setPrivacyError] = useState<string | null>(null);
 
-  // Account Binding & Password state
+  // Account Binding, Password & Security state
   const [bindMessage, setBindMessage] = useState<string | null>(null);
   const [bindError, setBindError] = useState<string | null>(null);
   const [unlinking, setUnlinking] = useState(false);
+  const [currentPassword, setCurrentPassword] = useState('');
   const [newPassword, setNewPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [savingPassword, setSavingPassword] = useState(false);
+  const [revokingSessions, setRevokingSessions] = useState(false);
+
+  useEffect(() => {
+    if (user?.preferences) {
+      setIsPublic(user.preferences.isLeaderboardPublic);
+      setShowTricks(user.preferences.showQuickTricks);
+      setDisabilityExtraTime(user.preferences.disabilityExtraTime);
+      setEmailReminders(user.preferences.emailReminders);
+      setDailyTwkTarget(user.preferences.dailyTwkTarget);
+      setDailyTiuTarget(user.preferences.dailyTiuTarget);
+      setDailyTkpTarget(user.preferences.dailyTkpTarget);
+      if (Array.isArray(user.preferences.preferredStudyDays)) {
+        setPreferredStudyDays(user.preferences.preferredStudyDays);
+      }
+    }
+    if (user?.profile) {
+      setDailyStudyMinutes(user.profile.dailyStudyMinutes);
+      setTargetScore(user.profile.targetScore);
+      setTargetExamDate(
+        user.profile.targetExamDate ? String(user.profile.targetExamDate).slice(0, 10) : '',
+      );
+    }
+  }, [user]);
+
+  const invalidateRelatedQueries = async () => {
+    await Promise.all([
+      queryClient.invalidateQueries({ queryKey: ['gamification'] }),
+      queryClient.invalidateQueries({ queryKey: ['live-event-leaderboard'] }),
+      queryClient.invalidateQueries({ queryKey: ['dashboard-overview'] }),
+    ]);
+  };
+
+  const handleToggleHideLeaderboard = async () => {
+    const nextPublic = !isPublic;
+    setIsPublic(nextPublic);
+    setTogglingPrivacy(true);
+    setPrivacyMessage(null);
+    setPrivacyError(null);
+    try {
+      await apiFetch('/auth/preferences', {
+        method: 'PUT',
+        body: JSON.stringify({ isLeaderboardPublic: nextPublic }),
+      });
+      await Promise.all([fetchMe(), invalidateRelatedQueries()]);
+      setPrivacyMessage(
+        nextPublic
+          ? 'Mode Publik aktif: nama dan peringkat Anda kini ditampilkan di Papan Peringkat.'
+          : 'Mode Privat (Hide) aktif: nama Anda kini disembunyikan dari Papan Peringkat.',
+      );
+    } catch (err) {
+      setIsPublic(!nextPublic);
+      setPrivacyError(err instanceof Error ? err.message : 'Gagal memperbarui privasi peringkat.');
+    } finally {
+      setTogglingPrivacy(false);
+    }
+  };
+
+  const handleToggleStudyDay = (dayIdx: number) => {
+    setPreferredStudyDays((prev) => {
+      if (prev.includes(dayIdx)) {
+        return prev.length > 1 ? prev.filter((d) => d !== dayIdx) : prev;
+      }
+      return [...prev, dayIdx].sort((a, b) => a - b);
+    });
+  };
+
+  const handleSaveStudyTargets = async () => {
+    setSavingStudy(true);
+    setSavedStudyMsg(null);
+    setStudyError(null);
+    try {
+      const safeTwk = Math.min(50, Math.max(1, Math.round(dailyTwkTarget || 1)));
+      const safeTiu = Math.min(50, Math.max(1, Math.round(dailyTiuTarget || 1)));
+      const safeTkp = Math.min(60, Math.max(1, Math.round(dailyTkpTarget || 1)));
+      const safeMin = Math.min(480, Math.max(10, Math.round(dailyStudyMinutes || 10)));
+      const safeScore = Math.min(550, Math.max(150, Math.round(targetScore || 380)));
+
+      await Promise.all([
+        apiFetch('/auth/preferences', {
+          method: 'PUT',
+          body: JSON.stringify({
+            dailyTwkTarget: safeTwk,
+            dailyTiuTarget: safeTiu,
+            dailyTkpTarget: safeTkp,
+            preferredStudyDays,
+          }),
+        }),
+        apiFetch('/auth/profile', {
+          method: 'PUT',
+          body: JSON.stringify({
+            dailyStudyMinutes: safeMin,
+            targetScore: safeScore,
+            targetExamDate: targetExamDate || null,
+          }),
+        }),
+      ]);
+      await Promise.all([fetchMe(), invalidateRelatedQueries()]);
+      setSavedStudyMsg('Target soal, jadwal hari belajar, dan tanggal ujian berhasil disimpan.');
+    } catch (err) {
+      setStudyError(err instanceof Error ? err.message : 'Gagal menyimpan target belajar.');
+    } finally {
+      setSavingStudy(false);
+    }
+  };
 
   const handleSave = async () => {
     setSaving(true);
+    setPrivacyError(null);
     try {
       await apiFetch('/auth/preferences', {
         method: 'PUT',
@@ -392,11 +540,14 @@ export function SettingsPage() {
           isLeaderboardPublic: isPublic,
           showQuickTricks: showTricks,
           disabilityExtraTime,
+          emailReminders,
         }),
       });
-      await fetchMe();
+      await Promise.all([fetchMe(), invalidateRelatedQueries()]);
       setSaved(true);
       setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setPrivacyError(err instanceof Error ? err.message : 'Gagal menyimpan pengaturan.');
     } finally {
       setSaving(false);
     }
@@ -434,6 +585,10 @@ export function SettingsPage() {
     e.preventDefault();
     setBindError(null);
     setBindMessage(null);
+    if (hasPassword && !currentPassword) {
+      setBindError('Masukkan kata sandi saat ini terlebih dahulu.');
+      return;
+    }
     if (newPassword.length < 8) {
       setBindError('Kata sandi baru minimal 8 karakter.');
       return;
@@ -446,16 +601,39 @@ export function SettingsPage() {
     try {
       await apiFetch('/auth/set-password', {
         method: 'POST',
-        body: JSON.stringify({ password: newPassword }),
+        body: JSON.stringify(
+          hasPassword
+            ? { currentPassword, password: newPassword }
+            : { password: newPassword }
+        ),
       });
       await fetchMe();
+      setCurrentPassword('');
       setNewPassword('');
       setConfirmPassword('');
-      setBindMessage('Kata sandi lokal berhasil dibuat. Anda kini bisa masuk menggunakan email atau Google.');
+      setBindMessage(
+        hasPassword
+          ? 'Kata sandi akun berhasil diperbarui.'
+          : 'Kata sandi lokal berhasil dibuat. Anda kini bisa masuk menggunakan email atau Google.'
+      );
     } catch (err) {
       setBindError(err instanceof Error ? err.message : 'Gagal menyimpan kata sandi.');
     } finally {
       setSavingPassword(false);
+    }
+  };
+
+  const handleLogoutAll = async () => {
+    setBindError(null);
+    setBindMessage(null);
+    setRevokingSessions(true);
+    try {
+      const res = await apiFetch<{ message?: string }>('/auth/logout-all', { method: 'POST' });
+      setBindMessage(res?.message || 'Semua sesi login di perangkat lain telah dicabut.');
+    } catch (err) {
+      setBindError(err instanceof Error ? err.message : 'Gagal mencabut sesi perangkat lain.');
+    } finally {
+      setRevokingSessions(false);
     }
   };
 
@@ -551,56 +729,316 @@ export function SettingsPage() {
               </div>
             )}
 
-            {!hasPassword && (
-              <form
-                onSubmit={handleSetPassword}
-                className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3"
+            <form
+              onSubmit={handleSetPassword}
+              className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3"
+            >
+              <div className="space-y-0.5">
+                <p className="text-sm font-semibold text-slate-900 flex items-center gap-1.5">
+                  <KeyRound className="h-4 w-4 text-indigo-600" />{' '}
+                  {hasPassword ? 'Ubah Kata Sandi' : 'Tambah Kata Sandi Lokal'}
+                </p>
+                <p className="text-xs text-slate-600">
+                  {hasPassword
+                    ? 'Perbarui kata sandi akun Anda secara berkala untuk menjaga keamanan akses.'
+                    : 'Akun ini dibuat lewat Google. Atur kata sandi jika ingin bisa masuk juga lewat form email & sandi.'}
+                </p>
+              </div>
+              {hasPassword && (
+                <Input
+                  type="password"
+                  placeholder="Kata sandi saat ini"
+                  value={currentPassword}
+                  onChange={(e) => setCurrentPassword(e.target.value)}
+                />
+              )}
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                <Input
+                  type="password"
+                  placeholder="Kata sandi baru (min. 8 karakter)"
+                  value={newPassword}
+                  onChange={(e) => setNewPassword(e.target.value)}
+                />
+                <Input
+                  type="password"
+                  placeholder="Ulangi kata sandi baru"
+                  value={confirmPassword}
+                  onChange={(e) => setConfirmPassword(e.target.value)}
+                />
+              </div>
+              <Button type="submit" size="sm" variant="secondary" isLoading={savingPassword}>
+                {hasPassword ? 'Perbarui Kata Sandi' : 'Simpan Kata Sandi Lokal'}
+              </Button>
+            </form>
+
+            <div className="flex flex-col gap-3 rounded-xl border border-slate-200 p-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="space-y-0.5">
+                <p className="text-sm font-semibold text-slate-900 flex items-center gap-1.5">
+                  <LogOut className="h-4 w-4 text-rose-600" /> Keamanan Sesi Perangkat
+                </p>
+                <p className="text-xs text-slate-500">
+                  Cabut semua refresh token di browser atau perangkat lain jika Anda merasa akun terbuka di tempat lain.
+                </p>
+              </div>
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                onClick={handleLogoutAll}
+                isLoading={revokingSessions}
               >
-                <div className="space-y-0.5">
-                  <p className="text-sm font-semibold text-slate-900 flex items-center gap-1.5">
-                    <KeyRound className="h-4 w-4 text-indigo-600" /> Tambah Kata Sandi Lokal
-                  </p>
-                  <p className="text-xs text-slate-600">
-                    Akun ini dibuat lewat Google. Atur kata sandi jika ingin bisa masuk juga lewat form email & sandi.
-                  </p>
-                </div>
-                <div className="grid gap-2.5 sm:grid-cols-2">
-                  <Input
-                    type="password"
-                    placeholder="Kata sandi baru (min. 8 karakter)"
-                    value={newPassword}
-                    onChange={(e) => setNewPassword(e.target.value)}
-                  />
-                  <Input
-                    type="password"
-                    placeholder="Ulangi kata sandi"
-                    value={confirmPassword}
-                    onChange={(e) => setConfirmPassword(e.target.value)}
-                  />
-                </div>
-                <Button type="submit" size="sm" variant="secondary" isLoading={savingPassword}>
-                  Simpan Kata Sandi Lokal
-                </Button>
-              </form>
+                Keluar dari Semua Perangkat Lain
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Privasi Papan Peringkat (Mode Hide / Privat) */}
+        <Card>
+          <CardHeader className="border-b border-slate-100">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <CardTitle className="flex items-center gap-2 text-base">
+                <Shield className="h-4 w-4 text-indigo-600" />
+                Privasi Papan Peringkat (Hide / Mode Privat)
+              </CardTitle>
+              <Badge variant={!isPublic ? 'warning' : 'success'}>
+                {!isPublic ? (
+                  <>
+                    <EyeOff className="h-3 w-3" /> Privat (Nama Disembunyikan)
+                  </>
+                ) : (
+                  <>
+                    <Eye className="h-3 w-3" /> Publik (Nama Tampil)
+                  </>
+                )}
+              </Badge>
+            </div>
+          </CardHeader>
+          <CardContent className="p-6 space-y-3.5">
+            <div className="flex items-center justify-between gap-4 rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+              <div className="space-y-1">
+                <p className="text-sm font-semibold text-slate-900">
+                  Sembunyikan Nama Saya di Papan Peringkat
+                </p>
+                <p className="text-xs leading-relaxed text-slate-500">
+                  Saat aktif (Mode Privat), nama Anda tidak ditampilkan di Papan Peringkat XP & Simulasi CAT,
+                  serta disamarkan menjadi <em>Peserta Privat</em> di Papan Peringkat Live Akbar.
+                </p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={!isPublic}
+                aria-label="Sembunyikan Nama Saya di Papan Peringkat"
+                disabled={togglingPrivacy}
+                onClick={handleToggleHideLeaderboard}
+                className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full transition-colors cursor-pointer disabled:opacity-60 ${
+                  !isPublic ? 'bg-indigo-600' : 'bg-slate-300'
+                }`}
+              >
+                <span
+                  className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${
+                    !isPublic ? 'translate-x-6' : 'translate-x-1'
+                  }`}
+                />
+              </button>
+            </div>
+
+            {privacyMessage && (
+              <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs font-medium text-emerald-800">
+                {privacyMessage}
+              </div>
+            )}
+            {privacyError && (
+              <div className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-medium text-rose-700">
+                {privacyError}
+              </div>
             )}
           </CardContent>
         </Card>
 
         <Card>
+          <CardContent className="p-6 space-y-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+                  <Target className="h-4 w-4 text-indigo-600" /> Target & Ritme Belajar SKD
+                </h2>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  Sesuaikan target soal harian, hari belajar favorit, durasi sesi, dan target skor akhir SKD Anda.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {[
+                  { label: 'Ringan (5/5/5)', twk: 5, tiu: 5, tkp: 5, mins: 30 },
+                  { label: 'Standar (10/10/10)', twk: 10, tiu: 10, tkp: 10, mins: 60 },
+                  { label: 'Intensif (15/15/20)', twk: 15, tiu: 15, tkp: 20, mins: 90 },
+                ].map((preset) => (
+                  <button
+                    key={preset.label}
+                    type="button"
+                    onClick={() => {
+                      setDailyTwkTarget(preset.twk);
+                      setDailyTiuTarget(preset.tiu);
+                      setDailyTkpTarget(preset.tkp);
+                      setDailyStudyMinutes(preset.mins);
+                    }}
+                    className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 transition-colors"
+                  >
+                    {preset.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {studyError && (
+              <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-700">
+                {studyError}
+              </div>
+            )}
+            {savedStudyMsg && (
+              <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs text-emerald-700">
+                {savedStudyMsg}
+              </div>
+            )}
+
+            <div className="grid gap-3 sm:grid-cols-3">
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Target Soal TWK / Hari
+                </label>
+                <Input
+                  type="number"
+                  min={1}
+                  max={50}
+                  value={dailyTwkTarget}
+                  onChange={(e) => setDailyTwkTarget(Number(e.target.value) || 1)}
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Target Soal TIU / Hari
+                </label>
+                <Input
+                  type="number"
+                  min={1}
+                  max={50}
+                  value={dailyTiuTarget}
+                  onChange={(e) => setDailyTiuTarget(Number(e.target.value) || 1)}
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Target Soal TKP / Hari
+                </label>
+                <Input
+                  type="number"
+                  min={1}
+                  max={60}
+                  value={dailyTkpTarget}
+                  onChange={(e) => setDailyTkpTarget(Number(e.target.value) || 1)}
+                />
+              </div>
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-3">
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Durasi Belajar / Hari (menit)
+                </label>
+                <Input
+                  type="number"
+                  min={10}
+                  max={480}
+                  value={dailyStudyMinutes}
+                  onChange={(e) => setDailyStudyMinutes(Number(e.target.value) || 30)}
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Target Skor Total SKD (150–550)
+                </label>
+                <Input
+                  type="number"
+                  min={150}
+                  max={550}
+                  value={targetScore}
+                  onChange={(e) => setTargetScore(Number(e.target.value) || 400)}
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  Perkiraan Tanggal Ujian SKD
+                </label>
+                <Input
+                  type="date"
+                  value={targetExamDate}
+                  onChange={(e) => setTargetExamDate(e.target.value)}
+                />
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <p className="text-xs font-semibold text-slate-700 flex items-center gap-1.5">
+                <CalendarDays className="h-3.5 w-3.5 text-indigo-600" /> Hari Belajar Aktif (untuk Perencana Jadwal)
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { day: 1, label: 'Sen' },
+                  { day: 2, label: 'Sel' },
+                  { day: 3, label: 'Rab' },
+                  { day: 4, label: 'Kam' },
+                  { day: 5, label: 'Jum' },
+                  { day: 6, label: 'Sab' },
+                  { day: 0, label: 'Min' },
+                ].map((item) => {
+                  const active = preferredStudyDays.includes(item.day);
+                  return (
+                    <button
+                      key={item.day}
+                      type="button"
+                      onClick={() => handleToggleStudyDay(item.day)}
+                      className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                        active
+                          ? 'border-indigo-600 bg-indigo-600 text-white'
+                          : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300'
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <Button type="button" variant="indigo" onClick={handleSaveStudyTargets} isLoading={savingStudy}>
+              Simpan Target Belajar
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card>
           <CardContent className="p-6 space-y-4">
+            <div>
+              <h2 className="text-base font-bold text-slate-900">Preferensi Ujian, Pembahasan & Notifikasi</h2>
+              <p className="text-xs text-slate-500 mt-0.5">
+                Atur tampilan pembahasan, pengingat email, dan mode aksesibilitas simulasi CAT.
+              </p>
+            </div>
+
             <label className="flex items-start gap-3 rounded-xl border border-slate-200 p-4 cursor-pointer">
               <input
                 type="checkbox"
-                checked={isPublic}
-                onChange={(e) => setIsPublic(e.target.checked)}
+                checked={emailReminders}
+                onChange={(e) => setEmailReminders(e.target.checked)}
                 className="mt-1 accent-indigo-600"
               />
               <div>
                 <p className="text-sm font-semibold text-slate-900 flex items-center gap-1.5">
-                  <Shield className="h-4 w-4 text-indigo-600" /> Tampilkan Profil Saya di Papan Peringkat Publik
+                  <Bell className="h-4 w-4 text-indigo-600" /> Pengingat & Pembaruan Belajar via Email
                 </p>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  Jika dimatikan, nama dan skor Anda tidak akan ditampilkan ke peserta lain.
+                  Terima pengingat latihan harian, informasi jadwal Live Akbar, dan ringkasan progres belajar melalui email.
                 </p>
               </div>
             </label>
@@ -628,12 +1066,11 @@ export function SettingsPage() {
                 className="mt-1 accent-indigo-600"
               />
               <div>
-                <p className="text-sm font-semibold text-slate-900 flex flex-wrap items-center gap-2">
-                  <span>Durasi Khusus Formasi Disabilitas Sensorik Netra (130 Menit)</span>
-                  <ProBadge size="xs" />
+                <p className="text-sm font-semibold text-slate-900">
+                  Durasi Khusus Formasi Disabilitas Sensorik Netra (130 Menit)
                 </p>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  Menyesuaikan timer Simulasi CAT standar penuh dari 100 menit menjadi 130 menit sesuai konfigurasi aktif (khusus Nippia Pro).
+                  Menyesuaikan timer Simulasi CAT penuh dari 100 menit menjadi 130 menit (serta penyesuaian waktu CAT Mini) sesuai konfigurasi aktif untuk semua akun.
                 </p>
               </div>
             </label>

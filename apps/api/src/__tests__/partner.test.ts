@@ -155,18 +155,18 @@ describe('CONTENT_PARTNER Role RBAC & Referral Voucher Commissions', () => {
       expect(selfValidate.status).toBe(400);
       expect(selfValidate.json.error.code).toBe('SELF_REFERRAL_BLOCKED');
 
-      // 4. New buyer validates voucher -> Rp 29.000 - Rp 4.000 = Rp 25.000
+      // 4. New buyer validates voucher -> Rp 25.000 - Rp 4.000 = Rp 21.000
       const buyerValidate = await req('/api/v1/subscriptions/vouchers/validate', {
         method: 'POST',
         headers: { Authorization: `Bearer ${buyerToken}` },
         body: JSON.stringify({ code: customCode, planCode: 'PRO_MONTHLY' }),
       });
       expect(buyerValidate.status).toBe(200);
-      expect(buyerValidate.json.data.originalPriceIdr).toBe(29000);
+      expect(buyerValidate.json.data.originalPriceIdr).toBe(25000);
       expect(buyerValidate.json.data.discountIdr).toBe(4000);
-      expect(buyerValidate.json.data.finalAmountIdr).toBe(25000);
+      expect(buyerValidate.json.data.finalAmountIdr).toBe(21000);
 
-      // 5. Buyer checks out with voucher and pays -> pays Rp 25.000, Partner earns Rp 5.000 commission
+      // 5. Buyer checks out with voucher and pays -> pays Rp 21.000, Partner earns Rp 5.000 commission
       const orderRes = await req('/api/v1/subscriptions/orders', {
         method: 'POST',
         headers: { Authorization: `Bearer ${buyerToken}` },
@@ -179,7 +179,7 @@ describe('CONTENT_PARTNER Role RBAC & Referral Voucher Commissions', () => {
       });
       expect(orderRes.status).toBe(201);
       expect(orderRes.json.data.activated).toBe(true);
-      expect(orderRes.json.data.order.amountIdr).toBe(25000);
+      expect(orderRes.json.data.order.amountIdr).toBe(21000);
       expect(orderRes.json.data.order.discountIdr).toBe(4000);
       expect(orderRes.json.data.order.voucherCode).toBe(customCode);
 

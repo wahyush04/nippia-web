@@ -182,6 +182,18 @@ authRouter.post(
 );
 
 authRouter.post(
+  '/logout-all',
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    const result = await prisma.refreshToken.updateMany({
+      where: { userId: req.user!.userId, revokedAt: null },
+      data: { revokedAt: new Date() },
+    });
+    res.json({ success: true, data: { revokedSessions: result.count } });
+  }),
+);
+
+authRouter.post(
   '/forgot-password',
   asyncHandler(async (req, res) => {
     const { email } = z.object({ email: z.string().email() }).parse(req.body);

@@ -5,6 +5,7 @@ import { requireAuth } from '../middleware/auth.js';
 import { asyncHandler, AppError } from '../middleware/errorHandler.js';
 import { prisma } from '../lib/prisma.js';
 import { getTodayWibString } from '../services/gamification.service.js';
+import { getUserCampaignOverview } from '../services/campaign.service.js';
 import { getUserWeaknessAnalytics } from '../services/analytics.service.js';
 import {
   FREE_LIMITS,
@@ -40,6 +41,7 @@ dashboardRouter.get(
       activePlan,
       analytics,
       errorDueCount,
+      campaignOverview,
     ] = await Promise.all([
       prisma.user.findUnique({
         where: { id: userId },
@@ -68,6 +70,7 @@ dashboardRouter.get(
       prisma.errorNotebook.count({
         where: { userId, isMastered: false, nextReviewAt: { lte: new Date() } },
       }),
+      getUserCampaignOverview(userId),
     ]);
 
     if (!user) throw new AppError(404, 'Pengguna tidak ditemukan');
@@ -127,7 +130,7 @@ dashboardRouter.get(
       });
     }
 
-    // Build recommended next activities
+    // Build recommended next activities (selalu rekomendasikan Campaign Belajar Harian di posisi utama)
     const recommendations: Array<{
       id: string;
       title: string;
@@ -135,6 +138,41 @@ dashboardRouter.get(
       actionPath: string;
       badge: string;
     }> = [];
+
+    const activeCampaignUnit = campaignOverview.tracks
+      .flatMap((t) => t.units)
+      .find((u) => Boolean(u.activeSessionId));
+    const nextUnlockedTrack =
+      campaignOverview.tracks.find((t) => t.nextUnitNumber !== null) ?? campaignOverview.tracks[0];
+    const nextUnlockedUnit = nextUnlockedTrack?.units.find(
+      (u) => u.unitNumber === nextUnlockedTrack.nextUnitNumber,
+    );
+
+    if (activeCampaignUnit) {
+      recommendations.push({
+        id: 'campaign-continue',
+        title: `Lanjutkan Campaign ${activeCampaignUnit.subjectCode} Unit ${activeCampaignUnit.unitNumber}`,
+        description: `Progres tersimpan ${activeCampaignUnit.activeAnsweredCount}/${activeCampaignUnit.questionCount} soal (${activeCampaignUnit.title}). Selesaikan untuk membuka unit berikutnya.`,
+        actionPath: `/daily-practice?track=${activeCampaignUnit.subjectCode}`,
+        badge: 'Lanjut Belajar Harian',
+      });
+    } else if (nextUnlockedTrack && nextUnlockedUnit) {
+      recommendations.push({
+        id: 'campaign-continue',
+        title: `Lanjut Campaign Harian: ${nextUnlockedTrack.code} Unit ${nextUnlockedUnit.unitNumber}`,
+        description: `Progres ${campaignOverview.overallCompletedUnits}/${campaignOverview.overallTotalUnits} unit tuntas • Taklukkan "${nextUnlockedUnit.title}" (10 soal) dan raih bintang.`,
+        actionPath: `/daily-practice?track=${nextUnlockedTrack.code}`,
+        badge: 'Lanjut Belajar Harian',
+      });
+    } else {
+      recommendations.push({
+        id: 'campaign-continue',
+        title: 'Lanjutkan Campaign Belajar Harian SKD',
+        description: `Progres ${campaignOverview.overallCompletedUnits}/${campaignOverview.overallTotalUnits} unit tuntas (${campaignOverview.overallTotalStars}/${campaignOverview.overallMaxStars} bintang). Pertahankan konsistensi harian Anda.`,
+        actionPath: '/daily-practice',
+        badge: 'Lanjut Belajar Harian',
+      });
+    }
 
     for (const weak of analytics.weakestTopics.slice(0, 2)) {
       recommendations.push({
@@ -173,6 +211,8 @@ dashboardRouter.get(
         badge: 'Latihan Kecepatan',
       });
     }
+
+    const visibleRecommendations = recommendations.slice(0, 4);
 
     const dayIndex = new Date().getDate() % MOTIVATIONAL_QUOTES.length;
     const xp = user.profile?.totalXp ?? 0;
@@ -213,7 +253,7 @@ dashboardRouter.get(
         },
         subjectPerformance: analytics.subjectComparison,
         weakestTopics: analytics.weakestTopics,
-        recommendations,
+        recommendations: visibleRecommendations,
         weeklyActivity: weeklyDays,
         upcomingTasks: activePlan?.tasks ?? [],
       },
@@ -242,7 +282,12 @@ dashboardRouter.get(
         prisma.dailyActivity.findUnique({ where: { userId_date: { userId, date: today } } }),
         prisma.dailyGoal.findUnique({ where: { userId_date: { userId, date: today } } }),
         prisma.user.findMany({
-          where: { preferences: { isLeaderboardPublic: true } },
+          where: {
+            OR: [
+              { preferences: { isLeaderboardPublic: true } },
+              { preferences: null },
+            ],
+          },
           orderBy: { profile: { totalXp: 'desc' } },
           take: 50,
           select: {
@@ -372,15 +417,18 @@ dashboardRouter.get(
     ]);
 
     const mapped = materials.map((m) => {
-      const isProPackage = m.slug.startsWith('paket2-') || m.slug.startsWith('paket3-');
+      const isProPackage =
+        m.slug.startsWith('paket2-') || m.slug.startsWith('paket3-') || m.slug.startsWith('paket4-');
       const isLocked = !entitlement.isPro && isProPackage;
       return {
         ...m,
-        packageLabel: m.slug.startsWith('paket3-')
-          ? 'Paket 3'
-          : m.slug.startsWith('paket2-')
-            ? 'Paket 2'
-            : 'Paket 1',
+        packageLabel: m.slug.startsWith('paket4-')
+          ? 'Paket 4'
+          : m.slug.startsWith('paket3-')
+            ? 'Paket 3'
+            : m.slug.startsWith('paket2-')
+              ? 'Paket 2'
+              : 'Paket 1',
         requiresPro: isProPackage,
         isLocked,
         ...(isLocked
@@ -471,7 +519,7 @@ dashboardRouter.post(
       getFreeFlashcardIdSet(),
     ]);
     if (!entitlement.isPro && !freeIdSet.has(flashcardId)) {
-      await requireProOrThrow(userId, 'Kartu Hafalan 3D Lengkap (45 Kartu)', 'FLASHCARDS_PRO');
+      await requireProOrThrow(userId, 'Kartu Hafalan 3D Lengkap (75 Kartu)', 'FLASHCARDS_PRO');
     }
 
     const nextDays = isMastered ? 7 : 1;

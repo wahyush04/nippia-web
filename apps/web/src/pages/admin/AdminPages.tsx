@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -2219,13 +2219,15 @@ interface AdminSubscriptionsPayload {
 }
 
 export function SubscriptionManagementPage() {
+  const queryClient = useQueryClient();
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'PENDING' | 'PAID' | 'REJECTED'>('ALL');
   const [userSearch, setUserSearch] = useState('');
   const [grantDays, setGrantDays] = useState(30);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [editingPlanId, setEditingPlanId] = useState<string | null>(null);
-  const [planPriceDraft, setPlanPriceDraft] = useState(29000);
+  const [planPriceDraft, setPlanPriceDraft] = useState(25000);
 
   const { data, isLoading, refetch } = useQuery({
     queryKey: ['admin-subscriptions', statusFilter, userSearch],
@@ -2287,15 +2289,28 @@ export function SubscriptionManagementPage() {
   };
 
   const handleSavePlanPrice = async (planId: string) => {
+    const normalizedPrice = Math.round(Number(planPriceDraft));
+    if (!Number.isFinite(normalizedPrice) || normalizedPrice < 1000) {
+      setErrorMsg('Harga paket minimal Rp 1.000.');
+      setNotice(null);
+      return;
+    }
     setBusyId(planId);
+    setNotice(null);
+    setErrorMsg(null);
     try {
       await apiFetch(`/admin/subscriptions/plans/${planId}`, {
         method: 'PATCH',
-        body: JSON.stringify({ priceIdr: planPriceDraft }),
+        body: JSON.stringify({ priceIdr: normalizedPrice }),
       });
       setEditingPlanId(null);
-      await refetch();
-      setNotice('Harga paket berhasil diperbarui.');
+      await Promise.all([
+        refetch(),
+        queryClient.invalidateQueries({ queryKey: ['subscription-plans'] }),
+      ]);
+      setNotice(`Harga paket berhasil diperbarui menjadi ${formatIdr(normalizedPrice)}.`);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : 'Gagal memperbarui harga paket.');
     } finally {
       setBusyId(null);
     }
@@ -2342,6 +2357,11 @@ export function SubscriptionManagementPage() {
         {notice && (
           <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-semibold text-emerald-900">
             {notice}
+          </div>
+        )}
+        {errorMsg && (
+          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
+            {errorMsg}
           </div>
         )}
 
@@ -2408,14 +2428,29 @@ export function SubscriptionManagementPage() {
                   <div className="flex items-center gap-2">
                     <Input
                       type="number"
-                      className="w-28 h-8"
+                      min={1000}
+                      step={1000}
+                      className="w-32 h-8"
                       value={planPriceDraft}
                       onChange={(e) => setPlanPriceDraft(Number(e.target.value))}
                     />
-                    <Button size="sm" variant="indigo" onClick={() => handleSavePlanPrice(p.id)}>
+                    <Button
+                      size="sm"
+                      variant="indigo"
+                      isLoading={busyId === p.id}
+                      onClick={() => handleSavePlanPrice(p.id)}
+                    >
                       Simpan
                     </Button>
-                    <Button size="sm" variant="outline" onClick={() => setEditingPlanId(null)}>
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      disabled={busyId === p.id}
+                      onClick={() => {
+                        setEditingPlanId(null);
+                        setErrorMsg(null);
+                      }}
+                    >
                       Batal
                     </Button>
                   </div>

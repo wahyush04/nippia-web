@@ -196,7 +196,7 @@ export function CatSimulationSetupPage() {
                 <ProUpgradeBanner
                   compact
                   title={`Paket Free: ${Math.max(0, miniLimit - miniUsed)}/${miniLimit}× Kuota Simulasi CAT Mini Tersedia`}
-                  description="Simulasi Penuh 110 Soal berkali-kali dan dukungan durasi disabilitas 130 menit tersedia di Nippia Pro (Rp 29.000/bln)."
+                  description="Simulasi Penuh 110 Soal berkali-kali dan analisis topik lengkap tersedia di Nippia Pro (Rp 25.000/bln). Dukungan waktu khusus disabilitas tersedia untuk semua pengguna."
                 />
               )}
 

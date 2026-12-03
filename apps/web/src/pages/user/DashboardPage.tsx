@@ -339,19 +339,26 @@ export function DashboardPage() {
               </CardTitle>
             </CardHeader>
             <CardContent className="grid gap-3 sm:grid-cols-2">
-              {data.recommendations.map((rec) => (
-                <Link
-                  key={rec.id}
-                  to={rec.actionPath}
-                  className="group rounded-xl border border-slate-200 p-4 transition-all hover:border-indigo-300 hover:bg-indigo-50/30"
-                >
-                  <Badge variant="indigo">{rec.badge}</Badge>
-                  <p className="mt-2 text-sm font-semibold text-slate-900 group-hover:text-indigo-700">
-                    {rec.title}
-                  </p>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-500">{rec.description}</p>
-                </Link>
-              ))}
+              {data.recommendations.map((rec) => {
+                const isCampaignRec = rec.id === 'campaign-continue';
+                return (
+                  <Link
+                    key={rec.id}
+                    to={rec.actionPath}
+                    className={`group rounded-xl border p-4 transition-all hover:border-indigo-400 hover:bg-indigo-50/40 ${
+                      isCampaignRec
+                        ? 'border-indigo-300 bg-indigo-50/30 ring-1 ring-indigo-500/15'
+                        : 'border-slate-200'
+                    }`}
+                  >
+                    <Badge variant={isCampaignRec ? 'navy' : 'indigo'}>{rec.badge}</Badge>
+                    <p className="mt-2 text-sm font-semibold text-slate-900 group-hover:text-indigo-700">
+                      {rec.title}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-500">{rec.description}</p>
+                  </Link>
+                );
+              })}
             </CardContent>
           </Card>
         </div>

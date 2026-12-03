@@ -1073,19 +1073,39 @@ liveEventsRouter.get(
       });
     }
 
-    const allEntries = snapshotData.entries.map((entry) => ({
-      rank: entry.rank as number,
-      displayName: entry.displayName as string,
-      avatarUrl: (entry.avatarUrl as string | null) ?? null,
-      levelName: (entry.levelName as string) ?? 'Peserta',
-      twkScore: entry.twkScore as number,
-      tiuScore: entry.tiuScore as number,
-      tkpScore: entry.tkpScore as number,
-      totalScore: entry.totalScore as number,
-      completionTimeSeconds: entry.completionTimeSeconds as number,
-      overallPassed: (entry.overallPassed as boolean | null) ?? null,
-      isCurrentUser: entry.userId === userId,
-    }));
+    const snapshotUserIds = snapshotData.entries
+      .map((e) => (typeof e.userId === 'string' ? e.userId : null))
+      .filter((id): id is string => Boolean(id));
+    const prefRows =
+      snapshotUserIds.length > 0
+        ? await prisma.userPreference.findMany({
+            where: { userId: { in: snapshotUserIds } },
+            select: { userId: true, isLeaderboardPublic: true },
+          })
+        : [];
+    const publicPrefMap = new Map(prefRows.map((p) => [p.userId, p.isLeaderboardPublic]));
+
+    const allEntries = snapshotData.entries.map((entry) => {
+      const uid = entry.userId as string;
+      const isPublicNow = publicPrefMap.get(uid) ?? true;
+      const rank = entry.rank as number;
+      const displayName = isPublicNow
+        ? (entry.displayName as string)
+        : `Peserta Privat #${String(rank).padStart(4, '0')}`;
+      return {
+        rank,
+        displayName,
+        avatarUrl: isPublicNow ? ((entry.avatarUrl as string | null) ?? null) : null,
+        levelName: (entry.levelName as string) ?? 'Peserta',
+        twkScore: entry.twkScore as number,
+        tiuScore: entry.tiuScore as number,
+        tkpScore: entry.tkpScore as number,
+        totalScore: entry.totalScore as number,
+        completionTimeSeconds: entry.completionTimeSeconds as number,
+        overallPassed: (entry.overallPassed as boolean | null) ?? null,
+        isCurrentUser: uid === userId,
+      };
+    });
 
     const myEntry = allEntries.find((e) => e.isCurrentUser) ?? null;
 

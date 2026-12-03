@@ -313,6 +313,66 @@ export function FiguralRenderer({
     );
   }
 
+  if (kind === 'table' && Array.isArray(spec.rows)) {
+    const headers = Array.isArray(spec.headers) ? (spec.headers as Array<string | number>) : [];
+    const rows = spec.rows as Array<Array<string | number>>;
+    const caption = typeof spec.caption === 'string' && spec.caption.trim() ? spec.caption.trim() : null;
+    const rowHeaderCol = Boolean(spec.rowHeaderCol);
+
+    return (
+      <div className={compact ? 'my-1.5 inline-flex flex-col items-start' : 'my-3 flex flex-col items-start gap-1.5'}>
+        <div className="max-w-full overflow-x-auto rounded-xl border border-slate-300 bg-white shadow-2xs">
+          <table className="border-collapse text-center text-sm tabular-nums">
+            {headers.length > 0 && (
+              <thead>
+                <tr className="bg-slate-100 text-slate-900">
+                  {headers.map((h, i) => (
+                    <th
+                      key={i}
+                      className="border-b border-r border-slate-300 px-4 py-2 font-bold whitespace-nowrap last:border-r-0"
+                    >
+                      {String(h)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+            )}
+            <tbody>
+              {rows.map((row, rIdx) => (
+                <tr key={rIdx} className={rIdx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}>
+                  {row.map((cell, cIdx) => {
+                    const text = String(cell);
+                    const isFirstColHeader = rowHeaderCol && cIdx === 0;
+                    const isQuestionMark = text.trim() === '?';
+                    return (
+                      <td
+                        key={cIdx}
+                        className={`border-b border-r border-slate-300 px-4 py-2 whitespace-nowrap last:border-r-0 ${
+                          rIdx === rows.length - 1 ? 'border-b-0' : ''
+                        } ${
+                          isQuestionMark
+                            ? 'bg-indigo-50 font-extrabold text-indigo-700'
+                            : isFirstColHeader
+                              ? 'bg-slate-100 font-bold text-slate-900'
+                              : 'font-medium text-slate-800'
+                        }`}
+                      >
+                        {text}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {!compact && caption && (
+          <p className="text-xs text-slate-500 italic">{caption}</p>
+        )}
+      </div>
+    );
+  }
+
   if (kind === 'matrix') {
     const grid = (spec.grid as Array<Array<FiguralCellSpec | null>>) || [];
     return (

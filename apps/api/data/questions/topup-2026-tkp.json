@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "TKP-2026-001",
+    "subject": "TKP",
+    "topic": "Jejaring Kerja",
+    "topicSlug": "jejaring-kerja",
+    "subtopic": "Integrasi Data Lintas Instansi SPBE",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Instansi Anda diminta mengintegrasikan data perizinan dengan tiga dinas lain untuk proyek Satu Data Daerah. Salah satu kepala seksi di dinas mitra tampak enggan berbagi format data karena khawatir beban verifikasi timnya meningkat. Langkah Anda sebagai koordinator teknis adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan penolakan dinas mitra tersebut langsung ke pimpinan daerah tanpa mengajak diskusi terlebih dahulu.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Memicu resistensi dan merusak relasi kerja antarinstansi sebelum komunikasi persuasif dicoba."
+      },
+      {
+        "key": "B",
+        "text": "Mengundang rapat kerja singkat yang fokus memetakan manfaat efisiensi bersama, menyepakati standar API sederhana, serta menawarkan pendampingan teknis agar beban tim mitra justru berkurang.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Solutif, empatik terhadap kendala mitra, dan membangun kolaborasi berkelanjutan."
+      },
+      {
+        "key": "C",
+        "text": "Tetap menjalankan integrasi hanya dengan dua dinas lain yang sudah bersedia dan meninggalkan satu dinas tersebut.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Menghindari masalah sehingga tujuan integrasi Satu Data Daerah menjadi pincang."
+      },
+      {
+        "key": "D",
+        "text": "Membuat salinan data dinas mitra secara manual dari situs publik mereka tanpa koordinasi resmi.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Tidak sesuai tata kelola data resmi dan berisiko tidak valid."
+      },
+      {
+        "key": "E",
+        "text": "Mengirimkan surat dinas resmi berisi tenggat waktu kewajiban penyerahan format data paling lambat akhir pekan.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Tertib secara administrasi, namun belum menjawab kekhawatiran teknis mitra secara kolaboratif."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Jejaring kerja lintas instansi yang efektif berawal dari mendengarkan kekhawatiran mitra dan menghadirkan solusi menang-menang.",
+      "stepByStep": [
+        "Pahami alasan keengganan mitra (beban kerja).",
+        "Ajak dialog untuk menyederhanakan proses teknis.",
+        "Berikan dukungan implementasi agar integrasi berjalan mulus."
+      ],
+      "correctReason": "Opsi B (skor 5): Solutif, empatik terhadap kendala mitra, dan membangun kolaborasi berkelanjutan.",
+      "distractorAnalysis": {
+        "A": "Skor 2 — Memicu resistensi dan merusak relasi kerja antarinstansi sebelum komunikasi persuasif dicoba.",
+        "C": "Skor 3 — Menghindari masalah sehingga tujuan integrasi Satu Data Daerah menjadi pincang.",
+        "D": "Skor 1 — Tidak sesuai tata kelola data resmi dan berisiko tidak valid.",
+        "E": "Skor 4 — Tertib secara administrasi, namun belum menjawab kekhawatiran teknis mitra secara kolaboratif."
+      },
+      "quickTrick": "Pilih aksi yang merangkul mitra + mempermudah kendala teknis mereka.",
+      "commonMistakes": "Mengandalkan surat tekanan atau laporan atasan sebelum berdiskusi.",
+      "studyMaterialTip": "Dalam soal SPBE lintas dinas, opsi terbaik selalu memadukan komunikasi persuasif dan fasilitasi teknis."
+    },
+    "references": [
+      {
+        "title": "Kolaborasi Lintas Sektor & Nilai BerAKHLAK Kolaboratif",
+        "source": "KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-002",
+    "subject": "TKP",
+    "topic": "Jejaring Kerja",
+    "topicSlug": "jejaring-kerja",
+    "subtopic": "Menjaga Sinergi Tim Setelah Mutasi Jabatan",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "EASY",
+    "stem": "Anda baru saja dimutasi ke unit kerja baru di luar kota, sementara unit lama masih membutuhkan akses pengetahuan atas proyek pelaporan tahunan yang dulu Anda rintis. Sikap Anda yang mencerminkan jejaring kerja profesional adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirimkan tautan folder berkas lama lewat pesan singkat dan mempersilakan mereka mempelajarinya sendiri.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Sudah mau berbagi dokumen, tetapi pendampingan singkat akan jauh lebih efektif."
+      },
+      {
+        "key": "B",
+        "text": "Menolak membantu unit lama karena secara administratif SK Anda sudah berpindah ke unit baru.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Memutus silaturahmi profesional dan merugikan kelangsungan kerja organisasi."
+      },
+      {
+        "key": "C",
+        "text": "Meminta unit lama mengajukan surat tugas resmi berbayar terlebih dahulu bila ingin berkonsultasi.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Terlalu transaksional untuk alih pengetahuan internal sesama instansi."
+      },
+      {
+        "key": "D",
+        "text": "Menyusun dokumen panduan ringkas serah terima dan menjadwalkan sesi alih pengetahuan daring di luar jam fokus tugas utama unit baru, tetap menjaga batas tanggung jawab resmi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Menjaga hubungan baik lintas unit tanpa melalaikan amanah jabatan baru."
+      },
+      {
+        "key": "E",
+        "text": "Terus mengerjakan seluruh laporan unit lama setiap malam agar mereka tidak perlu belajar sistemnya.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Tidak membangun kemandirian tim lama dan berisiko mengganggu kinerja di unit baru."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Mutasi jabatan tidak memutus jejaring kerja; alih pengetahuan yang terstruktur menjaga keberlanjutan organisasi.",
+      "stepByStep": [
+        "Hormati komitmen di unit baru.",
+        "Sediakan panduan serah terima yang jelas untuk unit lama.",
+        "Fasilitasi konsultasi transisi secara terukur."
+      ],
+      "correctReason": "Opsi D (skor 5): Menjaga hubungan baik lintas unit tanpa melalaikan amanah jabatan baru.",
+      "distractorAnalysis": {
+        "B": "Skor 1 — Memutus silaturahmi profesional dan merugikan kelangsungan kerja organisasi.",
+        "C": "Skor 2 — Terlalu transaksional untuk alih pengetahuan internal sesama instansi.",
+        "E": "Skor 3 — Tidak membangun kemandirian tim lama dan berisiko mengganggu kinerja di unit baru.",
+        "A": "Skor 4 — Sudah mau berbagi dokumen, tetapi pendampingan singkat akan jauh lebih efektif."
+      },
+      "quickTrick": "Berbagi pengetahuan + jaga kinerja unit baru = skor 5.",
+      "commonMistakes": "Mengambil alih pekerjaan unit lama terus-menerus atau justru memutus komunikasi total.",
+      "studyMaterialTip": "Jejaring kerja mengukur kemauan berbagi informasi dan menjaga relasi jangka panjang."
+    },
+    "references": [
+      {
+        "title": "Kolaborasi Lintas Sektor & Nilai BerAKHLAK Kolaboratif",
+        "source": "KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-003",
+    "subject": "TKP",
+    "topic": "Jejaring Kerja",
+    "topicSlug": "jejaring-kerja",
+    "subtopic": "Mediasi Perbedaan Pendapat Antarbidang",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "HARD",
+    "stem": "Dalam rapat persiapan acara layanan publik terpadu, Bidang Perencanaan dan Bidang Keuangan bersitegang soal skema anggaran tenda informasi hingga suasana rapat memanas dan hampir buntu. Sebagai perwakilan tim pelaksana, peran terbaik Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menengahi dengan merangkum titik sepakat kedua pihak, meminta kejelasan batasan regulasi keuangan, lalu mengusulkan opsi teknis alternatif yang tetap ramah anggaran dan layak layanan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Objektif, menenangkan suasana, dan mengarahkan diskusi pada solusi praktis sesuai aturan."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan rapat dibubarkan saja dan keputusan diserahkan sepenuhnya kepada kepala kantor.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Menunda penyelesaian masalah yang sebenarnya bisa dimusyawarahkan."
+      },
+      {
+        "key": "C",
+        "text": "Mengajak kedua pihak beristirahat kopi sejenak lalu melanjutkan pembahasan besok pagi tanpa merumuskan opsi.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Meredakan ketegangan itu baik, tetapi lebih kuat jika langsung disertai tawaran titik temu konkret."
+      },
+      {
+        "key": "D",
+        "text": "Memilih diam agar tidak terseret ke dalam konflik dua kepala bidang tersebut.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Pasif saat tim membutuhkan jembatan solusi."
+      },
+      {
+        "key": "E",
+        "text": "Membela Bidang Perencanaan secara terbuka karena idenya paling menarik bagi masyarakat.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Berpihak emosional memperuncing konflik."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kemampuan menjembatani kepentingan lintas bidang membutuhkan objektivitas pada aturan dan kreativitas mencari titik temu.",
+      "stepByStep": [
+        "Redam emosi dengan merangkum tujuan bersama.",
+        "Validasi batasan regulasi keuangan dan kebutuhan layanan.",
+        "Ajukan alternatif kompromi yang terukur."
+      ],
+      "correctReason": "Opsi A (skor 5): Objektif, menenangkan suasana, dan mengarahkan diskusi pada solusi praktis sesuai aturan.",
+      "distractorAnalysis": {
+        "D": "Skor 2 — Pasif saat tim membutuhkan jembatan solusi.",
+        "E": "Skor 1 — Berpihak emosional memperuncing konflik.",
+        "B": "Skor 3 — Menunda penyelesaian masalah yang sebenarnya bisa dimusyawarahkan.",
+        "C": "Skor 4 — Meredakan ketegangan itu baik, tetapi lebih kuat jika langsung disertai tawaran titik temu konkret."
+      },
+      "quickTrick": "Jangan memihak; rangkum tujuan bersama + cari opsi jalan tengah sesuai aturan.",
+      "commonMistakes": "Menghindari rapat atau melempar keputusan mentah ke pimpinan.",
+      "studyMaterialTip": "Posisi ASN di tengah konflik antarunit harus bertindak sebagai fasilitator solusi."
+    },
+    "references": [
+      {
+        "title": "Kolaborasi Lintas Sektor & Nilai BerAKHLAK Kolaboratif",
+        "source": "KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-004",
+    "subject": "TKP",
+    "topic": "Jejaring Kerja",
+    "topicSlug": "jejaring-kerja",
+    "subtopic": "Kemitraan dengan Komunitas Mahasiswa & Relawan",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Instansi Anda hendak menyelenggarakan sosialisasi literasi digital bagi UMKM desa, tetapi jumlah pegawai penyuluh terbatas. Sebuah komunitas mahasiswa setempat menawarkan diri menjadi relawan pendamping tanpa meminta bayaran. Sikap Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran tersebut karena khawatir mahasiswa tidak memahami birokrasi instansi pemerintah.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Menutup peluang kolaborasi multipihak (pentahelix) yang sangat bermanfaat."
+      },
+      {
+        "key": "B",
+        "text": "Menerima mereka langsung terjun ke lapangan tanpa pembekalan materi agar cepat selesai.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Kolaboratif, namun berisiko menyampaikan informasi yang tidak seragam kepada masyarakat."
+      },
+      {
+        "key": "C",
+        "text": "Menyambut baik kolaborasi, menyusun pembagian peran yang jelas, memberikan pembekalan materi resmi dan etika layanan, serta mengapresiasi kontribusi mereka lewat sertifikat resmi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Mewujudkan kolaborasi pentahelix yang terstruktur, terstandar, dan saling menguntungkan."
+      },
+      {
+        "key": "D",
+        "text": "Hanya menugaskan mahasiswa untuk menjaga meja konsumsi dan dokumentasi foto.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Tidak mengoptimalkan potensi mitra akademis untuk tujuan program."
+      },
+      {
+        "key": "E",
+        "text": "Menerima tawaran mereka dengan syarat seluruh jadwal mengikuti jam kosong pegawai kantor saja tanpa koordinasi lanjutan.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Terbuka berkolaborasi, tetapi kurang merancang mekanisme kerja sama dua arah."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kolaborasi pemerintah bersama komunitas/perguruan tinggi memperluas jangkauan layanan publik bila disertai pembekalan dan pembagian peran yang jelas.",
+      "stepByStep": [
+        "Sambut inisiatif mitra eksternal.",
+        "Berikan pembekalan standar materi dan etika.",
+        "Berikan penghargaan/pengakuan yang pantas."
+      ],
+      "correctReason": "Opsi C (skor 5): Mewujudkan kolaborasi pentahelix yang terstruktur, terstandar, dan saling menguntungkan.",
+      "distractorAnalysis": {
+        "A": "Skor 1 — Menutup peluang kolaborasi multipihak (pentahelix) yang sangat bermanfaat.",
+        "B": "Skor 3 — Kolaboratif, namun berisiko menyampaikan informasi yang tidak seragam kepada masyarakat.",
+        "D": "Skor 2 — Tidak mengoptimalkan potensi mitra akademis untuk tujuan program.",
+        "E": "Skor 4 — Terbuka berkolaborasi, tetapi kurang merancang mekanisme kerja sama dua arah."
+      },
+      "quickTrick": "Kolaborasi + pembekalan standar + apresiasi mitra = skor tertinggi.",
+      "commonMistakes": "Menerima relawan tanpa briefing atau menolak tanpa alasan objektif.",
+      "studyMaterialTip": "Ingat konsep kolaborasi Pentahelix (Pemerintah, Akademisi, Bisnis, Komunitas, Media)."
+    },
+    "references": [
+      {
+        "title": "Kolaborasi Lintas Sektor & Nilai BerAKHLAK Kolaboratif",
+        "source": "KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-005",
+    "subject": "TKP",
+    "topic": "Sosial Budaya",
+    "topicSlug": "sosial-budaya",
+    "subtopic": "Adaptasi Penempatan di Wilayah Adat Baru",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "EASY",
+    "stem": "Anda ditempatkan sebagai CPNS di kabupaten yang memiliki adat istiadat dan bahasa daerah yang sama sekali berbeda dengan daerah asal Anda. Pada minggu pertama bertugas, warga desa terlihat canggung dan menjaga jarak saat berkonsultasi. Pendekatan Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajukan surat permohonan mutasi pulang kampung setelah masa percobaan selesai.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Menyerah beradaptasi sebelum berusaha mengenal budaya setempat."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu warga menyapa lebih dulu sambil bekerja di balik meja komputer.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Tidak bersikap negatif, namun pasif dalam membangun kedekatan sosial budaya."
+      },
+      {
+        "key": "C",
+        "text": "Tetap berbicara cepat dengan logat kota asal dan meminta warga menyesuaikan diri dengan bahasa formal kantor.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Menciptakan jarak psikologis yang menghambat keterbukaan warga."
+      },
+      {
+        "key": "D",
+        "text": "Hanya berkomunikasi dengan rekan kantor yang berasal dari pulau yang sama.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Bersikap eksklusif dan gagal beradaptasi di lingkungan sosial baru."
+      },
+      {
+        "key": "E",
+        "text": "Mempelajari kosakata sapaan sopan setempat, menghormati tata krama lokal, bersilaturahmi dengan tokoh masyarakat, serta tetap menjaga profesionalisme layanan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Proaktif berakulturasi dengan rendah hati sekaligus menjaga peran ASN perekat bangsa."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "ASN siap ditempatkan di seluruh wilayah NKRI dan mampu beradaptasi hangat dengan kearifan budaya lokal.",
+      "stepByStep": [
+        "Tunjukkan ketertarikan tulus pada bahasa/tata krama lokal.",
+        "Bangun komunikasi dengan tokoh masyarakat.",
+        "Jaga keseimbangan kearifan lokal dan netralitas layanan."
+      ],
+      "correctReason": "Opsi E (skor 5): Proaktif berakulturasi dengan rendah hati sekaligus menjaga peran ASN perekat bangsa.",
+      "distractorAnalysis": {
+        "C": "Skor 2 — Menciptakan jarak psikologis yang menghambat keterbukaan warga.",
+        "D": "Skor 1 — Bersikap eksklusif dan gagal beradaptasi di lingkungan sosial baru.",
+        "A": "Skor 3 — Menyerah beradaptasi sebelum berusaha mengenal budaya setempat.",
+        "B": "Skor 4 — Tidak bersikap negatif, namun pasif dalam membangun kedekatan sosial budaya."
+      },
+      "quickTrick": "Pelajari sapaan lokal + hormati adat + tetap profesional.",
+      "commonMistakes": "Bersikap kaku dengan alasan formalitas atau berkelompok sesama perantau saja.",
+      "studyMaterialTip": "Soal penempatan daerah baru hampir selalu menguji kerendahan hati untuk belajar budaya setempat."
+    },
+    "references": [
+      {
+        "title": "Moderasi Beragama & Kompetensi Sosial Kultural ASN",
+        "source": "LAN RI"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-006",
+    "subject": "TKP",
+    "topic": "Sosial Budaya",
+    "topicSlug": "sosial-budaya",
+    "subtopic": "Menyikapi Candaan Stereotip Suku di Lingkungan Kerja",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Saat makan siang di kantin kantor, dua rekan kerja Anda melontarkan candaan yang menstereotipkan sifat salah satu suku di Indonesia. Anda melihat seorang pegawai baru yang berasal dari suku tersebut tampak tersenyum kaku dan tidak nyaman. Sikap Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Langsung memarahi kedua rekan tersebut dengan suara keras di tengah kantin.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Menolak stereotip itu benar, tetapi konfrontasi kasar di depan umum memperkeruh suasana."
+      },
+      {
+        "key": "B",
+        "text": "Mengalihkan pembicaraan secara elegan saat itu, lalu mengingatkan kedua rekan secara pribadi dengan santun bahwa candaan berbasis suku dapat melukai rekan lain, serta merangkul pegawai baru tersebut.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Menjaga keharmonisan sekaligus tegas menghentikan stereotip secara beradab dan empatik."
+      },
+      {
+        "key": "C",
+        "text": "Diam saja lalu melaporkan mereka berdua ke bagian kepegawaian agar diberi sanksi disiplin.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Langkah eskalasi terlalu dini sebelum teguran kolegial dilakukan."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkan pegawai baru setelah makan siang tanpa menegur kedua rekan yang bercanda tersebut.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Berempati pada korban, tetapi belum mengedukasi pelaku agar perilaku tidak berulang."
+      },
+      {
+        "key": "E",
+        "text": "Ikut tertawa agar suasana makan siang tetap santai dan tidak merusak pertemanan.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Menormalisasi mikroagresi dan stereotip etnis di lingkungan kerja."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Menciptakan lingkungan kerja inklusif bebas stereotip dilakukan dengan ketegasan santun dan empati terhadap rekan yang terdampak.",
+      "stepByStep": [
+        "Hentikan atau alihkan candaan tidak pantas tanpa mempermalukan.",
+        "Edukasi pelaku secara personal dengan bahasa kolegial.",
+        "Pastikan rekan yang terdampak merasa diterima."
+      ],
+      "correctReason": "Opsi B (skor 5): Menjaga keharmonisan sekaligus tegas menghentikan stereotip secara beradab dan empatik.",
+      "distractorAnalysis": {
+        "E": "Skor 1 — Menormalisasi mikroagresi dan stereotip etnis di lingkungan kerja.",
+        "A": "Skor 3 — Menolak stereotip itu benar, tetapi konfrontasi kasar di depan umum memperkeruh suasana.",
+        "C": "Skor 2 — Langkah eskalasi terlalu dini sebelum teguran kolegial dilakukan.",
+        "D": "Skor 4 — Berempati pada korban, tetapi belum mengedukasi pelaku agar perilaku tidak berulang."
+      },
+      "quickTrick": "Jangan ikut tertawa; redam elegan + tegur personal + rangkul korban.",
+      "commonMistakes": "Memilih ikut tertawa demi basa-basi sosial atau diam seribu bahasa.",
+      "studyMaterialTip": "Sensitivitas budaya berarti berani menolak stereotip dengan cara yang dewasa."
+    },
+    "references": [
+      {
+        "title": "Moderasi Beragama & Kompetensi Sosial Kultural ASN",
+        "source": "LAN RI"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-007",
+    "subject": "TKP",
+    "topic": "Sosial Budaya",
+    "topicSlug": "sosial-budaya",
+    "subtopic": "Toleransi Pengaturan Jadwal Rapat & Ibadah",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Anda ditunjuk memimpin rapat koordinasi teknis lintas unit pada hari Jumat siang yang pesertanya memiliki latar belakang agama beragam. Beberapa anggota tim Muslim memerlukan waktu Salat Jumat, sementara anggota lain memiliki agenda ibadah Minggu pada akhir pekan. Pengaturan jadwal yang paling bijak adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan penjadwalan kepada staf termuda tanpa memberi arahan penghormatan waktu ibadah.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Kurang menunjukkan kepekaan kepemimpinan terhadap keberagaman."
+      },
+      {
+        "key": "B",
+        "text": "Menetapkan rapat tepat pukul 12.00–13.30 WIB agar segera selesai sebelum jam istirahat habis.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Mengabaikan waktu ibadah Salat Jumat bagi peserta Muslim."
+      },
+      {
+        "key": "C",
+        "text": "Menjadwalkan rapat pada hari Minggu pagi saat kantor sepi.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Mengganggu waktu ibadah Minggu dan hari libur keluarga pegawai."
+      },
+      {
+        "key": "D",
+        "text": "Menjadwalkan rapat pada pukul 09.00–11.15 WIB atau pukul 14.00–15.30 WIB hari kerja sehingga seluruh peserta dapat beribadah dengan tenang tanpa hambatan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Inklusif, menghormati hak beribadah seluruh pemeluk agama, dan tetap menjaga efektivitas jam kerja."
+      },
+      {
+        "key": "E",
+        "text": "Tetap mengadakan rapat jam 12.00 dan memperbolehkan yang beribadah untuk tidak ikut serta.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Menghilangkan hak partisipasi sebagian anggota tim dalam pengambilan keputusan."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kebijakan tim yang sensitif sosial budaya menjamin hak beribadah seluruh anggota secara setara.",
+      "stepByStep": [
+        "Identifikasi jadwal ibadah rutin seluruh anggota tim.",
+        "Pilih jam kerja efektif yang tidak berbenturan.",
+        "Komunikasikan jadwal secara terbuka."
+      ],
+      "correctReason": "Opsi D (skor 5): Inklusif, menghormati hak beribadah seluruh pemeluk agama, dan tetap menjaga efektivitas jam kerja.",
+      "distractorAnalysis": {
+        "B": "Skor 1 — Mengabaikan waktu ibadah Salat Jumat bagi peserta Muslim.",
+        "C": "Skor 2 — Mengganggu waktu ibadah Minggu dan hari libur keluarga pegawai.",
+        "E": "Skor 3 — Menghilangkan hak partisipasi sebagian anggota tim dalam pengambilan keputusan.",
+        "A": "Skor 4 — Kurang menunjukkan kepekaan kepemimpinan terhadap keberagaman."
+      },
+      "quickTrick": "Pilih jam kerja yang menghormati waktu ibadah semua agama tanpa mengecualikan siapa pun.",
+      "commonMistakes": "Memaksakan jam istirahat Jumat atau hari Minggu untuk agenda rutin.",
+      "studyMaterialTip": "Toleransi praktis dimulai dari manajemen waktu kerja yang inklusif."
+    },
+    "references": [
+      {
+        "title": "Moderasi Beragama & Kompetensi Sosial Kultural ASN",
+        "source": "LAN RI"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-008",
+    "subject": "TKP",
+    "topic": "Sosial Budaya",
+    "topicSlug": "sosial-budaya",
+    "subtopic": "Pelayanan Kesehatan/Sosial Menghargai Keyakinan Tradisional",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "HARD",
+    "stem": "Dalam program penyuluhan gizi balita di wilayah pedalaman, sebagian warga masih enggan datang ke posyandu karena terikat pantangan adat tertentu yang keliru mengenai imunisasi. Sebagai petugas sosialisasi pemerintah, cara Anda menyikapinya adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menggandeng tetua adat dan kader lokal untuk berdialog santun, mencari titik temu nilai budaya menjaga kesehatan anak, serta menjelaskan manfaat medis dengan bahasa yang membumi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Pendekatan kultural persuasif yang menghormati martabat masyarakat sekaligus mencapai tujuan kesehatan publik."
+      },
+      {
+        "key": "B",
+        "text": "Membagikan brosur ilmiah kedokteran berbahasa teknis agar warga sadar sendiri.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Kurang komunikatif bagi konteks sosial masyarakat adat."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan bantuan sembako hanya kepada keluarga yang bersedia ikut posyandu agar yang lain terpaksa datang.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Memicu kepatuhan sementara tanpa pemahaman dan kesadaran kultural."
+      },
+      {
+        "key": "D",
+        "text": "Menyebut adat istiadat warga tersebut sebagai kepercayaan kuno yang harus segera ditinggalkan.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Merendahkan budaya lokal dan memicu penolakan keras masyarakat."
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan program posyandu di desa tersebut karena dianggap tidak kooperatif.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Mengabaikan hak kesehatan masyarakat."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Perubahan perilaku masyarakat yang berkelanjutan dilakukan lewat dialog bersama tokoh adat, bukan merendahkan tradisi.",
+      "stepByStep": [
+        "Dekati tokoh adat dan kader setempat terlebih dahulu.",
+        "Gunakan bahasa sederhana yang selaras nilai menjaga keselamatan generasi.",
+        "Hindari sikap menggurui atau merendahkan tradisi lokal."
+      ],
+      "correctReason": "Opsi A (skor 5): Pendekatan kultural persuasif yang menghormati martabat masyarakat sekaligus mencapai tujuan kesehatan publik.",
+      "distractorAnalysis": {
+        "D": "Skor 1 — Merendahkan budaya lokal dan memicu penolakan keras masyarakat.",
+        "E": "Skor 2 — Mengabaikan hak kesehatan masyarakat.",
+        "B": "Skor 3 — Kurang komunikatif bagi konteks sosial masyarakat adat.",
+        "C": "Skor 4 — Memicu kepatuhan sementara tanpa pemahaman dan kesadaran kultural."
+      },
+      "quickTrick": "Gandeng tokoh adat + dialog persuasif + bahasa membumi.",
+      "commonMistakes": "Menghakimi adat setempat atau memaksa tanpa pendekatan kultural.",
+      "studyMaterialTip": "Kearifan lokal adalah pintu masuk komunikasi publik yang efektif."
+    },
+    "references": [
+      {
+        "title": "Moderasi Beragama & Kompetensi Sosial Kultural ASN",
+        "source": "LAN RI"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-009",
+    "subject": "TKP",
+    "topic": "Anti Radikalisme",
+    "topicSlug": "anti-radikalisme",
+    "subtopic": "Ujaran Intoleransi di Grup Percakapan Kantor",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Anda mendapati seorang rekan kerja satu divisi sering membagikan tautan opini di grup WhatsApp resmi kantor yang berisi ajakan menolak sistem demokrasi Pancasila serta merendahkan pemeluk agama lain. Sebagian rekan lain memilih diam karena segan. Sikap Anda yang paling tepat adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut diam atau langsung keluar dari grup agar tidak ikut terseret polemik.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Membiarkan ruang komunikasi resmi kantor menjadi media penyebaran paham intoleran."
+      },
+      {
+        "key": "B",
+        "text": "Mendebatnya dengan kata-kata kasar di dalam grup hingga ia keluar dari percakapan.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Memperkeruh suasana grup kerja tanpa edukasi yang konstruktif."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan secara santun dan tegas bahwa grup kantor bukan tempat konten intoleran/anti-Pancasila, menghubungi rekan tersebut secara pribadi untuk berdialog, serta melaporkan ke atasan berwenang bila terus berulang.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Melindungi ruang kerja dari paparan radikalisme melalui pencegahan persuasif dan eskalasi berjenjang sesuai aturan ASN."
+      },
+      {
+        "key": "D",
+        "text": "Menghapus pesan tersebut diam-diam jika Anda admin grup tanpa memberi penjelasan apa pun.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Menghapus konten baik, namun belum memberikan batas etika yang jelas kepada pengirim."
+      },
+      {
+        "key": "E",
+        "text": "Membagikan ulang tautan tersebut ke grup lain sekadar untuk bertanya pendapat orang lain.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Justru ikut menyebarkan materi intoleransi ke ruang publik lebih luas."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "ASN wajib menjaga ruang kerja fisik maupun digital bebas dari propaganda anti-Pancasila, intoleransi, dan ekstremisme kekerasan.",
+      "stepByStep": [
+        "Tetapkan batas etika di ruang digital kantor secara santun.",
+        "Lakukan pendekatan personal persuasif.",
+        "Laporkan berjenjang kepada atasan/unit pembinaan jika tidak berubah."
+      ],
+      "correctReason": "Opsi C (skor 5): Melindungi ruang kerja dari paparan radikalisme melalui pencegahan persuasif dan eskalasi berjenjang sesuai aturan ASN.",
+      "distractorAnalysis": {
+        "A": "Skor 2 — Membiarkan ruang komunikasi resmi kantor menjadi media penyebaran paham intoleran.",
+        "B": "Skor 3 — Memperkeruh suasana grup kerja tanpa edukasi yang konstruktif.",
+        "D": "Skor 4 — Menghapus konten baik, namun belum memberikan batas etika yang jelas kepada pengirim.",
+        "E": "Skor 1 — Justru ikut menyebarkan materi intoleransi ke ruang publik lebih luas."
+      },
+      "quickTrick": "Ingatkan santun + dialog personal + eskalasi ke atasan jika membandel.",
+      "commonMistakes": "Berdiam diri atas nama segan atau ikut menyebarkan tautan.",
+      "studyMaterialTip": "Penanganan paham radikal pada ASN memadukan pembinaan humanis dan ketegasan regulasi."
+    },
+    "references": [
+      {
+        "title": "Perpres No. 7 Tahun 2021 RAN PE & Ketahanan Ideologi ASN",
+        "source": "BNPT / BPIP"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-010",
+    "subject": "TKP",
+    "topic": "Anti Radikalisme",
+    "topicSlug": "anti-radikalisme",
+    "subtopic": "Kegiatan Eksklusif Tertutup di Fasilitas Pemerintah",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "HARD",
+    "stem": "Sebagai pengelola gedung kantor instansi, Anda menerima pengajuan peminjaman aula kantor pada akhir pekan dari sebuah forum eksternal. Setelah dicek, pengisi acaranya pernah berulang kali menyebarkan ceramah ujaran kebencian yang memusuhi NKRI dan melabeli aparat negara sebagai musuh. Keputusan Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengizinkan acara berlangsung lalu membubarkannya di tengah acara bersama satpam jika ada ujaran kebencian.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Berisiko memicu kericuhan terbuka padahal pencegahan bisa dilakukan sejak verifikasi izin."
+      },
+      {
+        "key": "B",
+        "text": "Menunda menjawab pengajuan hingga hari pelaksanaan agar acara batal dengan sendirinya.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Hasilnya batal, namun penolakan tertulis yang jelas jauh lebih profesional dan akuntabel."
+      },
+      {
+        "key": "C",
+        "text": "Tetap mengizinkan pemakaian aula asalkan mereka membayar biaya sewa kebersihan gedung.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Memfasilitasi penyebaran paham anti-NKRI menggunakan aset negara."
+      },
+      {
+        "key": "D",
+        "text": "Mengizinkan dengan syarat spanduk acara tidak boleh memajang logo instansi pemerintah.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Penggunaan fasilitas negara untuk agenda kebencian tetap melanggar prinsip ketahanan ideologi."
+      },
+      {
+        "key": "E",
+        "text": "Menolak permohonan izin penggunaan fasilitas negara secara objektif dan berprosedur berdasarkan rekam jejak ajaran intoleran/anti-NKRI, serta melaporkannya kepada pimpinan unit pengamanan internal.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Tegas melindungi fasilitas publik dari penyebaran radikalisme sambil menjaga prosedur administrasi resmi."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Fasilitas negara tidak boleh digunakan untuk kegiatan yang bertentangan dengan Pancasila, UUD 1945, dan keutuhan NKRI.",
+      "stepByStep": [
+        "Lakukan verifikasi latar belakang pengajuan peminjaman aset.",
+        "Tolak secara prosedural bila terbukti bertentangan dengan ideologi negara.",
+        "Koordinasikan pengawasan dengan pimpinan instansi."
+      ],
+      "correctReason": "Opsi E (skor 5): Tegas melindungi fasilitas publik dari penyebaran radikalisme sambil menjaga prosedur administrasi resmi.",
+      "distractorAnalysis": {
+        "C": "Skor 1 — Memfasilitasi penyebaran paham anti-NKRI menggunakan aset negara.",
+        "D": "Skor 2 — Penggunaan fasilitas negara untuk agenda kebencian tetap melanggar prinsip ketahanan ideologi.",
+        "A": "Skor 3 — Berisiko memicu kericuhan terbuka padahal pencegahan bisa dilakukan sejak verifikasi izin.",
+        "B": "Skor 4 — Hasilnya batal, namun penolakan tertulis yang jelas jauh lebih profesional dan akuntabel."
+      },
+      "quickTrick": "Tolak tegas berprosedur + lapor pimpinan (jangan tunggu acara telanjur berjalan).",
+      "commonMistakes": "Membiarkan acara berlangsung dengan dalih kebebasan tempat umum.",
+      "studyMaterialTip": "Pencegahan dini jauh lebih aman daripada pembubaran di tengah acara."
+    },
+    "references": [
+      {
+        "title": "Perpres No. 7 Tahun 2021 RAN PE & Ketahanan Ideologi ASN",
+        "source": "BNPT / BPIP"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-011",
+    "subject": "TKP",
+    "topic": "Anti Radikalisme",
+    "topicSlug": "anti-radikalisme",
+    "subtopic": "Menguji Konten Polarisasi & Hoaks Sebelum Dibagikan",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "EASY",
+    "stem": "Di media sosial beredar video pendek yang memotong pernyataan pejabat publik dan diberi narasi provokatif bahwa pemerintah sengaja memusuhi kelompok agama tertentu, disertai ajakan melakukan aksi perusakan fasilitas umum. Sikap warga dan ASN yang bijak adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi komentar caci maki di kolom video tersebut agar pembuatnya takut.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Komentar emosional justru menaikkan algoritma jangkauan konten provokatif."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ikut menyebarkan, memverifikasi sumber video utuh melalui kanal klarifikasi resmi, melaporkan konten melalui fitur aduan platform/Komdigi, dan meluruskan fakta secara tenang di lingkungan terdekat bila ada yang terpengaruh.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Memutus mata rantai hoaks radikal dengan literasi digital, pelaporan kanal resmi, dan edukasi sejuk."
+      },
+      {
+        "key": "C",
+        "text": "Menyimpan videonya di ponsel sebagai koleksi pribadi tanpa berkomentar.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Tidak menyebarkan, tetapi pasif membiarkan konten provokatif beredar tanpa laporan."
+      },
+      {
+        "key": "D",
+        "text": "Menunggu klarifikasi resmi muncul di televisi nasional tanpa melaporkan akun penyebar provokasi kekerasan.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Sudah berhati-hati, namun pelaporan konten aktif lebih mencegah dampak luas."
+      },
+      {
+        "key": "E",
+        "text": "Langsung meneruskan video ke grup keluarga agar semua orang berhati-hati.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Memperkuat rantai penyebaran disinformasi dan provokasi kekerasan."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Ketahanan diri terhadap radikalisme digital mencakup verifikasi sumber, menahan diri dari penyebaran provokasi, dan pelaporan aktif.",
+      "stepByStep": [
+        "Saring dan verifikasi sumber asli sebelum percaya.",
+        "Gunakan fitur report pada konten hasutan kekerasan.",
+        "Berikan klarifikasi berbasis fakta yang menenangkan."
+      ],
+      "correctReason": "Opsi B (skor 5): Memutus mata rantai hoaks radikal dengan literasi digital, pelaporan kanal resmi, dan edukasi sejuk.",
+      "distractorAnalysis": {
+        "E": "Skor 1 — Memperkuat rantai penyebaran disinformasi dan provokasi kekerasan.",
+        "A": "Skor 2 — Komentar emosional justru menaikkan algoritma jangkauan konten provokatif.",
+        "C": "Skor 3 — Tidak menyebarkan, tetapi pasif membiarkan konten provokatif beredar tanpa laporan.",
+        "D": "Skor 4 — Sudah berhati-hati, namun pelaporan konten aktif lebih mencegah dampak luas."
+      },
+      "quickTrick": "Cek sumber utuh + jangan sebar + report konten provokatif.",
+      "commonMistakes": "Meneruskan pesan provokatif dengan alasan sekadar bertanya kebenarannya.",
+      "studyMaterialTip": "Konten yang memicu amarah instan dan menghasut perusakan adalah ciri khas disinformasi radikal."
+    },
+    "references": [
+      {
+        "title": "Perpres No. 7 Tahun 2021 RAN PE & Ketahanan Ideologi ASN",
+        "source": "BNPT / BPIP"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-012",
+    "subject": "TKP",
+    "topic": "Anti Radikalisme",
+    "topicSlug": "anti-radikalisme",
+    "subtopic": "Pendekatan Persuasif pada Rekan yang Mulai Terpapar",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Anda menyadari seorang staf junior yang sebelumnya ramah kini mulai menarik diri dari pergaulan kantor, menolak menghadiri upacara bendera dengan alasan keyakinan sempit, dan sering menganggap rekan yang berbeda pandangan sebagai musuh. Langkah paling konstruktif yang Anda ambil adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Langsung menegurnya di hadapan seluruh peserta apel pagi agar jera.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Menunjukan ketegasan aturan upacara, namun teguran terbuka tanpa pendampingan psikologis berisiko memicu penolakan keras."
+      },
+      {
+        "key": "B",
+        "text": "Mengucilkannya dari proyek tim supaya ia merasa tersisih dan pindah kerja.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Pengucilan justru mendorong individu semakin masuk ke jaringan eksklusif radikal."
+      },
+      {
+        "key": "C",
+        "text": "Membuat gosip di kantor bahwa staf tersebut telah menjadi teroris.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Stigmatisasi tanpa pembinaan melanggar etika dan memperburuk situasi."
+      },
+      {
+        "key": "D",
+        "text": "Menjalin komunikasi empatik secara personal untuk memahami pergulatannya, berdiskusi tentang nilai kebangsaan dan moderasi, serta berkoordinasi secara rahasia dengan atasan/konselor kepegawaian untuk pembinaan lanjutan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Pendekatan deradikalisasi dini yang humanis, tidak mengucilkan, sekaligus melibatkan pembinaan resmi instansi."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya tidak ikut upacara terus-menerus karena itu urusan pribadi.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Mengabaikan kewajiban disiplin ASN dan indikasi awal intoleransi."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pencegahan radikalisme dini di tempat kerja menuntut empati agar individu tidak makin terisolasi, dikombinasikan dengan pembinaan berjenjang.",
+      "stepByStep": [
+        "Hindari pengucilan dan pelabelan gegabah.",
+        "Ajak berdialog hangat dari hati ke hati.",
+        "Libatkan pimpinan dan pembinaan kepegawaian secara terukur."
+      ],
+      "correctReason": "Opsi D (skor 5): Pendekatan deradikalisasi dini yang humanis, tidak mengucilkan, sekaligus melibatkan pembinaan resmi instansi.",
+      "distractorAnalysis": {
+        "B": "Skor 1 — Pengucilan justru mendorong individu semakin masuk ke jaringan eksklusif radikal.",
+        "C": "Skor 2 — Stigmatisasi tanpa pembinaan melanggar etika dan memperburuk situasi.",
+        "E": "Skor 3 — Mengabaikan kewajiban disiplin ASN dan indikasi awal intoleransi.",
+        "A": "Skor 4 — Menunjukan ketegasan aturan upacara, namun teguran terbuka tanpa pendampingan psikologis berisiko memicu penolakan keras."
+      },
+      "quickTrick": "Rangkul & dialog empatik + libatkan pembinaan resmi atasan (jangan dikucilkan).",
+      "commonMistakes": "Mengucilkan rekan yang mulai eksklusif sehingga ia makin terjerumus.",
+      "studyMaterialTip": "Empati adalah kunci memutus isolasi sosial yang dimanfaatkan perekrut paham radikal."
+    },
+    "references": [
+      {
+        "title": "Perpres No. 7 Tahun 2021 RAN PE & Ketahanan Ideologi ASN",
+        "source": "BNPT / BPIP"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-013",
+    "subject": "TKP",
+    "topic": "Pelayanan Publik",
+    "topicSlug": "pelayanan-publik",
+    "subtopic": "Layanan Publik Inklusif bagi Disabilitas Sensorik",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang pemohon layanan tunanetra datang seorang diri untuk mengurus pembaruan data kependudukan, sementara loket pendaftaran instansi Anda baru saja beralih menggunakan layar sentuh mandiri (self-service kiosk) tanpa panduan suara. Tindakan Anda sebagai petugas pelayanan adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendampingi langsung dengan sopan, membacakan setiap tahapan formulir secara jelas dan akurat, menuntaskan permohonannya di loket prioritas, serta mengusulkan penambahan fitur screen-reader dan huruf Braille pada kiosk kepada tim pengembang.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Menuntaskan layanan secara bermartabat sekaligus memberi perbaikan sistemik jangka panjang bagi disabilitas."
+      },
+      {
+        "key": "B",
+        "text": "Memberikannya formulir kertas standar dan memintanya mencari warga lain di ruang tunggu untuk membacakan.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Melempar tanggung jawab pelayanan petugas kepada sesama pengunjung."
+      },
+      {
+        "key": "C",
+        "text": "Membantu mengisikan data di kiosk tanpa menjelaskan langkah perbaikan sistem kepada pimpinan.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Sudah melayani dengan baik saat itu, tetapi belum mendorong perbaikan aksesibilitas permanen."
+      },
+      {
+        "key": "D",
+        "text": "Memintanya pulang terlebih dahulu dan datang kembali besok bersama pendamping keluarga.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Menolak melayani warga disabilitas secara mandiri dan menghambat hak layanan publik."
+      },
+      {
+        "key": "E",
+        "text": "Menyuruh satpam menekan tombol layar sentuh seadanya tanpa membacakan rincian persetujuan data.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Mengabaikan hak informasi dan persetujuan sadar dari pemohon."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pelayanan publik inklusif menjamin akses yang setara, aman, dan bermartabat bagi penyandang disabilitas serta mendorong perbaikan sarana.",
+      "stepByStep": [
+        "Berikan pendampingan langsung dengan menghormati privasi dan persetujuan pemohon.",
+        "Layani melalui jalur prioritas.",
+        "Usulkan peningkatan aksesibilitas sistem (screen-reader/Braille)."
+      ],
+      "correctReason": "Opsi A (skor 5): Menuntaskan layanan secara bermartabat sekaligus memberi perbaikan sistemik jangka panjang bagi disabilitas.",
+      "distractorAnalysis": {
+        "D": "Skor 1 — Menolak melayani warga disabilitas secara mandiri dan menghambat hak layanan publik.",
+        "E": "Skor 2 — Mengabaikan hak informasi dan persetujuan sadar dari pemohon.",
+        "B": "Skor 3 — Melempar tanggung jawab pelayanan petugas kepada sesama pengunjung.",
+        "C": "Skor 4 — Sudah melayani dengan baik saat itu, tetapi belum mendorong perbaikan aksesibilitas permanen."
+      },
+      "quickTrick": "Dampingi langsung dengan sopan + dorong perbaikan aksesibilitas permanen.",
+      "commonMistakes": "Menyuruh pemohon disabilitas pulang mencari pendamping.",
+      "studyMaterialTip": "Ingat dua dimensi skor 5 pelayanan disabilitas: solusi instan di tempat + usulan perbaikan fasilitas."
+    },
+    "references": [
+      {
+        "title": "UU No. 25 Tahun 2009 tentang Pelayanan Publik & Standar Inklusif",
+        "source": "KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-014",
+    "subject": "TKP",
+    "topic": "Adaptasi terhadap Perkembangan TIK",
+    "topicSlug": "adaptasi-tik",
+    "subtopic": "Pemanfaatan AI Generatif & Pelindungan Data Pribadi",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "HARD",
+    "stem": "Untuk mempercepat penyusunan draf ringkasan laporan, seorang rekan kerja berencana mengunggah dokumen Excel berisi NIK, nomor telepon, dan alamat lengkap ribuan penerima bantuan sosial ke layanan AI generatif publik gratis di internet. Sebagai ASN yang memahami tata kelola TIK dan UU Pelindungan Data Pribadi, sikap Anda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukung langkahnya agar pekerjaan tim selesai tiga kali lebih cepat tanpa repot.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Melanggar keamanan siber dan membocorkan data pribadi warga ke server publik pihak ketiga."
+      },
+      {
+        "key": "B",
+        "text": "Melarang penggunaan teknologi AI sama sekali untuk semua jenis pekerjaan kantor selamanya.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Menolak inovasi teknologi alih-alih mengatur penggunaannya secara aman."
+      },
+      {
+        "key": "C",
+        "text": "Mencegah pengunggahan data pribadi tersebut, menjelaskan risiko kebocoran data sesuai UU PDP, lalu menyarankan anonimisasi/penghapusan kolom identitas atau menggunakan olah data terproteksi di lingkungan internal resmi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Menggabungkan ketegasan keamanan data pribadi (UU PDP) dengan pemanfaatan teknologi secara bijak dan aman."
+      },
+      {
+        "key": "D",
+        "text": "Mengizinkannya mengunggah data tersebut asalkan memakai mode penyamaran (incognito) di peramban.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Mode incognito tidak mencegah data yang dikirim tersimpan di server pihak ketiga."
+      },
+      {
+        "key": "E",
+        "text": "Memintanya menghapus riwayat percakapan AI setelah selesai merangkum data warga tersebut.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Tetap berisiko karena data mentah sudah telanjur dikirim keluar jaringan instansi."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Adaptasi TIK modern menuntut keseimbangan antara pemanfaatan AI untuk produktivitas dan kepatuhan ketat terhadap Pelindungan Data Pribadi (UU 27/2022).",
+      "stepByStep": [
+        "Hentikan pengiriman data sensitif/PII ke layanan publik eksternal.",
+        "Berikan alternatif aman (anonimisasi data atau olah data internal).",
+        "Edukasi rekan mengenai prinsip UU PDP."
+      ],
+      "correctReason": "Opsi C (skor 5): Menggabungkan ketegasan keamanan data pribadi (UU PDP) dengan pemanfaatan teknologi secara bijak dan aman.",
+      "distractorAnalysis": {
+        "A": "Skor 1 — Melanggar keamanan siber dan membocorkan data pribadi warga ke server publik pihak ketiga.",
+        "B": "Skor 2 — Menolak inovasi teknologi alih-alih mengatur penggunaannya secara aman.",
+        "D": "Skor 3 — Mode incognito tidak mencegah data yang dikirim tersimpan di server pihak ketiga.",
+        "E": "Skor 4 — Tetap berisiko karena data mentah sudah telanjur dikirim keluar jaringan instansi."
+      },
+      "quickTrick": "Manfaatkan teknologi secara aman: JANGAN unggah NIK/data pribadi warga ke AI publik; anonimkan dulu atau pakai sistem internal.",
+      "commonMistakes": "Mengira incognito atau hapus riwayat chat membuat unggahan data sensitif ke pihak ketiga aman.",
+      "studyMaterialTip": "Dalam soal TIK 2026, isu keamanan siber, AI etis, dan UU PDP menjadi materi unggulan."
+    },
+    "references": [
+      {
+        "title": "Perpres No. 95/2018 SPBE & UU No. 27/2022 Pelindungan Data Pribadi",
+        "source": "Komdigi / KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  },
+  {
+    "id": "TKP-2026-015",
+    "subject": "TKP",
+    "topic": "Profesionalisme",
+    "topicSlug": "profesionalisme",
+    "subtopic": "Menjaga Akuntabilitas di Bawah Tekanan Pengaruh",
+    "questionType": "SITUATIONAL_JUDGEMENT",
+    "difficulty": "HARD",
+    "stem": "Menjelang penutupan seleksi pengadaan jasa pendukung kegiatan, atasan langsung Anda menelepon dan meminta agar berkas milik perusahaan kenalannya tetap diluluskan pada tahap administrasi meskipun ada satu dokumen izin usaha yang telah kedaluwarsa, dengan alasan dokumen susulan bisa menyusul setelah pengumuman. Sikap profesional Anda sebagai panitia verifikasi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meluluskan berkas tersebut secara bersyarat lalu diam-diam menggugurkannya di tahap evaluasi harga.",
+        "score": 3,
+        "isCorrect": false,
+        "rationale": "Skor 3: Tidak transparan dan memanipulasi tahapan administrasi."
+      },
+      {
+        "key": "B",
+        "text": "Meminta atasan menandatangani surat perintah tertulis terlebih dahulu baru Anda meluluskan berkas yang tidak lengkap tersebut.",
+        "score": 4,
+        "isCorrect": false,
+        "rationale": "Skor 4: Berupaya melindungi diri secara administratif, tetapi tetap menyetujui pelanggaran syarat pengadaan."
+      },
+      {
+        "key": "C",
+        "text": "Meluluskan berkas tersebut demi menjaga loyalitas dan keharmonisan hubungan dengan atasan.",
+        "score": 1,
+        "isCorrect": false,
+        "rationale": "Skor 1: Melanggar integritas, akuntabilitas, dan keadilan pengadaan publik."
+      },
+      {
+        "key": "D",
+        "text": "Mengundurkan diri mendadak dari kepanitiaan hari itu juga tanpa menyelesaikan berita acara.",
+        "score": 2,
+        "isCorrect": false,
+        "rationale": "Skor 2: Menghindari tanggung jawab profesional di saat kritis."
+      },
+      {
+        "key": "E",
+        "text": "Menolak permintaan tersebut secara hormat namun tegas dengan menunjukkan aturan syarat administrasi tertulis dalam dokumen lelang, mencatat hasil verifikasi secara objektif pada berita acara, dan membuka masa sanggah resmi yang setara bagi semua peserta.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Skor 5: Menjunjung tinggi akuntabilitas, independensi verifikasi, dan kesantunan komunikasi kepada pimpinan."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Loyalitas ASN adalah kepada peraturan perundang-undangan dan kepentingan negara, bukan pada perintah yang menyimpangi prosedur.",
+      "stepByStep": [
+        "Sampaikan penolakan dengan bahasa santun berbasis aturan tertulis.",
+        "Catat penilaian objektif dalam berita acara.",
+        "Pastikan seluruh peserta diperlakukan setara."
+      ],
+      "correctReason": "Opsi E (skor 5): Menjunjung tinggi akuntabilitas, independensi verifikasi, dan kesantunan komunikasi kepada pimpinan.",
+      "distractorAnalysis": {
+        "C": "Skor 1 — Melanggar integritas, akuntabilitas, dan keadilan pengadaan publik.",
+        "D": "Skor 2 — Menghindari tanggung jawab profesional di saat kritis.",
+        "A": "Skor 3 — Tidak transparan dan memanipulasi tahapan administrasi.",
+        "B": "Skor 4 — Berupaya melindungi diri secara administratif, tetapi tetap menyetujui pelanggaran syarat pengadaan."
+      },
+      "quickTrick": "Tolak santun berdasar aturan tertulis + catat objektif.",
+      "commonMistakes": "Menyetujui pelanggaran prosedur asalkan ada perintah tertulis dari atasan.",
+      "studyMaterialTip": "Profesionalisme ASN menuntut keberanian menjaga standar objektif di bawah tekanan."
+    },
+    "references": [
+      {
+        "title": "UU No. 20 Tahun 2023 tentang ASN & Kode Etik Pegawai",
+        "source": "BKN / KemenPAN-RB"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; pembobotan 1–5 disusun untuk latihan kompetensi dan bukan kunci resmi BKN."
+  }
+]

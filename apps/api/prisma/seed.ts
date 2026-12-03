@@ -118,6 +118,10 @@ async function main() {
     { file: 'paket5-tkp.json', packageCode: 'PAKET_5' },
     { file: 'topup-topics.json', packageCode: 'TOPUP' },
     { file: 'pdf-figural.json', packageCode: 'PDF_FIGURAL' },
+    { file: 'topup-2026-twk.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu-tabel.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tkp.json', packageCode: 'TOPUP_2026' },
   ];
   let totalQuestions = 0;
   for (const { file, packageCode } of questionSources) {
@@ -186,7 +190,7 @@ async function main() {
       totalQuestions++;
     }
   }
-  console.log(`Seeded ${totalQuestions} soal SKD (Paket 1–5, Top-Up Topik, dan 90 TIU Figural PDF).`);
+  console.log(`Seeded ${totalQuestions} soal SKD (Paket 1–5, Top-Up Topik, 90 TIU Figural PDF, dan Top-Up Kisi-Kisi 2026).`);
 
   // 4. Scoring Configuration (Versioned & Configurable)
   const existingConfig = await prisma.scoringConfiguration.findFirst({
@@ -544,6 +548,185 @@ async function main() {
       formulas: [],
       readMinutes: 6,
     },
+
+    // === TAMBAHAN MODUL RINGKASAN TAKTIS (3 Modul Terbuka — Paket 1) ===
+    {
+      subjectCode: 'TKP',
+      topicSlug: 'pelayanan-publik',
+      slug: 'ringkasan-strategi-tkp-skor-tinggi',
+      title: 'Ringkasan Taktis TKP: Prioritas Nilai, Resolusi Konflik, & Cara Latihan Efektif',
+      summary: 'Panduan cepat mengunci opsi skor 5 TKP melalui prioritas pelayanan publik–integritas–kolaborasi–orientasi hasil, menghindari jebakan pasif, serta teknik belajar berbasis pembahasan.',
+      contentMd: `### 4 Prioritas Utama Penentu Skor 5 TKP
+- **Pelayanan Publik**: Dahulukan kemudahan akses warga yang ramah, cepat, dan inklusif tanpa menabrak aturan.
+- **Integritas**: Tolak gratifikasi, manipulasi data, dan jalur potong kompas dalam situasi terdesak sekalipun.
+- **Kolaborasi**: Runtuhkan sekat antarunit; pilih komunikasi terbuka dan kerja sama lintas peran.
+- **Orientasi Hasil**: Jangan berhenti pada niat baik atau keluhan—selesaikan tugas tuntas dengan dampak terukur.
+
+### 3 Jebakan Opsi Skor Rendah yang Wajib Dihindari
+1. **Terlalu pasif**: Menunggu perintah atasan atau membiarkan masalah berlarut-larut saat situasi membutuhkan inisiatif (*skor 1–2*).
+2. **Menyalahkan pihak lain**: Melempar kesalahan ke rekan kerja, staf junior, atau keterbatasan sistem tanpa menawarkan perbaikan (*skor 1–2*).
+3. **Mengabaikan prosedur (SOP)**: Memberi layanan kilat dengan melanggar syarat resmi atau melewati wewenang (*skor 2*).
+
+### Rumus Penyelesaian Konflik Kerja
+- Selalu pilih tindakan yang **komunikatif** (ajak dialog empat mata atau mediasi tenang), **solutif** (cari jalan tengah berbasis target organisasi), dan **menjaga etika organisasi** (tidak membalas emosi, tidak mempermalukan rekan di depan umum atau masyarakat).
+
+### Cara Belajar TKP Paling Efektif
+> Latihan TKP yang benar dilakukan dengan **membaca pembahasan rasionalitas skor 5 vs skor 4–1**, bukan sekadar menghafal opsi jawaban. Pola pikir itulah yang tetap bekerja meski skenario kasus dan redaksi soal diubah pada ujian CAT resmi.`,
+      keyPoints: [
+        'Prioritaskan kombinasi: Pelayanan Publik + Integritas + Kolaborasi + Orientasi Hasil.',
+        'Coret opsi yang pasif, menyalahkan orang lain, atau melanggar SOP.',
+        'Untuk konflik kerja, utamakan dialog komunikatif, solutif, dan menjaga etika kantor.',
+        'Pahami alasan di balik perbedaan skor 5 dan skor 4 melalui pembahasan soal.',
+      ],
+      formulas: [],
+      readMinutes: 5,
+    },
+    {
+      subjectCode: 'TIU',
+      topicSlug: 'deret-angka',
+      slug: 'ringkasan-strategi-tiu-deret-perbandingan-waktu',
+      title: 'Ringkasan Taktis TIU: Pola Deret, Penyamaan Satuan, & Aturan 60 Detik',
+      summary: 'Langkah sistematis mendiagnosis deret aritmetika, geometri, dan pola campuran, teknik menyederhanakan perbandingan, serta strategi manajemen waktu CAT agar tidak kehabisan menit.',
+      contentMd: `### 1. Urutan Cek Deret Aritmetika & Geometri
+- **Deret Aritmetika**: Selisih antarangka tetap (\`+b\` atau \`−b\`). Biasakan **mengecek beda pertama** lebih dulu sebelum mencoba rumus rumit.
+- **Deret Geometri**: Rasio pengali/pembagi antarangka tetap (\`×r\` atau \`:r\`). Jika rasio bulat belum tampak, **waspadai pola campuran tambah/kurang dan kali/bagi** (contoh: \`×2 + 1\`, \`×2 − 3\`, atau deret dua larik selang-seling).
+- **Deret Tabel Berindeks Melompat**: Bila soal berbentuk tabel *Suku ke-n → Nilai* dengan \`n\` meloncat tidak berurutan, hubungkan langsung indeks \`n\` terhadap \`Nilai\` (misal \`(n + 1)² ± c\` atau \`an² + bn\`), bukan menghitung selisih antarbaris tabel.
+
+### 2. Aturan Emas Soal Perbandingan
+1. **Samakan satuan terlebih dahulu**: Pastikan seluruh besaran seragam sebelum disederhanakan (jam ↔ menit, km ↔ m, kg ↔ gram, lusin ↔ buah).
+2. **Ubah ke bentuk paling sederhana**: Bagi rasio dengan FPB-nya (misal \`24 : 36 → 2 : 3\`) agar angka tetap kecil dan bebas salah hitung.
+3. **Baru hitung nilai yang ditanya**: Cek apakah pertanyaan meminta nilai satu pihak, selisih, jumlah, atau tambahan pekerja.
+
+### 3. Manajemen Waktu CAT SKD (Aturan 60 Detik)
+> Gunakan **Aturan 60 Detik**: jika sebuah soal TIU belum menunjukkan titik terang setelah **60 detik**, segera pilih jawaban sementara, klik **Tandai Ragu-Ragu**, dan **lewati**! Amankan seluruh poin dari soal mudah lebih dulu, lalu kembali menuntaskan soal tersulit di sisa waktu.`,
+      keyPoints: [
+        'Selalu cek beda pertama (aritmetika) sebelum melompat ke pola bertingkat atau campuran.',
+        'Waspadai pola gabungan tambah dan kali (seperti ×2 + 3) maupun pola dua larik.',
+        'Wajib samakan satuan dan sederhanakan pecahan/rasio sebelum menghitung perbandingan.',
+        'Jangan terjebak lebih dari 60 detik pada 1 soal: tandai Ragu-Ragu dan lanjut ke soal mudah.',
+      ],
+      formulas: [
+        'Aritmetika: b = Uₙ − Uₙ₋₁ tetap',
+        'Geometri: r = Uₙ / Uₙ₋₁ tetap',
+        'Aturan CAT: 1 soal > 60 detik ⇒ Skip & Flag',
+      ],
+      readMinutes: 6,
+    },
+    {
+      subjectCode: 'TWK',
+      topicSlug: 'uud-1945',
+      slug: 'ringkasan-peta-uud-1945-amandemen',
+      title: 'Ringkasan Inti UUD 1945: 4 Kali Amandemen (1999–2002) & Topik Favorit TWK',
+      summary: 'Pemetaan UUD 1945 sebagai hukum dasar tertulis, garis besar empat tahap amandemen 1999–2002, lima klaster materi TWK paling sering keluar, dan metode belajar cepat berbasis kasus.',
+      contentMd: `### Kedudukan UUD NRI Tahun 1945
+- **UUD 1945 adalah hukum dasar tertulis tertinggi** yang menjadi rujukan utama penyelenggaraan kekuasaan negara serta batu uji keselarasan seluruh undang-undang dan peraturan di bawahnya (*Pasal 7 UU No. 12/2011*).
+
+### Peta 4 Kali Amandemen (1999–2002)
+1. **Perubahan I (1999)**: Menggeser dominasi eksekutif menuju penguatan legislasi DPR dan membatasi masa jabatan Presiden maksimal 2 periode (*Pasal 7*).
+2. **Perubahan II (2000)**: Memperluas Otonomi Daerah (*Pasal 18*), Bab HAM lengkap (*Pasal 28A–28J*), peran TNI–Polri (*Pasal 30*), serta identitas bendera–bahasa–lambang–lagu (*Bab XV*).
+3. **Perubahan III (2001)**: Menegaskan kedaulatan rakyat dilaksanakan menurut UUD (*Pasal 1 ayat 2*), pemilihan Presiden langsung (*Pasal 6A*), pembentukan **DPD, MK, dan KY**, serta penguatan BPK (*Pasal 23E*).
+4. **Perubahan IV (2002)**: Mengatur Pilpres putaran kedua, penghapusan DPA, anggaran pendidikan minimal 20% (*Pasal 31*), perekonomian & jaminan sosial (*Pasal 33–34*), dan mengunci bentuk NKRI tidak dapat diubah (*Pasal 37 ayat 5*).
+
+### 5 Klaster Soal TWK yang Paling Sering Diuji
+- **Pembukaan UUD 1945** (4 alinea tujuan negara, *Staatsfundamentalnorm*, & 4 pokok pikiran).
+- **Bentuk Negara Kesatuan** (*Pasal 1 ayat 1* & *Pasal 37 ayat 5*).
+- **Kedaulatan Rakyat** (*Pasal 1 ayat 2*: tidak ada lagi lembaga tertinggi negara).
+- **Hak & Kewajiban Warga Negara** (*Pasal 27–34* termasuk pembatasan HAM pada *Pasal 28J*).
+- **Lembaga Negara (*Checks & Balances*)** (*Presiden, MPR, DPR, DPD, BPK, MA, MK, KY*).
+
+### Cara Belajar Cepat TWK Konstitusi
+> **Tandai pasal langganan** $\\rightarrow$ **hubungkan setiap pasal dengan contoh kasus konkret** (misalnya sengketa pemilu ke MK, uji Perda ke MA) $\\rightarrow$ **latih soal berbasis waktu** agar terbiasa menangkap kata kunci soal HOTS dalam 40–50 detik.`,
+      keyPoints: [
+        'Amandemen dilakukan bertahap pada 1999, 2000, 2001, dan 2002 secara adendum (Pembukaan tidak diubah).',
+        'Lima klaster wajib dikuasai: Pembukaan, Bentuk Negara, Kedaulatan Rakyat, Hak Warga Negara, dan Lembaga Negara.',
+        'Jangan menghafal nomor pasal secara terpisah—selalu ikat dengan satu contoh kasus nyata + latihan bertimer.',
+      ],
+      formulas: [],
+      readMinutes: 6,
+    },
+
+    // === PAKET 4 PUSAT MATERI (3 Modul Pendalaman Taktis Pro) ===
+    {
+      subjectCode: 'TKP',
+      topicSlug: 'profesionalisme',
+      slug: 'paket4-tkp-bedah-skor-pola-opsi',
+      title: 'Bedah Skor 1–5 TKP: Anatomi Jawaban Proaktif vs Opsi Pasif & Menjebak',
+      summary: 'Pendalaman strategi memilih jawaban terbaik pada soal studi kasus TKP dengan mengidentifikasi spektrum bobot poin 1 sampai 5 tanpa bergantung pada hafalan kalimat.',
+      contentMd: `### Spektrum Bobot Jawaban TKP (Poin 1 sampai 5)
+- **Skor 1 (Destruktif / Melanggar)**: Mengabaikan prosedur, menyalahkan warga/rekan, emosional, atau lari dari tanggung jawab.
+- **Skor 2 (Pasif / Lempar Masalah)**: Diam menunggu perintah, langsung melapor ke atasan tanpa inisiatif komunikasi, atau sekadar menyesali keadaan.
+- **Skor 3 (Normatif Terbatas)**: Bekerja sesuai tugas minimal sendiri, kurang berkolaborasi, atau bersikap netral yang tidak menyelesaikan inti masalah.
+- **Skor 4 (Positif Namun Parsial)**: Sudah menunjukkan niat solutif atau ramah, tetapi belum mencakup koordinasi tim atau tindak lanjut berkelanjutan.
+- **Skor 5 (Ideal & Menyeluruh)**: **Proaktif bertindak + komunikatif-etis + taat SOP + berdampak solutif bagi tim dan pelayanan publik**.
+
+### Studi Kasus Konflik Kerja (Cara Memilah Cepat)
+- **Situasi**: Rekan beda divisi menunda pengiriman data sehingga target tim Anda terancam terlambat.
+- *Jebakan Skor 2*: Mengeluhkan keterlambatannya di grup umum atau langsung melaporkan agar ia mendapat sanksi.
+- *Pilihan Skor 5*: Menghubungi rekan secara komunikatif dan hormat untuk menanyakan kendala teknisnya, mencari solusi percepatan bersama sesuai prosedur, agar target layanan tetap tercapai tepat waktu.
+
+> Biasakan membaca **distribusi poin 1–5 di pembahasan** setelah simulasi untuk mengasah insting membaca struktur perilaku, bukan menghafal kunci pilihan.`,
+      keyPoints: [
+        'Selisih antara skor 4 dan skor 5 sering terletak pada ada tidaknya "inisiatif koordinasi + solusi konkret + kepatuhan prosedur".',
+        'Saat muncul opsi berlabel "diam saja" atau "menyalahkan pihak lain", skor hampir pasti 1 atau 2.',
+        'Evaluasi pembahasan per opsi agar mampu menaklukkan variasi skenario TKP terbaru.',
+      ],
+      formulas: [],
+      readMinutes: 6,
+    },
+    {
+      subjectCode: 'TIU',
+      topicSlug: 'deret-angka',
+      slug: 'paket4-tiu-strategi-tabel-tempo-cat',
+      title: 'Master Tempo CAT 100 Menit & Teknik Pecah Pola Tabel Suku ke-n',
+      summary: 'Strategi alokasi menit untuk 110 soal CAT SKD CPNS disertai teknik diagnostik khusus soal deret tabel berindeks melompat dan konversi satuan multi-tahap.',
+      contentMd: `### Alokasi Waktu Optimal 100 Menit (110 Soal SKD)
+- **TWK (30 soal — target 20–22 menit)**: ~40 detik/soal; baca pertanyaan di kalimat terakhir terlebih dahulu sebelum menelusuri narasi panjang.
+- **TIU (35 soal — target 38–42 menit)**: Terapkan ketat **batas 60 detik/soal** pada putaran pertama; lewati hitungan berat sementara agar seluruh soal verbal, deret mudah, dan figural aman terjawab.
+- **TKP (45 soal — target 30–32 menit)**: Pastikan tidak kehabisan waktu karena tiap soal TKP tetap memberi poin 1–5; sisakan **6–10 menit akhir** untuk meninjau ulang soal berbendera Ragu-Ragu (*pastikan nol soal kosong*).
+
+### Bedah Soal Deret Tabel (*Suku ke-n* $\\rightarrow$ *Nilai*)
+1. **Cek rasio ΔNilai / Δn**: Jika konstan di seluruh baris, polanya pasti linear aritmetika (\`Nilai = bn + c\`).
+2. **Cek kedekatan kuadrat/kubik**: Jika pertumbuhan melonjak cepat, uji selisih \`Nilai\` terhadap \`n²\`, \`(n + 1)²\`, \`2n²\`, atau \`n³\`.
+3. **Uji pembagian \`Nilai / n\`**: Jika seluruh nilai habis dibagi indeks \`n\`, hasil baginya hampir selalu langsung membentuk pola linear sederhana (contoh: \`Nilai = n(n + 3)\` atau \`n(3n − 2)\`).
+
+### Checklist Satuan Perbandingan
+- Selalu tuliskan satuan berdampingan saat menyusun perbandingan (\`km/jam\` vs \`m/detik\`, \`jam\` vs \`menit\`, \`hari kerja\` vs \`jumlah pekerja\`) supaya perbandingan senilai dan berbalik nilai tidak tertukar.`,
+      keyPoints: [
+        'Sisakan 6–10 menit di akhir ujian untuk menyelesaikan soal TIU bertanda Ragu-Ragu dan memastikan tidak ada nomor kosong.',
+        'Pada deret tabel berindeks melompat, fokus cari rumus f(n) atau uji keterbagian Nilai/n.',
+        'Pada konversi waktu, ingat pecahan jam: 15 mnt = 1/4 jam, 20 mnt = 1/3 jam, 45 mnt = 3/4 jam.',
+      ],
+      formulas: [
+        'Target Tempo: TWK 22 mnt | TIU 40 mnt | TKP 30 mnt | Review 8 mnt',
+        '3,6 km/jam = 1 m/detik',
+        'Barisan Tabel Linear: b = (Uₘ − Uₖ) / (m − k)',
+      ],
+      readMinutes: 7,
+    },
+    {
+      subjectCode: 'TWK',
+      topicSlug: 'uud-1945',
+      slug: 'paket4-twk-latihan-kasus-pasal-uud',
+      title: 'Bank Pemetaan Pasal UUD 1945 ke Studi Kasus HOTS & Drill Berbasis Waktu',
+      summary: 'Pendalaman metode belajar cepat TWK dengan menghubungkan langsung pasal-pasal kunci UUD 1945 ke skenario ketatanegaraan dan kebijakan publik terkini.',
+      contentMd: `### Metode Belajar Cepat: Pasal → Kasus → Timer
+1. **Tandai Pasal Berfrekuensi Tinggi**: Jangan menghafal seluruh ayat sekaligus; prioritaskan pasal yang mengatur mekanisme kerja lembaga, hak warga, dan batas kewenangan negara.
+2. **Ikat dengan Contoh Kasus Konkret**:
+   - *Rancangan APBN ditolak DPR* $\\rightarrow$ Pemerintah menjalankan APBN tahun lalu (*Pasal 23 ayat 3*).
+   - *Perppu tidak disetujui DPR di sidang berikut* $\\rightarrow$ Perppu wajib dicabut (*Pasal 22 ayat 3*).
+   - *Sengketa Peraturan Menteri vs UU* $\\rightarrow$ Uji materi di **Mahkamah Agung** (*Pasal 24A*), sedangkan *UU vs UUD* di **Mahkamah Konstitusi** (*Pasal 24C*).
+   - *Pemberian grasi/rehabilitasi vs amnesti/abolisi* $\\rightarrow$ Grasi-Rehabilitasi pertimbangan **MA**, Amnesti-Abolisi pertimbangan **DPR** (*Pasal 14*).
+   - *Klaim kebebasan pribadi mengganggu ketertiban warga* $\\rightarrow$ Dibatasi UU demi menghormati hak orang lain (*Pasal 28J*).
+   - *Presiden dan Wapres berhalangan tetap bersamaan* $\\rightarrow$ Tugas sementara dijalankan **Menlu, Mendagri, Menhan** bersama (*Pasal 8 ayat 3*).
+3. **Latih Berbasis Waktu (40–45 detik/soal)**: Biasakan membaca pertanyaan inti soal terlebih dahulu lalu mencocokkan kata kunci konstitusional di opsi jawaban.`,
+      keyPoints: [
+        'Hubungkan setiap pasal dengan satu skenario krisis/kasus nyata agar daya ingat bertahan kuat saat ujian.',
+        'Hafalkan pasangan penyeimbang Presiden: GR-MA (Grasi/Rehabilitasi → MA) dan AA-DPR (Amnesti/Abolisi → DPR).',
+        'Uji kecepatan pemahaman lewat mode Simulasi CAT atau Drilling Timer agar terbiasa ritme 40 detik per soal TWK.',
+      ],
+      formulas: [],
+      readMinutes: 7,
+    },
   ];
 
   for (const m of materialsSeed) {
@@ -575,7 +758,7 @@ async function main() {
     });
   }
 
-  // 7. Flashcards (idempotent per topicId + front; total 45 kartu: 18 TWK, 13 TIU, 14 TKP)
+  // 7. Flashcards (idempotent per topicId + front; total 75 kartu: 28 TWK, 23 TIU, 24 TKP)
   const flashcardsData = [
     // TWK (8 awal + 10 tambahan = 18 kartu)
     { slug: 'uud-1945', front: 'Lembaga mana yang menguji UU terhadap UUD 1945, dan pasal berapa dasarnya?', back: 'Mahkamah Konstitusi (MK), berdasarkan Pasal 24C ayat (1) UUD NRI Tahun 1945 (putusan final).', hint: 'Bandingkan dengan MA pada Pasal 24A.' },
@@ -596,6 +779,16 @@ async function main() {
     { slug: 'uud-1945', front: 'Sebutkan 7 hak non-derogable pada Pasal 28I ayat (1) UUD 1945!', back: 'Hidup, bebas siksaan, pikiran & hati nurani, beragama, bebas perbudakan, diakui pribadi di hukum, dan asas non-retroaktif.', hint: 'Tidak boleh dikurangi dalam keadaan apa pun.' },
     { slug: 'nkri', front: 'Berapa batas Laut Teritorial, Zona Tambahan, dan ZEE Indonesia (UNCLOS 1982)?', back: 'Laut Teritorial: 12 mil (kedaulatan penuh); Zona Tambahan: 24 mil; ZEE: 200 mil (hak berdaulat sumber daya).', hint: 'Diukur dari garis pangkal kepulauan.' },
     { slug: 'bahasa-indonesia', front: 'Kapan huruf kapital dipakai untuk jabatan dan tanda koma dipakai pada kalimat majemuk (EYD V)?', back: 'Kapital jika jabatan diikuti nama orang atau sapaan langsung; koma wajib sebelum kata "melainkan" dan "sedangkan".', hint: 'Misal: "Selamat pagi, Ibu." & "Presiden Hatta".' },
+    { slug: 'pancasila', front: 'Bedakan tanggal penting perumusan Pancasila: 1 Juni, 22 Juni, dan 18 Agustus 1945!', back: '1 Juni: Pidato Soekarno (Hari Lahir Pancasila); 22 Juni: Piagam Jakarta oleh Panitia Sembilan; 18 Agustus: Pengesahan UUD & Pancasila final oleh PPKI.', hint: 'Rumusan sila 1 Piagam Jakarta diubah demi persatuan NKRI.' },
+    { slug: 'pancasila', front: 'Apa beda pengamalan Sila ke-2 (Kemanusiaan) vs Sila ke-5 (Keadilan Sosial) yang sering menjebak?', back: 'Sila 2 fokus empati, martabat manusia & hak asasi individu/universal; Sila 5 fokus pemerataan, hak-kewajiban bersama, gotong royong & anti-pemborosan.', hint: 'Kemanusiaan = hak/martabat personal; Keadilan Sosial = keadilan kolektif.' },
+    { slug: 'uud-1945', front: 'Apa pokok isi Pasal 33 dan Pasal 34 UUD NRI 1945 yang sering diuji di TWK?', back: 'Pasal 33: Demokrasi ekonomi (cabang produksi penting dikuasai negara, kekayaan alam untuk kemakmuran rakyat). Pasal 34: Fakir miskin/anak terlantar dipelihara negara & jaminan sosial.', hint: 'Ekonomi Pancasila (Ps 33) & Kesejahteraan Sosial (Ps 34).' },
+    { slug: 'uud-1945', front: 'Sebutkan 3 hak DPR menurut Pasal 20A ayat (2) UUD 1945 beserta maknanya!', back: 'Interpelasi (minta keterangan pemerintah), Angket (menyelidiki pelaksanaan UU/kebijakan strategis), dan Menyatakan Pendapat (atas kebijakan/kejadian luar biasa/dugaan pelanggaran Presiden).', hint: 'Selain itu anggota DPR punya hak bertanya, usul, dan imunitas.' },
+    { slug: 'uud-1945', front: 'Bagaimana tata urutan peraturan perundang-undangan RI (UU No. 12/2011 jo. UU No. 13/2022)?', back: '1. UUD 1945, 2. Ketetapan MPR, 3. UU/Perppu, 4. Peraturan Pemerintah (PP), 5. Perpres, 6. Perda Provinsi, 7. Perda Kabupaten/Kota.', hint: 'Asas lex superior derogat legi inferiori.' },
+    { slug: 'nkri', front: 'Apa isi penting Perjanjian Linggarjati (1947), Renville (1948), dan KMB (1949)?', back: 'Linggarjati: Belanda akui RI de facto atas Jawa, Sumatra, Madura. Renville: wilayah RI menyempit di belakang Garis Van Mook. KMB: Belanda akui kedaulatan RIS (27 Des 1949).', hint: 'Urutan kronologis: Linggarjati → Renville → Roem-Royen → KMB.' },
+    { slug: 'nasionalisme', front: 'Mengapa 20 Mei diperingati Hari Kebangkitan Nasional dan apa peran Indische Partij?', back: '20 Mei 1908 berdirinya Budi Utomo sebagai organisasi modern pertama; Indische Partij (Tiga Serangkai: Douwes Dekker, Cipto, Ki Hajar) menjadi partai politik pertama bercita-cita Indonesia merdeka.', hint: 'Organisasi sosial budaya (BU) vs partai politik pertama (IP).' },
+    { slug: 'integritas', front: 'Sebutkan 7 kelompok besar Tindak Pidana Korupsi menurut UU Tipikor & KPK!', back: '1) Merugikan keuangan negara, 2) Suap-menyuap, 3) Penggelapan dalam jabatan, 4) Pemerasan, 5) Perbuatan curang, 6) Benturan kepentingan pengadaan, 7) Gratifikasi.', hint: 'Beda suap vs gratifikasi: suap ada kesepakatan transaksional.' },
+    { slug: 'bhinneka-tunggal-ika', front: 'Bedakan istilah Akulturasi, Asimilasi, Primordialisme, Etnosentrisme, dan Pluralisme!', back: 'Akulturasi: padu tanpa hilang budaya asli; Asimilasi: melebur jadi budaya baru; Primordialisme: ikatan kuat asal/adat; Etnosentrisme: anggap budaya sendiri unggul; Pluralisme: hargai keberagaman.', hint: 'Etnosentrisme dapat memicu konflik horizontal.' },
+    { slug: 'bahasa-indonesia', front: 'Manakah bentuk baku KBBI: apotik/apotek, praktek/praktik, resiko/risiko, ijin/izin, kwitansi/kuitansi, analisa/analisis?', back: 'Bentuk baku KBBI: apotek, praktik, risiko, izin, kuitansi, analisis (serta autentik, hierarki, sistem, nasihat, jadwal, berkualitas).', hint: 'Ciri sering keluar: tidak pakai huruf w/j atau akhiran -a untuk serapan -is.' },
 
     // TIU (3 awal + 10 tambahan = 13 kartu)
     { slug: 'silogisme', front: 'Apa bentuk kontraposisi dari (A ∧ B) → C?', back: '~C → (~A ∨ ~B) berdasarkan Kontraposisi + Hukum De Morgan.', hint: 'Negasi DAN menjadi ATAU.' },
@@ -611,6 +804,16 @@ async function main() {
     { slug: 'figural-serial', front: '4 komponen apa yang wajib dilacak pada soal TIU Figural Serial (deret gambar)?', back: '1) Rotasi (45°/90°/135°), 2) Pergeseran posisi, 3) Perubahan jumlah/sisi objek, dan 4) Alternasi warna hitam-putih.', hint: 'Fokus lacak SATU elemen dulu dari gambar 1→4.' },
     { slug: 'figural-analogi', front: 'Bagaimana cara cepat memastikan aturan transformasi pada Figural Analogi (A : B :: C : ?)?', back: 'Identifikasi transformasi pasti A→B (rotasi, pencerminan, inversi warna, tukar dalam-luar), lalu terapkan persis ke C→D.', hint: 'Waspadai beda rotasi 180° vs cermin horizontal/vertikal.' },
     { slug: 'penalaran-matriks', front: 'Sebutkan 3 pola utama pada soal TIU Penalaran Matriks 3×3!', back: '1) Distribusi unik (setiap baris/kolom lengkap seperti Sudoku), 2) Progresi rotasi/jumlah, 3) Superposisi/XOR (sama hilang).', hint: 'Uji konsistensi pola baris 1 dan baris 2 lebih dulu.' },
+    { slug: 'berhitung', front: 'Hafalan cepat konversi pecahan ke persen/desimal yang paling sering keluar di TIU!', back: '1/8 = 12,5% | 3/8 = 37,5% | 5/8 = 62,5% | 7/8 = 87,5% | 1/7 ≈ 14,28% | 1/9 ≈ 11,11% | 1/11 ≈ 9,09% | 1/20 = 5%.', hint: 'Ubah desimal ke pecahan sebelum mengalikan angka besar.' },
+    { slug: 'berhitung', front: 'Apa sifat komutatif persentase (A% dari B) dan rumus perubahan persen berturut (+a% lalu −b%)?', back: 'A% dari B selalu sama dengan B% dari A (misal 16% dari 50 = 50% dari 16 = 8). Perubahan gabungan: (a − b − ab/100)%.', hint: 'Naik 20% lalu turun 20% hasilnya turun 4%, bukan 0%!' },
+    { slug: 'deret-angka', front: 'Pola apa saja yang paling sering muncul pada soal Deret Angka TIU CPNS?', back: '1) Beda bertingkat 2/3, 2) Dua/tiga larik (loncat 1–2 suku), 3) Fibonacci/Tribonacci, 4) Kuadrat/Kubik ± konstanta (n²±k, n³±n), 5) Campuran kali-tambah.', hint: 'Selalu cek selisih suku berdekatan dulu; jika fluktuatif, cek loncat suku.' },
+    { slug: 'soal-cerita', front: 'Rumus cepat perbandingan berbalik nilai & tambahan pekerja saat proyek sempat terhenti?', back: 'Pekerja × Hari = konstan. Tambahan pekerja = [(P_awal × Hari_berhenti) / Sisa_hari_kerja] atau hitung beban sisa: (P × Sisa_awal) / Sisa_baru − P.', hint: 'Semakin singkat sisa waktu, jumlah pekerja harus bertambah.' },
+    { slug: 'soal-cerita', front: 'Berapa kecepatan rata-rata perjalanan pergi-pulang menempuh jarak yang SAMA dengan v₁ dan v₂?', back: 'Gunakan rata-rata harmonik: v_rata = (2 × v₁ × v₂) / (v₁ + v₂). JANGAN dihitung (v₁ + v₂) / 2!', hint: 'Misal pergi 40 km/j pulang 60 km/j → (2×40×60)/100 = 48 km/j.' },
+    { slug: 'soal-cerita', front: 'Apa rumus mencari Harga Beli (HB) dari Harga Jual (HJ) saat diketahui % untung atau % rugi?', back: 'Untung u%: HB = HJ / (1 + u/100). Rugi r%: HB = HJ / (1 − r/100). Bunga tunggal t tahun: Bunga = Modal × suku_bunga × t.', hint: 'Persen untung/rugi selalu dihitung dari Harga Beli, bukan Harga Jual.' },
+    { slug: 'soal-cerita', front: 'Bagaimana rumus cepat soal dua himpunan irisan (Diagram Venn) pada TIU?', back: 'Total = n(A) + n(B) − n(A ∩ B) + n(Tidak Keduanya). Jadi Suka Keduanya = (n(A) + n(B) + Tidak Keduanya) − Total.', hint: 'Jangan lupa tambahkan yang tidak suka keduanya sebelum mengurangi Total.' },
+    { slug: 'silogisme', front: 'Bedakan aturan sah Modus Ponens, Modus Tollens, dan jebakan konvers/invers pada Silogisme!', back: 'Sah: [P→Q, P ⊢ Q] (Ponens) & [P→Q, ~Q ⊢ ~P] (Tollens). TIDAK SAH: [P→Q, Q ⊢ P] atau [P→Q, ~P ⊢ ~Q]!', hint: 'Jika Q terjadi, P belum tentu terjadi.' },
+    { slug: 'perbandingan-kuantitatif', front: 'Bagaimana cara cepat menjawab soal tabel "Suku ke-n vs Nilai" (mis. U₁, U₃, U₅, ..., U₂₄)?', back: 'Hitung ΔNilai dibagi ΔSuku: jika gradien meningkat tetap, pola berbentuk Uₙ = a·n² + b·n + c (umumnya k·n² ± c). Cek U₁ dan U₃ untuk mengunci koefisiennya!', hint: 'Bandingkan selisih nilai dibagi selisih nomor suku berurutan.' },
+    { slug: 'analitis', front: 'Apa rumus permutasi melingkar (meja bundar) dan cara menata syarat duduk berdampingan?', back: 'Meja bundar bebas: (n − 1)!. Jika 2 orang harus berdampingan, ikat jadi 1 blok: (n − 2)! × 2!. Letakkan yang punya syarat terbanyak lebih dulu.', hint: 'Selalu gambar posisi berhadapan tepat di sisi seberang lingkaran.' },
 
     // TKP (4 awal + 10 tambahan = 14 kartu)
     { slug: 'pelayanan-publik', front: 'Jika warga lansia datang dengan berkas belum lengkap saat jam istirahat hampir tiba, apa sikap terbaik?', back: 'Jelaskan kekurangan secara ramah dan tertulis serta arahkan cara melengkapinya tanpa melanggar SOP.', hint: 'Ramah + Solutif + Taat SOP.' },
@@ -627,6 +830,16 @@ async function main() {
     { slug: 'adaptasi-tik', front: 'Ada pesan chat pribadi meminta data KTP pemohon layanan dengan alasan mendesak. Apa respons poin 5?', back: 'Menolak mengirim data lewat jalur tidak resmi, memverifikasi lewat saluran resmi instansi, dan melindungi privasi data.', hint: 'Keamanan siber & kepatuhan UU PDP.' },
     { slug: 'profesionalisme', front: 'Atasan meminta Anda meloloskan berkas belum lengkap karena alasan mendesak. Bagaimana sikap poin 5?', back: 'Menolak secara santun dengan dasar aturan, lalu proaktif menawarkan cara tercepat melengkapi syarat secara sah.', hint: 'Teguh pada integritas & SOP sekaligus solutif.' },
     { slug: 'anti-radikalisme', front: 'Di grup komunitas beredar narasi penolakan ideologi negara yang dikemas isu sosial. Apa sikap ASN terbaik?', back: 'Tidak ikut menyebarkan, verifikasi fakta dari sumber resmi, beri edukasi damai Pancasila, dan lapor jika ada unsur hasutan.', hint: 'Cerdas verifikasi, damai, dan taat hukum.' },
+    { slug: 'pelayanan-publik', front: 'Pemohon layanan marah dengan nada tinggi di loket karena keliru memahami syarat. Apa sikap poin 5?', back: 'Tetap tenang, sambut dengan empati, dengarkan keluhannya tanpa memotong atau terpancing emosi, lalu jelaskan solusi syarat sesuai SOP secara jelas.', hint: 'Kontrol emosi + Empati + Solusi resmi.' },
+    { slug: 'pelayanan-publik', front: 'Sistem antrean online mendadak error saat ruang tunggu penuh sesak. Apa tindakan Pelayanan Publik terbaik?', back: 'Segera umumkan kondisi secara transparan beserta estimasi waktu, aktifkan pencatatan antrean manual sementara agar tertib, dan koordinasikan perbaikan IT.', hint: 'Transparan + Sigap atasi kendala + Jaga ketertiban.' },
+    { slug: 'jejaring-kerja', front: 'Anda dipasangkan satu tim proyek dengan rekan yang pasif dan kurang menguasai materi. Apa opsi poin 5?', back: 'Mengajak berdiskusi terbuka, membagi peran sesuai kekuatan masing-masing, serta mendampingi dan memotivasi rekan tersebut agar target tim tetap selesai tepat waktu.', hint: 'Merangkul & memberdayakan rekan, bukan mengambil alih seluruhnya sambil mengeluh.' },
+    { slug: 'jejaring-kerja', front: 'Usulan kerja Anda yang didukung data ditolak atasan karena memilih metode lain. Bagaimana sikap terbaik?', back: 'Menyampaikan pertimbangan secara sopan berbasis data saat diskusi, lalu menghormati dan melaksanakan keputusan final atasan secara penuh dan profesional.', hint: 'Kritis santun saat forum + Loyal eksekusi keputusan sah.' },
+    { slug: 'sosial-budaya', front: 'Warga di lingkungan tempat tinggal/kerja menggelar tradisi adat atau ibadah yang berbeda dengan Anda. Sikap poin 5?', back: 'Menghormati penuh pelaksanaan kegiatannya, membantu kelancaran/ketertiban lingkungan jika diperlukan, dan menjaga hubungan harmonis bertetangga.', hint: 'Toleransi aktif tanpa mencampuradukkan keyakinan.' },
+    { slug: 'adaptasi-tik', front: 'Instansi mewajibkan peralihan seluruh laporan ke sistem aplikasi cloud baru dalam waktu singkat. Apa sikap poin 5?', back: 'Antusias mempelajari fitur sistem secara mandiri, menerapkan sesuai prosedur keamanan akun, dan siap membantu rekan kerja yang masih bingung.', hint: 'Proaktif adopsi teknologi + Bagikan keterampilan.' },
+    { slug: 'adaptasi-tik', front: 'Anda menerima pesan WhatsApp/email mencurigakan berisi tautan undian atau file APK mengatasnamakan pimpinan. Sikap terbaik?', back: 'Tidak mengklik tautan atau mengunduh file, segera verifikasi ke saluran resmi pimpinan/instansi, dan laporkan ke tim TI untuk pencegahan phishing.', hint: 'Waspada rekayasa sosial (social engineering) & amankan perangkat dinas.' },
+    { slug: 'profesionalisme', front: 'Menjelang jam pulang muncul tugas penting mendadak, padahal ada beberapa pekerjaan lain yang juga mendekati tenggat. Sikap poin 5?', back: 'Menyusun skala prioritas berdasarkan urgensi dan dampak, mengomunikasikan rencana penyelesaian ke atasan, dan menuntaskan tugas prioritas dengan kualitas terjaga.', hint: 'Manajemen waktu & prioritas terukur, bukan asal menolak atau asal lempar.' },
+    { slug: 'profesionalisme', front: 'Anda menyadari melakukan kekeliruan input data laporan sebelum ditemukan atasan. Apa tindakan berintegritas terbaik?', back: 'Segera mengakui kekeliruan tersebut secara jujur kepada pihak terkait/atasan, langsung memperbaiki dampaknya, dan membuat kontrol cek ganda agar tidak terulang.', hint: 'Akuntabel, jujur, dan langsung perbaiki kesalahan.' },
+    { slug: 'anti-radikalisme', front: 'Beredar pesan berantai bernuansa SARA dan intoleransi yang mengajak memboikot kelompok tertentu di grup alumni/kerja. Sikap terbaik?', back: 'Menahan diri tidak meneruskan pesan, mengklarifikasi dengan pesan menyejukkan berbasis persatuan NKRI, serta mengingatkan dampak hukum ujaran kebencian.', hint: 'Filter informasi + Perekat persatuan + Anti-SARA.' },
   ];
 
   for (const fc of flashcardsData) {
@@ -1054,7 +1267,7 @@ async function main() {
       name: 'Nippia Pro Bulanan',
       description:
         'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
-      priceIdr: 29000,
+      priceIdr: 25000,
       originalIdr: 49000,
       durationDays: 30,
       isActive: true,
@@ -1063,9 +1276,9 @@ async function main() {
       features: [
         '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
         'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
-        'Simulasi CAT 110 soal unlimited + mode Disabilitas 130 menit',
+        'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
         'Gratis semua event Nippia Live Akbar Premium',
-        '45 Kartu Hafalan 3D & 18 Modul Pusat Materi (Paket 1–3)',
+        '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
         'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
         'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
         'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
@@ -1076,7 +1289,7 @@ async function main() {
       name: 'Nippia Pro Bulanan',
       description:
         'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
-      priceIdr: 29000,
+      priceIdr: 25000,
       originalIdr: 49000,
       durationDays: 30,
       isActive: true,
@@ -1085,9 +1298,9 @@ async function main() {
       features: [
         '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
         'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
-        'Simulasi CAT 110 soal unlimited + mode Disabilitas 130 menit',
+        'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
         'Gratis semua event Nippia Live Akbar Premium',
-        '45 Kartu Hafalan 3D & 18 Modul Pusat Materi (Paket 1–3)',
+        '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
         'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
         'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
         'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
@@ -1098,33 +1311,33 @@ async function main() {
   await prisma.subscriptionPlan.upsert({
     where: { code: 'PRO_QUARTERLY' },
     update: {
-      name: 'Nippia Pro 3 Bulan (Hemat)',
-      description: 'Paket persiapan intensif 90 hari menjelang seleksi CPNS dengan biaya lebih hemat.',
-      priceIdr: 79000,
-      originalIdr: 87000,
-      durationDays: 90,
+      name: 'Nippia Pro 2 Bulan (Hemat)',
+      description: 'Paket persiapan intensif 60 hari menjelang seleksi CPNS dengan biaya lebih hemat.',
+      priceIdr: 45000,
+      originalIdr: 50000,
+      durationDays: 60,
       isActive: true,
       isPopular: false,
       orderIndex: 2,
       features: [
-        'Semua fitur Nippia Pro Bulanan aktif selama 90 hari penuh',
-        'Hemat Rp 8.000 dibanding perpanjangan bulanan reguler',
+        'Semua fitur Nippia Pro Bulanan aktif selama 60 hari penuh',
+        'Hemat Rp 5.000 dibanding perpanjangan bulanan reguler',
         'Prioritas akses Tryout Live Akbar Premium sepanjang periode',
       ],
     },
     create: {
       code: 'PRO_QUARTERLY',
-      name: 'Nippia Pro 3 Bulan (Hemat)',
-      description: 'Paket persiapan intensif 90 hari menjelang seleksi CPNS dengan biaya lebih hemat.',
-      priceIdr: 79000,
-      originalIdr: 87000,
-      durationDays: 90,
+      name: 'Nippia Pro 2 Bulan (Hemat)',
+      description: 'Paket persiapan intensif 60 hari menjelang seleksi CPNS dengan biaya lebih hemat.',
+      priceIdr: 45000,
+      originalIdr: 50000,
+      durationDays: 60,
       isActive: true,
       isPopular: false,
       orderIndex: 2,
       features: [
-        'Semua fitur Nippia Pro Bulanan aktif selama 90 hari penuh',
-        'Hemat Rp 8.000 dibanding perpanjangan bulanan reguler',
+        'Semua fitur Nippia Pro Bulanan aktif selama 60 hari penuh',
+        'Hemat Rp 5.000 dibanding perpanjangan bulanan reguler',
         'Prioritas akses Tryout Live Akbar Premium sepanjang periode',
       ],
     },

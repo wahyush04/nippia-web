@@ -4,7 +4,7 @@ import { AppError } from '../middleware/errorHandler.js';
 import { getTodayWibString } from './gamification.service.js';
 import { awardPartnerCommissionForOrder, validateVoucherForCheckout } from './partner.service.js';
 
-export const PRO_MONTHLY_PRICE_IDR = 29000;
+export const PRO_MONTHLY_PRICE_IDR = 25000;
 
 export const FREE_LIMITS = {
   CAMPAIGN_MAX_UNIT: 2,
@@ -21,7 +21,7 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
     name: 'Nippia Pro Bulanan',
     description:
       'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
-    priceIdr: 29000,
+    priceIdr: 25000,
     originalIdr: 49000,
     durationDays: 30,
     isActive: true,
@@ -30,9 +30,9 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
     features: [
       '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
       'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
-      'Simulasi CAT 110 soal unlimited + mode Disabilitas 130 menit',
+      'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
       'Gratis semua event Nippia Live Akbar Premium',
-      '45 Kartu Hafalan 3D & 18 Modul Pusat Materi (Paket 1–3)',
+      '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
       'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
       'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
       'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
@@ -40,18 +40,18 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
   },
   {
     code: 'PRO_QUARTERLY',
-    name: 'Nippia Pro 3 Bulan (Hemat)',
+    name: 'Nippia Pro 2 Bulan (Hemat)',
     description:
-      'Paket persiapan intensif 90 hari menjelang seleksi CPNS dengan penghematan biaya bulanan.',
-    priceIdr: 79000,
-    originalIdr: 87000,
-    durationDays: 90,
+      'Paket persiapan intensif 60 hari menjelang seleksi CPNS dengan penghematan biaya bulanan.',
+    priceIdr: 45000,
+    originalIdr: 50000,
+    durationDays: 60,
     isActive: true,
     isPopular: false,
     orderIndex: 2,
     features: [
-      'Semua fitur Nippia Pro Bulanan aktif selama 90 hari penuh',
-      'Hemat Rp 8.000 dibanding perpanjangan bulanan reguler',
+      'Semua fitur Nippia Pro Bulanan aktif selama 60 hari penuh',
+      'Hemat Rp 5.000 dibanding perpanjangan bulanan reguler',
       'Prioritas akses Tryout Live Akbar Premium sepanjang periode',
     ],
   },
@@ -90,16 +90,8 @@ export async function ensureDefaultSubscriptionPlans() {
   for (const plan of DEFAULT_SUBSCRIPTION_PLANS) {
     await prisma.subscriptionPlan.upsert({
       where: { code: plan.code },
-      update: {
-        name: plan.name,
-        description: plan.description,
-        priceIdr: plan.priceIdr,
-        originalIdr: plan.originalIdr,
-        durationDays: plan.durationDays,
-        features: plan.features,
-        isPopular: plan.isPopular,
-        orderIndex: plan.orderIndex,
-      },
+      // Jangan menimpa harga/nama/durasi paket yang sudah diubah Admin di database
+      update: {},
       create: plan,
     });
   }
@@ -220,7 +212,7 @@ export async function requireProOrThrow(
   if (!entitlement.isPro) {
     throw new AppError(
       403,
-      `${featureLabel} merupakan fitur Paket Pro (Rp 29.000/bulan). Upgrade akun Anda ke Nippia Pro untuk membuka akses penuh.`,
+      `${featureLabel} merupakan fitur Paket Pro (Rp 25.000/bulan). Upgrade akun Anda ke Nippia Pro untuk membuka akses penuh.`,
       'PRO_REQUIRED',
       {
         feature: featureKey,
