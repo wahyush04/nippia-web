@@ -17,7 +17,7 @@ import {
 import { apiFetch, ApiError } from '../../lib/api';
 import { useAuthStore } from '../../stores/authStore';
 import { AppLayout } from '../../components/layout/AppLayout';
-import { ProBadge, ProUpgradeBanner } from '../../components/ui/ProBadge';
+import { ProUpgradeBanner } from '../../components/ui/ProBadge';
 import {
   Badge,
   Button,
@@ -87,7 +87,7 @@ export function CatSimulationSetupPage() {
   const [searchParams] = useSearchParams();
   const { user } = useAuthStore();
   const isPro = Boolean(user?.isPro);
-  const initialMode = searchParams.get('mode') === 'mini' ? 'MINI' : isPro ? 'FULL' : 'MINI';
+  const initialMode = searchParams.get('mode') === 'mini' ? 'MINI' : 'FULL';
   const [mode, setMode] = useState<'FULL' | 'MINI'>(initialMode);
   const [formationType, setFormationType] = useState('UMUM');
   const [packageCode, setPackageCode] = useState<'ALL' | 'PAKET_1' | 'PAKET_2' | 'PAKET_3' | 'PAKET_4' | 'PAKET_5'>('ALL');
@@ -100,11 +100,13 @@ export function CatSimulationSetupPage() {
       apiFetch<{
         isPro: boolean;
         usage: { miniCatUsed: number; fullCatUsed: number };
-        limits: { MINI_CAT_LIFETIME_LIMIT: number };
+        limits: { MINI_CAT_LIFETIME_LIMIT: number; FULL_CAT_LIFETIME_LIMIT?: number };
       }>('/subscriptions/me'),
   });
   const miniUsed = subInfo?.usage?.miniCatUsed ?? 0;
   const miniLimit = subInfo?.limits?.MINI_CAT_LIFETIME_LIMIT ?? 1;
+  const fullUsed = subInfo?.usage?.fullCatUsed ?? 0;
+  const fullLimit = subInfo?.limits?.FULL_CAT_LIFETIME_LIMIT ?? 1;
   const effectivePro = subInfo?.isPro ?? isPro;
 
   const { data: configs } = useQuery({
@@ -195,8 +197,8 @@ export function CatSimulationSetupPage() {
               {!effectivePro && (
                 <ProUpgradeBanner
                   compact
-                  title={`Paket Free: ${Math.max(0, miniLimit - miniUsed)}/${miniLimit}× Kuota Simulasi CAT Mini Tersedia`}
-                  description="Simulasi Penuh 110 Soal berkali-kali dan analisis topik lengkap tersedia di Nippia Pro (Rp 25.000/bln). Dukungan waktu khusus disabilitas tersedia untuk semua pengguna."
+                  title={`Paket Free: ${Math.max(0, fullLimit - fullUsed)}/${fullLimit}× Simulasi CAT Penuh & ${Math.max(0, miniLimit - miniUsed)}/${miniLimit}× CAT Mini Tersedia`}
+                  description="Anda mendapat 1× Simulasi CAT Penuh (110 Soal) & 1× CAT Mini gratis. Upgrade ke Nippia Pro (Rp 25.000/bln) untuk Simulasi Penuh tanpa batas."
                 />
               )}
 
@@ -223,7 +225,11 @@ export function CatSimulationSetupPage() {
                 >
                   <div className="flex items-center justify-between gap-2">
                     <Badge variant="navy">Standar Penuh</Badge>
-                    {!effectivePro && <ProBadge size="xs" />}
+                    {!effectivePro && (
+                      <Badge variant={fullUsed >= fullLimit ? 'warning' : 'success'}>
+                        {fullUsed >= fullLimit ? 'Kuota Habis' : '1× Gratis'}
+                      </Badge>
+                    )}
                   </div>
                   <p className="mt-2 text-base font-bold text-slate-900">110 Soal • 100 Menit</p>
                   <p className="mt-1 text-xs text-slate-600">

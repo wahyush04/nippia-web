@@ -19,7 +19,6 @@ import {
 import {
   FREE_LIMITS,
   getUserEntitlement,
-  requireProOrThrow,
 } from '../services/subscription.service.js';
 import {
   buildOptionOrderMap,
@@ -149,9 +148,15 @@ examRouter.post(
     const entitlement = await getUserEntitlement(userId);
     if (!entitlement.isPro) {
       if (body.mode === 'FULL') {
-        await requireProOrThrow(userId, 'Simulasi CAT Penuh 110 Soal', 'FULL_CAT');
-      }
-      if (entitlement.usage.miniCatUsed >= FREE_LIMITS.MINI_CAT_LIFETIME_LIMIT) {
+        if (entitlement.usage.fullCatUsed >= FREE_LIMITS.FULL_CAT_LIFETIME_LIMIT) {
+          throw new AppError(
+            403,
+            'Kuota 1× Simulasi CAT Penuh 110 Soal gratis Anda telah digunakan. Upgrade ke Nippia Pro untuk Simulasi CAT 110 Soal tanpa batas!',
+            'PRO_REQUIRED',
+            { feature: 'FULL_CAT_QUOTA', upgradeUrl: '/subscription', priceIdr: 25000 },
+          );
+        }
+      } else if (entitlement.usage.miniCatUsed >= FREE_LIMITS.MINI_CAT_LIFETIME_LIMIT) {
         throw new AppError(
           403,
           'Kuota 1× Simulasi CAT Mini 30 Soal gratis Anda telah digunakan. Upgrade ke Nippia Pro untuk Simulasi CAT 110 Soal tanpa batas!',

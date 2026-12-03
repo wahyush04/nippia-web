@@ -99,6 +99,7 @@ interface SubscriptionMePayload {
     DAILY_PRACTICE_SESSIONS_PER_DAY: number;
     MAX_QUESTIONS_PER_SESSION: number;
     MINI_CAT_LIFETIME_LIMIT: number;
+    FULL_CAT_LIFETIME_LIMIT?: number;
     FLASHCARD_FREE_PER_SUBJECT: number;
     ERROR_NOTEBOOK_FREE_LIMIT: number;
   };
@@ -131,7 +132,7 @@ const COMPARISON_ROWS = [
   },
   {
     feature: 'Simulasi CAT SKD',
-    free: '1× kuota Simulasi CAT Mini (30 soal) sebagai baseline awal + mode disabilitas',
+    free: '1× kuota Simulasi CAT Penuh (110 soal) + 1× CAT Mini (30 soal) gratis + mode disabilitas',
     pro: 'Simulasi CAT Penuh 110 soal unlimited + riwayat perkembangan',
   },
   {
@@ -561,6 +562,12 @@ export function SubscriptionPage() {
                     </strong>
                   </p>
                   <p>
+                    Kuota Simulasi CAT Penuh:{' '}
+                    <strong>
+                      {subInfo?.usage.fullCatUsed ?? 0}/{subInfo?.limits.FULL_CAT_LIFETIME_LIMIT ?? 1}×
+                    </strong>
+                  </p>
+                  <p>
                     Kuota Simulasi CAT Mini:{' '}
                     <strong>
                       {subInfo?.usage.miniCatUsed ?? 0}/{subInfo?.limits.MINI_CAT_LIFETIME_LIMIT ?? 1}×
@@ -625,7 +632,7 @@ export function SubscriptionPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
-                  1× Simulasi CAT Mini 30 Soal gratis
+                  1× Simulasi CAT Penuh (110 Soal) & 1× Simulasi CAT Mini gratis
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />

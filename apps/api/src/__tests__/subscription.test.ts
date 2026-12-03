@@ -75,14 +75,27 @@ describe('Pro Monthly Subscription & Free vs Pro Entitlements', () => {
       expect(campStart3.status).toBe(403);
       expect(campStart3.json.error.code).toBe('PRO_REQUIRED');
 
-      // 4. Free user: Full CAT (110 soal) blocked with PRO_REQUIRED, but disability extra time works on Free Mini CAT
-      const fullCatFree = await req('/api/v1/exams/start', {
+      // 4. Free user: 1st Full CAT (110 soal) is allowed (1x free), 2nd Full CAT blocked with PRO_REQUIRED
+      const fullCatFree1 = await req('/api/v1/exams/start', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}` },
         body: JSON.stringify({ mode: 'FULL', formationType: 'UMUM' }),
       });
-      expect(fullCatFree.status).toBe(403);
-      expect(fullCatFree.json.error.code).toBe('PRO_REQUIRED');
+      expect(fullCatFree1.status).toBe(201);
+      const fullFreeSessionId = fullCatFree1.json.data.sessionId as string;
+      await prisma.examinationSession.update({
+        where: { id: fullFreeSessionId },
+        data: { status: 'ABANDONED' },
+      });
+
+      const fullCatFree2 = await req('/api/v1/exams/start', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ mode: 'FULL', formationType: 'UMUM' }),
+      });
+      expect(fullCatFree2.status).toBe(403);
+      expect(fullCatFree2.json.error.code).toBe('PRO_REQUIRED');
+      expect(fullCatFree2.json.error.details.feature).toBe('FULL_CAT_QUOTA');
 
       const prefDisability = await req('/api/v1/auth/preferences', {
         method: 'PUT',
