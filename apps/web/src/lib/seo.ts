@@ -43,14 +43,14 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
       'Daftar lengkap 15 tahapan jadwal seleksi ASN/CPNS 2026–2027 beserta status berlangsung, akan datang, dan selesai.',
   },
   '/keketatan': {
-    title: 'Tingkat Keketatan & Jumlah Pelamar Per Instansi 2026 — Nippia SKD Master',
+    title: 'Formasi, Pelamar & Peluang Kelulusan Per Instansi CPNS 2026 — Nippia SKD Master',
     description:
-      'Data jumlah pelamar, jumlah submit, rasio submit, dan tingkat keketatan 22 instansi hingga 4 Desember 2026 pukul 11.00 WIB.',
+      'Data total formasi CPNS 2026, jumlah pelamar, jumlah submit, rasio pendaftar vs formasi, dan peluang kelulusan di 22 instansi hingga 4 Desember 2026.',
     canonicalPath: '/keketatan',
     robots: 'index, follow',
-    ogTitle: 'Tingkat Keketatan Instansi 2026 — Nippia SKD Master',
+    ogTitle: 'Formasi & Tingkat Keketatan Instansi CPNS 2026 — Nippia SKD Master',
     ogDescription:
-      'Perbandingan pelamar, submit, dan tingkat kepadatan persaingan di 22 kementerian dan lembaga negara.',
+      'Bandingkan kuota formasi, jumlah pendaftar, rasio keketatan, dan rasio peluang kelulusan di 22 kementerian dan lembaga negara.',
   },
   '/about': {
     title: 'Tentang Nippia — SKD Master | Misi & Pernyataan Independensi',

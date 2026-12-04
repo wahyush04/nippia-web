@@ -6,8 +6,8 @@ import {
   ArrowUp,
   ArrowUpDown,
   BarChart3,
-  Building2,
-  Flame,
+  Briefcase,
+  Scale,
   Search,
   TrendingUp,
   Users,
@@ -16,60 +16,80 @@ import { Badge, Button, Card, CardContent, Input } from '../ui';
 
 export type KeketatanLevel = 'Sangat Ketat' | 'Ketat' | 'Moderat' | 'Relatif Rendah';
 type KeketatanFilter = 'all' | KeketatanLevel;
-type SortColumn = 'rank' | 'instansi' | 'pelamar' | 'submit' | 'rasio';
+type SortColumn =
+  | 'rank'
+  | 'instansi'
+  | 'formasi'
+  | 'pelamar'
+  | 'submit'
+  | 'rasioPendaftar'
+  | 'peluang';
 type SortDirection = 'ascending' | 'descending';
 
 export interface InstansiStatRow {
   rank: number;
   instansi: string;
+  formasi: number;
   pelamar: number;
   submit: number;
 }
 
-const DATA_UPDATED_LABEL = 'Data hingga 4 Desember 2026 Pukul 11.00 WIB';
+const DATA_UPDATED_LABEL = 'Data pelamar hingga 4 Desember 2026 Pukul 11.00 WIB';
 
 const RAW_INSTANSI_STATS: InstansiStatRow[] = [
-  { rank: 1, instansi: 'Kementerian Kehutanan', pelamar: 97788, submit: 36262 },
-  { rank: 2, instansi: 'Kementerian Hukum', pelamar: 67288, submit: 28817 },
-  { rank: 3, instansi: 'Kementerian Hak Asasi Manusia', pelamar: 51403, submit: 21761 },
-  { rank: 4, instansi: 'Kementerian Imigrasi dan Pemasyarakatan', pelamar: 62059, submit: 20454 },
-  { rank: 5, instansi: 'Badan Pengawasan Keuangan dan Pembangunan', pelamar: 29724, submit: 11784 },
-  { rank: 6, instansi: 'Kementerian Koperasi', pelamar: 27315, submit: 11208 },
-  { rank: 7, instansi: 'Kementerian Pertanian', pelamar: 26942, submit: 9456 },
-  { rank: 8, instansi: 'Badan Pusat Statistik', pelamar: 28378, submit: 9191 },
-  { rank: 9, instansi: 'Badan Pemeriksa Keuangan', pelamar: 25861, submit: 7770 },
-  { rank: 10, instansi: 'Kementerian Kelautan dan Perikanan', pelamar: 16415, submit: 6169 },
-  { rank: 11, instansi: 'Badan Gizi Nasional', pelamar: 21353, submit: 5639 },
-  { rank: 12, instansi: 'Kementerian Keuangan', pelamar: 11426, submit: 4093 },
-  { rank: 13, instansi: 'Mahkamah Agung RI', pelamar: 29982, submit: 4013 },
-  { rank: 14, instansi: 'Kementerian Kesehatan', pelamar: 12074, submit: 3577 },
-  { rank: 15, instansi: 'Kementerian Pendidikan Dasar dan Menengah', pelamar: 18442, submit: 3242 },
-  { rank: 16, instansi: 'Kementerian Agama', pelamar: 8395, submit: 3049 },
-  { rank: 17, instansi: 'Kepolisian Negara', pelamar: 8329, submit: 1698 },
-  { rank: 18, instansi: 'Badan Siber dan Sandi Negara', pelamar: 16337, submit: 1426 },
+  { rank: 1, instansi: 'Kementerian Kehutanan', formasi: 70000, pelamar: 97788, submit: 36262 },
+  { rank: 2, instansi: 'Kementerian Hukum', formasi: 1297, pelamar: 67288, submit: 28817 },
+  { rank: 3, instansi: 'Kementerian Hak Asasi Manusia', formasi: 1000, pelamar: 51403, submit: 21761 },
+  { rank: 4, instansi: 'Kementerian Imigrasi dan Pemasyarakatan', formasi: 10629, pelamar: 62059, submit: 20454 },
+  { rank: 5, instansi: 'Badan Pengawasan Keuangan dan Pembangunan', formasi: 2007, pelamar: 29724, submit: 11784 },
+  { rank: 6, instansi: 'Kementerian Koperasi', formasi: 986, pelamar: 27315, submit: 11208 },
+  { rank: 7, instansi: 'Kementerian Pertanian', formasi: 2364, pelamar: 26942, submit: 9456 },
+  { rank: 8, instansi: 'Badan Pusat Statistik', formasi: 7285, pelamar: 28378, submit: 9191 },
+  { rank: 9, instansi: 'Badan Pemeriksa Keuangan', formasi: 952, pelamar: 25861, submit: 7770 },
+  { rank: 10, instansi: 'Kementerian Kelautan dan Perikanan', formasi: 2132, pelamar: 16415, submit: 6169 },
+  { rank: 11, instansi: 'Badan Gizi Nasional', formasi: 1618, pelamar: 21353, submit: 5639 },
+  { rank: 12, instansi: 'Kementerian Keuangan', formasi: 1915, pelamar: 11426, submit: 4093 },
+  { rank: 13, instansi: 'Mahkamah Agung RI', formasi: 4430, pelamar: 29982, submit: 4013 },
+  { rank: 14, instansi: 'Kementerian Kesehatan', formasi: 12612, pelamar: 12074, submit: 3577 },
+  { rank: 15, instansi: 'Kementerian Pendidikan Dasar dan Menengah', formasi: 3187, pelamar: 18442, submit: 3242 },
+  { rank: 16, instansi: 'Kementerian Agama', formasi: 5840, pelamar: 8395, submit: 3049 },
+  { rank: 17, instansi: 'Kepolisian Negara', formasi: 750, pelamar: 8329, submit: 1698 },
+  { rank: 18, instansi: 'Badan Siber dan Sandi Negara', formasi: 200, pelamar: 16337, submit: 1426 },
   {
     rank: 19,
     instansi: 'Kementerian Kependudukan Dan Pembangunan Keluarga/BKKBN',
+    formasi: 1049,
     pelamar: 4641,
     submit: 1024,
   },
-  { rank: 20, instansi: 'Kejaksaan Republik Indonesia', pelamar: 2811, submit: 345 },
-  { rank: 21, instansi: 'Kementerian Luar Negeri', pelamar: 1620, submit: 294 },
-  { rank: 22, instansi: 'Badan Intelijen Negara', pelamar: 1963, submit: 154 },
+  { rank: 20, instansi: 'Kejaksaan Republik Indonesia', formasi: 1660, pelamar: 2811, submit: 345 },
+  { rank: 21, instansi: 'Kementerian Luar Negeri', formasi: 285, pelamar: 1620, submit: 294 },
+  { rank: 22, instansi: 'Badan Intelijen Negara', formasi: 300, pelamar: 1963, submit: 154 },
 ];
 
 const numberFmt = new Intl.NumberFormat('id-ID');
+const decimalFmt = new Intl.NumberFormat('id-ID', {
+  minimumFractionDigits: 1,
+  maximumFractionDigits: 1,
+});
 const percentFmt = new Intl.NumberFormat('id-ID', {
   minimumFractionDigits: 1,
   maximumFractionDigits: 1,
 });
 const textCollator = new Intl.Collator('id', { numeric: true, sensitivity: 'base' });
 
-function classifyKeketatan(row: InstansiStatRow): KeketatanLevel {
-  if (row.submit >= 20000 || row.pelamar >= 50000) return 'Sangat Ketat';
-  if (row.submit >= 5000 || row.pelamar >= 20000) return 'Ketat';
-  if (row.submit >= 1500 || row.pelamar >= 8000) return 'Moderat';
+function classifyKeketatan(rasioPendaftar: number): KeketatanLevel {
+  if (rasioPendaftar >= 25) return 'Sangat Ketat';
+  if (rasioPendaftar >= 10) return 'Ketat';
+  if (rasioPendaftar >= 4) return 'Moderat';
   return 'Relatif Rendah';
+}
+
+function getChancePalette(peluangPct: number) {
+  if (peluangPct >= 25) return { textClass: 'text-emerald-700', barClass: 'bg-emerald-500' };
+  if (peluangPct >= 10) return { textClass: 'text-indigo-700', barClass: 'bg-indigo-500' };
+  if (peluangPct >= 4) return { textClass: 'text-amber-700', barClass: 'bg-amber-500' };
+  return { textClass: 'text-rose-700', barClass: 'bg-rose-500' };
 }
 
 const KEKETATAN_BADGE: Record<
@@ -85,9 +105,11 @@ const KEKETATAN_BADGE: Record<
 const SORT_LABELS: Record<SortColumn, string> = {
   rank: 'No.',
   instansi: 'Instansi',
+  formasi: 'Total Formasi',
   pelamar: 'Pelamar',
   submit: 'Submit',
-  rasio: 'Rasio Submit',
+  rasioPendaftar: 'Pendaftar : Formasi',
+  peluang: 'Peluang Lulus',
 };
 
 export function InstansiCompetitionSection({
@@ -105,26 +127,39 @@ export function InstansiCompetitionSection({
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
   const rows = useMemo(() => {
-    return RAW_INSTANSI_STATS.map((row) => ({
-      ...row,
-      rasioSubmit: row.pelamar > 0 ? (row.submit / row.pelamar) * 100 : 0,
-      level: classifyKeketatan(row),
-    }));
+    return RAW_INSTANSI_STATS.map((row) => {
+      const rasioSubmit = row.pelamar > 0 ? (row.submit / row.pelamar) * 100 : 0;
+      const rasioPendaftar = row.formasi > 0 ? row.pelamar / row.formasi : 0;
+      const rasioSubmitFormasi = row.formasi > 0 ? row.submit / row.formasi : 0;
+      const peluangPct = row.pelamar > 0 ? Math.min((row.formasi / row.pelamar) * 100, 100) : 0;
+      return {
+        ...row,
+        rasioSubmit,
+        rasioPendaftar,
+        rasioSubmitFormasi,
+        peluangPct,
+        level: classifyKeketatan(rasioPendaftar),
+      };
+    });
   }, []);
 
   const totals = useMemo(() => {
+    const totalFormasi = rows.reduce((acc, r) => acc + r.formasi, 0);
     const totalPelamar = rows.reduce((acc, r) => acc + r.pelamar, 0);
     const totalSubmit = rows.reduce((acc, r) => acc + r.submit, 0);
-    const maxPelamar = Math.max(...rows.map((r) => r.pelamar));
     const maxSubmit = Math.max(...rows.map((r) => r.submit));
-    const avgRatio = totalPelamar > 0 ? (totalSubmit / totalPelamar) * 100 : 0;
+    const avgSubmitPct = totalPelamar > 0 ? (totalSubmit / totalPelamar) * 100 : 0;
+    const avgRasioPendaftar = totalFormasi > 0 ? totalPelamar / totalFormasi : 0;
+    const avgPeluangPct = totalPelamar > 0 ? Math.min((totalFormasi / totalPelamar) * 100, 100) : 0;
     return {
       totalInstansi: rows.length,
+      totalFormasi,
       totalPelamar,
       totalSubmit,
-      maxPelamar,
       maxSubmit,
-      avgRatio,
+      avgSubmitPct,
+      avgRasioPendaftar,
+      avgPeluangPct,
     };
   }, [rows]);
 
@@ -151,9 +186,11 @@ export function InstansiCompetitionSection({
       if (sortCol === 'instansi') {
         return factor * textCollator.compare(a.instansi, b.instansi);
       }
+      if (sortCol === 'formasi') return factor * (a.formasi - b.formasi);
       if (sortCol === 'pelamar') return factor * (a.pelamar - b.pelamar);
       if (sortCol === 'submit') return factor * (a.submit - b.submit);
-      if (sortCol === 'rasio') return factor * (a.rasioSubmit - b.rasioSubmit);
+      if (sortCol === 'rasioPendaftar') return factor * (a.rasioPendaftar - b.rasioPendaftar);
+      if (sortCol === 'peluang') return factor * (a.peluangPct - b.peluangPct);
       return factor * (a.rank - b.rank);
     });
   }, [rows, filter, query, sortCol, sortDir]);
@@ -162,7 +199,7 @@ export function InstansiCompetitionSection({
     let nextDir: SortDirection = 'ascending';
     if (sortCol === col) {
       nextDir = sortDir === 'ascending' ? 'descending' : 'ascending';
-    } else if (col === 'pelamar' || col === 'submit' || col === 'rasio') {
+    } else if (col !== 'rank' && col !== 'instansi') {
       nextDir = 'descending';
     }
     setSortCol(col);
@@ -221,11 +258,11 @@ export function InstansiCompetitionSection({
               Tingkat Keketatan Instansi • {DATA_UPDATED_LABEL}
             </Badge>
             <HeadingTag className="mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              Statistik Pelamar &amp; Tingkat Keketatan Per Instansi
+              Formasi, Pelamar &amp; Peluang Kelulusan Per Instansi
             </HeadingTag>
             <p className="mt-2 text-sm sm:text-base text-slate-600">
-              Pantau perbandingan jumlah pelamar dan pelamar yang sudah <em>submit</em> di 22 instansi
-              untuk memetakan tingkat kepadatan persaingan sebelum penutupan pendaftaran.
+              Bandingkan total kuota formasi CPNS 2026 terhadap jumlah pendaftar, pelamar yang sudah{' '}
+              <em>submit</em>, rasio persaingan per kursi, serta estimasi rasio peluang kelulusan di 22 instansi.
             </p>
           </div>
 
@@ -241,12 +278,12 @@ export function InstansiCompetitionSection({
           <Card className="border-slate-200 bg-slate-50/70">
             <CardContent className="p-4 flex items-center gap-3.5">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
-                <Building2 className="h-5 w-5" />
+                <Briefcase className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs text-slate-500">Instansi Terdata</p>
+                <p className="text-xs text-slate-500">Total Formasi ({totals.totalInstansi} Instansi)</p>
                 <p className="text-lg font-extrabold text-slate-900">
-                  {totals.totalInstansi} Instansi
+                  {numberFmt.format(totals.totalFormasi)} Kursi
                 </p>
               </div>
             </CardContent>
@@ -258,9 +295,12 @@ export function InstansiCompetitionSection({
                 <Users className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs text-slate-500">Total Pelamar Terdaftar</p>
+                <p className="text-xs text-slate-500">Total Pelamar &amp; Submit</p>
                 <p className="text-lg font-extrabold text-slate-900">
                   {numberFmt.format(totals.totalPelamar)}
+                </p>
+                <p className="text-[11px] font-medium text-slate-500">
+                  {numberFmt.format(totals.totalSubmit)} submit ({percentFmt.format(totals.avgSubmitPct)}%)
                 </p>
               </div>
             </CardContent>
@@ -269,12 +309,15 @@ export function InstansiCompetitionSection({
           <Card className="border-slate-200 bg-slate-50/70">
             <CardContent className="p-4 flex items-center gap-3.5">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
-                <Flame className="h-5 w-5" />
+                <Scale className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs text-slate-500">Total Sudah Submit</p>
+                <p className="text-xs text-slate-500">Rasio Pelamar : Formasi</p>
                 <p className="text-lg font-extrabold text-slate-900">
-                  {numberFmt.format(totals.totalSubmit)}
+                  {decimalFmt.format(totals.avgRasioPendaftar)} : 1
+                </p>
+                <p className="text-[11px] font-medium text-slate-500">
+                  Rata-rata agregat pendaftar / kursi
                 </p>
               </div>
             </CardContent>
@@ -286,9 +329,12 @@ export function InstansiCompetitionSection({
                 <TrendingUp className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-xs text-slate-500">Rata-Rata Rasio Submit</p>
+                <p className="text-xs text-slate-500">Rasio Peluang Kelulusan</p>
                 <p className="text-lg font-extrabold text-slate-900">
-                  {percentFmt.format(totals.avgRatio)}%
+                  {percentFmt.format(totals.avgPeluangPct)}%
+                </p>
+                <p className="text-[11px] font-medium text-slate-500">
+                  Agregat total formasi ÷ pelamar
                 </p>
               </div>
             </CardContent>
@@ -380,22 +426,22 @@ export function InstansiCompetitionSection({
             aria-labelledby="keketatan-table-caption"
             className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
           >
-            <table className="w-full min-w-[740px] border-collapse text-left">
+            <table className="w-full min-w-[980px] border-collapse text-left">
               <caption id="keketatan-table-caption" className="sr-only">
-                Jumlah Pelamar, Submit, Rasio Submit, dan Tingkat Keketatan 22 Instansi ({DATA_UPDATED_LABEL})
+                Total Formasi, Pelamar, Submit, Perbandingan Pelamar vs Formasi, dan Rasio Peluang Kelulusan 22 Instansi ({DATA_UPDATED_LABEL})
               </caption>
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50/90 text-xs font-semibold uppercase tracking-wide text-slate-700">
                   <th
                     scope="col"
                     aria-sort={sortCol === 'rank' ? sortDir : undefined}
-                    className="w-16 p-0"
+                    className="w-14 p-0"
                   >
                     <button
                       type="button"
                       aria-description="Sortable"
                       onClick={() => handleSort('rank')}
-                      className="flex h-full min-h-10 w-full items-center gap-1.5 px-4 py-3 text-left font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                      className="flex h-full min-h-10 w-full items-center gap-1.5 px-3.5 py-3 text-left font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
                     >
                       <span>No.</span>
                       {renderSortIcon('rank')}
@@ -410,7 +456,7 @@ export function InstansiCompetitionSection({
                       type="button"
                       aria-description="Sortable"
                       onClick={() => handleSort('instansi')}
-                      className="flex h-full min-h-10 w-full items-center gap-1.5 px-4 py-3 text-left font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                      className="flex h-full min-h-10 w-full items-center gap-1.5 px-3.5 py-3 text-left font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
                     >
                       <span>Instansi</span>
                       {renderSortIcon('instansi')}
@@ -418,14 +464,29 @@ export function InstansiCompetitionSection({
                   </th>
                   <th
                     scope="col"
+                    aria-sort={sortCol === 'formasi' ? sortDir : undefined}
+                    className="w-28 p-0"
+                  >
+                    <button
+                      type="button"
+                      aria-description="Sortable"
+                      onClick={() => handleSort('formasi')}
+                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-3.5 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                    >
+                      <span>Formasi</span>
+                      {renderSortIcon('formasi')}
+                    </button>
+                  </th>
+                  <th
+                    scope="col"
                     aria-sort={sortCol === 'pelamar' ? sortDir : undefined}
-                    className="w-40 p-0"
+                    className="w-28 p-0"
                   >
                     <button
                       type="button"
                       aria-description="Sortable"
                       onClick={() => handleSort('pelamar')}
-                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-4 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-3.5 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
                     >
                       <span>Pelamar</span>
                       {renderSortIcon('pelamar')}
@@ -434,13 +495,13 @@ export function InstansiCompetitionSection({
                   <th
                     scope="col"
                     aria-sort={sortCol === 'submit' ? sortDir : undefined}
-                    className="w-44 p-0"
+                    className="w-36 p-0"
                   >
                     <button
                       type="button"
                       aria-description="Sortable"
                       onClick={() => handleSort('submit')}
-                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-4 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-3.5 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
                     >
                       <span>Submit</span>
                       {renderSortIcon('submit')}
@@ -448,20 +509,35 @@ export function InstansiCompetitionSection({
                   </th>
                   <th
                     scope="col"
-                    aria-sort={sortCol === 'rasio' ? sortDir : undefined}
+                    aria-sort={sortCol === 'rasioPendaftar' ? sortDir : undefined}
+                    className="w-40 p-0"
+                  >
+                    <button
+                      type="button"
+                      aria-description="Sortable"
+                      onClick={() => handleSort('rasioPendaftar')}
+                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-3.5 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                    >
+                      <span>Pendaftar : Formasi</span>
+                      {renderSortIcon('rasioPendaftar')}
+                    </button>
+                  </th>
+                  <th
+                    scope="col"
+                    aria-sort={sortCol === 'peluang' ? sortDir : undefined}
                     className="w-36 p-0"
                   >
                     <button
                       type="button"
                       aria-description="Sortable"
-                      onClick={() => handleSort('rasio')}
-                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-4 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
+                      onClick={() => handleSort('peluang')}
+                      className="flex h-full min-h-10 w-full items-center justify-end gap-1.5 px-3.5 py-3 text-right font-semibold hover:bg-slate-100/80 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-inset"
                     >
-                      <span>Rasio Submit</span>
-                      {renderSortIcon('rasio')}
+                      <span>Peluang Lulus</span>
+                      {renderSortIcon('peluang')}
                     </button>
                   </th>
-                  <th scope="col" className="w-40 px-4 py-3 text-left font-semibold">
+                  <th scope="col" className="w-36 px-3.5 py-3 text-left font-semibold">
                     Tingkat Keketatan
                   </th>
                 </tr>
@@ -469,41 +545,54 @@ export function InstansiCompetitionSection({
               <tbody className="divide-y divide-slate-100 text-sm">
                 {filteredAndSortedRows.length === 0 ? (
                   <tr>
-                    <td colSpan={6} className="px-4 py-10 text-center text-sm text-slate-500">
+                    <td colSpan={8} className="px-4 py-10 text-center text-sm text-slate-500">
                       Tidak ada instansi yang cocok dengan pencarian &ldquo;{query}&rdquo;.
                     </td>
                   </tr>
                 ) : (
                   filteredAndSortedRows.map((row) => {
                     const levelMeta = KEKETATAN_BADGE[row.level];
+                    const chancePalette = getChancePalette(row.peluangPct);
                     const submitBarPct = Math.max(
                       Math.round((row.submit / totals.maxSubmit) * 100),
                       2,
                     );
+                    const chanceBarPct = Math.max(Math.round(row.peluangPct), 3);
 
                     return (
                       <tr
                         key={row.rank}
                         className="hover:bg-indigo-50/35 transition-colors align-middle"
                       >
-                        <td className="px-4 py-3.5 text-xs font-bold text-slate-500 tabular-nums">
+                        <td className="px-3.5 py-3.5 text-xs font-bold text-slate-500 tabular-nums">
                           #{row.rank}
                         </td>
-                        <th scope="row" className="px-4 py-3.5 font-semibold text-slate-900">
+                        <th scope="row" className="px-3.5 py-3.5 font-semibold text-slate-900">
                           {row.instansi}
                         </th>
                         <td
+                          data-value={row.formasi}
+                          className="px-3.5 py-3.5 text-right font-bold text-indigo-700 tabular-nums"
+                        >
+                          {numberFmt.format(row.formasi)}
+                        </td>
+                        <td
                           data-value={row.pelamar}
-                          className="px-4 py-3.5 text-right font-medium text-slate-700 tabular-nums"
+                          className="px-3.5 py-3.5 text-right font-medium text-slate-700 tabular-nums"
                         >
                           {numberFmt.format(row.pelamar)}
                         </td>
                         <td
                           data-value={row.submit}
-                          className="px-4 py-3.5 text-right tabular-nums"
+                          className="px-3.5 py-3.5 text-right tabular-nums"
                         >
-                          <div className="font-bold text-slate-900">
-                            {numberFmt.format(row.submit)}
+                          <div className="flex items-baseline justify-end gap-1.5">
+                            <span className="font-bold text-slate-900">
+                              {numberFmt.format(row.submit)}
+                            </span>
+                            <span className="text-[11px] font-medium text-slate-500">
+                              ({percentFmt.format(row.rasioSubmit)}%)
+                            </span>
                           </div>
                           <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
                             <div
@@ -513,12 +602,36 @@ export function InstansiCompetitionSection({
                           </div>
                         </td>
                         <td
-                          data-value={row.rasioSubmit}
-                          className="px-4 py-3.5 text-right font-semibold text-slate-700 tabular-nums"
+                          data-value={row.rasioPendaftar}
+                          className="px-3.5 py-3.5 text-right tabular-nums"
                         >
-                          {percentFmt.format(row.rasioSubmit)}%
+                          <div className="font-bold text-slate-900">
+                            {decimalFmt.format(row.rasioPendaftar)} : 1
+                          </div>
+                          <div className="text-[11px] font-medium text-slate-500">
+                            Submit: {decimalFmt.format(row.rasioSubmitFormasi)} : 1
+                          </div>
                         </td>
-                        <td className="px-4 py-3.5">
+                        <td
+                          data-value={row.peluangPct}
+                          className="px-3.5 py-3.5 text-right tabular-nums"
+                        >
+                          <div className={`font-extrabold ${chancePalette.textClass}`}>
+                            {percentFmt.format(row.peluangPct)}%
+                          </div>
+                          {row.formasi > row.pelamar && (
+                            <div className="text-[10px] font-semibold text-emerald-700">
+                              Pelamar &lt; kuota
+                            </div>
+                          )}
+                          <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                            <div
+                              className={`h-full rounded-full ${chancePalette.barClass}`}
+                              style={{ width: `${chanceBarPct}%` }}
+                            />
+                          </div>
+                        </td>
+                        <td className="px-3.5 py-3.5">
                           <Badge variant={levelMeta.variant}>{row.level}</Badge>
                         </td>
                       </tr>
@@ -529,10 +642,15 @@ export function InstansiCompetitionSection({
             </table>
           </div>
 
-          <p className="mt-3 text-xs text-slate-500">
-            Catatan: Kategori tingkat keketatan (<em>Sangat Ketat</em>, <em>Ketat</em>, <em>Moderat</em>,{' '}
-            <em>Relatif Rendah</em>) merupakan klasifikasi relatif berdasarkan volume pelamar &amp; submit{' '}
-            {DATA_UPDATED_LABEL}. Persaingan aktual tiap formasi juga bergantung pada kuota formasi masing-masing instansi.
+          <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            Catatan: {DATA_UPDATED_LABEL}; data total formasi CPNS 2026 merujuk pengumuman resmi masing-masing
+            instansi &amp; SSCASN BKN. <strong>Pendaftar : Formasi</strong> ={' '}
+            <em>Pelamar ÷ Formasi</em> (perkiraan pesaing memperebutkan 1 kursi), dan{' '}
+            <strong>Peluang Lulus</strong> = <em>(Formasi ÷ Pelamar) × 100%</em> (maksimal 100% jika pelamar
+            sementara masih di bawah kuota). Tingkat keketatan dikelompokkan berdasarkan rasio persaingan:
+            <em> Sangat Ketat</em> (&ge; 25:1), <em>Ketat</em> (10–24,9:1), <em>Moderat</em> (4–9,9:1), dan{' '}
+            <em>Relatif Rendah</em> (&lt; 4:1). Persaingan aktual tiap jabatan bergantung pada kuota spesifik
+            dan kualifikasi pendidikan.
           </p>
         </div>
       </div>
