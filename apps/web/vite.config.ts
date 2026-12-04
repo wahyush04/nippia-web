@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
@@ -13,17 +13,19 @@ export default defineConfig({
   build: {
     sourcemap: false,
     chunkSizeWarningLimit: 600,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'vendor-react': ['react', 'react-dom', 'react-router-dom'],
-          'vendor-query': ['@tanstack/react-query', 'zustand'],
-          'vendor-charts': ['recharts'],
-          'vendor-socket': ['socket.io-client'],
-          'vendor-icons': ['lucide-react'],
+    rollupOptions: isSsrBuild
+      ? undefined
+      : {
+          output: {
+            manualChunks: {
+              'vendor-react': ['react', 'react-dom', 'react-router-dom'],
+              'vendor-query': ['@tanstack/react-query', 'zustand'],
+              'vendor-charts': ['recharts'],
+              'vendor-socket': ['socket.io-client'],
+              'vendor-icons': ['lucide-react'],
+            },
+          },
         },
-      },
-    },
   },
   server: {
     port: 5173,
@@ -39,4 +41,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

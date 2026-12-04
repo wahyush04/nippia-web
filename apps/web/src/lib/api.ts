@@ -16,7 +16,18 @@ export class ApiError extends Error {
   }
 }
 
-let accessTokenMemory: string | null = localStorage.getItem('nippia_access_token');
+function readStorage(key: string): string | null {
+  if (typeof window === 'undefined') return null;
+  return window.localStorage.getItem(key);
+}
+
+function writeStorage(key: string, value: string | null) {
+  if (typeof window === 'undefined') return;
+  if (value === null) window.localStorage.removeItem(key);
+  else window.localStorage.setItem(key, value);
+}
+
+let accessTokenMemory: string | null = readStorage('nippia_access_token');
 let refreshPromise: Promise<string | null> | null = null;
 let unauthorizedHandler: (() => void) | null = null;
 
@@ -26,17 +37,15 @@ export function registerUnauthorizedHandler(handler: () => void) {
 
 export function setAuthTokens(access: string | null, refresh?: string | null) {
   accessTokenMemory = access;
-  if (access) localStorage.setItem('nippia_access_token', access);
-  else localStorage.removeItem('nippia_access_token');
+  writeStorage('nippia_access_token', access);
 
   if (refresh !== undefined) {
-    if (refresh) localStorage.setItem('nippia_refresh_token', refresh);
-    else localStorage.removeItem('nippia_refresh_token');
+    writeStorage('nippia_refresh_token', refresh);
   }
 }
 
 export function getAccessToken() {
-  return accessTokenMemory || localStorage.getItem('nippia_access_token');
+  return accessTokenMemory || readStorage('nippia_access_token');
 }
 
 async function fetchWithTimeout(url: string, options: RequestInit, timeoutMs = DEFAULT_TIMEOUT_MS) {

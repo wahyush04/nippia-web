@@ -20,6 +20,8 @@ import {
   Zap,
 } from 'lucide-react';
 import { PublicLayout } from '../../components/layout/PublicLayout';
+import { InstansiCompetitionSection } from '../../components/public/InstansiCompetitionSection';
+import { TimelineTrackingSection } from '../../components/public/TimelineTrackingSection';
 import { Badge, Button, Card, CardContent } from '../../components/ui';
 import { NippiaLogo } from '../../components/ui/NippiaLogo';
 
@@ -57,7 +59,7 @@ export function LandingPage() {
     },
     {
       icon: Layers,
-      badge: '45 Dek Kartu 3D',
+      badge: '75 Kartu 3D',
       title: 'Kartu Hafalan 3D & 24 Modul Materi',
       desc: 'Hafalkan pasal kunci UUD 1945, 9 nilai antikorupsi, rumus cepat numerik, dan strategi poin 5 TKP melalui flashcard interaktif dan Pusat Materi terstruktur.',
     },
@@ -492,7 +494,13 @@ export function LandingPage() {
         </div>
       </section>
 
-      {/* 6. Alur Belajar 4 Langkah */}
+      {/* 6. Timeline Tracking Seleksi CPNS */}
+      <TimelineTrackingSection id="timeline" />
+
+      {/* 7. Tingkat Keketatan Instansi */}
+      <InstansiCompetitionSection id="keketatan" />
+
+      {/* 8. Alur Belajar 4 Langkah */}
       <section className="border-t border-slate-200 bg-white py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="max-w-2xl">
@@ -569,6 +577,22 @@ export function LandingPage() {
           </div>
         </div>
       </section>
+    </PublicLayout>
+  );
+}
+
+export function TimelinePage() {
+  return (
+    <PublicLayout>
+      <TimelineTrackingSection id="timeline" headingLevel="h1" />
+    </PublicLayout>
+  );
+}
+
+export function KeketatanPage() {
+  return (
+    <PublicLayout>
+      <InstansiCompetitionSection id="keketatan" headingLevel="h1" />
     </PublicLayout>
   );
 }

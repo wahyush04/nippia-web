@@ -1,16 +1,19 @@
 import React, { Suspense, lazy, useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, StaticRouter, useLocation } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useAuthStore } from './stores/authStore';
+import { syncDocumentSeo } from './lib/seo';
 import { LoadingState } from './components/ui';
 import { ErrorBoundary } from './components/ui/ErrorBoundary';
 
 import {
   AboutPage,
   FeaturesPage,
+  KeketatanPage,
   LandingPage,
   PrivacyPage,
   TermsPage,
+  TimelinePage,
 } from './pages/public/PublicPages';
 import {
   ForgotPasswordPage,
@@ -195,22 +198,27 @@ function ProtectedRoute({
   return <>{children}</>;
 }
 
-export function App() {
-  const fetchMe = useAuthStore((s) => s.fetchMe);
+function RouteMetaSync() {
+  const { pathname } = useLocation();
 
   useEffect(() => {
-    fetchMe();
-  }, [fetchMe]);
+    syncDocumentSeo(pathname);
+  }, [pathname]);
 
+  return null;
+}
+
+function AppRoutes() {
   return (
-    <ErrorBoundary>
-      <QueryClientProvider client={queryClient}>
-        <BrowserRouter>
-          <Suspense fallback={<PageLoader />}>
-            <Routes>
+    <>
+      <RouteMetaSync />
+      <Suspense fallback={<PageLoader />}>
+        <Routes>
               {/* Public */}
               <Route path="/" element={<LandingPage />} />
               <Route path="/features" element={<FeaturesPage />} />
+              <Route path="/timeline" element={<TimelinePage />} />
+              <Route path="/keketatan" element={<KeketatanPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/privacy" element={<PrivacyPage />} />
               <Route path="/terms" element={<TermsPage />} />
@@ -301,8 +309,36 @@ export function App() {
 
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
-          </Suspense>
+      </Suspense>
+    </>
+  );
+}
+
+export function App() {
+  const fetchMe = useAuthStore((s) => s.fetchMe);
+
+  useEffect(() => {
+    fetchMe();
+  }, [fetchMe]);
+
+  return (
+    <ErrorBoundary>
+      <QueryClientProvider client={queryClient}>
+        <BrowserRouter>
+          <AppRoutes />
         </BrowserRouter>
+      </QueryClientProvider>
+    </ErrorBoundary>
+  );
+}
+
+export function StaticApp({ location }: { location: string }) {
+  return (
+    <ErrorBoundary>
+      <QueryClientProvider client={queryClient}>
+        <StaticRouter location={location}>
+          <AppRoutes />
+        </StaticRouter>
       </QueryClientProvider>
     </ErrorBoundary>
   );

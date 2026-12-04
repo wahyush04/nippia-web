@@ -16,9 +16,15 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             <NippiaLogo variant="wordmark" size="md" showSubtitle />
           </Link>
 
-          <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+          <nav aria-label="Navigasi Utama" className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
             <Link to="/features" className="hover:text-slate-900 transition-colors">
               Fitur
+            </Link>
+            <Link to="/timeline" className="hover:text-slate-900 transition-colors">
+              Timeline Tracking
+            </Link>
+            <Link to="/keketatan" className="hover:text-slate-900 transition-colors">
+              Keketatan Instansi
             </Link>
             <Link to="/about" className="hover:text-slate-900 transition-colors">
               Tentang Kami
@@ -54,6 +60,30 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             )}
           </div>
         </div>
+
+        <nav
+          aria-label="Navigasi Mobile"
+          className="flex items-center gap-4 overflow-x-auto border-t border-slate-100 px-4 py-2 text-xs font-medium text-slate-600 md:hidden"
+        >
+          <Link to="/features" className="shrink-0 hover:text-slate-900 transition-colors">
+            Fitur
+          </Link>
+          <Link to="/timeline" className="shrink-0 text-indigo-700 font-semibold hover:text-indigo-900 transition-colors">
+            Timeline Tracking
+          </Link>
+          <Link to="/keketatan" className="shrink-0 text-indigo-700 font-semibold hover:text-indigo-900 transition-colors">
+            Keketatan Instansi
+          </Link>
+          <Link to="/about" className="shrink-0 hover:text-slate-900 transition-colors">
+            Tentang Kami
+          </Link>
+          <Link to="/privacy" className="shrink-0 hover:text-slate-900 transition-colors">
+            Privasi
+          </Link>
+          <Link to="/terms" className="shrink-0 hover:text-slate-900 transition-colors">
+            Ketentuan
+          </Link>
+        </nav>
       </header>
 
       <main className="flex-1">{children}</main>
@@ -105,6 +135,12 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
               <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs font-medium text-slate-600">
                 <Link to="/features" className="hover:text-slate-900 transition-colors">
                   Fitur
+                </Link>
+                <Link to="/timeline" className="hover:text-slate-900 transition-colors">
+                  Timeline Tracking
+                </Link>
+                <Link to="/keketatan" className="hover:text-slate-900 transition-colors">
+                  Keketatan Instansi
                 </Link>
                 <Link to="/about" className="hover:text-slate-900 transition-colors">
                   Tentang

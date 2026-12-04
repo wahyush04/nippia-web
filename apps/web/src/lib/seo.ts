@@ -1,0 +1,189 @@
+export const SITE_URL = 'https://nippia.my.id';
+
+export interface RouteSeoMeta {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  robots: string;
+  ogTitle: string;
+  ogDescription: string;
+}
+
+const DEFAULT_SEO: RouteSeoMeta = {
+  title: 'Nippia — SKD Master | Platform Persiapan CPNS SKD Terstruktur',
+  description:
+    'Nippia — SKD Master adalah platform latihan dan simulasi CAT CPNS SKD (TWK, TIU, TKP) terstruktur dengan 600+ soal pembahasan lengkap, Campaign bertahap, Tryout Live Akbar, dan analitik kelemahan 24 topik.',
+  canonicalPath: '/',
+  robots: 'index, follow',
+  ogTitle: 'Nippia — SKD Master | Platform Persiapan CPNS SKD Terstruktur',
+  ogDescription:
+    'Latihan harian adaptif, Campaign bertahap, 24 topik kisi-kisi BKN, simulasi CAT 110 soal, dan Tryout Live Akbar serentak.',
+};
+
+const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
+  '/': DEFAULT_SEO,
+  '/features': {
+    title: 'Fitur Lengkap — Nippia SKD Master | Campaign, Simulasi CAT & Live Akbar',
+    description:
+      'Jelajahi fitur Nippia — SKD Master: 24 topik TWK, TIU, TKP sesuai kisi-kisi, Campaign 10 soal/unit, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan Kartu Hafalan 3D.',
+    canonicalPath: '/features',
+    robots: 'index, follow',
+    ogTitle: 'Fitur Lengkap — Nippia SKD Master',
+    ogDescription:
+      'Campaign harian, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan 75 Kartu Hafalan 3D untuk persiapan CPNS SKD.',
+  },
+  '/timeline': {
+    title: 'Timeline Tracking Seleksi CPNS 2026–2027 — Nippia SKD Master',
+    description:
+      'Pantau jadwal dan status terkini 15 tahapan seleksi CPNS/ASN 2026–2027 mulai dari pengumuman lowongan, pendaftaran, SKD, SKB, hingga pengisian DRH.',
+    canonicalPath: '/timeline',
+    robots: 'index, follow',
+    ogTitle: 'Timeline Tracking Seleksi CPNS 2026–2027 — Nippia SKD Master',
+    ogDescription:
+      'Daftar lengkap 15 tahapan jadwal seleksi ASN/CPNS 2026–2027 beserta status berlangsung, akan datang, dan selesai.',
+  },
+  '/keketatan': {
+    title: 'Tingkat Keketatan & Jumlah Pelamar Per Instansi 2026 — Nippia SKD Master',
+    description:
+      'Data jumlah pelamar, jumlah submit, rasio submit, dan tingkat keketatan 22 instansi hingga 4 Desember 2026 pukul 11.00 WIB.',
+    canonicalPath: '/keketatan',
+    robots: 'index, follow',
+    ogTitle: 'Tingkat Keketatan Instansi 2026 — Nippia SKD Master',
+    ogDescription:
+      'Perbandingan pelamar, submit, dan tingkat kepadatan persaingan di 22 kementerian dan lembaga negara.',
+  },
+  '/about': {
+    title: 'Tentang Nippia — SKD Master | Misi & Pernyataan Independensi',
+    description:
+      'Pelajari misi Nippia — SKD Master dalam membantu persiapan mandiri calon ASN menghadapi seleksi CPNS SKD secara terukur, berbasis data, dan independen.',
+    canonicalPath: '/about',
+    robots: 'index, follow',
+    ogTitle: 'Tentang Nippia — SKD Master',
+    ogDescription:
+      'Platform pembelajaran mandiri independen untuk persiapan CPNS SKD (TWK, TIU, TKP) berbasis analitik kelemahan dan latihan terstruktur.',
+  },
+  '/privacy': {
+    title: 'Kebijakan Privasi — Nippia SKD Master',
+    description:
+      'Kebijakan Privasi Nippia — SKD Master mengenai pengumpulan, keamanan, dan kontrol data pribadi pengguna platform persiapan CPNS SKD.',
+    canonicalPath: '/privacy',
+    robots: 'index, follow',
+    ogTitle: 'Kebijakan Privasi — Nippia SKD Master',
+    ogDescription:
+      'Informasi pengelolaan dan perlindungan data pribadi pengguna di platform Nippia — SKD Master.',
+  },
+  '/terms': {
+    title: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
+    description:
+      'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master (nippia.my.id).',
+    canonicalPath: '/terms',
+    robots: 'index, follow',
+    ogTitle: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
+    ogDescription:
+      'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro, dan kebijakan pengembalian layanan.',
+  },
+  '/terms-and-conditions': {
+    title: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
+    description:
+      'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master (nippia.my.id).',
+    canonicalPath: '/terms',
+    robots: 'index, follow',
+    ogTitle: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
+    ogDescription:
+      'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro, dan kebijakan pengembalian layanan.',
+  },
+  '/login': {
+    title: 'Masuk Akun — Nippia SKD Master',
+    description:
+      'Masuk ke akun Nippia — SKD Master untuk melanjutkan Campaign harian, Simulasi CAT, dan analitik persiapan CPNS SKD Anda.',
+    canonicalPath: '/login',
+    robots: 'noindex, follow',
+    ogTitle: 'Masuk Akun — Nippia SKD Master',
+    ogDescription: 'Masuk ke platform persiapan CPNS SKD Nippia — SKD Master.',
+  },
+  '/register': {
+    title: 'Daftar Gratis — Nippia SKD Master',
+    description:
+      'Buat akun gratis di Nippia — SKD Master dan mulai latihan CPNS SKD (TWK, TIU, TKP) secara terstruktur.',
+    canonicalPath: '/register',
+    robots: 'noindex, follow',
+    ogTitle: 'Daftar Gratis — Nippia SKD Master',
+    ogDescription: 'Daftar gratis untuk memulai persiapan CPNS SKD bersama Nippia.',
+  },
+  '/forgot-password': {
+    title: 'Lupa Kata Sandi — Nippia SKD Master',
+    description: 'Pulihkan akses akun Nippia — SKD Master Anda melalui tautan atur ulang kata sandi.',
+    canonicalPath: '/forgot-password',
+    robots: 'noindex, follow',
+    ogTitle: 'Lupa Kata Sandi — Nippia SKD Master',
+    ogDescription: 'Atur ulang kata sandi akun Nippia — SKD Master.',
+  },
+  '/reset-password': {
+    title: 'Atur Ulang Kata Sandi — Nippia SKD Master',
+    description: 'Buat kata sandi baru untuk akun Nippia — SKD Master Anda.',
+    canonicalPath: '/reset-password',
+    robots: 'noindex, follow',
+    ogTitle: 'Atur Ulang Kata Sandi — Nippia SKD Master',
+    ogDescription: 'Perbarui kata sandi akun Nippia — SKD Master.',
+  },
+};
+
+export const PRERENDER_ROUTES = [
+  '/',
+  '/features',
+  '/timeline',
+  '/keketatan',
+  '/about',
+  '/privacy',
+  '/terms',
+  '/terms-and-conditions',
+  '/login',
+  '/register',
+] as const;
+
+export function getRouteSeo(pathname: string): RouteSeoMeta {
+  const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname || '/';
+  const matched = ROUTE_SEO_MAP[normalized];
+  if (matched) return matched;
+
+  return {
+    ...DEFAULT_SEO,
+    canonicalPath: '/',
+    robots: 'noindex, nofollow',
+  };
+}
+
+function upsertMetaTag(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
+  let el = document.head.querySelector<HTMLMetaElement>(selector);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attrName, attrValue);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
+function upsertCanonicalLink(href: string) {
+  let el = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!el) {
+    el = document.createElement('link');
+    el.setAttribute('rel', 'canonical');
+    document.head.appendChild(el);
+  }
+  el.setAttribute('href', href);
+}
+
+export function syncDocumentSeo(pathname: string): void {
+  if (typeof document === 'undefined') return;
+
+  const meta = getRouteSeo(pathname);
+  const canonicalUrl = `${SITE_URL}${meta.canonicalPath}`;
+
+  document.title = meta.title;
+  upsertCanonicalLink(canonicalUrl);
+  upsertMetaTag('meta[name="description"]', 'name', 'description', meta.description);
+  upsertMetaTag('meta[name="robots"]', 'name', 'robots', meta.robots);
+  upsertMetaTag('meta[property="og:title"]', 'property', 'og:title', meta.ogTitle);
+  upsertMetaTag('meta[property="og:description"]', 'property', 'og:description', meta.ogDescription);
+  upsertMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+}
