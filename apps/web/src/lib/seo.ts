@@ -27,7 +27,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Jelajahi fitur Nippia — SKD Master: 24 topik TWK, TIU, TKP sesuai kisi-kisi, Campaign 10 soal/unit, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan Kartu Hafalan 3D.',
     canonicalPath: '/features',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Fitur Lengkap — Nippia SKD Master',
     ogDescription:
       'Campaign harian, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan 75 Kartu Hafalan 3D untuk persiapan CPNS SKD.',
@@ -37,7 +37,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Pantau jadwal dan status terkini 15 tahapan seleksi CPNS/ASN 2026–2027 mulai dari pengumuman lowongan, pendaftaran, SKD, SKB, hingga pengisian DRH.',
     canonicalPath: '/timeline',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Timeline Tracking Seleksi CPNS 2026–2027 — Nippia SKD Master',
     ogDescription:
       'Daftar lengkap 15 tahapan jadwal seleksi ASN/CPNS 2026–2027 beserta status berlangsung, akan datang, dan selesai.',
@@ -47,7 +47,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Data total formasi CPNS 2026, jumlah pelamar, jumlah submit, rasio pendaftar vs formasi, dan peluang kelulusan di 22 instansi hingga 4 Desember 2026.',
     canonicalPath: '/keketatan',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Formasi & Tingkat Keketatan Instansi CPNS 2026 — Nippia SKD Master',
     ogDescription:
       'Bandingkan kuota formasi, jumlah pendaftar, rasio keketatan, dan rasio peluang kelulusan di 22 kementerian dan lembaga negara.',
@@ -57,7 +57,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Pelajari misi Nippia — SKD Master dalam membantu persiapan mandiri calon ASN menghadapi seleksi CPNS SKD secara terukur, berbasis data, dan independen.',
     canonicalPath: '/about',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Tentang Nippia — SKD Master',
     ogDescription:
       'Platform pembelajaran mandiri independen untuk persiapan CPNS SKD (TWK, TIU, TKP) berbasis analitik kelemahan dan latihan terstruktur.',
@@ -67,7 +67,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Kebijakan Privasi Nippia — SKD Master mengenai pengumpulan, keamanan, dan kontrol data pribadi pengguna platform persiapan CPNS SKD.',
     canonicalPath: '/privacy',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Kebijakan Privasi — Nippia SKD Master',
     ogDescription:
       'Informasi pengelolaan dan perlindungan data pribadi pengguna di platform Nippia — SKD Master.',
@@ -77,7 +77,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master (nippia.my.id).',
     canonicalPath: '/terms',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
     ogDescription:
       'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro, dan kebijakan pengembalian layanan.',
@@ -87,7 +87,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master (nippia.my.id).',
     canonicalPath: '/terms',
-    robots: 'index, follow',
+    robots: 'noindex, follow',
     ogTitle: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
     ogDescription:
       'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro, dan kebijakan pengembalian layanan.',
