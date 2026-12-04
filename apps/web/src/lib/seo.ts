@@ -37,7 +37,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Pantau jadwal dan status terkini 15 tahapan seleksi CPNS/ASN 2026–2027 mulai dari pengumuman lowongan, pendaftaran, SKD, SKB, hingga pengisian DRH.',
     canonicalPath: '/timeline',
-    robots: 'noindex, follow',
+    robots: 'index, follow',
     ogTitle: 'Timeline Tracking Seleksi CPNS 2026–2027 — Nippia SKD Master',
     ogDescription:
       'Daftar lengkap 15 tahapan jadwal seleksi ASN/CPNS 2026–2027 beserta status berlangsung, akan datang, dan selesai.',
@@ -47,7 +47,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     description:
       'Data total formasi CPNS 2026, jumlah pelamar, jumlah submit, rasio pendaftar vs formasi, dan peluang kelulusan di 22 instansi hingga 4 Desember 2026.',
     canonicalPath: '/keketatan',
-    robots: 'noindex, follow',
+    robots: 'index, follow',
     ogTitle: 'Formasi & Tingkat Keketatan Instansi CPNS 2026 — Nippia SKD Master',
     ogDescription:
       'Bandingkan kuota formasi, jumlah pendaftar, rasio keketatan, dan rasio peluang kelulusan di 22 kementerian dan lembaga negara.',
