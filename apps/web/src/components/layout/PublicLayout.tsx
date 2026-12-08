@@ -23,6 +23,9 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             <Link to="/features" className="whitespace-nowrap hover:text-slate-900 transition-colors">
               Fitur
             </Link>
+            <Link to="/kisi-kisi" className="whitespace-nowrap hover:text-slate-900 transition-colors">
+              Kisi-Kisi 2026
+            </Link>
             <Link to="/timeline" className="whitespace-nowrap hover:text-slate-900 transition-colors">
               Timeline
             </Link>
@@ -64,6 +67,9 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
           </Link>
           <Link to="/features" className="shrink-0 hover:text-slate-900 transition-colors">
             Fitur
+          </Link>
+          <Link to="/kisi-kisi" className="shrink-0 text-indigo-700 font-semibold hover:text-indigo-900 transition-colors">
+            Kisi-Kisi 2026
           </Link>
           <Link to="/timeline" className="shrink-0 text-indigo-700 font-semibold hover:text-indigo-900 transition-colors">
             Timeline
@@ -180,11 +186,14 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
                 <Link to="/contact" className="hover:text-slate-900 transition-colors">
                   Kontak
                 </Link>
-                <Link to="/timeline" className="hover:text-slate-900 transition-colors">
-                  Timeline
+                <Link to="/kisi-kisi" className="hover:text-slate-900 transition-colors">
+                  Kisi-Kisi SKD 2026
                 </Link>
                 <Link to="/refund" className="hover:text-slate-900 transition-colors">
                   Kebijakan Refund
+                </Link>
+                <Link to="/timeline" className="hover:text-slate-900 transition-colors">
+                  Timeline
                 </Link>
                 <Link to="/keketatan" className="hover:text-slate-900 transition-colors">
                   Keketatan Instansi

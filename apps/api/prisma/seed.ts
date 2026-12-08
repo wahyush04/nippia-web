@@ -99,7 +99,7 @@ async function main() {
     topicMap.set(t.slug, { id: upserted.id, subjectId });
   }
 
-  // 3. Questions (Paket 1–5 + Top-up Topik + 90 TIU Figural PDF = 642 published SKD questions)
+  // 3. Questions (Paket 1–5 + Top-up Topik + 90 TIU Figural PDF + 40 Berhitung Setara + 45 Kisi-Kisi + 40 Matriks 3×3 + 40 Kecukupan Data + 30 Kombinasi Tabel)
   const questionSources: Array<{ file: string; packageCode: string }> = [
     { file: 'twk.json', packageCode: 'PAKET_1' },
     { file: 'tiu.json', packageCode: 'PAKET_1' },
@@ -120,7 +120,12 @@ async function main() {
     { file: 'pdf-figural.json', packageCode: 'PDF_FIGURAL' },
     { file: 'topup-2026-twk.json', packageCode: 'TOPUP_2026' },
     { file: 'topup-2026-tiu.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu-berhitung-setara.json', packageCode: 'TOPUP_2026' },
     { file: 'topup-2026-tiu-tabel.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu-matriks-angka.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu-kecukupan-data.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-tiu-kombinasi-tabel.json', packageCode: 'TOPUP_2026' },
+    { file: 'topup-2026-kisi-lengkap.json', packageCode: 'TOPUP_2026' },
     { file: 'topup-2026-tkp.json', packageCode: 'TOPUP_2026' },
   ];
   let totalQuestions = 0;

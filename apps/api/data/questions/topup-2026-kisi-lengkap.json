@@ -1,0 +1,3305 @@
+[
+  {
+    "id": "TIU-PQ3-001",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Persentase & Pecahan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Diketahui tiga besaran kuantitatif:\nP = 37,5% dari 64\nQ = 3/5 dari 45\nR = 0,25 × 96\nKesimpulan yang tepat mengenai hubungan P, Q, dan R adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P = R dan R < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 24, R = 24, dan Q = 27, sehingga P = R < Q."
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R bernilai 24 (sama dengan P), bukan lebih besar dari Q (27)."
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 27 justru lebih besar daripada P = R = 24."
+      },
+      {
+        "key": "D",
+        "text": "P = Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P (24) tidak sama dengan Q (27), dan R (24) tidak lebih besar dari Q."
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P dan R bernilai sama persis, yaitu 24."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Ubah 37,5% menjadi pecahan 3/8 → P = (3/8) × 64 = 24.",
+        "Hitung Q = (3/5) × 45 = 27.",
+        "Ubah 0,25 menjadi 1/4 → R = (1/4) × 96 = 24.",
+        "Diperoleh P = R = 24 dan Q = 27, maka P = R dan R < Q."
+      ],
+      "correctReason": "Tepat: P = 24, R = 24, dan Q = 27, sehingga P = R < Q.",
+      "distractorAnalysis": {
+        "B": "Keliru: R bernilai 24 (sama dengan P), bukan lebih besar dari Q (27).",
+        "C": "Keliru: Q = 27 justru lebih besar daripada P = R = 24.",
+        "D": "Keliru: P (24) tidak sama dengan Q (27), dan R (24) tidak lebih besar dari Q.",
+        "E": "Keliru: P dan R bernilai sama persis, yaitu 24."
+      },
+      "quickTrick": "Hafalan pecahan sakti: 37,5% = 3/8 dan 0,25 = 1/4 membuat perhitungan selesai dalam 15 detik.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-002",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Aritmetika & Operasi Campuran",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Diberikan tiga kuantitas berikut:\nP = (18² − 12²) / 6\nQ = √144 + 2⁴\nR = 5 × 12 − 32\nManakah pernyataan perbandingan yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P = 30 merupakan nilai terbesar di antara ketiganya."
+      },
+      {
+        "key": "B",
+        "text": "Q < R < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q dan R bernilai sama persis, yaitu 28."
+      },
+      {
+        "key": "C",
+        "text": "Q = R dan R < P",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 30, Q = 28, dan R = 28, sehingga Q = R dan R < P."
+      },
+      {
+        "key": "D",
+        "text": "P = R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P (30) lebih besar daripada R dan Q (keduanya 28)."
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 28 lebih kecil daripada P = 30 dan sama dengan R."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Gunakan selisih kuadrat: P = (18 + 12)(18 − 12) / 6 = (30 × 6) / 6 = 30.",
+        "Hitung Q = 12 + 16 = 28.",
+        "Hitung R = 60 − 32 = 28.",
+        "Maka Q = R = 28 < P = 30."
+      ],
+      "correctReason": "Tepat: P = 30, Q = 28, dan R = 28, sehingga Q = R dan R < P.",
+      "distractorAnalysis": {
+        "A": "Keliru: P = 30 merupakan nilai terbesar di antara ketiganya.",
+        "B": "Keliru: Q dan R bernilai sama persis, yaitu 28.",
+        "D": "Keliru: P (30) lebih besar daripada R dan Q (keduanya 28).",
+        "E": "Keliru: Q = 28 lebih kecil daripada P = 30 dan sama dengan R."
+      },
+      "quickTrick": "Gunakan a² − b² = (a + b)(a − b) untuk mencoret pembagi 6 pada P tanpa mengkuadratkan 18² dan 12².",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-003",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Kecepatan, Jarak, dan Waktu",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Tiga kurir mengirimkan paket pada rute berbeda:\n• P = kecepatan rata-rata Kurir A menempuh 135 km dalam 2 jam 15 menit (km/jam).\n• Q = kecepatan rata-rata Kurir B menempuh 160 km dalam 2 jam 30 menit (km/jam).\n• R = kecepatan rata-rata Kurir C menempuh 110 km dalam 1 jam 40 menit (km/jam).\nUrutan yang benar dari kecepatan terendah ke tertinggi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < P < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kecepatan Q (64 km/jam) lebih tinggi dari P (60 km/jam)."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kecepatan R (66 km/jam) lebih tinggi dari Q (64 km/jam)."
+      },
+      {
+        "key": "C",
+        "text": "R < Q < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: urutan tersebut terbalik dari nilai sebenarnya (60 < 64 < 66)."
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P merupakan kurir dengan kecepatan paling rendah (60 km/jam)."
+      },
+      {
+        "key": "E",
+        "text": "P < Q < R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 60 km/jam, Q = 64 km/jam, dan R = 66 km/jam."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "P = 135 ÷ 2,25 = 135 ÷ (9/4) = 15 × 4 = 60 km/jam.",
+        "Q = 160 ÷ 2,5 = 160 ÷ (5/2) = 32 × 2 = 64 km/jam.",
+        "R = 110 ÷ (1 2/3) = 110 ÷ (5/3) = 22 × 3 = 66 km/jam.",
+        "Urutan terendah ke tertinggi: P (60) < Q (64) < R (66)."
+      ],
+      "correctReason": "Tepat: P = 60 km/jam, Q = 64 km/jam, dan R = 66 km/jam.",
+      "distractorAnalysis": {
+        "A": "Keliru: kecepatan Q (64 km/jam) lebih tinggi dari P (60 km/jam).",
+        "B": "Keliru: kecepatan R (66 km/jam) lebih tinggi dari Q (64 km/jam).",
+        "C": "Keliru: urutan tersebut terbalik dari nilai sebenarnya (60 < 64 < 66).",
+        "D": "Keliru: P merupakan kurir dengan kecepatan paling rendah (60 km/jam)."
+      },
+      "quickTrick": "Ubah menit ke pecahan jam (15 menit = 1/4, 30 menit = 1/2, 40 menit = 2/3), lalu balik pembaginya jadi perkalian.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-004",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Geometri Dasar",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan tiga besaran bangun datar berikut:\n• P = luas persegi dengan keliling 48 cm (dalam cm²).\n• Q = luas persegi panjang berukuran 16 cm × 9 cm (dalam cm²).\n• R = luas segitiga siku-siku dengan panjang sisi siku-siku 18 cm dan 15 cm (dalam cm²).\nHubungan yang tepat antara P, Q, dan R adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R = 135 cm² lebih kecil daripada P dan Q (144 cm²)."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P dan Q bernilai sama besar (144 cm²)."
+      },
+      {
+        "key": "C",
+        "text": "Q < R < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = P = 144 cm², bukan lebih kecil dari R."
+      },
+      {
+        "key": "D",
+        "text": "P = R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P = 144 cm² sedangkan R = 135 cm²."
+      },
+      {
+        "key": "E",
+        "text": "R < P dan P = Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 144 cm², Q = 144 cm², dan R = 135 cm², maka R < P = Q."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Keliling persegi 48 cm → sisi s = 48 ÷ 4 = 12 cm → P = 12 × 12 = 144 cm².",
+        "Q = 16 × 9 = 144 cm².",
+        "R = 1/2 × 18 × 15 = 9 × 15 = 135 cm².",
+        "Maka R (135) < P (144) = Q (144)."
+      ],
+      "correctReason": "Tepat: P = 144 cm², Q = 144 cm², dan R = 135 cm², maka R < P = Q.",
+      "distractorAnalysis": {
+        "A": "Keliru: R = 135 cm² lebih kecil daripada P dan Q (144 cm²).",
+        "B": "Keliru: P dan Q bernilai sama besar (144 cm²).",
+        "C": "Keliru: Q = P = 144 cm², bukan lebih kecil dari R.",
+        "D": "Keliru: P = 144 cm² sedangkan R = 135 cm²."
+      },
+      "quickTrick": "Jangan lupa faktor 1/2 pada luas segitiga siku-siku: R = 9 × 15 = 135, sedikit di bawah 12² = 144.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-005",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Diskon & Aritmetika Sosial",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tiga paket barang ditawarkan dengan harga bersih berbeda:\n• P = harga akhir jaket Rp400.000 setelah diskon bertingkat 20% + 10%.\n• Q = harga akhir sepatu Rp450.000 setelah diskon tunggal 36%.\n• R = harga akhir tas Rp360.000 setelah diskon tunggal 20%.\nManakah kesimpulan yang benar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: diskon bertingkat 20% + 10% setara total diskon 28% (bayar 72% × Rp400.000 = Rp288.000), sama dengan Q dan R."
+      },
+      {
+        "key": "B",
+        "text": "Q < P < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 64% × Rp450.000 = Rp288.000, tidak lebih murah dari P maupun R."
+      },
+      {
+        "key": "C",
+        "text": "P = Q = R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: ketiganya menghasilkan harga bersih yang sama persis, yaitu Rp288.000."
+      },
+      {
+        "key": "D",
+        "text": "R < P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 80% × Rp360.000 = Rp288.000, tepat sama dengan P dan Q."
+      },
+      {
+        "key": "E",
+        "text": "P = R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q juga bernilai Rp288.000."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "P: Bayar 80% × 90% = 72% dari Rp400.000 = Rp288.000.",
+        "Q: Bayar (100% − 36%) = 64% dari Rp450.000 = 0,64 × 450.000 = Rp288.000.",
+        "R: Bayar (100% − 20%) = 80% dari Rp360.000 = Rp288.000.",
+        "Ketiga besaran memiliki nilai akhir yang sama persis: P = Q = R."
+      ],
+      "correctReason": "Tepat: ketiganya menghasilkan harga bersih yang sama persis, yaitu Rp288.000.",
+      "distractorAnalysis": {
+        "A": "Keliru: diskon bertingkat 20% + 10% setara total diskon 28% (bayar 72% × Rp400.000 = Rp288.000), sama dengan Q dan R.",
+        "B": "Keliru: 64% × Rp450.000 = Rp288.000, tidak lebih murah dari P maupun R.",
+        "D": "Keliru: 80% × Rp360.000 = Rp288.000, tepat sama dengan P dan Q.",
+        "E": "Keliru: Q juga bernilai Rp288.000."
+      },
+      "quickTrick": "Diskon 20% + 10% bukan diskon 30%, melainkan bayar 0,8 × 0,9 = 72%. Kalikan langsung ke harga awal!",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-006",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Aljabar Variabel Terbatas",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Diketahui x adalah bilangan bulat dengan syarat 1 < x < 5.\nDidefinisikan tiga besaran:\nP = x²\nQ = 4x − 2\nR = 2x + 3\nKesimpulan yang PASTI benar untuk setiap nilai x yang memenuhi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: hanya berlaku untuk x = 2 (4 < 6 < 7), tetapi gagal saat x = 4 (R = 11 < Q = 14 < P = 16)."
+      },
+      {
+        "key": "B",
+        "text": "R < Q < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: hanya berlaku untuk x = 4, gagal saat x = 2 dan x = 3."
+      },
+      {
+        "key": "C",
+        "text": "P + Q < 2R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: saat x = 4, P + Q = 16 + 14 = 30 > 2R = 22."
+      },
+      {
+        "key": "D",
+        "text": "P + R < 2Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: untuk x = 2 (11 < 12), x = 3 (18 < 20), dan x = 4 (27 < 28), selalu berlaku P + R < 2Q."
+      },
+      {
+        "key": "E",
+        "text": "Q > R untuk semua nilai x",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: saat x = 2, Q = 6 justru lebih kecil daripada R = 7."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Daftar semua bilangan bulat yang memenuhi 1 < x < 5, yaitu x ∈ {2, 3, 4}.",
+        "Uji x = 2 → P = 4, Q = 6, R = 7 (di sini P + R = 11 < 2Q = 12).",
+        "Uji x = 3 → P = 9, Q = 10, R = 9 (P + R = 18 < 2Q = 20).",
+        "Uji x = 4 → P = 16, Q = 14, R = 11 (P + R = 27 < 2Q = 28).",
+        "Satu-satunya ketaksamaan yang selalu konsisten di ketiga titik adalah P + R < 2Q."
+      ],
+      "correctReason": "Tepat: untuk x = 2 (11 < 12), x = 3 (18 < 20), dan x = 4 (27 < 28), selalu berlaku P + R < 2Q.",
+      "distractorAnalysis": {
+        "A": "Keliru: hanya berlaku untuk x = 2 (4 < 6 < 7), tetapi gagal saat x = 4 (R = 11 < Q = 14 < P = 16).",
+        "B": "Keliru: hanya berlaku untuk x = 4, gagal saat x = 2 dan x = 3.",
+        "C": "Keliru: saat x = 4, P + Q = 16 + 14 = 30 > 2R = 22.",
+        "E": "Keliru: saat x = 2, Q = 6 justru lebih kecil daripada R = 7."
+      },
+      "quickTrick": "Bentuk P + R − 2Q = x² − 6x + 7 = (x − 3)² − 2; untuk x ∈ {2,3,4}, nilainya bernilai −1 atau −2 (selalu negatif).",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-007",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Rata-Rata & Statistika",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Data nilai tiga kelompok pelatihan adalah:\n• P = rata-rata nilai 4 peserta yang nilainya 78, 82, 86, dan 90.\n• Q = median dari tujuh data: 92, 74, 85, 81, 88, 79, 86.\n• R = jangkauan (selisih nilai tertinggi dan terendah) ditambah 66 dari himpunan Q.\nHubungan yang tepat antara P, Q, dan R adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P = R dan R < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 84, R = 84, dan Q = 85, sehingga P = R < Q."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R = (92 − 74) + 66 = 84, sama dengan P (84)."
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 85 sedikit lebih tinggi daripada P dan R (84)."
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 85 lebih besar daripada R = 84."
+      },
+      {
+        "key": "E",
+        "text": "P = Q = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 85 berbeda 1 poin dari P dan R (84)."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "P (barisan aritmetika simetris 78, 82, 86, 90) → rata-rata = (82 + 86) / 2 = 84.",
+        "Urutkan data Q: 74, 79, 81, 85, 86, 88, 92 → data ke-4 (median) = 85.",
+        "R = (92 − 74) + 66 = 18 + 66 = 84.",
+        "Jadi P = R = 84 dan R < Q = 85."
+      ],
+      "correctReason": "Tepat: P = 84, R = 84, dan Q = 85, sehingga P = R < Q.",
+      "distractorAnalysis": {
+        "B": "Keliru: R = (92 − 74) + 66 = 84, sama dengan P (84).",
+        "C": "Keliru: Q = 85 sedikit lebih tinggi daripada P dan R (84).",
+        "D": "Keliru: Q = 85 lebih besar daripada R = 84.",
+        "E": "Keliru: Q = 85 berbeda 1 poin dari P dan R (84)."
+      },
+      "quickTrick": "Jangan lupa mengurutkan data sebelum mencari median, dan gunakan nilai tengah untuk rata-rata barisan berjarak tetap.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-008",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Rasio Berantai 3 Variabel",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Diketahui rasio umur tiga pegawai tahun ini memenuhi A : B = 3 : 4 dan B : C = 6 : 5. Jika jumlah umur A, B, dan C adalah 124 tahun, definisikan:\nP = umur A\nQ = selisih umur B dan C\nR = umur C − 1 tahun\nUrutan nilai dari yang terkecil ke terbesar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: umur A (36) lebih muda daripada umur C (40)."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: A = 36, C = 40, dan rata-rata B serta C = (48 + 40)/2 = 44, maka P (36) < R (40) < Q (44)."
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q (44) lebih besar daripada R (40)."
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: justru P paling kecil dan Q paling besar."
+      },
+      {
+        "key": "E",
+        "text": "P = R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P (36) tidak sama dengan R (40)."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Samakan rasio perantara B (KPK dari 4 dan 6 adalah 12): A : B : C = 9 : 12 : 10.",
+        "Total rasio = 9 + 12 + 10 = 31 bagian bernilai 124 tahun → 1 bagian = 4 tahun.",
+        "A = 9 × 4 = 36, B = 12 × 4 = 48, C = 10 × 4 = 40.",
+        "Maka P = 36, R = 40, dan Q = (48 + 40) / 2 = 44 → P < R < Q."
+      ],
+      "correctReason": "Tepat: A = 36, C = 40, dan rata-rata B serta C = (48 + 40)/2 = 44, maka P (36) < R (40) < Q (44).",
+      "distractorAnalysis": {
+        "A": "Keliru: umur A (36) lebih muda daripada umur C (40).",
+        "C": "Keliru: Q (44) lebih besar daripada R (40).",
+        "D": "Keliru: justru P paling kecil dan Q paling besar.",
+        "E": "Keliru: P (36) tidak sama dengan R (40)."
+      },
+      "quickTrick": "Samakan rasio penghubung B ke KPK-nya (12) untuk mendapat perbandingan tunggal A : B : C = 9 : 12 : 10.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-009",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Peluang & Kombinatorik",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah kotak berisi 5 bola merah, 3 bola biru, dan 2 bola hijau. Akan diambil 2 bola sekaligus secara acak.\n• P = peluang terambil keduanya bola merah.\n• Q = peluang terambil 1 merah dan 1 biru.\n• R = peluang terambil keduanya bola bukan hijau.\nUrutan nilai peluang yang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < P < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: banyak cara 1 merah + 1 biru (15) lebih besar dari 2 merah (10)."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R (28/45) merupakan peluang terbesar karena mencakup 8 bola non-hijau."
+      },
+      {
+        "key": "C",
+        "text": "R < Q < P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: urutan peluang tersebut terbalik."
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 10/45, Q = 15/45, dan R = 28/45, sehingga P < Q < R."
+      },
+      {
+        "key": "E",
+        "text": "P = Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 10/45 tidak sama dengan 15/45."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Karena seluruh kejadian memakai ruang sampel sama n(S) = C(10, 2) = 45, cukup bandingkan pembilangnya:",
+        "Pembilang P (2 merah) = C(5, 2) = 10.",
+        "Pembilang Q (1 merah, 1 biru) = 5 × 3 = 15.",
+        "Pembilang R (2 bola bukan hijau, dari 8 bola non-hijau) = C(8, 2) = 28.",
+        "Karena 10 < 15 < 28, maka P < Q < R."
+      ],
+      "correctReason": "Tepat: P = 10/45, Q = 15/45, dan R = 28/45, sehingga P < Q < R.",
+      "distractorAnalysis": {
+        "A": "Keliru: banyak cara 1 merah + 1 biru (15) lebih besar dari 2 merah (10).",
+        "B": "Keliru: R (28/45) merupakan peluang terbesar karena mencakup 8 bola non-hijau.",
+        "C": "Keliru: urutan peluang tersebut terbalik.",
+        "E": "Keliru: 10/45 tidak sama dengan 15/45."
+      },
+      "quickTrick": "Saat penyebut ruang sampel C(10, 2) sama untuk P, Q, dan R, tidak perlu membagi dengan 45—bandingkan langsung banyak kombinasinya!",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-010",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Laju Kerja Bersama",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Mesin A dapat menyelesaikan suatu cetakan sendirian dalam 6 jam, Mesin B dalam 4 jam, dan Mesin C dalam 12 jam.\n• P = waktu selesai jika Mesin A dan B bekerja bersama (jam).\n• Q = waktu selesai jika Mesin B dan C bekerja bersama (jam).\n• R = waktu selesai jika ketiga mesin (A, B, dan C) bekerja bersama + 0,4 jam.\nHubungan yang tepat antara P, Q, dan R adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa tambahan 0,4 jam memang 2 jam, namun setelah ditambah 0,4 jam nilai R menjadi 2,4 jam (sama dengan P)."
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P dan R sama-sama bernilai 2,4 jam."
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 3 jam merupakan waktu terlama."
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R (2,4 jam) lebih cepat dibanding Q (3 jam)."
+      },
+      {
+        "key": "E",
+        "text": "P = R dan R < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = 2,4 jam, R = 2 + 0,4 = 2,4 jam, dan Q = 3 jam, maka P = R < Q."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Gunakan kapasitas total KPK(6, 4, 12) = 12 unit pekerjaan: A = 2 unit/jam, B = 3 unit/jam, C = 1 unit/jam.",
+        "P (A + B bersama = 5 unit/jam) → 12 ÷ 5 = 2,4 jam.",
+        "Q (B + C bersama = 4 unit/jam) → 12 ÷ 4 = 3 jam.",
+        "A + B + C = 6 unit/jam → butuh 12 ÷ 6 = 2 jam, sehingga R = 2 + 0,4 = 2,4 jam.",
+        "Jadi P = R = 2,4 jam < Q = 3 jam."
+      ],
+      "correctReason": "Tepat: P = 2,4 jam, R = 2 + 0,4 = 2,4 jam, dan Q = 3 jam, maka P = R < Q.",
+      "distractorAnalysis": {
+        "A": "Keliru: tanpa tambahan 0,4 jam memang 2 jam, namun setelah ditambah 0,4 jam nilai R menjadi 2,4 jam (sama dengan P).",
+        "B": "Keliru: P dan R sama-sama bernilai 2,4 jam.",
+        "C": "Keliru: Q = 3 jam merupakan waktu terlama.",
+        "D": "Keliru: R (2,4 jam) lebih cepat dibanding Q (3 jam)."
+      },
+      "quickTrick": "Pakai metode unit KPK (12 unit pekerjaan) supaya bebas pecahan penjumlahan 1/A + 1/B!",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-011",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Ketaksamaan Kuadrat & Nilai Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Diketahui −2 < x < 0. Bandingkan tiga besaran berikut:\nP = x³\nQ = x²\nR = −x\nManakah hubungan yang PASTI berlaku untuk seluruh nilai x pada selang tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P < R < Q untuk setiap nilai x yang memenuhi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gagal saat x = −0,5 karena Q = 0,25 justru lebih kecil daripada R = 0,5."
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R untuk setiap nilai x yang memenuhi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gagal saat x = −1,5 karena Q = 2,25 lebih besar daripada R = 1,5."
+      },
+      {
+        "key": "C",
+        "text": "P selalu lebih kecil dari Q maupun R, sedangkan hubungan Q dan R tidak dapat ditentukan",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: karena x negatif, P = x³ < 0 sedangkan Q > 0 dan R > 0. Namun saat x = −0,5 berlaku Q < R (0,25 < 0,5) dan saat x = −1,5 berlaku Q > R (2,25 > 1,5)."
+      },
+      {
+        "key": "D",
+        "text": "Q = R dan keduanya lebih besar dari P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = R hanya terjadi khusus di x = −1, tidak berlaku umum pada (−2, 0)."
+      },
+      {
+        "key": "E",
+        "text": "Hubungan antara P, Q, dan R sama sekali tidak dapat dibandingkan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: posisi P terhadap Q dan R pasti dapat ditentukan karena P selalu negatif sementara Q dan R selalu positif."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Karena −2 < x < 0 (bilangan negatif), P = x³ pasti bertanda NEGATIF, sedangkan Q = x² dan R = −x pasti bertanda POSITIF → P < Q dan P < R mutlak benar.",
+        "Untuk membandingkan Q dan R, uji dua nilai: di x = −0,5 diperoleh Q = 0,25 < R = 0,5.",
+        "Di x = −1,5 diperoleh Q = 2,25 > R = 1,5 (dan di x = −1 diperoleh Q = R = 1).",
+        "Karena hubungan Q dan R berubah-ubah bergantung nilai x, relasi Q dan R tidak dapat ditentukan secara tunggal."
+      ],
+      "correctReason": "Tepat: karena x negatif, P = x³ < 0 sedangkan Q > 0 dan R > 0. Namun saat x = −0,5 berlaku Q < R (0,25 < 0,5) dan saat x = −1,5 berlaku Q > R (2,25 > 1,5).",
+      "distractorAnalysis": {
+        "A": "Keliru: gagal saat x = −0,5 karena Q = 0,25 justru lebih kecil daripada R = 0,5.",
+        "B": "Keliru: gagal saat x = −1,5 karena Q = 2,25 lebih besar daripada R = 1,5.",
+        "D": "Keliru: Q = R hanya terjadi khusus di x = −1, tidak berlaku umum pada (−2, 0).",
+        "E": "Keliru: posisi P terhadap Q dan R pasti dapat ditentukan karena P selalu negatif sementara Q dan R selalu positif."
+      },
+      "quickTrick": "Selalu pisahkan uji tanda (+ vs −) dari uji selang pecahan (−1 < x < 0 vs x < −1).",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-012",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Eksponen & Pertumbuhan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Diketahui 2ᵃ = 32, 3ᵇ = 27, dan c = (a + b) / 2.\nDidefinisikan tiga besaran:\nP = a² − b²\nQ = c³ − 48\nR = 2^(a − 1)\nManakah pernyataan yang benar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: diperoleh a = 5, b = 3, c = 4, sehingga P = 16, Q = 16, dan R = 16."
+      },
+      {
+        "key": "B",
+        "text": "P = R < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 4³ − 48 = 64 − 48 = 16, sama dengan P dan R."
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: seluruhnya bernilai sama besar, yaitu 16."
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P, Q, dan R tepat bernilai 16."
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2^(5 − 1) = 2⁴ = 16, tidak lebih kecil dari P dan Q."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "2ᵃ = 32 = 2⁵ → a = 5.",
+        "3ᵇ = 27 = 3³ → b = 3, sehingga c = (5 + 3) / 2 = 4.",
+        "P = 5² − 3² = 25 − 9 = 16; Q = 4³ − 48 = 64 − 48 = 16; R = 2⁴ = 16.",
+        "Kesimpulannya P = Q = R."
+      ],
+      "correctReason": "Tepat: diperoleh a = 5, b = 3, c = 4, sehingga P = 16, Q = 16, dan R = 16.",
+      "distractorAnalysis": {
+        "B": "Keliru: Q = 4³ − 48 = 64 − 48 = 16, sama dengan P dan R.",
+        "C": "Keliru: seluruhnya bernilai sama besar, yaitu 16.",
+        "D": "Keliru: P, Q, dan R tepat bernilai 16.",
+        "E": "Keliru: 2^(5 − 1) = 2⁴ = 16, tidak lebih kecil dari P dan Q."
+      },
+      "quickTrick": "Kunci nilai a dan b pangkat sederhana (2⁵ = 32, 3³ = 27) terlebih dahulu sebelum substitusi.",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-013",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Sistem Persamaan Dua Variabel",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Jika 3x + 2y = 29 dan 2x + 3y = 26, definisikan:\nP = x + y\nQ = 2x − y\nR = 3y + 2\nUrutan dari yang terbesar ke terkecil adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P > R > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R = 14 lebih besar daripada P = 11."
+      },
+      {
+        "key": "B",
+        "text": "R > P > Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: x = 7 dan y = 4 memberikan R = 14, P = 11, dan Q = 10, sehingga R > P > Q."
+      },
+      {
+        "key": "C",
+        "text": "Q > P > R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: Q = 10 justru nilai terkecil."
+      },
+      {
+        "key": "D",
+        "text": "R > Q > P",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P = 11 lebih besar daripada Q = 10."
+      },
+      {
+        "key": "E",
+        "text": "P > Q > R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: urutan terbesar ke terkecil yang benar adalah R > P > Q."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Jumlahkan kedua persamaan: 5x + 5y = 55 → P = x + y = 11.",
+        "Kurangkan kedua persamaan: x − y = 3 → gabung dengan x + y = 11 diperoleh x = 7 dan y = 4.",
+        "Hitung Q = 2(7) − 4 = 10 dan R = 3(4) + 2 = 14.",
+        "Urutan dari terbesar ke terkecil: R (14) > P (11) > Q (10)."
+      ],
+      "correctReason": "Tepat: x = 7 dan y = 4 memberikan R = 14, P = 11, dan Q = 10, sehingga R > P > Q.",
+      "distractorAnalysis": {
+        "A": "Keliru: R = 14 lebih besar daripada P = 11.",
+        "C": "Keliru: Q = 10 justru nilai terkecil.",
+        "D": "Keliru: P = 11 lebih besar daripada Q = 10.",
+        "E": "Keliru: urutan terbesar ke terkecil yang benar adalah R > P > Q."
+      },
+      "quickTrick": "Sistem simetris (ax+by dan bx+ay): langsung jumlahkan untuk dapat x + y, dan kurangkan untuk dapat x − y!",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-014",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Bunga Tunggal & Investasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Tiga peserta menyimpan dana di koperasi:\n• P = bunga yang diterima Budi dari modal Rp4.000.000 selama 9 bulan dengan bunga tunggal 8%/tahun.\n• Q = bunga yang diterima Citra dari modal Rp3.600.000 selama 10 bulan dengan bunga tunggal 8%/tahun.\n• R = bunga yang diterima Dodi dari modal Rp3.000.000 selama 12 bulan dengan bunga tunggal 9%/tahun.\nManakah kesimpulan yang benar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < P < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P dan Q menghasilkan bunga yang sama besar, yaitu Rp240.000."
+      },
+      {
+        "key": "B",
+        "text": "P = Q dan Q < R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: P = Rp240.000, Q = Rp240.000, dan R = Rp270.000, sehingga P = Q < R."
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: bunga P dan bunga Q bernilai identik (Rp240.000)."
+      },
+      {
+        "key": "D",
+        "text": "R < P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: bunga Dodi (R = Rp270.000) paling besar di antara ketiganya."
+      },
+      {
+        "key": "E",
+        "text": "P = Q = R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: R (Rp270.000) lebih besar Rp30.000 dibanding P dan Q."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "P = 4.000.000 × (9/12) × 8% = 3.000.000 × 8% = Rp240.000.",
+        "Q = 3.600.000 × (10/12) × 8% = 3.000.000 × 8% = Rp240.000.",
+        "R = 3.000.000 × (12/12) × 9% = Rp270.000.",
+        "Jadi P = Q = Rp240.000 < R = Rp270.000."
+      ],
+      "correctReason": "Tepat: P = Rp240.000, Q = Rp240.000, dan R = Rp270.000, sehingga P = Q < R.",
+      "distractorAnalysis": {
+        "A": "Keliru: P dan Q menghasilkan bunga yang sama besar, yaitu Rp240.000.",
+        "C": "Keliru: bunga P dan bunga Q bernilai identik (Rp240.000).",
+        "D": "Keliru: bunga Dodi (R = Rp270.000) paling besar di antara ketiganya.",
+        "E": "Keliru: R (Rp270.000) lebih besar Rp30.000 dibanding P dan Q."
+      },
+      "quickTrick": "Kalikan (Modal × bulan/12) terlebih dahulu: P dan Q keduanya menjadi setara modal 3 juta setahun dengan bunga 8%, sedangkan R bunga 9%!",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-PQ3-015",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Perbandingan 3 Kuantitas: Analisis Informasi Cukup/Tidak Cukup",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Diketahui x + y + z = 30 dengan x, y, dan z masing-masing adalah bilangan bulat positif lebih dari 4.\nDidefinisikan P = x + y, Q = z + 10, dan R = x + z.\nPernyataan yang PASTI benar untuk setiap solusi yang memenuhi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "P selalu lebih besar dari Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: saat x = 5, y = 5, dan z = 20, diperoleh P = 10 < Q = 30."
+      },
+      {
+        "key": "B",
+        "text": "Q selalu lebih besar dari R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: saat x = 20, y = 5, dan z = 5, diperoleh Q = 15 < R = 25."
+      },
+      {
+        "key": "C",
+        "text": "P = R untuk semua kombinasi bilangan bulat positif",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: P = R hanya berlaku jika y = z."
+      },
+      {
+        "key": "D",
+        "text": "P + R selalu lebih besar dari Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: karena y + z = 30 − x dan x ≥ 5, maka P + R = 30 + x ≥ 35, sedangkan nilai maksimum z adalah 20 sehingga Q = z + 10 ≤ 30. Jadi P + R > Q mutlak benar."
+      },
+      {
+        "key": "E",
+        "text": "P + Q selalu kurang dari 2R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: saat x = 6, y = 18, z = 6, P + Q = 24 + 16 = 40 > 2R = 24."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Perbandingan tiga data kuantitatif (P, Q, dan R) menuntut penyamaan bentuk/satuan dan uji syarat domain sebelum menyimpulkan urutan atau kesetaraan.",
+      "stepByStep": [
+        "Gunakan substitusi x + y + z = 30 sehingga P = 30 − z dan R = 30 − y.",
+        "Jumlahkan P + R = 60 − (y + z) = 30 + x. Karena x bilangan bulat > 4 (minimal 5), maka P + R minimal 35.",
+        "Sementara itu, nilai maksimal z terjadi saat x = 5 dan y = 5, yaitu z = 20, sehingga Q = z + 10 maksimal bernilai 30.",
+        "Karena nilai minimum P + R (35) melebihi nilai maksimum Q (30), maka P + R > Q pasti benar."
+      ],
+      "correctReason": "Tepat: karena y + z = 30 − x dan x ≥ 5, maka P + R = 30 + x ≥ 35, sedangkan nilai maksimum z adalah 20 sehingga Q = z + 10 ≤ 30. Jadi P + R > Q mutlak benar.",
+      "distractorAnalysis": {
+        "A": "Keliru: saat x = 5, y = 5, dan z = 20, diperoleh P = 10 < Q = 30.",
+        "B": "Keliru: saat x = 20, y = 5, dan z = 5, diperoleh Q = 15 < R = 25.",
+        "C": "Keliru: P = R hanya berlaku jika y = z.",
+        "E": "Keliru: saat x = 6, y = 18, z = 6, P + Q = 24 + 16 = 40 > 2R = 24."
+      },
+      "quickTrick": "Sederhanakan P + R menjadi 30 + x, lalu bandingkan batas minimumnya (35) dengan batas maksimum Q (30).",
+      "commonMistakes": "Hanya membandingkan dua besaran awal (P dan Q) lalu menebak posisi R, atau lupa menguji nilai negatif/pecahan pada variabel berbatas.",
+      "studyMaterialTip": "Biasakan menulis ketiga hasil nilai P, Q, dan R sejajar sebelum membaca opsi A–E."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-001",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Fenomena Data",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Data Dinas Perhubungan mencatat jumlah tiket bus antar-kecamatan yang terjual melonjak 48% pada kuartal ketiga tahun 2026, padahal pada saat yang sama jumlah keluhan penumpang mengenai keterlambatan bus juga meningkat dua kali lipat. Penjelasan yang paling logis atas kedua fakta tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh pengemudi bus antar-kecamatan sengaja memperlambat laju kendaraan agar tarif operasional harian dapat ditingkatkan kembali.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menuduh niat sengaja pengemudi yang tidak berdasar pada mekanisme layanan umum."
+      },
+      {
+        "key": "B",
+        "text": "Lonjakan jumlah penumpang terjadi akibat pembukaan akses stasiun penghubung baru tanpa diimbangi penambahan jumlah armada yang memadai.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Menjelaskan secara masuk akal mengapa permintaan tiket naik (akses/daya tarik meningkat) sekaligus keterlambatan bertambah (kapasitas armada belum mengimbangi lonjakan)."
+      },
+      {
+        "key": "C",
+        "text": "Masyarakat beralih ke bus antar-kecamatan semata-mata karena seluruh ruas jalan raya utama di daerah tersebut ditutup bagi kendaraan pribadi.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menggunakan klaim ekstrem \"seluruh ruas jalan ditutup\" tanpa dasar informasi."
+      },
+      {
+        "key": "D",
+        "text": "Harga tiket bus antar-kecamatan diturunkan hingga gratis sepenuhnya oleh dinas terkait tanpa pembatasan kuota penumpang per hari.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Klaim tarif gratis tidak dijelaskan dan belum tentu menyebabkan keterlambatan bila armada cukup."
+      },
+      {
+        "key": "E",
+        "text": "Penumpang yang menulis keluhan keterlambatan tersebut sebagian besar tidak pernah membeli tiket bus maupun menggunakan rute antar-kecamatan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengabaikan hubungan logis bahwa keluhan keterlambatan meningkat seiring lonjakan penumpang."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Menjelaskan secara masuk akal mengapa permintaan tiket naik (akses/daya tarik meningkat) sekaligus keterlambatan bertambah (kapasitas armada belum mengimbangi lonjakan).",
+      "distractorAnalysis": {
+        "A": "Menuduh niat sengaja pengemudi yang tidak berdasar pada mekanisme layanan umum.",
+        "C": "Menggunakan klaim ekstrem \"seluruh ruas jalan ditutup\" tanpa dasar informasi.",
+        "D": "Klaim tarif gratis tidak dijelaskan dan belum tentu menyebabkan keterlambatan bila armada cukup.",
+        "E": "Mengabaikan hubungan logis bahwa keluhan keterlambatan meningkat seiring lonjakan penumpang."
+      },
+      "quickTrick": "Pada soal \"penjelasan\", cari penyebab tunggal yang mampu menjelaskan DUA fakta yang tampak bertolak belakang secara bersamaan.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-002",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Anomali Layanan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setelah Rumah Sakit Daerah meluncurkan aplikasi pendaftaran rawat jalan daring, rata-rata waktu tunggu pasien di loket pendaftaran berkurang dari 45 menit menjadi 8 menit. Namun, total waktu kunjungan pasien hingga menerima obat tetap 2 jam seperti sebelumnya. Penjelasan yang paling masuk akal atas kondisi ini adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aplikasi pendaftaran daring tersebut mengalami kerusakan total sehingga seluruh pasien harus mengulang pendaftaran manual di apotek rumah sakit.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan langsung dengan fakta bahwa waktu tunggu loket turun dari 45 menit menjadi 8 menit."
+      },
+      {
+        "key": "B",
+        "text": "Para dokter di rumah sakit mengurangi jam praktik hingga tersisa separuh waktu setelah sistem pendaftaran daring mulai dioperasikan secara penuh.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambah asumsi pengurangan jam praktik dokter yang tidak didukung premis."
+      },
+      {
+        "key": "C",
+        "text": "Efisiensi hanya mempercepat proses administrasi di loket depan, sementara kapasitas ruang periksa dokter dan antrean apotek tidak berubah.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: jika bottleneck (hambatan) berpindah ke poliklinik dan farmasi yang kapasitasnya tetap, total durasi layanan ujung-ke-ujung tidak turun drastis."
+      },
+      {
+        "key": "D",
+        "text": "Pasien rawat jalan kini diwajibkan menjalani pemeriksaan laboratorium lengkap dua kali berturut-turut sebelum mengambil nomor antrean loket.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengarang prosedur baru pemeriksaan laboratorium dua kali."
+      },
+      {
+        "key": "E",
+        "text": "Waktu tunggu pasien di loket justru bertambah lama karena petugas kesehatan harus memeriksa aplikasi seluler milik seluruh pengunjung secara manual.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kontradiktif dengan data waktu tunggu loket yang menyusut ke 8 menit."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: jika bottleneck (hambatan) berpindah ke poliklinik dan farmasi yang kapasitasnya tetap, total durasi layanan ujung-ke-ujung tidak turun drastis.",
+      "distractorAnalysis": {
+        "A": "Bertentangan langsung dengan fakta bahwa waktu tunggu loket turun dari 45 menit menjadi 8 menit.",
+        "B": "Menambah asumsi pengurangan jam praktik dokter yang tidak didukung premis.",
+        "D": "Mengarang prosedur baru pemeriksaan laboratorium dua kali.",
+        "E": "Kontradiktif dengan data waktu tunggu loket yang menyusut ke 8 menit."
+      },
+      "quickTrick": "Identifikasi letak hambatan (bottleneck): memangkas tahap awal tidak memangkas total waktu jika tahap lanjutan tetap penuh.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-003",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Data Ekonomi Daerah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Selama dua tahun terakhir, jumlah pendaftar UMKM baru di Kabupaten Maju meningkat sebesar 35%, tetapi total penyerapan tenaga kerja di sektor UMKM kabupaten tersebut hanya tumbuh 4%. Penjelasan yang paling tepat untuk menjelaskan perbedaan angka tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh UMKM baru di Kabupaten Maju merupakan pabrik berskala besar yang seluruh pekerjanya berasal dari luar wilayah kabupaten tersebut.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak masuk akal bahwa seluruh UMKM baru adalah pabrik berskala besar."
+      },
+      {
+        "key": "B",
+        "text": "Pemerintah daerah melarang semua pelaku usaha baru mempekerjakan karyawan selama lima tahun pertama sejak izin usaha diterbitkan secara resmi.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengarang larangan mempekerjakan karyawan yang tidak realistis maupun tercantum."
+      },
+      {
+        "key": "C",
+        "text": "Pendaftaran UMKM baru dilakukan semata-mata oleh warga yang sudah pensiun dan tidak lagi memproduksi barang maupun jasa komersial apa pun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan definisi aktivitas usaha UMKM."
+      },
+      {
+        "key": "D",
+        "text": "Pertumbuhan tenaga kerja dihitung dalam persentase tahunan sementara jumlah pendaftar UMKM baru dihitung memakai satuan rupiah per bulan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membuat klaim satuan hitung keliru (keduanya persentase pertumbuhan)."
+      },
+      {
+        "key": "E",
+        "text": "Mayoritas UMKM baru yang terdaftar berbentuk usaha perorangan berskala mikro yang dijalankan sendiri oleh pemiliknya tanpa merekrut karyawan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: usaha perorangan berskala mikro menambah unit usaha terdaftar secara signifikan namun hanya menyerap sedikit tenaga kerja tambahan."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: usaha perorangan berskala mikro menambah unit usaha terdaftar secara signifikan namun hanya menyerap sedikit tenaga kerja tambahan.",
+      "distractorAnalysis": {
+        "A": "Tidak masuk akal bahwa seluruh UMKM baru adalah pabrik berskala besar.",
+        "B": "Mengarang larangan mempekerjakan karyawan yang tidak realistis maupun tercantum.",
+        "C": "Bertentangan dengan definisi aktivitas usaha UMKM.",
+        "D": "Membuat klaim satuan hitung keliru (keduanya persentase pertumbuhan)."
+      },
+      "quickTrick": "Bandingkan definisi satuan: banyak usaha mikro (1–2 orang) membuat jumlah unit melonjak tanpa lonjakan karyawan besar.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-004",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Hasil Penelitian",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah survei menunjukkan bahwa karyawan yang mengikuti pelatihan manajemen waktu melaporkan tingkat stres kerja lebih tinggi dalam 2 minggu pertama dibanding rekan yang tidak ikut, tetapi tingkat stres mereka turun paling rendah pada bulan ketiga. Penjelasan yang paling logis atas temuan ini adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Materi pelatihan manajemen waktu memang dirancang menambah beban tugas administrasi peserta selama dua minggu awal secara permanen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan penurunan stres paling rendah pada bulan ketiga jika beban sifatnya permanen."
+      },
+      {
+        "key": "B",
+        "text": "Karyawan yang tidak mengikuti pelatihan sama sekali tidak diberikan tanggung jawab pekerjaan operasional sepanjang triwulan pertama berjalan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Asumsi ekstrem bahwa kelompok pembanding tidak diberi pekerjaan sama sekali."
+      },
+      {
+        "key": "C",
+        "text": "Pada bulan ketiga seluruh peserta pelatihan mengundurkan diri dari pekerjaannya sehingga tidak lagi tercatat pada pengukuran tingkat stres.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghilangkan populasi sampel secara mengada-ada tanpa dukungan data."
+      },
+      {
+        "key": "D",
+        "text": "Peserta butuh masa penyesuaian mengubah kebiasaan kerja lama di awal penerapan sebelum merasakan efisiensi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kurva adaptasi perubahan kerja menjelaskan lonjakan stres sementara di masa transisi lalu penurunan stres setelah pola kerja terstruktur."
+      },
+      {
+        "key": "E",
+        "text": "Survei dilakukan dengan membalik skala penilaian stres pada minggu kedua menjadi skala kepuasan kerja ketika memasuki bulan ketiga.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menuduh manipulasi alat ukur yang tidak disebut dalam survei."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: kurva adaptasi perubahan kerja menjelaskan lonjakan stres sementara di masa transisi lalu penurunan stres setelah pola kerja terstruktur.",
+      "distractorAnalysis": {
+        "A": "Bertentangan dengan penurunan stres paling rendah pada bulan ketiga jika beban sifatnya permanen.",
+        "B": "Asumsi ekstrem bahwa kelompok pembanding tidak diberi pekerjaan sama sekali.",
+        "C": "Menghilangkan populasi sampel secara mengada-ada tanpa dukungan data.",
+        "E": "Menuduh manipulasi alat ukur yang tidak disebut dalam survei."
+      },
+      "quickTrick": "Cari penjelasan mekanisme transisi yang menyatukan pola jangka pendek dan pola jangka panjang secara konsisten.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-005",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Fenomena Lalu Lintas",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pelebaran jalur jalan arteri di Kecamatan Timur selesai dilakukan pada awal tahun sehingga kapasitas jalan naik 40%, namun tiga bulan kemudian kemacetan di persimpangan utama kecamatan justru semakin parah. Penjelasan paling masuk akal terhadap paradoks tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelebaran jalan arteri secara otomatis menyebabkan seluruh lampu lalu lintas di Kecamatan Timur mati total sepanjang hari kerja efektif.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghubungkan pelebaran aspal dengan matinya lampu lalu lintas secara tidak logis."
+      },
+      {
+        "key": "B",
+        "text": "Kapasitas jalan yang lebih lebar membuat kendaraan bergerak jauh lebih lambat dibanding kondisi jalan sempit yang berlubang sebelumnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan hukum fisika kapasitas arus lalu lintas pada ruas lurus."
+      },
+      {
+        "key": "C",
+        "text": "Seluruh pemilik kendaraan pribadi di kecamatan tetangga memarkirkan kendaraannya secara permanen tepat di tengah lajur baru tersebut.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Klaim tidak realistis bahwa semua warga tetangga memarkir mobil permanen di tengah jalan."
+      },
+      {
+        "key": "D",
+        "text": "Ruas lancar menarik lebih banyak kendaraan ke rute itu sehingga menumpuk di persimpangan yang belum dilebarkan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: induced demand (tarikan rute baru) menaikkan volume ke simpang bottleneck yang kapasitasnya tidak ikut diperbesar."
+      },
+      {
+        "key": "E",
+        "text": "Arus kendaraan harian di Kecamatan Timur justru berkurang drastis hingga tersisa seperempat volume dibandingkan tahun sebelum pelebaran.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Berkebalikan dengan penyebab kemacetan di persimpangan."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: induced demand (tarikan rute baru) menaikkan volume ke simpang bottleneck yang kapasitasnya tidak ikut diperbesar.",
+      "distractorAnalysis": {
+        "A": "Menghubungkan pelebaran aspal dengan matinya lampu lalu lintas secara tidak logis.",
+        "B": "Bertentangan dengan hukum fisika kapasitas arus lalu lintas pada ruas lurus.",
+        "C": "Klaim tidak realistis bahwa semua warga tetangga memarkir mobil permanen di tengah jalan.",
+        "E": "Berkebalikan dengan penyebab kemacetan di persimpangan."
+      },
+      "quickTrick": "Dalam masalah aliran (lalu lintas/antrean), memperlancar hulu tanpa memperbesar hilir akan memindahkan penumpukan ke titik temu hilir.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-006",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Data Pendidikan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Data sekolah menengah menunjukkan bahwa nilai rata-rata ujian matematika siswa yang belajar di bimbingan sore hari turun 6 poin pada bulan pertama sejak program ekstrakurikuler olahraga wajib dimulai pukul 15.00, sementara nilai kelompok siswa yang belajar pagi hari tetap stabil. Penjelasan yang paling logis atas perbedaan tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kelelahan fisik setelah olahraga wajib membuat konsentrasi siswa sesi sore menurun saat mengikuti kelas bimbingan matematika berikutnya.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedekatan jadwal olahraga berat tepat sebelum sesi sore menjelaskan penurunan fokus khusus pada kelompok belajar sore, sementara sesi pagi tetap stabil."
+      },
+      {
+        "key": "B",
+        "text": "Guru matematika pada sesi sore hari selalu memberikan soal ujian dengan tingkat kesulitan sepuluh kali lipat lebih berat dibanding guru sesi pagi.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Asumsi sepihak soal ujian 10x lebih berat yang tidak ada di informasi."
+      },
+      {
+        "key": "C",
+        "text": "Olahraga wajib pada pukul 15.00 ternyata langsung menurunkan kemampuan berhitung siswa secara permanen meskipun berlangsung di hari berbeda.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melebih-lebihkan efek olahraga sebagai penurunan kemampuan berhitung permanen."
+      },
+      {
+        "key": "D",
+        "text": "Seluruh siswa pada kelompok belajar pagi diam-diam tidak mengikuti program olahraga wajib sehingga memiliki waktu libur tiga hari per minggu.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengada-ada pelanggaran aturan kelompok pagi tanpa bukti."
+      },
+      {
+        "key": "E",
+        "text": "Nilai rata-rata sesi sore turun karena jumlah siswa yang mengikuti sesi pagi ditambah dua kali lipat pada minggu terakhir bulan pertama.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak menjelaskan hubungan sebab-akibat terhadap penurunan performa siswa sesi sore."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: kedekatan jadwal olahraga berat tepat sebelum sesi sore menjelaskan penurunan fokus khusus pada kelompok belajar sore, sementara sesi pagi tetap stabil.",
+      "distractorAnalysis": {
+        "B": "Asumsi sepihak soal ujian 10x lebih berat yang tidak ada di informasi.",
+        "C": "Melebih-lebihkan efek olahraga sebagai penurunan kemampuan berhitung permanen.",
+        "D": "Mengada-ada pelanggaran aturan kelompok pagi tanpa bukti.",
+        "E": "Tidak menjelaskan hubungan sebab-akibat terhadap penurunan performa siswa sesi sore."
+      },
+      "quickTrick": "Gunakan Metode Perbedaan: lihat faktor pembeda unik antara kelompok sore (langsung setelah olahraga 15.00) vs kelompok pagi.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-007",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Data Pertanian",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Meskipun curah hujan di Kecamatan Barat dan Kecamatan Selatan tahun ini sama tingginya, hasil panen padi di Kecamatan Selatan turun 22%, sedangkan di Kecamatan Barat justru naik 14%. Penjelasan yang paling mendukung perbedaan hasil panen tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh petani di Kecamatan Selatan sudah mengganti seluruh tanaman padinya menjadi kebun kelapa sawit sejak sepuluh tahun yang lalu.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika sudah diganti sawit 10 tahun lalu, tidak mungkin ada hasil panen padi tahun ini."
+      },
+      {
+        "key": "B",
+        "text": "Air hujan yang turun di Kecamatan Barat mengandung zat penyubur pabrik sementara hujan Kecamatan Selatan bersifat tawar sepenuhnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Klaim air hujan mengandung pupuk kimia pabrik tidak ilmiah dan mengada-ada."
+      },
+      {
+        "key": "C",
+        "text": "Sawah Kecamatan Barat siap berkat drainase yang sudah dinormalisasi, sedangkan Kecamatan Selatan tergenang lama.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan input hujan yang sama, kesiapan drainase membedakan dampak positif (pengairan cukup) vs negatif (banjir/genangan merusak akar padi)."
+      },
+      {
+        "key": "D",
+        "text": "Luas wilayah Kecamatan Selatan jauh lebih kecil dibandingkan Kecamatan Barat sehingga persentase hasil panennya pasti bernilai negatif.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Persentase perubahan hasil panen dari tahun lalu tidak bergantung pada ukuran luas wilayah."
+      },
+      {
+        "key": "E",
+        "text": "Petani di Kecamatan Barat memanen padi sebanyak lima kali dalam setahun sementara petani Kecamatan Selatan hanya menyemai bibit sekali.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Padi tidak mungkin dipanen lima kali setahun secara agronomis wajar."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: dengan input hujan yang sama, kesiapan drainase membedakan dampak positif (pengairan cukup) vs negatif (banjir/genangan merusak akar padi).",
+      "distractorAnalysis": {
+        "A": "Jika sudah diganti sawit 10 tahun lalu, tidak mungkin ada hasil panen padi tahun ini.",
+        "B": "Klaim air hujan mengandung pupuk kimia pabrik tidak ilmiah dan mengada-ada.",
+        "D": "Persentase perubahan hasil panen dari tahun lalu tidak bergantung pada ukuran luas wilayah.",
+        "E": "Padi tidak mungkin dipanen lima kali setahun secara agronomis wajar."
+      },
+      "quickTrick": "Ketika faktor eksternal sama (curah hujan tinggi), cari faktor internal lokal yang mengubah dampaknya (drainase vs genangan).",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-008",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Penjelasan Perilaku Konsumen",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah toko buku daring mencatat tingkat pengembalian (retur) buku justru paling tinggi terjadi pada produk yang disertai foto sampul sangat cerah dan ulasan bintang lima terbanyak, dibanding produk bertampilan foto standar. Penjelasan yang paling masuk akal adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suntingan foto berlebih dan ekspektasi ulasan memicu kekecewaan saat kualitas asli buku tiba.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gap antara ekspektasi visual/ulasan yang tinggi dengan kondisi fisik asli saat barang tiba memicu keluhan dan retur."
+      },
+      {
+        "key": "B",
+        "text": "Pembeli buku di toko daring cenderung langsung membuang buku berulasan positif karena lebih menyukai buku dengan penilaian bintang satu.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan psikologi wajar pembeli."
+      },
+      {
+        "key": "C",
+        "text": "Kurir pengiriman selalu sengaja merobek setiap paket buku yang memakai foto sampul cerah selama perjalanan menuju alamat rumah pembeli.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tuduhan sabotase kurir yang tidak logis."
+      },
+      {
+        "key": "D",
+        "text": "Buku dengan foto standar sebenarnya tidak pernah dikirimkan kepada pembeli sehingga tidak mungkin tercatat sebagai barang pengembalian.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Asumsi ekstrem bahwa produk standar tidak pernah dikirimkan."
+      },
+      {
+        "key": "E",
+        "text": "Seluruh ulasan bintang lima pada toko daring tersebut ditulis setelah pembeli mengembalikan buku dan menerima pengembalian dana penuh.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak masuk akal bahwa retur terjadi lebih dulu sebelum ulasan bintang lima dibuat sebagai penyebab retur."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: gap antara ekspektasi visual/ulasan yang tinggi dengan kondisi fisik asli saat barang tiba memicu keluhan dan retur.",
+      "distractorAnalysis": {
+        "B": "Bertentangan dengan psikologi wajar pembeli.",
+        "C": "Tuduhan sabotase kurir yang tidak logis.",
+        "D": "Asumsi ekstrem bahwa produk standar tidak pernah dikirimkan.",
+        "E": "Tidak masuk akal bahwa retur terjadi lebih dulu sebelum ulasan bintang lima dibuat sebagai penyebab retur."
+      },
+      "quickTrick": "Waspadai fenomena gap ekspektasi: semakin tinggi promosi visual/ekspektasi, semakin rentan kecewa jika fisik produk tidak identik.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-009",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Tren Kunjungan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Data kunjungan ruang baca perpustakaan daerah selama empat bulan terakhir menunjukkan peningkatan konsisten:\n• Januari: 1.200 pengunjung\n• Februari: 1.450 pengunjung\n• Maret: 1.720 pengunjung\n• April: 2.010 pengunjung\nPerkiraan yang paling berpeluang benar untuk kunjungan bulan Mei bila tidak ada penutupan layanan adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kunjungan bulan Mei berpeluang menembus lebih dari 2.250 orang mengikuti tren kenaikan bulanan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kenaikan bulanan berurutan adalah +250, +270, +290 sehingga perkiraan wajar berikutnya di kisaran ~2.300 (lebih dari 2.250)."
+      },
+      {
+        "key": "B",
+        "text": "Jumlah pengunjung bulan Mei pasti turun drastis ke bawah 1.000 orang karena ruang baca sudah pernah dikunjungi masyarakat pada bulan Maret.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melawan arah tren naik yang konsisten selama 4 bulan berturut-turut."
+      },
+      {
+        "key": "C",
+        "text": "Pada bulan Mei nanti tidak akan ada satu pun pengunjung baru karena daya tampung maksimal perpustakaan berhenti tepat di angka 2.010 orang.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menganggap angka terakhir 2.010 sebagai batas mutlak yang tidak berdasar."
+      },
+      {
+        "key": "D",
+        "text": "Jumlah pengunjung bulan Mei akan melonjak persis menjadi 10.000 orang dalam satu minggu pertama tanpa adanya kegiatan tambahan apa pun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lonjakan ekstrem 5× lipat melompati pola kenaikan ~250–310 per bulan."
+      },
+      {
+        "key": "E",
+        "text": "Tren kenaikan tersebut membuktikan seluruh warga di provinsi itu wajib membaca buku di perpustakaan setiap hari pada bulan Mei.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Generalisasi berlebihan (\"seluruh warga wajib\") dan tidak logis."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: kenaikan bulanan berurutan adalah +250, +270, +290 sehingga perkiraan wajar berikutnya di kisaran ~2.300 (lebih dari 2.250).",
+      "distractorAnalysis": {
+        "B": "Melawan arah tren naik yang konsisten selama 4 bulan berturut-turut.",
+        "C": "Menganggap angka terakhir 2.010 sebagai batas mutlak yang tidak berdasar.",
+        "D": "Lonjakan ekstrem 5× lipat melompati pola kenaikan ~250–310 per bulan.",
+        "E": "Generalisasi berlebihan (\"seluruh warga wajib\") dan tidak logis."
+      },
+      "quickTrick": "Hitung kenaikan bertahap antarperiode (+250, +270, +290 → berikutnya +310 = ~2.320) dan hindari kata ekstrem \"pasti\" atau lonjakan tak wajar.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-010",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Dampak Kebijakan Transportasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Dalam tiga uji coba terakhir, setiap kali Pemerintah Kota membebaskan tarif angkutan pengumpan ke stasiun kereta selama akhir pekan, jumlah penumpang kereta komuter akhir pekan meningkat antara 22% hingga 28%, sedangkan kepadatan parkir mobil di stasiun turun sekitar 18%. Jika kebijakan tersebut diterapkan permanen setiap akhir pekan sepanjang tahun depan, perkiraan yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh pemilik kendaraan pribadi di kota tersebut akan menjual mobil pribadinya secara serentak dalam bulan pertama kebijakan permanen berlaku.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Klaim ekstrem \"seluruh pemilik menjual mobil\" melampaui data 18%."
+      },
+      {
+        "key": "B",
+        "text": "Volume penumpang kereta komuter akan turun hingga nol pada hari kerja karena masyarakat hanya mau bepergian pada akhir pekan yang gratis saja.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak ada dasar bahwa perjalanan hari kerja akan turun hingga nol."
+      },
+      {
+        "key": "C",
+        "text": "Minat naik kereta akhir pekan tetap tinggi disertai turunnya kebutuhan lahan parkir mobil di stasiun.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: memproyeksikan kelanjutan kecenderungan naik penumpang (+22%–28%) dan penurunan beban parkir (~18%) secara proporsional."
+      },
+      {
+        "key": "D",
+        "text": "Tempat parkir mobil di stasiun akan langsung kosong seratus persen tanpa ada satu kendaraan pun yang terparkir setiap hari Minggu.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Penurunan ~18% tidak berarti parkir kosong 100%."
+      },
+      {
+        "key": "E",
+        "text": "Kebijakan pengumpan gratis tersebut otomatis menghentikan pembangunan jalan tol maupun perawatan seluruh jalur rel di kota itu.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menghubungkan kebijakan tarif ke penghentian proyek infrastruktur di luar konteks."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: memproyeksikan kelanjutan kecenderungan naik penumpang (+22%–28%) dan penurunan beban parkir (~18%) secara proporsional.",
+      "distractorAnalysis": {
+        "A": "Klaim ekstrem \"seluruh pemilik menjual mobil\" melampaui data 18%.",
+        "B": "Tidak ada dasar bahwa perjalanan hari kerja akan turun hingga nol.",
+        "D": "Penurunan ~18% tidak berarti parkir kosong 100%.",
+        "E": "Menghubungkan kebijakan tarif ke penghentian proyek infrastruktur di luar konteks."
+      },
+      "quickTrick": "Proyeksi induktif yang tepat menggunakan kata peluang moderat (\"cenderung\", \"berpeluang\") dan tetap sebanding dengan persentase data.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-011",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Pola Musiman Penjualan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Selama tiga tahun berturut-turut, penjualan perlengkapan alat tulis di Koperasi Pendidikan selalu mengalami lonjakan 55%–65% pada bulan Juni dan Juli menjelang tahun ajaran baru, lalu kembali ke level normal pada bulan September hingga November. Jika tahun ini kalender tahun ajaran baru tetap dimulai pertengahan Juli, perkiraan yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penjualan alat tulis pada bulan Oktober tahun ini pasti melampaui puncak penjualan bulan Juli akibat perubahan cuaca musiman menjelang akhir tahun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan pola berulang bahwa September–November kembali normal."
+      },
+      {
+        "key": "B",
+        "text": "Permintaan alat tulis kembali memuncak pada Juni–Juli sehingga penambahan stok perlu disiapkan sebelum Juni.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: konsistensi pola musiman 3 tahun terakhir dengan jadwal tahun ajaran yang sama membuat lonjakan Juni–Juli sangat berpeluang berulang."
+      },
+      {
+        "key": "C",
+        "text": "Koperasi tidak perlu menambah stok barang apa pun sepanjang bulan Juni dan Juli karena volume penjualan tiap bulan selalu identik seratus persen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengabaikan fluktuasi musiman 55%–65% yang terjadi 3 tahun beruntun."
+      },
+      {
+        "key": "D",
+        "text": "Lonjakan permintaan alat tulis hanya terjadi satu kali saja dan tidak mungkin terulang lagi pada tahun ajaran baru berikutnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menyangkal pola periodik berulang tanpa ada faktor pengubah jadwal."
+      },
+      {
+        "key": "E",
+        "text": "Seluruh transaksi alat tulis pada bulan Juli tahun ini pasti turun 60% dibandingkan rata-rata transaksi normal bulan Oktober.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membalik arah lonjakan +60% menjadi turun −60%."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: konsistensi pola musiman 3 tahun terakhir dengan jadwal tahun ajaran yang sama membuat lonjakan Juni–Juli sangat berpeluang berulang.",
+      "distractorAnalysis": {
+        "A": "Bertentangan dengan pola berulang bahwa September–November kembali normal.",
+        "C": "Mengabaikan fluktuasi musiman 55%–65% yang terjadi 3 tahun beruntun.",
+        "D": "Menyangkal pola periodik berulang tanpa ada faktor pengubah jadwal.",
+        "E": "Membalik arah lonjakan +60% menjadi turun −60%."
+      },
+      "quickTrick": "Pada pola musiman tahunan, periksa apakah pemicu utamanya (jadwal Juli) masih berlaku—jika ya, pola puncak periode sama paling berpeluang terulang.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-012",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Kapasitas Server Layanan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pengalaman dua periode pendaftaran seleksi sebelumnya menunjukkan lalu lintas portal pendaftaran memuncak hingga 4 kali lipat rata-rata harian pada 48 jam terakhir sebelum penutupan. Apabila tahun ini jumlah pendaftar keseluruhan diperkirakan naik 20% dan alur batas waktu penutupan tetap sama, perkiraan yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beban akses tertinggi tahun ini pasti berpindah ke hari pertama pendaftaran karena seluruh pelamar langsung mengunggah berkas pada jam pembukaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan pola 2 periode sebelumnya tanpa adanya perubahan insentif daftar awal."
+      },
+      {
+        "key": "B",
+        "text": "Peningkatan jumlah pendaftar sebesar 20% otomatis membuat lalu lintas server turun menjadi seperempat dari rata-rata harian tahun sebelumnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak logis pendaftar naik 20% justru membuat beban turun menjadi seperempatnya."
+      },
+      {
+        "key": "C",
+        "text": "Dua hari terakhir menjelang penutupan portal akan benar-benar sepi pengunjung akibat penambahan jumlah pendaftar nasional tahun ini.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Berkebalikan langsung dengan tren puncak 48 jam terakhir."
+      },
+      {
+        "key": "D",
+        "text": "Kapasitas server lama tanpa peningkatan apa pun dijamin sanggup menampung sepuluh kali lipat beban tanpa keterlambatan akses sama sekali.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Klaim \"dijamin tanpa gangguan hingga 10x lipat\" tidak berdasar."
+      },
+      {
+        "key": "E",
+        "text": "Lonjakan beban portal terbesar berpeluang tetap terjadi di dua hari terakhir dengan volume puncak lebih tinggi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola perilaku menunda hingga mendekati tenggat berulang, dan kenaikan basis pendaftar 20% mendorong volume puncak lebih besar lagi."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: pola perilaku menunda hingga mendekati tenggat berulang, dan kenaikan basis pendaftar 20% mendorong volume puncak lebih besar lagi.",
+      "distractorAnalysis": {
+        "A": "Bertentangan dengan pola 2 periode sebelumnya tanpa adanya perubahan insentif daftar awal.",
+        "B": "Tidak logis pendaftar naik 20% justru membuat beban turun menjadi seperempatnya.",
+        "C": "Berkebalikan langsung dengan tren puncak 48 jam terakhir.",
+        "D": "Klaim \"dijamin tanpa gangguan hingga 10x lipat\" tidak berdasar."
+      },
+      "quickTrick": "Gabungkan dua sinyal data: pola waktu puncak berulang (48 jam akhir) + pengali skala volume (+20%).",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-013",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Kebutuhan Tenaga Kesehatan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dalam 4 tahun terakhir, rasio penduduk lansia (usia ≥60 tahun) di Kecamatan Sejahtera naik rata-rata 1,5% per tahun seiring meningkatnya angka harapan hidup, sedangkan jumlah penduduk usia sekolah menurun tipis 0,4% per tahun. Jika tren demografi ini berlanjut dalam 5 tahun mendatang, perkiraan kebutuhan layanan publik daerah yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dalam lima tahun ke depan tidak akan tersisa satu pun penduduk usia sekolah sehingga seluruh gedung sekolah dasar di kecamatan wajib dibongkar.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Penurunan tipis 0,4%/tahun tidak menghabiskan seluruh anak sekolah dalam 5 tahun."
+      },
+      {
+        "key": "B",
+        "text": "Kebutuhan layanan kesehatan ibu melahirkan dan taman kanak-kanak pasti tumbuh tiga kali lebih cepat daripada kebutuhan layanan perawatan lansia.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Berkebalikan dengan arah tren demografi pada teks."
+      },
+      {
+        "key": "C",
+        "text": "Persentase penduduk lansia di Kecamatan Sejahtera pada lima tahun mendatang otomatis turun kembali hingga mendekati nol persen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menyangkal tren kenaikan rata-rata +1,5%/tahun tanpa dasar."
+      },
+      {
+        "key": "D",
+        "text": "Seluruh fasilitas puskesmas dan rumah sakit daerah dapat dikurangi separuh karena angka harapan hidup warga sudah cukup tinggi.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Meningkatnya populasi lansia justru meningkatkan kebutuhan layanan kesehatan rutin, bukan menguranginya separuh."
+      },
+      {
+        "key": "E",
+        "text": "Kebutuhan fasilitas kesehatan geriatri dan layanan ramah lansia tumbuh lebih cepat dibanding ruang kelas dasar.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: proporsi lansia terus naik (+1,5%/tahun) sementara usia sekolah landai/turun tipis (−0,4%/tahun) menggeser prioritas pertumbuhan ke layanan lansia."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: proporsi lansia terus naik (+1,5%/tahun) sementara usia sekolah landai/turun tipis (−0,4%/tahun) menggeser prioritas pertumbuhan ke layanan lansia.",
+      "distractorAnalysis": {
+        "A": "Penurunan tipis 0,4%/tahun tidak menghabiskan seluruh anak sekolah dalam 5 tahun.",
+        "B": "Berkebalikan dengan arah tren demografi pada teks.",
+        "C": "Menyangkal tren kenaikan rata-rata +1,5%/tahun tanpa dasar.",
+        "D": "Meningkatnya populasi lansia justru meningkatkan kebutuhan layanan kesehatan rutin, bukan menguranginya separuh."
+      },
+      "quickTrick": "Hubungkan langsung kelompok yang trennya tumbuh positif (+1,5%/tahun) dengan jenis layanan publik spesifik bagi kelompok tersebut.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-014",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Dampak Pelatihan Digital",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Uji coba di 15 desa menunjukkan desa yang memiliki akses internet stabil sekaligus pendampingan operator aktif berhasil mempercepat pelaporan anggaran dari 18 hari menjadi 4 hari. Sementara itu, desa yang hanya dipasang perangkat internet tanpa pendampingan operator hanya membaik tipis dari 18 hari menjadi 15 hari. Jika program diperluas ke 50 desa baru yang hanya mendapat pemasangan internet tanpa anggaran pendampingan operator, perkiraan yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh 50 desa baru akan langsung mencapai kecepatan pelaporan 4 hari pada bulan pertama meskipun tanpa pendampingan operator sama sekali.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengabaikan bukti bahwa desa tanpa pendampingan di uji coba hanya mencapai 15 hari."
+      },
+      {
+        "key": "B",
+        "text": "Pelaporan anggaran di 50 desa baru justru berhenti total dan memakan waktu lebih dari 60 hari akibat tersedianya koneksi internet desa.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Internet tanpa pendampingan di uji coba tetap mempercepat tipis (18 → 15), tidak berhenti ke >60 hari."
+      },
+      {
+        "key": "C",
+        "text": "Pemasangan perangkat internet di 50 desa tersebut otomatis mencetak puluhan operator ahli tanpa perlu pelatihan maupun pendampingan tambahan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Asumsi munculnya operator ahli secara otomatis bertentangan dengan hasil uji coba."
+      },
+      {
+        "key": "D",
+        "text": "Waktu pelaporan di 50 desa baru tersebut kemungkinan besar hanya turun sedikit dan masih jauh lebih lambat dibanding target efisiensi 4 hari.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kondisi 50 desa baru identik dengan kelompok uji kedua (internet saja tanpa pendampingan), sehingga hasilnya berpeluang serupa (membaik tipis ~15 hari, belum secepat 4 hari)."
+      },
+      {
+        "key": "E",
+        "text": "Performa ke-15 desa uji coba sebelumnya akan ikut menurun ke 18 hari segera setelah program internet diperluas ke 50 desa baru.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Perluasan ke desa baru tidak dijelaskan mengurangi kondisi internet/operator di 15 desa sebelumnya."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: kondisi 50 desa baru identik dengan kelompok uji kedua (internet saja tanpa pendampingan), sehingga hasilnya berpeluang serupa (membaik tipis ~15 hari, belum secepat 4 hari).",
+      "distractorAnalysis": {
+        "A": "Mengabaikan bukti bahwa desa tanpa pendampingan di uji coba hanya mencapai 15 hari.",
+        "B": "Internet tanpa pendampingan di uji coba tetap mempercepat tipis (18 → 15), tidak berhenti ke >60 hari.",
+        "C": "Asumsi munculnya operator ahli secara otomatis bertentangan dengan hasil uji coba.",
+        "E": "Perluasan ke desa baru tidak dijelaskan mengurangi kondisi internet/operator di 15 desa sebelumnya."
+      },
+      "quickTrick": "Cocokkan kondisi skenario perluasan (\"hanya internet tanpa pendampingan\") dengan kelompok pembanding yang persis sama pada data!",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-IND-015",
+    "subject": "TIU",
+    "topic": "Penalaran Induktif",
+    "topicSlug": "penalaran-induktif",
+    "subtopic": "Penalaran Induktif: Perkiraan Efektivitas Penjadwalan Ulang",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Data operasional klinik gigi menunjukkan tingkat ketidakhadiran pasien tanpa kabar (no-show) mencapai 28% bila jadwal dibuat >14 hari sebelumnya tanpa pengingat, turun menjadi 12% bila dikirim pengingat H−1, dan turun lagi menjadi 5% bila pengingat H−1 disertai tombol konfirmasi ulang. Mulai bulan depan, klinik menerapkan pengingat H−1 otomatis tanpa tombol konfirmasi untuk pasien lama dan pengingat H−1 disertai konfirmasi ulang khusus pasien baru. Perkiraan yang paling berpeluang benar adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tingkat ketidakhadiran pasien lama pasti naik menembus 50% melebihi kondisi ketika tidak ada sistem pengingat sama sekali sebelumnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Dengan pengingat H−1, no-show di data turun ke 12%, bukan naik ke >50%."
+      },
+      {
+        "key": "B",
+        "text": "Angka ketidakhadiran kelompok pasien baru berpeluang lebih rendah dibanding kelompok pasien lama selama proporsi faktor lain setara.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: data menunjukkan skema pengingat + konfirmasi (5%) lebih efektif menekan no-show dibanding pengingat saja (12%)."
+      },
+      {
+        "key": "C",
+        "text": "Kelompok pasien baru maupun pasien lama sama-sama pasti mencatat nol persen ketidakhadiran sepanjang bulan depan di seluruh jadwal.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Data terbaik menunjukkan 5%, bukan jaminan 0% no-show."
+      },
+      {
+        "key": "D",
+        "text": "Pengiriman pengingat H−1 otomatis justru terbukti membuat pasien baru lebih sering membatalkan jadwal daripada pasien tanpa pengingat.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Berkebalikan langsung dengan penurunan dari 28% ke 5% pada data."
+      },
+      {
+        "key": "E",
+        "text": "Klinik akan kehilangan seluruh pasien lamanya dalam satu minggu karena tidak menyertakan tombol konfirmasi ulang di pesan pengingat.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak ada dasar bahwa pasien lama berhenti berobat hanya karena tidak ada tombol konfirmasi."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Penalaran induktif menilai kemampuan merumuskan penjelasan kausal yang paling rasional maupun perkiraan tren yang paling berpeluang benar dari sekumpulan data.",
+      "stepByStep": [
+        "Identifikasi seluruh fakta kunci dan hubungan antarkondisi dalam teks.",
+        "Eliminasi opsi yang berkontradiksi dengan data, menggunakan klaim ekstrem tanpa dasar, atau menambah asumsi luar yang tidak relevan.",
+        "Pilih penjelasan/proyeksi yang paling konsisten menyatukan seluruh data."
+      ],
+      "correctReason": "Tepat: data menunjukkan skema pengingat + konfirmasi (5%) lebih efektif menekan no-show dibanding pengingat saja (12%).",
+      "distractorAnalysis": {
+        "A": "Dengan pengingat H−1, no-show di data turun ke 12%, bukan naik ke >50%.",
+        "C": "Data terbaik menunjukkan 5%, bukan jaminan 0% no-show.",
+        "D": "Berkebalikan langsung dengan penurunan dari 28% ke 5% pada data.",
+        "E": "Tidak ada dasar bahwa pasien lama berhenti berobat hanya karena tidak ada tombol konfirmasi."
+      },
+      "quickTrick": "Petakan perlakuan tiap kelompok ke tingkat angka historisnya (5% vs 12%) untuk membandingkan perkiraan antar kelompok secara akurat.",
+      "commonMistakes": "Tertarik pada opsi bernada tegas (\"pasti\", \"seluruh\", \"nol persen\") yang justru melampaui ruang lingkup data.",
+      "studyMaterialTip": "Latih membedakan korelasi wajar vs asumsi liar dalam soal penjelasan dan prediksi tren."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Penalaran Induktif",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-001",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Menggunakan Informasi Prosedur",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Bacalah kutipan ketentuan layanan berikut:\n\"Pemohon paspor dapat mengambil dokumen secara langsung mulai hari kerja ke-4 setelah verifikasi biometrik dinyatakan lengkap. Apabila diwakilkan oleh keluarga satu Kartu Keluarga, perwakilan wajib membawa KTP asli pemohon, KTP asli penerima kuasa, dan salinan KK terbaru. Pengambilan di luar hari kerja hanya dilayani pada loket akhir pekan khusus bagi pemohon yang sudah memesan jadwal daring sebelumnya.\"\n\nDina baru menyelesaikan biometrik hari Senin dan semuanya lengkap. Kakaknya yang tercatat dalam satu KK ingin mewakilkan pengambilan dokumen tanpa memesan jadwal akhir pekan. Berdasarkan informasi teks, kapan dan dengan syarat apa dokumen dapat diambil?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pada hari Sabtu di loket akhir pekan khusus cukup dengan menunjukkan tangkapan layar aplikasi pendaftaran daring tanpa membawa dokumen fisik apa pun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Loket akhir pekan wajib memesan jadwal daring sebelumnya."
+      },
+      {
+        "key": "B",
+        "text": "Pada hari Rabu di hari kerja kedua dengan hanya membawa KTP asli kakaknya karena keduanya sudah terdaftar pada Kartu Keluarga yang sama.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hari Rabu baru hari kerja ke-2 setelah Senin dan KTP asli pemohon wajib dibawa."
+      },
+      {
+        "key": "C",
+        "text": "Paling cepat hari Kamis di loket akhir pekan khusus apabila Dinas Kependudukan menerbitkan surat keterangan domisili sementara bagi Dina.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Loket akhir pekan hanya di luar hari kerja (Sabtu/Minggu) serta wajib pesan jadwal daring."
+      },
+      {
+        "key": "D",
+        "text": "Pada hari Senin dua pekan berikutnya karena perwakilan keluarga sedarah tidak diperkenankan mengambil paspor tanpa surat kuasa notaris resmi.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Teks membolehkan keluarga satu KK tanpa mensyaratkan akta notaris."
+      },
+      {
+        "key": "E",
+        "text": "Paling cepat hari Jumat di jam layanan hari kerja, dengan membawa KTP asli Dina, KTP asli kakaknya, serta salinan Kartu Keluarga terbaru.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: Senin + 4 hari kerja → paling cepat Jumat (atau hari kerja ke-4 setelah Senin = Jumat: Sel=1, Rab=2, Kam=3, Jum=4), di hari kerja (bukan akhir pekan), dan membawa syarat lengkap KTP asli pemohon, KTP asli perwakilan, serta salinan KK."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: Senin + 4 hari kerja → paling cepat Jumat (atau hari kerja ke-4 setelah Senin = Jumat: Sel=1, Rab=2, Kam=3, Jum=4), di hari kerja (bukan akhir pekan), dan membawa syarat lengkap KTP asli pemohon, KTP asli perwakilan, serta salinan KK.",
+      "distractorAnalysis": {
+        "A": "Loket akhir pekan wajib memesan jadwal daring sebelumnya.",
+        "B": "Hari Rabu baru hari kerja ke-2 setelah Senin dan KTP asli pemohon wajib dibawa.",
+        "C": "Loket akhir pekan hanya di luar hari kerja (Sabtu/Minggu) serta wajib pesan jadwal daring.",
+        "D": "Teks membolehkan keluarga satu KK tanpa mensyaratkan akta notaris."
+      },
+      "quickTrick": "Pada soal \"menggunakan informasi\", cocokkan TIGA unsur kasus langsung terhadap teks: hitungan hari kerja, pengecualian akhir pekan, dan daftar syarat.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-002",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Menggunakan Informasi Kebijakan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Cermati teks kebijakan berikut:\n\"Bantuan subsidi listrik 50% bagi pelaku usaha mikro hanya diberikan kepada pelanggan golongan daya 450 VA sampai 1.300 VA yang aktif berproduksi minimal enam bulan terakhir serta belum pernah menerima kredit bunga bersubsidi pada tahun berjalan. Pelanggan yang baru beralih daya di atas 1.300 VA setelah Maret tetap gugur hak subsidinya pada periode April–Desember.\"\n\nBerdasarkan ketentuan teks, pelaku usaha manakah yang paling tepat memperoleh subsidi pada periode Juni?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warung menjahit Ibu Sari berdaya 900 VA yang aktif beroperasi sejak dua tahun lalu dan baru berencana mengajukan kredit bank tahun depan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: daya 900 VA (rentang 450–1.300 VA), aktif ≥6 bulan (2 tahun), dan belum menerima kredit bersubsidi tahun berjalan."
+      },
+      {
+        "key": "B",
+        "text": "Bengkel las Pak Roni berdaya 900 VA yang baru mulai membuka usaha dua bulan lalu dan baru saja mencairkan kredit usaha bersubsidi pada Januari.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Gagal dua syarat: baru beroperasi 2 bulan (<6 bulan) dan sudah menerima kredit bersubsidi Januari."
+      },
+      {
+        "key": "C",
+        "text": "Kedai kopi Mas Bima berdaya 2.200 VA yang telah beroperasi tiga tahun penuh serta tidak pernah mengambil pinjaman bank bersubsidi mana pun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Gagal syarat batas daya maksimal 1.300 VA (berdaya 2.200 VA)."
+      },
+      {
+        "key": "D",
+        "text": "Usaha kue Ibu Lani yang sebelumnya berdaya 1.300 VA sejak dua tahun lalu lalu menaikkan dayanya menjadi 2.200 VA pada bulan April.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Gugur karena menaikkan daya di atas 1.300 VA pada bulan April."
+      },
+      {
+        "key": "E",
+        "text": "Toko kelontong Pak Dedi berdaya 450 VA yang sudah berjalan lima tahun tetapi telah menerima kucuran kredit usaha bersubsidi di bulan Februari.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Gugur karena sudah menerima kredit bunga bersubsidi di tahun berjalan (Februari)."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: daya 900 VA (rentang 450–1.300 VA), aktif ≥6 bulan (2 tahun), dan belum menerima kredit bersubsidi tahun berjalan.",
+      "distractorAnalysis": {
+        "B": "Gagal dua syarat: baru beroperasi 2 bulan (<6 bulan) dan sudah menerima kredit bersubsidi Januari.",
+        "C": "Gagal syarat batas daya maksimal 1.300 VA (berdaya 2.200 VA).",
+        "D": "Gugur karena menaikkan daya di atas 1.300 VA pada bulan April.",
+        "E": "Gugur karena sudah menerima kredit bunga bersubsidi di tahun berjalan (Februari)."
+      },
+      "quickTrick": "Ubah syarat teks menjadi checklist ketat: (1) daya ≤1.300 VA, (2) aktif ≥6 bulan, (3) belum terima kredit bersubsidi tahun ini.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-003",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Menggunakan Informasi Teknis",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Bacalah panduan arsip dinas berikut:\n\"Arsip kertas dikategorikan sebagai Arsip Vital apabila berisi bukti hak milik tanah instansi atau perjanjian kerja sama aktif lintas negara, sehingga wajib disimpan dalam lemari tahan api serta dipindai ke server cadangan terpisah dalam 1×24 jam. Sementara itu, surat undangan rapat internal cukup disimpan pada map ordner selama dua tahun sebelum dinilai untuk penyusutan.\"\n\nSeorang arsiparis baru saja menerima dua dokumen: (1) sertifikat hak pakai gedung kantor induk dan (2) undangan rapat koordinasi bulanan divisi. Tindakan tepat sesuai teks adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memindai kedua dokumen tersebut ke server publik terbuka lalu segera memusnahkan sertifikat fisik gedung agar ruang penyimpanan lebih ringkas.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak boleh memusnahkan fisik Arsip Vital maupun mengunggah ke server publik (bukan server cadangan terpisah)."
+      },
+      {
+        "key": "B",
+        "text": "Menyimpan sertifikat hak pakai di map ordner biasa selama dua tahun sebelum menyusutkannya bersama seluruh arsip surat undangan rapat.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengklasifikasikan Arsip Vital sebagai arsip sementara 2 tahun."
+      },
+      {
+        "key": "C",
+        "text": "Simpan sertifikat di lemari tahan api sekaligus pindai ke server cadangan <24 jam, lalu taruh undangan di map ordner.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: sertifikat hak pakai termasuk bukti hak milik tanah instansi (Arsip Vital → lemari tahan api + pindai <24 jam), sedangkan undangan rapat internal masuk map ordner 2 tahun."
+      },
+      {
+        "key": "D",
+        "text": "Memasukkan undangan rapat bulanan divisi ke lemari tahan api karena seluruh surat internal digolongkan sebagai Arsip Vital yang tidak terhapus.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah mengklasifikasikan undangan rapat biasa sebagai Arsip Vital."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu dua tahun penuh sebelum memindai sertifikat hak pakai gedung ke server cadangan sembari membuang seluruh salinan undangan rapat hari ini.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Pemindaian Arsip Vital wajib dalam 1×24 jam, bukan menunggu dua tahun."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: sertifikat hak pakai termasuk bukti hak milik tanah instansi (Arsip Vital → lemari tahan api + pindai <24 jam), sedangkan undangan rapat internal masuk map ordner 2 tahun.",
+      "distractorAnalysis": {
+        "A": "Tidak boleh memusnahkan fisik Arsip Vital maupun mengunggah ke server publik (bukan server cadangan terpisah).",
+        "B": "Salah mengklasifikasikan Arsip Vital sebagai arsip sementara 2 tahun.",
+        "D": "Salah mengklasifikasikan undangan rapat biasa sebagai Arsip Vital.",
+        "E": "Pemindaian Arsip Vital wajib dalam 1×24 jam, bukan menunggu dua tahun."
+      },
+      "quickTrick": "Kelompokkan kedua objek kasus ke masing-masing kategori aturan dalam teks, lalu terapkan prosedur tiap kategori tanpa tertukar.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-004",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Menggunakan Informasi Regulasi Bahasa",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pedoman penulisan surat dinas berikut:\n\"Setiap surat tugas resmi harus mencantumkan dasar penugasan yang jelas, nama dan jabatan pelaksana tanpa singkatan gelar yang keliru, waktu pelaksanaan yang pasti, serta penutup tanpa ungkapan berlebihan (seperti kata 'demikian atas perhatiannya kami ucapkan beribu terima kasih').\"\n\nManakah draf kalimat penutup dan rincian tugas yang paling sesuai dengan informasi pedoman di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelaksanaan tugas dimulai minggu depan apabila jadwal memungkinkan. Demikian surat ini disampaikan dan atas perhatiannya diucapkan beribu-ribu terima kasih.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Waktu tidak pasti (\"minggu depan apabila memungkinkan\") dan memakai frasa dilarang (\"perhatiannya\", \"beribu-ribu terima kasih\")."
+      },
+      {
+        "key": "B",
+        "text": "Tim ditugaskan secepatnya di lokasi kegiatan terkait. Atas kerja sama dan perhatiannya yang begitu besar kami haturkan ribuan terima kasih.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Waktu kabur (\"secepatnya\") dan memuat ungkapan berlebihan (\"ribuan terima kasih\")."
+      },
+      {
+        "key": "C",
+        "text": "Surat tugas berlaku 12–15 Januari 2027 sesuai jadwal terlampir. Demikian surat ini dibuat untuk dilaksanakan dengan penuh tanggung jawab.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: memuat waktu pelaksanaan yang pasti (12–15 Januari 2027) serta penutup resmi lugas tanpa pleonasme atau \"perhatiannya / beribu terima kasih\"."
+      },
+      {
+        "key": "D",
+        "text": "Berdasarkan arahan lisan pagi tadi, petugas berangkat kapan saja. Demikianlah akhir kata dari kami semoga segala urusan berjalan lancar jaya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak menyebut tanggal pasti serta berpenutup nonbaku/emosional."
+      },
+      {
+        "key": "E",
+        "text": "Penugasan berlaku tentatif menyesuaikan kondisi cuaca setempat. Atas segala keluangan waktunya kami sampaikan beribu terima kasih yang tak terhingga.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Waktu tentatif dan menggunakan ungkapan berlebihan (\"beribu terima kasih tak terhingga\")."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: memuat waktu pelaksanaan yang pasti (12–15 Januari 2027) serta penutup resmi lugas tanpa pleonasme atau \"perhatiannya / beribu terima kasih\".",
+      "distractorAnalysis": {
+        "A": "Waktu tidak pasti (\"minggu depan apabila memungkinkan\") dan memakai frasa dilarang (\"perhatiannya\", \"beribu-ribu terima kasih\").",
+        "B": "Waktu kabur (\"secepatnya\") dan memuat ungkapan berlebihan (\"ribuan terima kasih\").",
+        "D": "Tidak menyebut tanggal pasti serta berpenutup nonbaku/emosional.",
+        "E": "Waktu tentatif dan menggunakan ungkapan berlebihan (\"beribu terima kasih tak terhingga\")."
+      },
+      "quickTrick": "Eliminasi opsi yang masih memakai waktu samar (\"secepatnya/tentatif\") atau penutup berlebihan (\"beribu terima kasih / -nya\").",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-005",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Menggunakan Informasi Data Publik",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Cermati laporan evaluasi kanal pengaduan publik:\n\"Sekitar 68% aduan warga masuk melalui pesan singkat WhatsApp resmi, namun baru 40% di antaranya yang dituntaskan di hari yang sama akibat belum adanya sistem tiket antrean otomatis. Sebaliknya, aduan lewat portal web hanya berjumlah 12%, tetapi 92% langsung selesai dalam 6 jam karena terintegrasi langsung dengan unit teknis.\"\n\nApabila pimpinan instansi berencana memangkas rata-rata waktu penyelesaian seluruh aduan warga tanpa menutup akses WhatsApp, langkah strategis yang paling tepat menerapkan informasi teks adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghubungkan sistem pesan WhatsApp resmi ke mekanisme tiket antrean otomatis yang tersambung langsung ke unit teknis seperti pada portal web.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: menjaga kanal favorit warga (WhatsApp 68%) sekaligus meniru kunci keberhasilan portal web (tiket otomatis terhubung ke unit teknis)."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus akun WhatsApp resmi instansi secara sepihak agar seluruh warga dipaksa beralih mengirim aduan melalui surat pos tertulis.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melanggar syarat soal (\"tanpa menutup akses WhatsApp\") dan menurunkan aksesibilitas warga."
+      },
+      {
+        "key": "C",
+        "text": "Menutup portal web instansi yang selama ini sudah terintegrasi penuh agar seluruh staf fokus membalas pesan WhatsApp secara manual.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru menghapus kanal yang tingkat ketuntasannya paling tinggi (92%)."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan seluruh pesan WhatsApp tanpa tiket antrean karena 68% warga dinilai tidak membutuhkan kecepatan penyelesaian layanan publik.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membiarkan masalah hambatan utama (tanpa tiket antrean otomatis)."
+      },
+      {
+        "key": "E",
+        "text": "Mengurangi jumlah petugas unit teknis yang menangani portal web agar tingkat penyelesaian seluruh kanal turun merata menjadi empat puluh persen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru menurunkan performa layanan, bukan memangkas waktu penyelesaian."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: menjaga kanal favorit warga (WhatsApp 68%) sekaligus meniru kunci keberhasilan portal web (tiket otomatis terhubung ke unit teknis).",
+      "distractorAnalysis": {
+        "B": "Melanggar syarat soal (\"tanpa menutup akses WhatsApp\") dan menurunkan aksesibilitas warga.",
+        "C": "Justru menghapus kanal yang tingkat ketuntasannya paling tinggi (92%).",
+        "D": "Membiarkan masalah hambatan utama (tanpa tiket antrean otomatis).",
+        "E": "Justru menurunkan performa layanan, bukan memangkas waktu penyelesaian."
+      },
+      "quickTrick": "Temukan faktor keberhasilan kanal terbaik (integrasi tiket otomatis ke unit teknis) lalu terapkan ke kanal bervolume terbesar tanpa melanggar batas syarat soal.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-006",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Mengevaluasi Keandalan Klaim Teks",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Bacalah kutipan opini berikut:\n\"Berdasarkan survei singkat terhadap 25 pengguna aktif aplikasi kebugaran di sebuah pusat belanja mewah pada Minggu pagi, 96% responden menyatakan sanggup berolahraga minimal lima kali seminggu. Oleh sebab itu, pemerintah tidak perlu lagi membangun taman olahraga gratis karena hampir seluruh masyarakat Indonesia terbukti sudah rajin berolahraga mandiri.\"\n\nEvaluasi yang paling tepat terhadap keandalan argumen dalam teks di atas adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kesimpulan lemah karena menyamaratakan 25 responden kelompok khusus di lokasi mewah untuk mewakili seluruh rakyat.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 24/25 = 96% memang valid secara hitungan, namun sampel 25 orang di pusat belanja mewah jelas bias lokasi dan terlalu sempit untuk menggeneralisasi seluruh masyarakat Indonesia maupun menolak fasilitas gratis."
+      },
+      {
+        "key": "B",
+        "text": "Argumen teks sudah sangat sahih dan mutlak benar secara ilmiah karena angka persentase sembilan puluh enam persen hampir mendekati seratus persen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Angka persentase tinggi dari sampel bias tetap tidak menjamin keabsahan kesimpulan."
+      },
+      {
+        "key": "C",
+        "text": "Teks tersebut keliru semata-mata karena wawancara dilakukan pada hari Minggu pagi alih-alih dilaksanakan pada Senin malam di tempat yang sama.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Masalah utamanya bukan sekadar hari Minggu, melainkan bias lokasi/ekonomi dan ukuran sampel."
+      },
+      {
+        "key": "D",
+        "text": "Kesimpulan teks dapat dibenarkan apabila penulis hanya mengganti kata \"olahraga\" menjadi \"rekreasi keluarga\" pada bagian kalimat akhirnya.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengganti kata kunci tidak memperbaiki cacat logika generalisasi terburu-buru."
+      },
+      {
+        "key": "E",
+        "text": "Data survei terbukti palsu secara matematis karena dua puluh lima orang tidak mungkin menghasilkan persentase sebesar sembilan puluh enam persen.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Secara matematis 24 dari 25 orang tepat sama dengan 96%, jadi hitungan tersebut tidak palsu."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: 24/25 = 96% memang valid secara hitungan, namun sampel 25 orang di pusat belanja mewah jelas bias lokasi dan terlalu sempit untuk menggeneralisasi seluruh masyarakat Indonesia maupun menolak fasilitas gratis.",
+      "distractorAnalysis": {
+        "B": "Angka persentase tinggi dari sampel bias tetap tidak menjamin keabsahan kesimpulan.",
+        "C": "Masalah utamanya bukan sekadar hari Minggu, melainkan bias lokasi/ekonomi dan ukuran sampel.",
+        "D": "Mengganti kata kunci tidak memperbaiki cacat logika generalisasi terburu-buru.",
+        "E": "Secara matematis 24 dari 25 orang tepat sama dengan 96%, jadi hitungan tersebut tidak palsu."
+      },
+      "quickTrick": "Saat mengevaluasi teks berbasis survei, selalu uji: apakah ukuran sampel memadai dan apakah latar responden mewakili populasi yang disimpulkan?",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-007",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Mengevaluasi Konsistensi Antarbagian Teks",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Bacalah dua paragraf laporan berikut:\nParagraf 1: \"Program digitalisasi arsip daerah diklaim telah berjalan sempurna sepanjang tahun 2026. Tidak satu pun kecamatan di wilayah selatan mengalami kendala jaringan internet maupun kekurangan komputer pindai selama proyek berlangsung.\"\nParagraf 2: \"Pada tabel lampiran realisasi triwulan IV tercatat tiga dari lima kecamatan wilayah selatan belum mengunggah berkas sama sekali karena pemadaman listrik berkala dan kerusakan perangkat pindai sejak Agustus.\"\n\nHasil evaluasi yang paling tepat terhadap informasi kedua paragraf tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kedua paragraf saling memperkuat secara sempurna karena tiga kecamatan tersebut memang sengaja dikecualikan sejak awal perencanaan anggaran.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Teks jelas menyebut hal itu sebagai kendala pemadaman dan kerusakan, bukan pengecualian terencana."
+      },
+      {
+        "key": "B",
+        "text": "Paragraf kedua pasti merupakan kesalahan penulisan tanggal tahun karena wilayah selatan sebenarnya berada di luar cakupan wilayah administratif daerah.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengarang alasan bahwa wilayah selatan di luar wilayah daerah, padahal Paragraf 1 sendiri menyebutnya."
+      },
+      {
+        "key": "C",
+        "text": "Klaim pada paragraf pertama tetap akurat seutuhnya karena kerusakan perangkat pindai tidak berkaitan dengan kelancaran proyek digitalisasi arsip.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kerusakan alat pindai hingga 0 unggahan jelas merupakan kegagalan pelaksanaan digitalisasi."
+      },
+      {
+        "key": "D",
+        "text": "Masalah utama laporan ini terletak pada penggunaan kata \"selatan\" yang seharusnya ditulis dengan huruf kapital seluruhnya sesuai aturan ejaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Penunjuk arah mata angin tanpa diikuti nama diri tetap ditulis huruf kecil, bukan kesalahan ejaan."
+      },
+      {
+        "key": "E",
+        "text": "Terdapat kontradiksi faktual antara klaim keberhasilan total pada paragraf pertama dan bukti hambatan teknis wilayah selatan pada paragraf kedua.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: Paragraf 1 menyatakan \"tidak satu pun kecamatan wilayah selatan mengalami kendala\", bertolak belakang langsung dengan data Paragraf 2 bahwa 3 dari 5 kecamatan selatan macet sejak Agustus."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: Paragraf 1 menyatakan \"tidak satu pun kecamatan wilayah selatan mengalami kendala\", bertolak belakang langsung dengan data Paragraf 2 bahwa 3 dari 5 kecamatan selatan macet sejak Agustus.",
+      "distractorAnalysis": {
+        "A": "Teks jelas menyebut hal itu sebagai kendala pemadaman dan kerusakan, bukan pengecualian terencana.",
+        "B": "Mengarang alasan bahwa wilayah selatan di luar wilayah daerah, padahal Paragraf 1 sendiri menyebutnya.",
+        "C": "Kerusakan alat pindai hingga 0 unggahan jelas merupakan kegagalan pelaksanaan digitalisasi.",
+        "D": "Penunjuk arah mata angin tanpa diikuti nama diri tetap ditulis huruf kecil, bukan kesalahan ejaan."
+      },
+      "quickTrick": "Bandingkan kata mutlak (\"sempurna\", \"tidak satu pun\") di paragraf awal dengan fakta angka/pengecualian di paragraf atau tabel berikutnya.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-008",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Mengevaluasi Bukti & Objektivitas Artikel",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Cermati paragraf artikel berikut:\n\"Produk suplemen X jelas merupakan satu-satunya minuman kesehatan terbaik bagi calon peserta ujian negara karena kemasan botolnya berwarna biru cerah yang menenangkan mata. Selain itu, seorang selebritas mengaku merasa lebih segar setelah meminumnya sebelum tidur, sehingga suplemen ini pasti meningkatkan nilai matematika dan logika verbal secara instan.\"\n\nEvaluasi paling tepat terhadap kelemahan penalaran dalam teks tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Artikel tersebut sudah cukup objektif untuk dijadikan rujukan kebijakan gizi nasional karena memuat pengakuan langsung seorang pengguna yang sangat terkenal.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Testimoni satu selebritas bukan bukti ilmiah yang objektif."
+      },
+      {
+        "key": "B",
+        "text": "Satu-satunya kekurangan teks adalah tidak mencantumkan harga eceran botol suplemen serta nama toko ritel yang menjualnya di tiap kabupaten.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mencantumkan harga tidak membuat klaim peningkatan nilai ujian menjadi valid."
+      },
+      {
+        "key": "C",
+        "text": "Kesimpulan teks sangat logis karena warna botol biru telah terbukti di seluruh penelitian dapat langsung menaikkan skor ujian matematika.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengulangi klaim tak berdasar dari teks soal."
+      },
+      {
+        "key": "D",
+        "text": "Teks mencampur warna kemasan dan testimoni tunggal tanpa bukti klinis yang mendukung klaim peningkatan kognitif.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: menghubungkan warna kemasan + testimoni 1 orang dengan kepastian peningkatan nilai kognitif adalah lompatan argumen tanpa bukti ilmiah."
+      },
+      {
+        "key": "E",
+        "text": "Teks tersebut bebas dari klaim berlebihan sebab hanya membahas kualitas kemasan tanpa menyentuh manfaat sama sekali terhadap peserta ujian.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Teks jelas membuat klaim ekstrem (\"pasti meningkatkan nilai ... secara instan\")."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: menghubungkan warna kemasan + testimoni 1 orang dengan kepastian peningkatan nilai kognitif adalah lompatan argumen tanpa bukti ilmiah.",
+      "distractorAnalysis": {
+        "A": "Testimoni satu selebritas bukan bukti ilmiah yang objektif.",
+        "B": "Mencantumkan harga tidak membuat klaim peningkatan nilai ujian menjadi valid.",
+        "C": "Mengulangi klaim tak berdasar dari teks soal.",
+        "E": "Teks jelas membuat klaim ekstrem (\"pasti meningkatkan nilai ... secara instan\")."
+      },
+      "quickTrick": "Waspadai argumen iklan berkedok artikel: periksa apakah ada bukti kausal terukur yang mendukung klaim besar di akhir kalimat.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-009",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Mengevaluasi Keefektifan & Kejelasan Informasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pengumuman publik berikut:\n\"Sehubungan dengan akan dilaksanakannya kegiatan pemeliharaan jaringan pusat data yang sangat krusial bagi masa depan bersama oleh tim teknis kami yang andal, maka diimbau kepada seluruh pengguna portal untuk tidak melakukan transaksi mulai besok malam hingga selesai agar terhindar dari hal-hal yang tidak diinginkan.\"\n\nBila dievaluasi dari prinsip kejelasan informasi layanan publik, kelemahan paling fatal pada pengumuman tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak menyebutkan susunan riwayat pendidikan tim teknis maupun merek perangkat keras server yang digunakan pada pusat data tersebut.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Pengguna layanan tidak memerlukan riwayat pendidikan teknisi atau merek perangkat keras."
+      },
+      {
+        "key": "B",
+        "text": "Tidak mencantumkan tanggal, jam mulai, dan estimasi jam berakhir pemeliharaan secara spesifik serta bertele-tele pada kalimat pembuka.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: \"besok malam hingga selesai\" tidak memberi kepastian tanggal/jam bagi pengguna, sementara kalimat awal penuh pujian normatif yang tidak informatif."
+      },
+      {
+        "key": "C",
+        "text": "Menggunakan kata \"portal\" dan \"jaringan\" yang seharusnya seluruhnya diterjemahkan menggunakan bahasa daerah setempat tanpa pengecualian.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Istilah \"portal\" dan \"jaringan\" sudah baku dalam bahasa Indonesia."
+      },
+      {
+        "key": "D",
+        "text": "Terlalu singkat dalam menyusun kalimat pembuka sehingga membuat pembaca langsung bingung mengetahui identitas pihak yang memelihara server.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kalimat pengumuman justru bertele-tele, bukan terlalu singkat."
+      },
+      {
+        "key": "E",
+        "text": "Tidak menyertakan rincian nominal gaji petugas pemeliharaan serta nomor seri kabel serat optik yang sedang diperiksa pada malam hari.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Gaji teknisi dan nomor seri kabel bukan informasi relevan dalam pengumuman layanan."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: \"besok malam hingga selesai\" tidak memberi kepastian tanggal/jam bagi pengguna, sementara kalimat awal penuh pujian normatif yang tidak informatif.",
+      "distractorAnalysis": {
+        "A": "Pengguna layanan tidak memerlukan riwayat pendidikan teknisi atau merek perangkat keras.",
+        "C": "Istilah \"portal\" dan \"jaringan\" sudah baku dalam bahasa Indonesia.",
+        "D": "Kalimat pengumuman justru bertele-tele, bukan terlalu singkat.",
+        "E": "Gaji teknisi dan nomor seri kabel bukan informasi relevan dalam pengumuman layanan."
+      },
+      "quickTrick": "Evaluasi pengumuman publik dengan rumus 5W+1H praktis: pastikan tanggal, jam pasti, dan durasi tidak kabur (\"besok\" / \"hingga selesai\").",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-010",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Mengevaluasi Asumsi Terselubung dalam Teks",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Bacalah kutipan editorial berikut:\n\"Untuk menekan angka kecelakaan lalu lintas pada malam hari, pemerintah daerah sebaiknya melarang seluruh kendaraan bermotor melintas sejak pukul 21.00 WIB. Dengan berhentinya seluruh lalu lintas malam, ekonomi wilayah tetap dipastikan berjalan seratus persen normal karena seluruh transaksi perdagangan hanya berlangsung sebelum sore hari.\"\n\nAsumsi keliru yang membuat kesimpulan editorial tersebut perlu dikritisi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Keyakinan penulis bahwa seluruh angka kecelakaan lalu lintas selalu terjadi pada siang hari ketika jalanan dipadati kendaraan umum antar-kota.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Editorial justru menargetkan kecelakaan malam hari, bukan mengklaim semua kecelakaan di siang hari."
+      },
+      {
+        "key": "B",
+        "text": "Editorial mengabaikan aktivitas ekonomi vital seperti distribusi logistik pangan, layanan darurat, dan pekerja shift malam.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: penulis berasumsi mutlak bahwa ekonomi berjalan 100% normal tanpa mobilitas malam, mengabaikan logistik antar-daerah, tenaga shift malam, dan layanan medis."
+      },
+      {
+        "key": "C",
+        "text": "Asumsi bahwa kendaraan bermotor tidak membutuhkan penerangan lampu utama apabila seluruh jalan raya telah dilengkapi rambu lalu lintas.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak ada pembahasan mengenai lampu utama kendaraan."
+      },
+      {
+        "key": "D",
+        "text": "Dugaan bahwa pemerintah daerah tidak memiliki wewenang apa pun dalam mengatur tata tertib lalu lintas maupun jam operasional pasar rakyat.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru editorial meminta pemerintah daerah bertindak, bukan menyangkal kewenangannya."
+      },
+      {
+        "key": "E",
+        "text": "Penilaian bahwa jam malam mulai pukul 21.00 WIB akan menyebabkan jumlah kendaraan roda dua bertambah tiga kali lipat pada tengah malam.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melarang kendaraan malam tidak logis bila diasumsikan membuat kendaraan tengah malam naik 3x lipat."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: penulis berasumsi mutlak bahwa ekonomi berjalan 100% normal tanpa mobilitas malam, mengabaikan logistik antar-daerah, tenaga shift malam, dan layanan medis.",
+      "distractorAnalysis": {
+        "A": "Editorial justru menargetkan kecelakaan malam hari, bukan mengklaim semua kecelakaan di siang hari.",
+        "C": "Tidak ada pembahasan mengenai lampu utama kendaraan.",
+        "D": "Justru editorial meminta pemerintah daerah bertindak, bukan menyangkal kewenangannya.",
+        "E": "Melarang kendaraan malam tidak logis bila diasumsikan membuat kendaraan tengah malam naik 3x lipat."
+      },
+      "quickTrick": "Cari kalimat absolut (\"dipastikan 100% normal karena seluruh transaksi...\") lalu uji sektor nyata apa yang diabaikan oleh asumsi tersebut.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-011",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Merefleksi Implikasi Nilai Kebangsaan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Bacalah cuplikan esai berikut:\n\"Kemajuan jalan tol, jaringan internet cepat, dan gedung tinggi tidak pernah cukup menjadi ukuran tunggal keberhasilan bangsa apabila warga di kawasan pelosok masih kesulitan mengakses air bersih dan layanan kesehatan dasar. Pembangunan sejati menuntut pertumbuhan fisik berjalan beriringan dengan pemerataan martabat hidup seluruh warga negara.\"\n\nRefleksi paling tepat dari gagasan esai tersebut dalam kehidupan berbangsa adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembangunan jaringan internet serta jalan tol harus dihentikan total selamanya supaya seluruh anggaran hanya membeli air minum kemasan untuk desa.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Teks tidak menolak infrastruktur modern (\"berjalan beriringan\"), bukan menghentikannya total."
+      },
+      {
+        "key": "B",
+        "text": "Masyarakat di wilayah perkotaan dianjurkan pindah seluruhnya ke daerah pelosok agar tidak terjadi pembangunan gedung tinggi di kota besar.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bukan solusi pemerataan pembangunan wilayah."
+      },
+      {
+        "key": "C",
+        "text": "Kemajuan infrastruktur fisik di kota besar sama sekali tidak bermanfaat bagi kegiatan ekonomi maupun konektivitas antarprovinsi di Indonesia.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bersifat ekstrem menolak manfaat konektivitas fisik secara keseluruhan."
+      },
+      {
+        "key": "D",
+        "text": "Kebijakan pembangunan perlu menjaga keadilan akses layanan dasar agar seluruh wilayah merasakan kemajuan tanpa ketimpangan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: merefleksikan esensi teks bahwa pertumbuhan infrastruktur dan pemerataan keadilan sosial (Sila ke-5) harus berjalan berimbang untuk seluruh warga."
+      },
+      {
+        "key": "E",
+        "text": "Warga di daerah pelosok sebaiknya mengelola fasilitas kesehatan sendiri secara tertutup tanpa melibatkan program pemerintah pusat.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan tanggung jawab pemerataan layanan negara."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: merefleksikan esensi teks bahwa pertumbuhan infrastruktur dan pemerataan keadilan sosial (Sila ke-5) harus berjalan berimbang untuk seluruh warga.",
+      "distractorAnalysis": {
+        "A": "Teks tidak menolak infrastruktur modern (\"berjalan beriringan\"), bukan menghentikannya total.",
+        "B": "Bukan solusi pemerataan pembangunan wilayah.",
+        "C": "Bersifat ekstrem menolak manfaat konektivitas fisik secara keseluruhan.",
+        "E": "Bertentangan dengan tanggung jawab pemerataan layanan negara."
+      },
+      "quickTrick": "Soal refleksi menanyakan makna kebijakan/sikap bijak yang selaras dengan pesan inti penulis — hindari opsi ekstrem yang membuang salah satu sisi.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-012",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Merefleksi Pesan Tersirat Teks Budaya",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Cermati paragraf berikut:\n\"Banyak istilah perairan, teknik bertani terasering, dan sistem musyawarah desa di Nusantara bertahan berabad-abad karena diwariskan lewat tutur lisan dan praktik bersama. Ketika generasi muda menganggap bahasa daerah sekadar simbol masa lalu yang memalukan di ruang modern, sejatinya kita bukan hanya kehilangan kosakata, melainkan juga kearifan menjaga keselarasan alam.\"\n\nMakna reflektif yang paling sesuai dengan bacaan tersebut bagi warga negara masa kini adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penggunaan bahasa Indonesia sebagai bahasa persatuan sebaiknya dihapuskan dari sekolah agar seluruh mata pelajaran memakai istilah bertani daerah.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menentang kedudukan bahasa Indonesia sebagai bahasa nasional tanpa dasar teks."
+      },
+      {
+        "key": "B",
+        "text": "Melestarikan bahasa daerah berarti menjaga pengetahuan ekologis dan nilai sosial bangsa yang tetap relevan dipadukan dengan kemajuan zaman.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: menangkap refleksi bahwa bahasa daerah menyimpan pengetahuan ekologis dan sosial yang berharga serta dapat dirawat seiring modernitas."
+      },
+      {
+        "key": "C",
+        "text": "Generasi muda dilarang mempelajari bahasa asing serta teknologi komputer supaya tradisi tutur lisan desa dapat bertahan seratus persen murni.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Sikap tertutup anti-teknologi dan bahasa asing melampaui maksud teks."
+      },
+      {
+        "key": "D",
+        "text": "Bahasa daerah hanya layak dipakai oleh petani di wilayah pegunungan dan tidak perlu dikenalkan kembali di lingkungan pendidikan modern.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru memperkuat sikap merendahkan bahasa daerah yang dikritik penulis."
+      },
+      {
+        "key": "E",
+        "text": "Istilah pertanian tradisional terasering hanya bersifat mitos lisan kuno yang tidak memiliki hubungan apa pun dengan tata kelola lingkungan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Berkebalikan langsung dengan pernyataan penulis bahwa warisan itu memuat kearifan menjaga alam."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: menangkap refleksi bahwa bahasa daerah menyimpan pengetahuan ekologis dan sosial yang berharga serta dapat dirawat seiring modernitas.",
+      "distractorAnalysis": {
+        "A": "Menentang kedudukan bahasa Indonesia sebagai bahasa nasional tanpa dasar teks.",
+        "C": "Sikap tertutup anti-teknologi dan bahasa asing melampaui maksud teks.",
+        "D": "Justru memperkuat sikap merendahkan bahasa daerah yang dikritik penulis.",
+        "E": "Berkebalikan langsung dengan pernyataan penulis bahwa warisan itu memuat kearifan menjaga alam."
+      },
+      "quickTrick": "Cari kalimat kunci bernuansa filosofis (\"sejatinya kita bukan hanya..., melainkan juga...\") sebagai pusat pesan reflektif penulis.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-013",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Merefleksi Etika Komunikasi Publik",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Bacalah kutipan bacaan berikut:\n\"Di era banjir informasi digital, kecepatan menyebarkan kabar sering dihargai lebih tinggi daripada ketepatan memeriksa sumber. Padahal, satu judul provokatif yang dibagikan tanpa verifikasi mampu memicu prasangka antarkelompok warga dalam hitungan menit, sementara klarifikasi resmi yang menyusul kemudian jarang dibaca dengan antusiasme yang sama.\"\n\nRefleksi sikap paling relevan yang diharapkan dari teks tersebut dalam kehidupan bermasyarakat adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lembaga pemerintah sebaiknya menghentikan penerbitan klarifikasi resmi karena masyarakat dinilai tidak akan pernah membacanya dengan antusias.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menyerah memberi klarifikasi resmi justru memperparah penyebaran hoaks."
+      },
+      {
+        "key": "B",
+        "text": "Judul berita yang paling emosional dan provokatif perlu diprioritaskan penyebarannya agar informasi penting cepat diketahui banyak kelompok.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru mendorong praktik buruk yang dikritik penulis."
+      },
+      {
+        "key": "C",
+        "text": "Masyarakat modern harus memutus seluruh jaringan internet pribadi demi mencegah kemungkinan timbulnya salah paham di media sosial.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Solusi ekstrem memutus seluruh akses internet tidak realistis."
+      },
+      {
+        "key": "D",
+        "text": "Verifikasi sumber berita hanya menjadi tugas penyiar televisi nasional sehingga pengguna media sosial bebas membagikan kabar apa pun.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melepaskan tanggung jawab etis individu pengguna informasi."
+      },
+      {
+        "key": "E",
+        "text": "Setiap warga perlu menahan diri untuk memverifikasi kebenaran dan dampak sosial suatu informasi sebelum meneruskannya di ruang digital.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: menekankan tanggung jawab literasi digital pribadi (tahan sebar + verifikasi lebih dulu) karena kerusakan hoaks jauh lebih cepat menyebar daripada klarifikasi."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: menekankan tanggung jawab literasi digital pribadi (tahan sebar + verifikasi lebih dulu) karena kerusakan hoaks jauh lebih cepat menyebar daripada klarifikasi.",
+      "distractorAnalysis": {
+        "A": "Menyerah memberi klarifikasi resmi justru memperparah penyebaran hoaks.",
+        "B": "Justru mendorong praktik buruk yang dikritik penulis.",
+        "C": "Solusi ekstrem memutus seluruh akses internet tidak realistis.",
+        "D": "Melepaskan tanggung jawab etis individu pengguna informasi."
+      },
+      "quickTrick": "Hubungkan masalah pada teks (\"cepat sebar tanpa verifikasi\" & \"klarifikasi kalah cepat\") dengan sikap pencegahan di level pembaca/ASN.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-014",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Merefleksi Makna Metafora & Sejarah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Bacalah teks refleksi berikut:\n\"Bahasa persatuan Indonesia tidak lahir dari paksaan budaya mayoritas atas daerah lain, melainkan dari kerelaan banyak suku meletakkan jembatan bersama di tengah perbedaan. Oleh sebab itu, merawat bahasa Indonesia yang santun sekaligus memberi ruang hidup bagi ratusan bahasa daerah adalah wujud kesetiaan pada semangat persatuan yang inklusif.\"\n\nRefleksi yang paling tepat diterapkan dalam praktik bermasyarakat dan bernegara berdasarkan teks adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyeragamkan seluruh logat bicara warga dari berbagai provinsi menjadi satu intonasi baku tunggal dalam pergaulan keluarga maupun acara adat sehari-hari.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menyeragamkan intonasi pribadi bertentangan dengan \"memberi ruang hidup bagi bahasa daerah\"."
+      },
+      {
+        "key": "B",
+        "text": "Mewajibkan setiap pegawai daerah menggunakan bahasa daerah masing-masing dalam dokumen surat keputusan resmi lintas kementerian nasional.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Dokumen resmi lintas kementerian memakai bahasa negara (bahasa Indonesia)."
+      },
+      {
+        "key": "C",
+        "text": "Gunakan bahasa Indonesia yang baik di ruang publik sekaligus hormati bahasa daerah tanpa merendahkan logat suku lain.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: mencerminkan keseimbangan yang dijelaskan teks — bahasa Indonesia sebagai jembatan persatuan nasional sekaligus penghormatan inklusif pada keberagaman daerah."
+      },
+      {
+        "key": "D",
+        "text": "Menganggap perbedaan dialek daerah sebagai tanda rendahnya rasa cinta tanah air dan penghambat kesatuan bangsa di ruang publik.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Merendahkan dialek bertentangan dengan semangat inklusif Bhinneka Tunggal Ika."
+      },
+      {
+        "key": "E",
+        "text": "Membatasi penggunaan bahasa Indonesia hanya pada upacara kenegaraan tahunan agar bahasa daerah sepenuhnya menggantikan bahasa nasional.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengecilkan peran bahasa Indonesia sebagai bahasa persatuan."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: mencerminkan keseimbangan yang dijelaskan teks — bahasa Indonesia sebagai jembatan persatuan nasional sekaligus penghormatan inklusif pada keberagaman daerah.",
+      "distractorAnalysis": {
+        "A": "Menyeragamkan intonasi pribadi bertentangan dengan \"memberi ruang hidup bagi bahasa daerah\".",
+        "B": "Dokumen resmi lintas kementerian memakai bahasa negara (bahasa Indonesia).",
+        "D": "Merendahkan dialek bertentangan dengan semangat inklusif Bhinneka Tunggal Ika.",
+        "E": "Mengecilkan peran bahasa Indonesia sebagai bahasa persatuan."
+      },
+      "quickTrick": "Refleksi teks kebangsaan selalu memadukan dua kutub harmonis: persatuan nasional (bahasa Indonesia) + penghargaan keberagaman (bahasa/budaya daerah).",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TWK-BI2-015",
+    "subject": "TWK",
+    "topic": "Bahasa Indonesia",
+    "topicSlug": "bahasa-indonesia",
+    "subtopic": "Literasi Bahasa Indonesia: Merefleksi Informasi dalam Konteks Pelayanan Publik",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Cermati paragraf penutup sebuah kajian pelayanan publik:\n\"Formulir dan peraturan layanan yang ditulis dengan kalimat berbelit penuh istilah hukum asing sering membuat warga merasa terintimidasi saat berhadapan dengan birokrasi. Menyederhanakan bahasa regulasi agar mudah dipahami masyarakat tanpa mengurangi ketepatan hukumnya merupakan bentuk penghormatan nyata atas hak warga negara.\"\n\nRefleksi penerapan yang paling tepat bagi seorang ASN penyusun informasi layanan berdasarkan teks adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghapus seluruh ketentuan syarat hukum pelayanan agar tidak ada satu pun warga yang merasa kesulitan membaca kalimat panjang di loket kantor pelayanan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Teks meminta penyederhanaan bahasa, bukan menghapus aturan/syarat hukum."
+      },
+      {
+        "key": "B",
+        "text": "Memperbanyak istilah bahasa asing yang sulit dimengerti pada papan informasi supaya wibawa hukum instansi tampak lebih tinggi di mata warga.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru melakukan praktik yang dikritik teks karena membuat warga terintimidasi."
+      },
+      {
+        "key": "C",
+        "text": "Mengalihkan tugas penjelasan aturan layanan kepada calo eksternal karena bahasa hukum dianggap mustahil disederhanakan bagi masyarakat umum.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Mengandalkan calo menyalahi etika pelayanan publik dan reformasi birokrasi."
+      },
+      {
+        "key": "D",
+        "text": "Susun panduan layanan memakai kalimat Indonesia yang jelas dan lugas agar hak akses informasi seluruh warga terpenuhi.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: melaksanakan inti pesan (\"sederhanakan bahasa agar mudah dipahami tanpa mengurangi ketepatan hukumnya\") demi memenuhi hak warga."
+      },
+      {
+        "key": "E",
+        "text": "Meminta setiap pemohon layanan mengikuti kursus istilah hukum terlebih dahulu sebelum diperbolehkan mengisi formulir pendaftaran kantor.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Membebani pemohon layanan alih-alih memperbaiki komunikasi instansi."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Literasi Bahasa Indonesia SKD menguji kemampuan menggunakan informasi untuk kasus baru, mengevaluasi validitas/konsistensi teks, serta merefleksikan nilai kebangsaan dan layanan publik.",
+      "stepByStep": [
+        "Baca pertanyaan di akhir terlebih dahulu untuk memfokuskan pencarian (terapkan, evaluasi, atau refleksi).",
+        "Petakan syarat/fakta teks secara akurat tanpa menambah opini pribadi di luar teks.",
+        "Eliminasi opsi yang bertentangan dengan isi teks atau terlalu ekstrem."
+      ],
+      "correctReason": "Tepat: melaksanakan inti pesan (\"sederhanakan bahasa agar mudah dipahami tanpa mengurangi ketepatan hukumnya\") demi memenuhi hak warga.",
+      "distractorAnalysis": {
+        "A": "Teks meminta penyederhanaan bahasa, bukan menghapus aturan/syarat hukum.",
+        "B": "Justru melakukan praktik yang dikritik teks karena membuat warga terintimidasi.",
+        "C": "Mengandalkan calo menyalahi etika pelayanan publik dan reformasi birokrasi.",
+        "E": "Membebani pemohon layanan alih-alih memperbaiki komunikasi instansi."
+      },
+      "quickTrick": "Cek frasa tujuan teks: \"mudah dipahami tanpa mengurangi ketepatan hukumnya\" → pilih langkah komunikasi publik yang jelas, tepat, dan ramah warga.",
+      "commonMistakes": "Menjawab berdasarkan kebiasaan umum pribadi daripada syarat persis pada teks atau tidak membaca kontradiksi antarparagraf.",
+      "studyMaterialTip": "Bedakan soal EYD/kata baku dengan soal literasi wacana: fokus pada bukti tekstual dan koherensi logika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Bahasa Indonesia (Literasi Informasi)",
+        "source": "Kisi-Kisi BKN 2026"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

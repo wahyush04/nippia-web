@@ -1,0 +1,2962 @@
+[
+  {
+    "id": "TIU-EQ-001",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah perusahaan ekspedisi menentukan kombinasi jumlah perjalanan dan kapasitas barang yang diangkut pada tiap perjalanan. Kombinasi yang menghasilkan total kapasitas angkut yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "16 × 450 sama dengan 20 × 350",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 7.200 ≠ 7.000."
+      },
+      {
+        "key": "B",
+        "text": "24 × 375 sama dengan 30 × 280",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.000 ≠ 8.400."
+      },
+      {
+        "key": "C",
+        "text": "28 × 320 sama dengan 32 × 280",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 8.960."
+      },
+      {
+        "key": "D",
+        "text": "36 × 240 sama dengan 40 × 210",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 8.640 ≠ 8.400."
+      },
+      {
+        "key": "E",
+        "text": "27 × 280 sama dengan 30 × 240",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 7.560 ≠ 7.200."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (28 × 320 vs 32 × 280).",
+        "Sisi kiri opsi C: 28 × 320 = 8.960.",
+        "Sisi kanan opsi C: 32 × 280 = 8.960.",
+        "Kedua sisi menghasilkan nilai yang sama (8.960), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (28 × 320 sama dengan 32 × 280) memiliki hasil tepat sama pada kedua sisi, yaitu 8.960.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 7.200 ≠ 7.000.",
+        "B": "Tidak sama: 9.000 ≠ 8.400.",
+        "D": "Tidak sama: 8.640 ≠ 8.400.",
+        "E": "Tidak sama: 7.560 ≠ 7.200."
+      },
+      "quickTrick": "Pecah faktor 10: 28 × 320 = 28 × (32 × 10) = (28 × 10) × 32 = 32 × 280.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-002",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Panitia seminar menyusun kombinasi jumlah ruangan dan kapasitas kursi di setiap ruangan. Kombinasi yang menghasilkan total daya tampung peserta yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 × 240 sama dengan 18 × 200",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 3.600."
+      },
+      {
+        "key": "B",
+        "text": "12 × 260 sama dengan 15 × 200",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.120 ≠ 3.000."
+      },
+      {
+        "key": "C",
+        "text": "16 × 225 sama dengan 20 × 175",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.600 ≠ 3.500."
+      },
+      {
+        "key": "D",
+        "text": "14 × 250 sama dengan 16 × 210",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.500 ≠ 3.360."
+      },
+      {
+        "key": "E",
+        "text": "18 × 190 sama dengan 20 × 170",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.420 ≠ 3.400."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (15 × 240 vs 18 × 200).",
+        "Sisi kiri opsi A: 15 × 240 = 3.600.",
+        "Sisi kanan opsi A: 18 × 200 = 3.600.",
+        "Kedua sisi menghasilkan nilai yang sama (3.600), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi A (15 × 240 sama dengan 18 × 200) memiliki hasil tepat sama pada kedua sisi, yaitu 3.600.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 3.120 ≠ 3.000.",
+        "C": "Tidak sama: 3.600 ≠ 3.500.",
+        "D": "Tidak sama: 3.500 ≠ 3.360.",
+        "E": "Tidak sama: 3.420 ≠ 3.400."
+      },
+      "quickTrick": "Gunakan sifat perbandingan berbalik nilai (a × k) × (b ÷ k): ubah 15 × 240 dengan faktor 6/5 menjadi 18 × 200.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-003",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah pabrik roti merencanakan kombinasi jumlah loyang dan isi potong roti per loyang untuk satu shift. Kombinasi yang menghasilkan total jumlah roti yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "18 × 180 sama dengan 24 × 130",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.240 ≠ 3.120."
+      },
+      {
+        "key": "B",
+        "text": "20 × 165 sama dengan 25 × 130",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.300 ≠ 3.250."
+      },
+      {
+        "key": "C",
+        "text": "24 × 150 sama dengan 30 × 120",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 3.600."
+      },
+      {
+        "key": "D",
+        "text": "25 × 140 sama dengan 28 × 120",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.500 ≠ 3.360."
+      },
+      {
+        "key": "E",
+        "text": "32 × 110 sama dengan 24 × 145",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 3.520 ≠ 3.480."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (24 × 150 vs 30 × 120).",
+        "Sisi kiri opsi C: 24 × 150 = 3.600.",
+        "Sisi kanan opsi C: 30 × 120 = 3.600.",
+        "Kedua sisi menghasilkan nilai yang sama (3.600), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (24 × 150 sama dengan 30 × 120) memiliki hasil tepat sama pada kedua sisi, yaitu 3.600.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 3.240 ≠ 3.120.",
+        "B": "Tidak sama: 3.300 ≠ 3.250.",
+        "D": "Tidak sama: 3.500 ≠ 3.360.",
+        "E": "Tidak sama: 3.520 ≠ 3.480."
+      },
+      "quickTrick": "Sederhanakan rasio kedua pasang: pada 24 × 150 vs 30 × 120, rasio 24 : 30 = 4 : 5 berbalik tepat dengan 120 : 150 = 4 : 5.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-004",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Dinas ketahanan pangan menetapkan kombinasi jumlah lumbung desa dan stok karung beras per lumbung. Kombinasi yang menghasilkan total stok beras yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "14 × 420 sama dengan 16 × 360",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 5.880 ≠ 5.760."
+      },
+      {
+        "key": "B",
+        "text": "18 × 350 sama dengan 21 × 300",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 6.300."
+      },
+      {
+        "key": "C",
+        "text": "22 × 280 sama dengan 24 × 250",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.160 ≠ 6.000."
+      },
+      {
+        "key": "D",
+        "text": "15 × 410 sama dengan 20 × 305",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.150 ≠ 6.100."
+      },
+      {
+        "key": "E",
+        "text": "25 × 260 sama dengan 26 × 240",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.500 ≠ 6.240."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (18 × 350 vs 21 × 300).",
+        "Sisi kiri opsi B: 18 × 350 = 6.300.",
+        "Sisi kanan opsi B: 21 × 300 = 6.300.",
+        "Kedua sisi menghasilkan nilai yang sama (6.300), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi B (18 × 350 sama dengan 21 × 300) memiliki hasil tepat sama pada kedua sisi, yaitu 6.300.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 5.880 ≠ 5.760.",
+        "C": "Tidak sama: 6.160 ≠ 6.000.",
+        "D": "Tidak sama: 6.150 ≠ 6.100.",
+        "E": "Tidak sama: 6.500 ≠ 6.240."
+      },
+      "quickTrick": "Faktorkan angka puluhan: 18 × 350 = (6 × 3) × (7 × 50) = (3 × 7) × (6 × 50) = 21 × 300.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-005",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah percetakan mengatur kombinasi jumlah mesin cetak aktif dan kecepatan cetak lembar per jam. Kombinasi yang menghasilkan total lembar tercetak per jam yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "14 × 450 sama dengan 18 × 340",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.300 ≠ 6.120."
+      },
+      {
+        "key": "B",
+        "text": "16 × 425 sama dengan 20 × 340",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 6.800."
+      },
+      {
+        "key": "C",
+        "text": "15 × 420 sama dengan 18 × 345",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.300 ≠ 6.210."
+      },
+      {
+        "key": "D",
+        "text": "24 × 280 sama dengan 28 × 235",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.720 ≠ 6.580."
+      },
+      {
+        "key": "E",
+        "text": "12 × 540 sama dengan 16 × 400",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 6.480 ≠ 6.400."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (16 × 425 vs 20 × 340).",
+        "Sisi kiri opsi B: 16 × 425 = 6.800.",
+        "Sisi kanan opsi B: 20 × 340 = 6.800.",
+        "Kedua sisi menghasilkan nilai yang sama (6.800), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi B (16 × 425 sama dengan 20 × 340) memiliki hasil tepat sama pada kedua sisi, yaitu 6.800.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 6.300 ≠ 6.120.",
+        "C": "Tidak sama: 6.300 ≠ 6.210.",
+        "D": "Tidak sama: 6.720 ≠ 6.580.",
+        "E": "Tidak sama: 6.480 ≠ 6.400."
+      },
+      "quickTrick": "Tukar faktor 4 dan 5: 16 × 425 = (4 × 4) × (5 × 85) = (4 × 5) × (4 × 85) = 20 × 340.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-006",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Pengelola kebun bibit menata kombinasi jumlah bedeng tanam dan banyaknya bibit pada tiap bedeng. Kombinasi yang menghasilkan total bibit yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 × 210 sama dengan 28 × 175",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 5.040 ≠ 4.900."
+      },
+      {
+        "key": "B",
+        "text": "18 × 250 sama dengan 25 × 176",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 4.500 ≠ 4.400."
+      },
+      {
+        "key": "C",
+        "text": "30 × 165 sama dengan 36 × 135",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 4.950 ≠ 4.860."
+      },
+      {
+        "key": "D",
+        "text": "25 × 192 sama dengan 32 × 150",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 4.800."
+      },
+      {
+        "key": "E",
+        "text": "22 × 210 sama dengan 35 × 130",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 4.620 ≠ 4.550."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (25 × 192 vs 32 × 150).",
+        "Sisi kiri opsi D: 25 × 192 = 4.800.",
+        "Sisi kanan opsi D: 32 × 150 = 4.800.",
+        "Kedua sisi menghasilkan nilai yang sama (4.800), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi D (25 × 192 sama dengan 32 × 150) memiliki hasil tepat sama pada kedua sisi, yaitu 4.800.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 5.040 ≠ 4.900.",
+        "B": "Tidak sama: 4.500 ≠ 4.400.",
+        "C": "Tidak sama: 4.950 ≠ 4.860.",
+        "E": "Tidak sama: 4.620 ≠ 4.550."
+      },
+      "quickTrick": "Gunakan pasangan sakti 25 × 4 = 100 atau 25 × 8 = 200: 25 × 192 = 25 × (32 × 6) = 32 × (25 × 6) = 32 × 150.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-007",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah gudang logistik memilih kombinasi jumlah palet dan banyak dus air mineral di tiap palet. Kombinasi yang menghasilkan total dus air mineral yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "28 × 275 sama dengan 35 × 210",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 7.700 ≠ 7.350."
+      },
+      {
+        "key": "B",
+        "text": "32 × 240 sama dengan 40 × 190",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 7.680 ≠ 7.600."
+      },
+      {
+        "key": "C",
+        "text": "42 × 195 sama dengan 39 × 205",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 8.190 ≠ 7.995."
+      },
+      {
+        "key": "D",
+        "text": "36 × 225 sama dengan 45 × 180",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 8.100."
+      },
+      {
+        "key": "E",
+        "text": "27 × 290 sama dengan 45 × 170",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 7.830 ≠ 7.650."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (36 × 225 vs 45 × 180).",
+        "Sisi kiri opsi D: 36 × 225 = 8.100.",
+        "Sisi kanan opsi D: 45 × 180 = 8.100.",
+        "Kedua sisi menghasilkan nilai yang sama (8.100), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi D (36 × 225 sama dengan 45 × 180) memiliki hasil tepat sama pada kedua sisi, yaitu 8.100.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 7.700 ≠ 7.350.",
+        "B": "Tidak sama: 7.680 ≠ 7.600.",
+        "C": "Tidak sama: 8.190 ≠ 7.995.",
+        "E": "Tidak sama: 7.830 ≠ 7.650."
+      },
+      "quickTrick": "Uji angka satuan dulu atau pecah faktor 9: 36 × 225 = (4 × 9) × (5 × 45) = 45 × (4 × 45) = 45 × 180.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-008",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tim pengadaan menetapkan kombinasi jumlah sekolah penerima dan banyak paket buku yang dikirim ke tiap sekolah. Kombinasi yang menghasilkan total paket buku yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "27 × 360 sama dengan 45 × 216",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 9.720."
+      },
+      {
+        "key": "B",
+        "text": "24 × 380 sama dengan 32 × 280",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.120 ≠ 8.960."
+      },
+      {
+        "key": "C",
+        "text": "35 × 260 sama dengan 40 × 225",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.100 ≠ 9.000."
+      },
+      {
+        "key": "D",
+        "text": "28 × 340 sama dengan 34 × 275",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.520 ≠ 9.350."
+      },
+      {
+        "key": "E",
+        "text": "30 × 315 sama dengan 42 × 220",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.450 ≠ 9.240."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (27 × 360 vs 45 × 216).",
+        "Sisi kiri opsi A: 27 × 360 = 9.720.",
+        "Sisi kanan opsi A: 45 × 216 = 9.720.",
+        "Kedua sisi menghasilkan nilai yang sama (9.720), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi A (27 × 360 sama dengan 45 × 216) memiliki hasil tepat sama pada kedua sisi, yaitu 9.720.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 9.120 ≠ 8.960.",
+        "C": "Tidak sama: 9.100 ≠ 9.000.",
+        "D": "Tidak sama: 9.520 ≠ 9.350.",
+        "E": "Tidak sama: 9.450 ≠ 9.240."
+      },
+      "quickTrick": "Bagi 27 dengan 3 lalu kali 5 menjadi 45; seimbangkan dengan membagi 360 dengan 5 lalu kali 3 → 72 × 3 = 216.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-009",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perusahaan konveksi menentukan kombinasi jumlah penjahit dan target jahitan per penjahit dalam sebulan. Kombinasi yang menghasilkan total jahitan yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "38 × 300 sama dengan 45 × 250",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 11.400 ≠ 11.250."
+      },
+      {
+        "key": "B",
+        "text": "44 × 260 sama dengan 40 × 285",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 11.440 ≠ 11.400."
+      },
+      {
+        "key": "C",
+        "text": "42 × 275 sama dengan 35 × 330",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 11.550."
+      },
+      {
+        "key": "D",
+        "text": "36 × 310 sama dengan 48 × 230",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 11.160 ≠ 11.040."
+      },
+      {
+        "key": "E",
+        "text": "32 × 345 sama dengan 46 × 235",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 11.040 ≠ 10.810."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (42 × 275 vs 35 × 330).",
+        "Sisi kiri opsi C: 42 × 275 = 11.550.",
+        "Sisi kanan opsi C: 35 × 330 = 11.550.",
+        "Kedua sisi menghasilkan nilai yang sama (11.550), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (42 × 275 sama dengan 35 × 330) memiliki hasil tepat sama pada kedua sisi, yaitu 11.550.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 11.400 ≠ 11.250.",
+        "B": "Tidak sama: 11.440 ≠ 11.400.",
+        "D": "Tidak sama: 11.160 ≠ 11.040.",
+        "E": "Tidak sama: 11.040 ≠ 10.810."
+      },
+      "quickTrick": "Pecah faktor 7 dan 5: 42 × 275 = (6 × 7) × (5 × 55) = (7 × 5) × (6 × 55) = 35 × 330.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-010",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah armada bus mengatur kombinasi jumlah unit bus dan total kilometer tempuh per unit dalam sepekan. Kombinasi yang menghasilkan total jarak tempuh armada yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "44 × 410 sama dengan 48 × 370",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 18.040 ≠ 17.760."
+      },
+      {
+        "key": "B",
+        "text": "36 × 480 sama dengan 42 × 410",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.280 ≠ 17.220."
+      },
+      {
+        "key": "C",
+        "text": "52 × 340 sama dengan 40 × 440",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.680 ≠ 17.600."
+      },
+      {
+        "key": "D",
+        "text": "48 × 375 sama dengan 45 × 400",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 18.000."
+      },
+      {
+        "key": "E",
+        "text": "35 × 490 sama dengan 49 × 345",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.150 ≠ 16.905."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (48 × 375 vs 45 × 400).",
+        "Sisi kiri opsi D: 48 × 375 = 18.000.",
+        "Sisi kanan opsi D: 45 × 400 = 18.000.",
+        "Kedua sisi menghasilkan nilai yang sama (18.000), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi D (48 × 375 sama dengan 45 × 400) memiliki hasil tepat sama pada kedua sisi, yaitu 18.000.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 18.040 ≠ 17.760.",
+        "B": "Tidak sama: 17.280 ≠ 17.220.",
+        "C": "Tidak sama: 17.680 ≠ 17.600.",
+        "E": "Tidak sama: 17.150 ≠ 16.905."
+      },
+      "quickTrick": "Lihat pasangan 16 × 3 dan 25 × 15: 48 × 375 = (16 × 3) × (25 × 15) = (3 × 15) × (16 × 25) = 45 × 400.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-011",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah perpustakaan daerah menyiapkan kombinasi jumlah lemari arsip dan jumlah berkas pada setiap lemari. Kombinasi yang menghasilkan total berkas arsip yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "35 × 432 sama dengan 48 × 315",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 15.120."
+      },
+      {
+        "key": "B",
+        "text": "32 × 450 sama dengan 40 × 355",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 14.400 ≠ 14.200."
+      },
+      {
+        "key": "C",
+        "text": "36 × 410 sama dengan 45 × 325",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 14.760 ≠ 14.625."
+      },
+      {
+        "key": "D",
+        "text": "28 × 520 sama dengan 42 × 345",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 14.560 ≠ 14.490."
+      },
+      {
+        "key": "E",
+        "text": "44 × 340 sama dengan 34 × 435",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 14.960 ≠ 14.790."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (35 × 432 vs 48 × 315).",
+        "Sisi kiri opsi A: 35 × 432 = 15.120.",
+        "Sisi kanan opsi A: 48 × 315 = 15.120.",
+        "Kedua sisi menghasilkan nilai yang sama (15.120), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi A (35 × 432 sama dengan 48 × 315) memiliki hasil tepat sama pada kedua sisi, yaitu 15.120.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 14.400 ≠ 14.200.",
+        "C": "Tidak sama: 14.760 ≠ 14.625.",
+        "D": "Tidak sama: 14.560 ≠ 14.490.",
+        "E": "Tidak sama: 14.960 ≠ 14.790."
+      },
+      "quickTrick": "Tukar faktor 9 dan 7: 35 × 432 = (5 × 7) × (9 × 48) = 48 × (9 × 35) = 48 × 315.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-012",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Unit gizi sekolah menyusun kombinasi jumlah kelas penerima dan porsi makanan sehat per kelas. Kombinasi yang menghasilkan total porsi yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "48 × 280 sama dengan 56 × 235",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 13.440 ≠ 13.160."
+      },
+      {
+        "key": "B",
+        "text": "52 × 260 sama dengan 40 × 335",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 13.520 ≠ 13.400."
+      },
+      {
+        "key": "C",
+        "text": "54 × 250 sama dengan 45 × 300",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 13.500."
+      },
+      {
+        "key": "D",
+        "text": "36 × 370 sama dengan 45 × 290",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 13.320 ≠ 13.050."
+      },
+      {
+        "key": "E",
+        "text": "64 × 210 sama dengan 42 × 315",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 13.440 ≠ 13.230."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (54 × 250 vs 45 × 300).",
+        "Sisi kiri opsi C: 54 × 250 = 13.500.",
+        "Sisi kanan opsi C: 45 × 300 = 13.500.",
+        "Kedua sisi menghasilkan nilai yang sama (13.500), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (54 × 250 sama dengan 45 × 300) memiliki hasil tepat sama pada kedua sisi, yaitu 13.500.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 13.440 ≠ 13.160.",
+        "B": "Tidak sama: 13.520 ≠ 13.400.",
+        "D": "Tidak sama: 13.320 ≠ 13.050.",
+        "E": "Tidak sama: 13.440 ≠ 13.230."
+      },
+      "quickTrick": "Sederhanakan rasio: 54 : 45 = 6 : 5, maka pasangan pengalinya harus berbanding terbalik 5 : 6 → 250 : 300 = 5 : 6.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-013",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah stasiun pengisian baterai menentukan kombinasi jumlah stasiun dan kapasitas daya per stasiun. Kombinasi yang menghasilkan total daya yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "56 × 360 sama dengan 48 × 415",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 20.160 ≠ 19.920."
+      },
+      {
+        "key": "B",
+        "text": "60 × 340 sama dengan 50 × 405",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 20.400 ≠ 20.250."
+      },
+      {
+        "key": "C",
+        "text": "64 × 325 sama dengan 52 × 400",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 20.800."
+      },
+      {
+        "key": "D",
+        "text": "48 × 420 sama dengan 63 × 315",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 20.160 ≠ 19.845."
+      },
+      {
+        "key": "E",
+        "text": "72 × 290 sama dengan 58 × 355",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 20.880 ≠ 20.590."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (64 × 325 vs 52 × 400).",
+        "Sisi kiri opsi C: 64 × 325 = 20.800.",
+        "Sisi kanan opsi C: 52 × 400 = 20.800.",
+        "Kedua sisi menghasilkan nilai yang sama (20.800), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (64 × 325 sama dengan 52 × 400) memiliki hasil tepat sama pada kedua sisi, yaitu 20.800.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 20.160 ≠ 19.920.",
+        "B": "Tidak sama: 20.400 ≠ 20.250.",
+        "D": "Tidak sama: 20.160 ≠ 19.845.",
+        "E": "Tidak sama: 20.880 ≠ 20.590."
+      },
+      "quickTrick": "Pecah 64 = 16 × 4 dan 325 = 25 × 13: gabung (4 × 13) × (16 × 25) = 52 × 400.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-014",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Panitia pelatihan ASN menentukan kombinasi jumlah angkatan dan kuota peserta per angkatan. Kombinasi yang menghasilkan total kuota peserta yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "29 × 360 sama dengan 36 × 290",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 10.440."
+      },
+      {
+        "key": "B",
+        "text": "27 × 380 sama dengan 38 × 265",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 10.260 ≠ 10.070."
+      },
+      {
+        "key": "C",
+        "text": "31 × 330 sama dengan 33 × 305",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 10.230 ≠ 10.065."
+      },
+      {
+        "key": "D",
+        "text": "24 × 430 sama dengan 43 × 235",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 10.320 ≠ 10.105."
+      },
+      {
+        "key": "E",
+        "text": "26 × 390 sama dengan 39 × 255",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 10.140 ≠ 9.945."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (29 × 360 vs 36 × 290).",
+        "Sisi kiri opsi A: 29 × 360 = 10.440.",
+        "Sisi kanan opsi A: 36 × 290 = 10.440.",
+        "Kedua sisi menghasilkan nilai yang sama (10.440), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi A (29 × 360 sama dengan 36 × 290) memiliki hasil tepat sama pada kedua sisi, yaitu 10.440.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 10.260 ≠ 10.070.",
+        "C": "Tidak sama: 10.230 ≠ 10.065.",
+        "D": "Tidak sama: 10.320 ≠ 10.105.",
+        "E": "Tidak sama: 10.140 ≠ 9.945."
+      },
+      "quickTrick": "Geser faktor 10 dari 360 ke 29: 29 × (36 × 10) = 36 × (29 × 10) = 36 × 290.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-015",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Persentase/Desimal",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang analis anggaran menghitung kombinasi tarif pajak dan nilai dasar pengenaan pajak. Kombinasi yang menghasilkan total nominal pajak yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "14 × 650 sama dengan 16 × 560",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.100 ≠ 8.960."
+      },
+      {
+        "key": "B",
+        "text": "18 × 510 sama dengan 20 × 455",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 9.180 ≠ 9.100."
+      },
+      {
+        "key": "C",
+        "text": "16 × 560 sama dengan 24 × 370",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 8.960 ≠ 8.880."
+      },
+      {
+        "key": "D",
+        "text": "11 × 810 sama dengan 18 × 490",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 8.910 ≠ 8.820."
+      },
+      {
+        "key": "E",
+        "text": "12 × 750 sama dengan 15 × 600",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 9.000."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (12 × 750 vs 15 × 600).",
+        "Sisi kiri opsi E: 12 × 750 = 9.000.",
+        "Sisi kanan opsi E: 15 × 600 = 9.000.",
+        "Kedua sisi menghasilkan nilai yang sama (9.000), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi E (12 × 750 sama dengan 15 × 600) memiliki hasil tepat sama pada kedua sisi, yaitu 9.000.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 9.100 ≠ 8.960.",
+        "B": "Tidak sama: 9.180 ≠ 9.100.",
+        "C": "Tidak sama: 8.960 ≠ 8.880.",
+        "D": "Tidak sama: 8.910 ≠ 8.820."
+      },
+      "quickTrick": "Rasio 12 : 15 = 4 : 5 berbalik dengan 600 : 750 = 4 : 5 (sama-sama bernilai 9.000).",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-016",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Tim survei lapangan merancang kombinasi jumlah hari kerja tim dan jarak pemetaan per hari. Kombinasi yang menghasilkan total jarak pemetaan yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "54 × 325 sama dengan 65 × 265",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.550 ≠ 17.225."
+      },
+      {
+        "key": "B",
+        "text": "56 × 315 sama dengan 63 × 280",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 17.640."
+      },
+      {
+        "key": "C",
+        "text": "48 × 365 sama dengan 58 × 300",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.520 ≠ 17.400."
+      },
+      {
+        "key": "D",
+        "text": "49 × 360 sama dengan 56 × 310",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.640 ≠ 17.360."
+      },
+      {
+        "key": "E",
+        "text": "64 × 275 sama dengan 55 × 315",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 17.600 ≠ 17.325."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (56 × 315 vs 63 × 280).",
+        "Sisi kiri opsi B: 56 × 315 = 17.640.",
+        "Sisi kanan opsi B: 63 × 280 = 17.640.",
+        "Kedua sisi menghasilkan nilai yang sama (17.640), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi B (56 × 315 sama dengan 63 × 280) memiliki hasil tepat sama pada kedua sisi, yaitu 17.640.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 17.550 ≠ 17.225.",
+        "C": "Tidak sama: 17.520 ≠ 17.400.",
+        "D": "Tidak sama: 17.640 ≠ 17.360.",
+        "E": "Tidak sama: 17.600 ≠ 17.325."
+      },
+      "quickTrick": "Pecah faktor 7, 8, 9, dan 5: 56 × 315 = (7 × 8) × (9 × 35) = (7 × 9) × (8 × 35) = 63 × 280.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-017",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Manajer proyek bangunan menentukan kombinasi jumlah truk pengangkut dan volume muatan per truk. Kombinasi yang menghasilkan total volume material yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "42 × 470 sama dengan 52 × 375",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 19.740 ≠ 19.500."
+      },
+      {
+        "key": "B",
+        "text": "48 × 415 sama dengan 60 × 330",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 19.920 ≠ 19.800."
+      },
+      {
+        "key": "C",
+        "text": "45 × 448 sama dengan 56 × 360",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 20.160."
+      },
+      {
+        "key": "D",
+        "text": "38 × 520 sama dengan 48 × 410",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 19.760 ≠ 19.680."
+      },
+      {
+        "key": "E",
+        "text": "54 × 375 sama dengan 45 × 440",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 20.250 ≠ 19.800."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (45 × 448 vs 56 × 360).",
+        "Sisi kiri opsi C: 45 × 448 = 20.160.",
+        "Sisi kanan opsi C: 56 × 360 = 20.160.",
+        "Kedua sisi menghasilkan nilai yang sama (20.160), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi C (45 × 448 sama dengan 56 × 360) memiliki hasil tepat sama pada kedua sisi, yaitu 20.160.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 19.740 ≠ 19.500.",
+        "B": "Tidak sama: 19.920 ≠ 19.800.",
+        "D": "Tidak sama: 19.760 ≠ 19.680.",
+        "E": "Tidak sama: 20.250 ≠ 19.800."
+      },
+      "quickTrick": "Faktorkan 45 = 9 × 5 dan 448 = 56 × 8: tukar faktor 9 dan 8 → 56 × (9 × 5 × 8) = 56 × 360.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-018",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah koperasi tani merencanakan kombinasi jumlah karung hasil panen dan berat bersih per karung. Kombinasi yang menghasilkan total berat panen yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "72 × 300 sama dengan 60 × 355",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 21.600 ≠ 21.300."
+      },
+      {
+        "key": "B",
+        "text": "68 × 315 sama dengan 63 × 335",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 21.420 ≠ 21.105."
+      },
+      {
+        "key": "C",
+        "text": "80 × 270 sama dengan 64 × 335",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 21.600 ≠ 21.440."
+      },
+      {
+        "key": "D",
+        "text": "75 × 288 sama dengan 64 × 337,5",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 21.600."
+      },
+      {
+        "key": "E",
+        "text": "70 × 310 sama dengan 65 × 330",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 21.700 ≠ 21.450."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (75 × 288 vs 64 × 337,5).",
+        "Sisi kiri opsi D: 75 × 288 = 21.600.",
+        "Sisi kanan opsi D: 64 × 337,5 = 21.600.",
+        "Kedua sisi menghasilkan nilai yang sama (21.600), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi D (75 × 288 sama dengan 64 × 337,5) memiliki hasil tepat sama pada kedua sisi, yaitu 21.600.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 21.600 ≠ 21.300.",
+        "B": "Tidak sama: 21.420 ≠ 21.105.",
+        "C": "Tidak sama: 21.600 ≠ 21.440.",
+        "E": "Tidak sama: 21.700 ≠ 21.450."
+      },
+      "quickTrick": "Ubah desimal ke pecahan atau pecah 75 = 3 × 25 dan 288 = 32 × 9 = 64 × 4,5 → 64 × (75 × 4,5) = 64 × 337,5.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-019",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Pusat data instansi menghitung kombinasi jumlah server aktif dan rata-rata permintaan per detik pada tiap server. Kombinasi yang menghasilkan total kapasitas layanan yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "68 × 410 sama dengan 82 × 335",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.880 ≠ 27.470."
+      },
+      {
+        "key": "B",
+        "text": "75 × 370 sama dengan 85 × 325",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.750 ≠ 27.625."
+      },
+      {
+        "key": "C",
+        "text": "64 × 430 sama dengan 86 × 315",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.520 ≠ 27.090."
+      },
+      {
+        "key": "D",
+        "text": "72 × 385 sama dengan 88 × 315",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 27.720."
+      },
+      {
+        "key": "E",
+        "text": "76 × 365 sama dengan 92 × 300",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.740 ≠ 27.600."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (72 × 385 vs 88 × 315).",
+        "Sisi kiri opsi D: 72 × 385 = 27.720.",
+        "Sisi kanan opsi D: 88 × 315 = 27.720.",
+        "Kedua sisi menghasilkan nilai yang sama (27.720), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi D (72 × 385 sama dengan 88 × 315) memiliki hasil tepat sama pada kedua sisi, yaitu 27.720.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 27.880 ≠ 27.470.",
+        "B": "Tidak sama: 27.750 ≠ 27.625.",
+        "C": "Tidak sama: 27.520 ≠ 27.090.",
+        "E": "Tidak sama: 27.740 ≠ 27.600."
+      },
+      "quickTrick": "Pecah 72 = 9 × 8 dan 385 = 11 × 35: tukar 9 dan 11 → (8 × 11) × (9 × 35) = 88 × 315.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-020",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Perkalian & Faktorisasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Perusahaan manufaktur mengevaluasi kombinasi jam operasi mesin dan unit komponen yang dirakit per jam. Kombinasi yang menghasilkan total produksi komponen yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "84 × 325 sama dengan 65 × 420",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 27.300."
+      },
+      {
+        "key": "B",
+        "text": "78 × 350 sama dengan 70 × 385",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.300 ≠ 26.950."
+      },
+      {
+        "key": "C",
+        "text": "82 × 330 sama dengan 66 × 405",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.060 ≠ 26.730."
+      },
+      {
+        "key": "D",
+        "text": "76 × 360 sama dengan 72 × 375",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.360 ≠ 27.000."
+      },
+      {
+        "key": "E",
+        "text": "92 × 295 sama dengan 68 × 395",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 27.140 ≠ 26.860."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua perkalian (a × b = c × d) berlaku bila rasio pengali pertama berbanding terbalik dengan rasio pengali kedua (a/c = d/b).",
+      "stepByStep": [
+        "Evaluasi kesamaan nilai kedua sisi (84 × 325 vs 65 × 420).",
+        "Sisi kiri opsi A: 84 × 325 = 27.300.",
+        "Sisi kanan opsi A: 65 × 420 = 27.300.",
+        "Kedua sisi menghasilkan nilai yang sama (27.300), sedangkan empat opsi lain memiliki selisih antara sisi kiri dan kanan."
+      ],
+      "correctReason": "Opsi A (84 × 325 sama dengan 65 × 420) memiliki hasil tepat sama pada kedua sisi, yaitu 27.300.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 27.300 ≠ 26.950.",
+        "C": "Tidak sama: 27.060 ≠ 26.730.",
+        "D": "Tidak sama: 27.360 ≠ 27.000.",
+        "E": "Tidak sama: 27.140 ≠ 26.860."
+      },
+      "quickTrick": "Pecah 84 = 12 × 7 dan 325 = 5 × 65: kelompokkan ulang → 65 × (12 × 7 × 5) = 65 × 420.",
+      "commonMistakes": "Menghitung penuh semua 10 perkalian dari atas ke bawah sehingga kehabisan waktu; lebih cepat pakai faktorisasi atau cek angka satuan.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-021",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah gudang memiliki sejumlah kaleng minuman yang akan disusun rata ke dalam beberapa rak. Kombinasi yang menghasilkan jumlah kaleng pada setiap rak yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "720 ÷ 18 sama dengan 950 ÷ 25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 38."
+      },
+      {
+        "key": "B",
+        "text": "840 ÷ 21 sama dengan 1120 ÷ 32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 35."
+      },
+      {
+        "key": "C",
+        "text": "900 ÷ 25 sama dengan 1250 ÷ 25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 36 ≠ 50."
+      },
+      {
+        "key": "D",
+        "text": "1120 ÷ 28 sama dengan 1440 ÷ 36",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 40."
+      },
+      {
+        "key": "E",
+        "text": "1260 ÷ 35 sama dengan 1500 ÷ 50",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 36 ≠ 30."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1120 ÷ 28 vs 1440 ÷ 36).",
+        "Sisi kiri opsi D: 1120 ÷ 28 = 40.",
+        "Sisi kanan opsi D: 1440 ÷ 36 = 40.",
+        "Kedua sisi menghasilkan nilai yang sama (40), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi D (1120 ÷ 28 sama dengan 1440 ÷ 36) memiliki hasil tepat sama pada kedua sisi, yaitu 40.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 40 ≠ 38.",
+        "B": "Tidak sama: 40 ≠ 35.",
+        "C": "Tidak sama: 36 ≠ 50.",
+        "E": "Tidak sama: 36 ≠ 30."
+      },
+      "quickTrick": "Sederhanakan tiap pecahan: 1120 ÷ 28 = 40 dan 1440 ÷ 36 = 40 (sama-sama tepat 40 kaleng/rak).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-022",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah toko akan mengemas sejumlah kelereng secara merata ke dalam beberapa kantong. Kombinasi yang menghasilkan jumlah kelereng per kantong yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "864 ÷ 24 sama dengan 980 ÷ 28",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 36 ≠ 35."
+      },
+      {
+        "key": "B",
+        "text": "1260 ÷ 28 sama dengan 1710 ÷ 38",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 45."
+      },
+      {
+        "key": "C",
+        "text": "945 ÷ 27 sama dengan 1152 ÷ 32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 35 ≠ 36."
+      },
+      {
+        "key": "D",
+        "text": "1120 ÷ 28 sama dengan 1350 ÷ 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 45."
+      },
+      {
+        "key": "E",
+        "text": "1500 ÷ 30 sama dengan 1764 ÷ 36",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 50 ≠ 49."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1260 ÷ 28 vs 1710 ÷ 38).",
+        "Sisi kiri opsi B: 1260 ÷ 28 = 45.",
+        "Sisi kanan opsi B: 1710 ÷ 38 = 45.",
+        "Kedua sisi menghasilkan nilai yang sama (45), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi B (1260 ÷ 28 sama dengan 1710 ÷ 38) memiliki hasil tepat sama pada kedua sisi, yaitu 45.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 36 ≠ 35.",
+        "C": "Tidak sama: 35 ≠ 36.",
+        "D": "Tidak sama: 40 ≠ 45.",
+        "E": "Tidak sama: 50 ≠ 49."
+      },
+      "quickTrick": "Cek hasil bagi cepat: 1260 ÷ 28 = 90 ÷ 2 = 45, dan 1710 ÷ 38 = 855 ÷ 19 = 45.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-023",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Panitia bakti sosial membagikan sejumlah paket sembako secara merata ke beberapa RT. Kombinasi yang menghasilkan jatah paket per RT yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "750 ÷ 25 sama dengan 1020 ÷ 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 30 ≠ 34."
+      },
+      {
+        "key": "B",
+        "text": "840 ÷ 24 sama dengan 1155 ÷ 35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 35 ≠ 33."
+      },
+      {
+        "key": "C",
+        "text": "990 ÷ 30 sama dengan 1260 ÷ 36",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 33 ≠ 35."
+      },
+      {
+        "key": "D",
+        "text": "1080 ÷ 27 sama dengan 1344 ÷ 32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 42."
+      },
+      {
+        "key": "E",
+        "text": "960 ÷ 24 sama dengan 1280 ÷ 32",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 40."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (960 ÷ 24 vs 1280 ÷ 32).",
+        "Sisi kiri opsi E: 960 ÷ 24 = 40.",
+        "Sisi kanan opsi E: 1280 ÷ 32 = 40.",
+        "Kedua sisi menghasilkan nilai yang sama (40), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (960 ÷ 24 sama dengan 1280 ÷ 32) memiliki hasil tepat sama pada kedua sisi, yaitu 40.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 30 ≠ 34.",
+        "B": "Tidak sama: 35 ≠ 33.",
+        "C": "Tidak sama: 33 ≠ 35.",
+        "D": "Tidak sama: 40 ≠ 42."
+      },
+      "quickTrick": "Sederhanakan faktor: 960 ÷ 24 = 40 dan 1280 ÷ 32 = 40 (karena 960 : 1280 = 24 : 32 = 3 : 4).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-024",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah perpustakaan membagi koleksi buku bacaan sama banyak ke beberapa lemari. Kombinasi yang menghasilkan banyak buku pada tiap lemari yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "720 ÷ 16 sama dengan 980 ÷ 20",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 49."
+      },
+      {
+        "key": "B",
+        "text": "880 ÷ 22 sama dengan 1050 ÷ 25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 42."
+      },
+      {
+        "key": "C",
+        "text": "810 ÷ 18 sama dengan 1080 ÷ 24",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 45."
+      },
+      {
+        "key": "D",
+        "text": "960 ÷ 24 sama dengan 1170 ÷ 26",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 45."
+      },
+      {
+        "key": "E",
+        "text": "1050 ÷ 30 sama dengan 1240 ÷ 31",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 35 ≠ 40."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (810 ÷ 18 vs 1080 ÷ 24).",
+        "Sisi kiri opsi C: 810 ÷ 18 = 45.",
+        "Sisi kanan opsi C: 1080 ÷ 24 = 45.",
+        "Kedua sisi menghasilkan nilai yang sama (45), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi C (810 ÷ 18 sama dengan 1080 ÷ 24) memiliki hasil tepat sama pada kedua sisi, yaitu 45.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 45 ≠ 49.",
+        "B": "Tidak sama: 40 ≠ 42.",
+        "D": "Tidak sama: 40 ≠ 45.",
+        "E": "Tidak sama: 35 ≠ 40."
+      },
+      "quickTrick": "Rasio pembilang 810 : 1080 = 3 : 4 sama persis dengan rasio penyebut 18 : 24 = 3 : 4 (hasil 45).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-025",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Seorang petani memanen mangga dan memasukkannya secara merata ke beberapa keranjang. Kombinasi yang menghasilkan jumlah mangga per keranjang yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "780 ÷ 20 sama dengan 960 ÷ 24",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 39 ≠ 40."
+      },
+      {
+        "key": "B",
+        "text": "875 ÷ 25 sama dengan 1120 ÷ 32",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 35."
+      },
+      {
+        "key": "C",
+        "text": "840 ÷ 24 sama dengan 1020 ÷ 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 35 ≠ 34."
+      },
+      {
+        "key": "D",
+        "text": "960 ÷ 30 sama dengan 1190 ÷ 35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 32 ≠ 34."
+      },
+      {
+        "key": "E",
+        "text": "1050 ÷ 25 sama dengan 1280 ÷ 32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 40."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (875 ÷ 25 vs 1120 ÷ 32).",
+        "Sisi kiri opsi B: 875 ÷ 25 = 35.",
+        "Sisi kanan opsi B: 1120 ÷ 32 = 35.",
+        "Kedua sisi menghasilkan nilai yang sama (35), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi B (875 ÷ 25 sama dengan 1120 ÷ 32) memiliki hasil tepat sama pada kedua sisi, yaitu 35.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 39 ≠ 40.",
+        "C": "Tidak sama: 35 ≠ 34.",
+        "D": "Tidak sama: 32 ≠ 34.",
+        "E": "Tidak sama: 42 ≠ 40."
+      },
+      "quickTrick": "Ubah ke hasil bagi ringkas: 875 ÷ 25 = 35 dan 1120 ÷ 32 = 140 ÷ 4 = 35.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-026",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Bilangan Cacah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Panitia lomba mengedarkan sejumlah kupon undian sama rata kepada beberapa sekolah. Kombinasi yang menghasilkan jatah kupon per sekolah yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1080 ÷ 30 sama dengan 1440 ÷ 40",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 36."
+      },
+      {
+        "key": "B",
+        "text": "920 ÷ 23 sama dengan 1260 ÷ 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 42."
+      },
+      {
+        "key": "C",
+        "text": "990 ÷ 33 sama dengan 1320 ÷ 40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 30 ≠ 33."
+      },
+      {
+        "key": "D",
+        "text": "1140 ÷ 30 sama dengan 1400 ÷ 35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 38 ≠ 40."
+      },
+      {
+        "key": "E",
+        "text": "1200 ÷ 25 sama dengan 1470 ÷ 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 48 ≠ 49."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1080 ÷ 30 vs 1440 ÷ 40).",
+        "Sisi kiri opsi A: 1080 ÷ 30 = 36.",
+        "Sisi kanan opsi A: 1440 ÷ 40 = 36.",
+        "Kedua sisi menghasilkan nilai yang sama (36), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi A (1080 ÷ 30 sama dengan 1440 ÷ 40) memiliki hasil tepat sama pada kedua sisi, yaitu 36.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 40 ≠ 42.",
+        "C": "Tidak sama: 30 ≠ 33.",
+        "D": "Tidak sama: 38 ≠ 40.",
+        "E": "Tidak sama: 48 ≠ 49."
+      },
+      "quickTrick": "Coret nol pembilang & penyebut: 108 ÷ 3 = 36 dan 144 ÷ 4 = 36.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-027",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah klinik mendistribusikan dosis vitamin secara merata ke beberapa posyandu. Kombinasi yang menghasilkan jumlah dosis per posyandu yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1152 ÷ 24 sama dengan 1440 ÷ 32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 48 ≠ 45."
+      },
+      {
+        "key": "B",
+        "text": "1344 ÷ 32 sama dengan 1512 ÷ 36",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 42."
+      },
+      {
+        "key": "C",
+        "text": "1215 ÷ 27 sama dengan 1540 ÷ 35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 44."
+      },
+      {
+        "key": "D",
+        "text": "1360 ÷ 34 sama dengan 1560 ÷ 40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 39."
+      },
+      {
+        "key": "E",
+        "text": "1470 ÷ 35 sama dengan 1680 ÷ 42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 40."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1344 ÷ 32 vs 1512 ÷ 36).",
+        "Sisi kiri opsi B: 1344 ÷ 32 = 42.",
+        "Sisi kanan opsi B: 1512 ÷ 36 = 42.",
+        "Kedua sisi menghasilkan nilai yang sama (42), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi B (1344 ÷ 32 sama dengan 1512 ÷ 36) memiliki hasil tepat sama pada kedua sisi, yaitu 42.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 48 ≠ 45.",
+        "C": "Tidak sama: 45 ≠ 44.",
+        "D": "Tidak sama: 40 ≠ 39.",
+        "E": "Tidak sama: 42 ≠ 40."
+      },
+      "quickTrick": "Perhatikan rasio penyebut 32 : 36 = 8 : 9; cek pembilang 1344 ÷ 8 = 168 dan 1512 ÷ 9 = 168 (keduanya bernilai 42).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-028",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dinas pendidikan mengalokasikan dana bantuan seragam secara merata untuk sejumlah siswa. Kombinasi yang menghasilkan nominal bantuan per siswa (dalam ribuan rupiah) yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1728 ÷ 36 sama dengan 2016 ÷ 42",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 48."
+      },
+      {
+        "key": "B",
+        "text": "1440 ÷ 32 sama dengan 1785 ÷ 35",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 51."
+      },
+      {
+        "key": "C",
+        "text": "1560 ÷ 39 sama dengan 1890 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 42."
+      },
+      {
+        "key": "D",
+        "text": "1620 ÷ 36 sama dengan 2070 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 46."
+      },
+      {
+        "key": "E",
+        "text": "1840 ÷ 40 sama dengan 2112 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 46 ≠ 44."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1728 ÷ 36 vs 2016 ÷ 42).",
+        "Sisi kiri opsi A: 1728 ÷ 36 = 48.",
+        "Sisi kanan opsi A: 2016 ÷ 42 = 48.",
+        "Kedua sisi menghasilkan nilai yang sama (48), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi A (1728 ÷ 36 sama dengan 2016 ÷ 42) memiliki hasil tepat sama pada kedua sisi, yaitu 48.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 45 ≠ 51.",
+        "C": "Tidak sama: 40 ≠ 42.",
+        "D": "Tidak sama: 45 ≠ 46.",
+        "E": "Tidak sama: 46 ≠ 44."
+      },
+      "quickTrick": "Bandingkan penyebut 36 : 42 = 6 : 7; 1728 ÷ 6 = 288 dan 2016 ÷ 7 = 288 (hasil bagi sama-sama 48).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-029",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang pengelola asrama membagikan persediaan air galon secara merata selama beberapa hari. Kombinasi yang menghasilkan pemakaian galon per hari yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1080 ÷ 36 sama dengan 1365 ÷ 39",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 30 ≠ 35."
+      },
+      {
+        "key": "B",
+        "text": "1120 ÷ 32 sama dengan 1520 ÷ 40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 35 ≠ 38."
+      },
+      {
+        "key": "C",
+        "text": "1224 ÷ 34 sama dengan 1665 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 36 ≠ 37."
+      },
+      {
+        "key": "D",
+        "text": "1296 ÷ 36 sama dengan 1680 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 36 ≠ 35."
+      },
+      {
+        "key": "E",
+        "text": "1155 ÷ 33 sama dengan 1575 ÷ 45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 35."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1155 ÷ 33 vs 1575 ÷ 45).",
+        "Sisi kiri opsi E: 1155 ÷ 33 = 35.",
+        "Sisi kanan opsi E: 1575 ÷ 45 = 35.",
+        "Kedua sisi menghasilkan nilai yang sama (35), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (1155 ÷ 33 sama dengan 1575 ÷ 45) memiliki hasil tepat sama pada kedua sisi, yaitu 35.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 30 ≠ 35.",
+        "B": "Tidak sama: 35 ≠ 38.",
+        "C": "Tidak sama: 36 ≠ 37.",
+        "D": "Tidak sama: 36 ≠ 35."
+      },
+      "quickTrick": "Sederhanakan dengan faktor 3 dan 5: 1155 ÷ 33 = 385 ÷ 11 = 35, sedangkan 1575 ÷ 45 = 315 ÷ 9 = 35.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-030",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah balai benih ikan menebar benih nila sama banyak ke dalam beberapa kolam pembesaran. Kombinasi yang menghasilkan padat tebar per kolam yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1440 ÷ 30 sama dengan 1890 ÷ 42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 48 ≠ 45."
+      },
+      {
+        "key": "B",
+        "text": "1530 ÷ 34 sama dengan 1932 ÷ 42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 46."
+      },
+      {
+        "key": "C",
+        "text": "1680 ÷ 40 sama dengan 2064 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 43."
+      },
+      {
+        "key": "D",
+        "text": "1620 ÷ 36 sama dengan 1980 ÷ 44",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 45."
+      },
+      {
+        "key": "E",
+        "text": "1755 ÷ 39 sama dengan 2115 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 47."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1620 ÷ 36 vs 1980 ÷ 44).",
+        "Sisi kiri opsi D: 1620 ÷ 36 = 45.",
+        "Sisi kanan opsi D: 1980 ÷ 44 = 45.",
+        "Kedua sisi menghasilkan nilai yang sama (45), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi D (1620 ÷ 36 sama dengan 1980 ÷ 44) memiliki hasil tepat sama pada kedua sisi, yaitu 45.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 48 ≠ 45.",
+        "B": "Tidak sama: 45 ≠ 46.",
+        "C": "Tidak sama: 42 ≠ 43.",
+        "E": "Tidak sama: 45 ≠ 47."
+      },
+      "quickTrick": "Rasio 36 : 44 = 9 : 11; cek 1620 ÷ 9 = 180 dan 1980 ÷ 11 = 180 (keduanya bernilai 45).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-031",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah percetakan mengemas brosur promosi ke dalam beberapa boks berukuran seragam. Kombinasi yang menghasilkan isi brosur per boks yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1470 ÷ 35 sama dengan 1800 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 40."
+      },
+      {
+        "key": "B",
+        "text": "1560 ÷ 39 sama dengan 1927 ÷ 47",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 40 ≠ 41."
+      },
+      {
+        "key": "C",
+        "text": "1680 ÷ 40 sama dengan 1980 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 44."
+      },
+      {
+        "key": "D",
+        "text": "1720 ÷ 40 sama dengan 2025 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 43 ≠ 45."
+      },
+      {
+        "key": "E",
+        "text": "1610 ÷ 35 sama dengan 1932 ÷ 42",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 46."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1610 ÷ 35 vs 1932 ÷ 42).",
+        "Sisi kiri opsi E: 1610 ÷ 35 = 46.",
+        "Sisi kanan opsi E: 1932 ÷ 42 = 46.",
+        "Kedua sisi menghasilkan nilai yang sama (46), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (1610 ÷ 35 sama dengan 1932 ÷ 42) memiliki hasil tepat sama pada kedua sisi, yaitu 46.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 42 ≠ 40.",
+        "B": "Tidak sama: 40 ≠ 41.",
+        "C": "Tidak sama: 42 ≠ 44.",
+        "D": "Tidak sama: 43 ≠ 45."
+      },
+      "quickTrick": "Sederhanakan rasio penyebut 35 : 42 = 5 : 6 → bagi 1610 ÷ 5 = 322 dan 1932 ÷ 6 = 322 (keduanya 46).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-032",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang kontraktor membagi panjang kabel jaringan secara merata ke beberapa lantai gedung. Kombinasi yang menghasilkan panjang kabel per lantai yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1350 ÷ 30 sama dengan 1760 ÷ 40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 44."
+      },
+      {
+        "key": "B",
+        "text": "1485 ÷ 33 sama dengan 1920 ÷ 40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 48."
+      },
+      {
+        "key": "C",
+        "text": "1584 ÷ 36 sama dengan 2112 ÷ 48",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 44."
+      },
+      {
+        "key": "D",
+        "text": "1632 ÷ 34 sama dengan 2160 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 48 ≠ 45."
+      },
+      {
+        "key": "E",
+        "text": "1710 ÷ 38 sama dengan 2208 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 45 ≠ 46."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1584 ÷ 36 vs 2112 ÷ 48).",
+        "Sisi kiri opsi C: 1584 ÷ 36 = 44.",
+        "Sisi kanan opsi C: 2112 ÷ 48 = 44.",
+        "Kedua sisi menghasilkan nilai yang sama (44), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi C (1584 ÷ 36 sama dengan 2112 ÷ 48) memiliki hasil tepat sama pada kedua sisi, yaitu 44.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 45 ≠ 44.",
+        "B": "Tidak sama: 45 ≠ 48.",
+        "D": "Tidak sama: 48 ≠ 45.",
+        "E": "Tidak sama: 45 ≠ 46."
+      },
+      "quickTrick": "Rasio 36 : 48 = 3 : 4; cek apakah pembilang berbanding 3 : 4 → 1584 ÷ 3 = 528 dan 2112 ÷ 4 = 528 (hasil 44).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-033",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dinas sosial membagikan sejumlah selimut hangat sama rata ke beberapa posko pengungsian. Kombinasi yang menghasilkan jumlah selimut per posko yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1368 ÷ 36 sama dengan 1680 ÷ 42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 38 ≠ 40."
+      },
+      {
+        "key": "B",
+        "text": "1482 ÷ 38 sama dengan 1755 ÷ 45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 39."
+      },
+      {
+        "key": "C",
+        "text": "1428 ÷ 34 sama dengan 1722 ÷ 42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 41."
+      },
+      {
+        "key": "D",
+        "text": "1512 ÷ 36 sama dengan 1845 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 41."
+      },
+      {
+        "key": "E",
+        "text": "1596 ÷ 38 sama dengan 1935 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 42 ≠ 43."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1482 ÷ 38 vs 1755 ÷ 45).",
+        "Sisi kiri opsi B: 1482 ÷ 38 = 39.",
+        "Sisi kanan opsi B: 1755 ÷ 45 = 39.",
+        "Kedua sisi menghasilkan nilai yang sama (39), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi B (1482 ÷ 38 sama dengan 1755 ÷ 45) memiliki hasil tepat sama pada kedua sisi, yaitu 39.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 38 ≠ 40.",
+        "C": "Tidak sama: 42 ≠ 41.",
+        "D": "Tidak sama: 42 ≠ 41.",
+        "E": "Tidak sama: 42 ≠ 43."
+      },
+      "quickTrick": "Bagi dengan faktor prima penyebut: 1482 ÷ 38 = 741 ÷ 19 = 39, dan 1755 ÷ 45 = 351 ÷ 9 = 39.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-034",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah toko alat tulis mengikat sejumlah pulpen ke dalam beberapa pak kecil. Kombinasi yang menghasilkan jumlah pulpen per pak yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1792 ÷ 32 sama dengan 2520 ÷ 45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 56."
+      },
+      {
+        "key": "B",
+        "text": "1560 ÷ 30 sama dengan 2112 ÷ 44",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 52 ≠ 48."
+      },
+      {
+        "key": "C",
+        "text": "1664 ÷ 32 sama dengan 2385 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 52 ≠ 53."
+      },
+      {
+        "key": "D",
+        "text": "1820 ÷ 35 sama dengan 2376 ÷ 44",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 52 ≠ 54."
+      },
+      {
+        "key": "E",
+        "text": "1920 ÷ 32 sama dengan 2610 ÷ 45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 60 ≠ 58."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1792 ÷ 32 vs 2520 ÷ 45).",
+        "Sisi kiri opsi A: 1792 ÷ 32 = 56.",
+        "Sisi kanan opsi A: 2520 ÷ 45 = 56.",
+        "Kedua sisi menghasilkan nilai yang sama (56), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi A (1792 ÷ 32 sama dengan 2520 ÷ 45) memiliki hasil tepat sama pada kedua sisi, yaitu 56.",
+      "distractorAnalysis": {
+        "B": "Tidak sama: 52 ≠ 48.",
+        "C": "Tidak sama: 52 ≠ 53.",
+        "D": "Tidak sama: 52 ≠ 54.",
+        "E": "Tidak sama: 60 ≠ 58."
+      },
+      "quickTrick": "Hitung nilai bagi kiri: 1792 ÷ 32 = 224 ÷ 4 = 56, lalu cek kanan: 2520 ÷ 45 = 504 ÷ 9 = 56.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-035",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian & Rasio",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Manajer restoran membagi persediaan beras harian secara merata untuk sejumlah porsi makan. Kombinasi yang menghasilkan takaran gram beras per porsi yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1768 ÷ 34 sama dengan 2400 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 52 ≠ 50."
+      },
+      {
+        "key": "B",
+        "text": "1836 ÷ 36 sama dengan 2496 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 51 ≠ 52."
+      },
+      {
+        "key": "C",
+        "text": "1976 ÷ 38 sama dengan 2592 ÷ 48",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 52 ≠ 54."
+      },
+      {
+        "key": "D",
+        "text": "1938 ÷ 34 sama dengan 2736 ÷ 48",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 57."
+      },
+      {
+        "key": "E",
+        "text": "2040 ÷ 40 sama dengan 2646 ÷ 49",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 51 ≠ 54."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (1938 ÷ 34 vs 2736 ÷ 48).",
+        "Sisi kiri opsi D: 1938 ÷ 34 = 57.",
+        "Sisi kanan opsi D: 2736 ÷ 48 = 57.",
+        "Kedua sisi menghasilkan nilai yang sama (57), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi D (1938 ÷ 34 sama dengan 2736 ÷ 48) memiliki hasil tepat sama pada kedua sisi, yaitu 57.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 52 ≠ 50.",
+        "B": "Tidak sama: 51 ≠ 52.",
+        "C": "Tidak sama: 52 ≠ 54.",
+        "E": "Tidak sama: 51 ≠ 54."
+      },
+      "quickTrick": "Uji pembilang terhadap penyebut: 1938 ÷ 34 = 969 ÷ 17 = 57, dan 2736 ÷ 48 = 684 ÷ 12 = 57.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-036",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Lanjutan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah perusahaan logistik membagi muatan kontainer secara merata ke beberapa truk angkutan ringan. Kombinasi yang menghasilkan berat muatan per truk yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2160 ÷ 36 sama dengan 3132 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 60 ≠ 58."
+      },
+      {
+        "key": "B",
+        "text": "2232 ÷ 36 sama dengan 3294 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 62 ≠ 61."
+      },
+      {
+        "key": "C",
+        "text": "2304 ÷ 36 sama dengan 3348 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 64 ≠ 62."
+      },
+      {
+        "key": "D",
+        "text": "2340 ÷ 36 sama dengan 3456 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 65 ≠ 64."
+      },
+      {
+        "key": "E",
+        "text": "2268 ÷ 36 sama dengan 3402 ÷ 54",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 63."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (2268 ÷ 36 vs 3402 ÷ 54).",
+        "Sisi kiri opsi E: 2268 ÷ 36 = 63.",
+        "Sisi kanan opsi E: 3402 ÷ 54 = 63.",
+        "Kedua sisi menghasilkan nilai yang sama (63), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (2268 ÷ 36 sama dengan 3402 ÷ 54) memiliki hasil tepat sama pada kedua sisi, yaitu 63.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 60 ≠ 58.",
+        "B": "Tidak sama: 62 ≠ 61.",
+        "C": "Tidak sama: 64 ≠ 62.",
+        "D": "Tidak sama: 65 ≠ 64."
+      },
+      "quickTrick": "Rasio penyebut 36 : 54 = 2 : 3; cek mana pasangan pembilang yang berasio tepat 2 : 3 → 2268 : 3402 = 2 : 3 (hasil 63).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-037",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Lanjutan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Panitia penerimaan membagi total pelamar secara merata ke dalam beberapa ruang ujian berbasis komputer. Kombinasi yang menghasilkan kapasitas peserta per ruang yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2288 ÷ 26 sama dengan 3306 ÷ 38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 88 ≠ 87."
+      },
+      {
+        "key": "B",
+        "text": "2340 ÷ 26 sama dengan 3382 ÷ 38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 90 ≠ 89."
+      },
+      {
+        "key": "C",
+        "text": "2418 ÷ 26 sama dengan 3496 ÷ 38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 93 ≠ 92."
+      },
+      {
+        "key": "D",
+        "text": "2444 ÷ 26 sama dengan 3534 ÷ 38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 94 ≠ 93."
+      },
+      {
+        "key": "E",
+        "text": "2366 ÷ 26 sama dengan 3458 ÷ 38",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 91."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (2366 ÷ 26 vs 3458 ÷ 38).",
+        "Sisi kiri opsi E: 2366 ÷ 26 = 91.",
+        "Sisi kanan opsi E: 3458 ÷ 38 = 91.",
+        "Kedua sisi menghasilkan nilai yang sama (91), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (2366 ÷ 26 sama dengan 3458 ÷ 38) memiliki hasil tepat sama pada kedua sisi, yaitu 91.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 88 ≠ 87.",
+        "B": "Tidak sama: 90 ≠ 89.",
+        "C": "Tidak sama: 93 ≠ 92.",
+        "D": "Tidak sama: 94 ≠ 93."
+      },
+      "quickTrick": "Rasio penyebut 26 : 38 = 13 : 19; bagi pembilang kiri dengan 13 dan kanan dengan 19 → 2366 ÷ 13 = 182 dan 3458 ÷ 19 = 182 (keduanya 91).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-038",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Lanjutan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah koperasi mengemas hasil panen kopi ke dalam sejumlah karung berukuran sama. Kombinasi yang menghasilkan berat kopi per karung yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2376 ÷ 36 sama dengan 3618 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 66 ≠ 67."
+      },
+      {
+        "key": "B",
+        "text": "2448 ÷ 36 sama dengan 3564 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 68 ≠ 66."
+      },
+      {
+        "key": "C",
+        "text": "2520 ÷ 36 sama dengan 3672 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 70 ≠ 68."
+      },
+      {
+        "key": "D",
+        "text": "2556 ÷ 36 sama dengan 3780 ÷ 54",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 71 ≠ 70."
+      },
+      {
+        "key": "E",
+        "text": "2484 ÷ 36 sama dengan 3726 ÷ 54",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 69."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (2484 ÷ 36 vs 3726 ÷ 54).",
+        "Sisi kiri opsi E: 2484 ÷ 36 = 69.",
+        "Sisi kanan opsi E: 3726 ÷ 54 = 69.",
+        "Kedua sisi menghasilkan nilai yang sama (69), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (2484 ÷ 36 sama dengan 3726 ÷ 54) memiliki hasil tepat sama pada kedua sisi, yaitu 69.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 66 ≠ 67.",
+        "B": "Tidak sama: 68 ≠ 66.",
+        "C": "Tidak sama: 70 ≠ 68.",
+        "D": "Tidak sama: 71 ≠ 70."
+      },
+      "quickTrick": "Karena semua penyebut kiri 36 dan kanan 54 (rasio 2 : 3), cukup cari pasangan di mana 3 × kiri = 2 × kanan: 3 × 2484 = 7452 = 2 × 3726 (hasil 69).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-039",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Lanjutan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Dinas pertanian menyalurkan sejumlah bibit padi unggul sama rata kepada beberapa kelompok tani. Kombinasi yang menghasilkan jatah bibit per kelompok tani yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2730 ÷ 42 sama dengan 4288 ÷ 64",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 65 ≠ 67."
+      },
+      {
+        "key": "B",
+        "text": "2856 ÷ 42 sama dengan 4416 ÷ 64",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 68 ≠ 69."
+      },
+      {
+        "key": "C",
+        "text": "3024 ÷ 42 sama dengan 4544 ÷ 64",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 72 ≠ 71."
+      },
+      {
+        "key": "D",
+        "text": "3066 ÷ 42 sama dengan 4608 ÷ 64",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 73 ≠ 72."
+      },
+      {
+        "key": "E",
+        "text": "2940 ÷ 42 sama dengan 4480 ÷ 64",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 70."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (2940 ÷ 42 vs 4480 ÷ 64).",
+        "Sisi kiri opsi E: 2940 ÷ 42 = 70.",
+        "Sisi kanan opsi E: 4480 ÷ 64 = 70.",
+        "Kedua sisi menghasilkan nilai yang sama (70), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi E (2940 ÷ 42 sama dengan 4480 ÷ 64) memiliki hasil tepat sama pada kedua sisi, yaitu 70.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 65 ≠ 67.",
+        "B": "Tidak sama: 68 ≠ 69.",
+        "C": "Tidak sama: 72 ≠ 71.",
+        "D": "Tidak sama: 73 ≠ 72."
+      },
+      "quickTrick": "Sederhanakan kiri: 2940 ÷ 42 = 490 ÷ 7 = 70; cek kanan: 4480 ÷ 64 = 560 ÷ 8 = 70.",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-EQ-040",
+    "subject": "TIU",
+    "topic": "Berhitung",
+    "topicSlug": "berhitung",
+    "subtopic": "Kesetaraan Pembagian Lanjutan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah lembaga pelatihan mendistribusikan modul belajar cetak secara merata ke beberapa kabupaten. Kombinasi yang menghasilkan banyak modul per kabupaten yang sama adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2880 ÷ 48 sama dengan 3843 ÷ 63",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 60 ≠ 61."
+      },
+      {
+        "key": "B",
+        "text": "3024 ÷ 48 sama dengan 3969 ÷ 63",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kedua sisi bernilai sama, yaitu 63."
+      },
+      {
+        "key": "C",
+        "text": "2928 ÷ 48 sama dengan 3906 ÷ 63",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 61 ≠ 62."
+      },
+      {
+        "key": "D",
+        "text": "3072 ÷ 48 sama dengan 4095 ÷ 63",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 64 ≠ 65."
+      },
+      {
+        "key": "E",
+        "text": "3120 ÷ 48 sama dengan 4032 ÷ 63",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sama: 65 ≠ 64."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kesetaraan dua pembagian (a ÷ b = c ÷ d) berlaku bila perbandingan pembilang sama dengan perbandingan penyebut (a/c = b/d).",
+      "stepByStep": [
+        "Evaluasi kesamaan hasil pembagian kedua sisi (3024 ÷ 48 vs 3969 ÷ 63).",
+        "Sisi kiri opsi B: 3024 ÷ 48 = 63.",
+        "Sisi kanan opsi B: 3969 ÷ 63 = 63.",
+        "Kedua sisi menghasilkan nilai yang sama (63), sedangkan empat opsi lain tidak setara."
+      ],
+      "correctReason": "Opsi B (3024 ÷ 48 sama dengan 3969 ÷ 63) memiliki hasil tepat sama pada kedua sisi, yaitu 63.",
+      "distractorAnalysis": {
+        "A": "Tidak sama: 60 ≠ 61.",
+        "C": "Tidak sama: 61 ≠ 62.",
+        "D": "Tidak sama: 64 ≠ 65.",
+        "E": "Tidak sama: 65 ≠ 64."
+      },
+      "quickTrick": "Rasio penyebut 48 : 63 = 16 : 21; cek pembagian 3024 ÷ 48 = 63 dan 3969 ÷ 63 = 63 (tepat 63).",
+      "commonMistakes": "Salah menyederhanakan pembagian atau mengira rasio pembilang dan penyebut berbanding terbalik padahal pada pembagian (a ÷ b = c ÷ d) rasionya searah.",
+      "studyMaterialTip": "Latih teknik pemecahan faktor dan penyederhanaan pecahan untuk menyelesaikan soal berhitung setara dalam waktu di bawah 40 detik."
+    },
+    "references": [
+      {
+        "title": "Pedoman TIU Berhitung Cepat SKD 2026",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

@@ -1,0 +1,3763 @@
+[
+  {
+    "id": "TIU-MAT-001",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom dengan Bilangan Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Perhatikan pola operasi kolom pada matriks angka 3×3 berikut. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          2,
+          -3,
+          0
+        ],
+        [
+          6,
+          9,
+          8
+        ],
+        [
+          4,
+          3,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan -8."
+      },
+      {
+        "key": "B",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan -4."
+      },
+      {
+        "key": "C",
+        "text": "4",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 4."
+      },
+      {
+        "key": "D",
+        "text": "0",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan 0."
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan 6."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola rata-rata kolom: elemen baris ke-3 merupakan rata-rata dari elemen baris ke-1 dan baris ke-2 pada kolom yang sama: (Baris 1 + Baris 2) ÷ 2 = Baris 3.",
+      "stepByStep": [
+        "Uji kolom 1: (2 + 6) ÷ 2 = 8 ÷ 2 = 4 (cocok).",
+        "Uji kolom 2: (−3 + 9) ÷ 2 = 6 ÷ 2 = 3 (cocok).",
+        "Terapkan pada kolom 3: x = (0 + 8) ÷ 2 = 8 ÷ 2 = 4."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 4.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan -8.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan -4.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan 0.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 4, bukan 6."
+      },
+      "quickTrick": "Cek hubungan vertikal sederhana: apakah sel bawah tepat berada di tengah antara dua sel di atasnya?",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-002",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom dengan Bilangan Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Setiap kolom pada tabel 3×3 berikut memiliki pola perhitungan vertikal yang sama. Nilai x adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -6,
+          12,
+          -10
+        ],
+        [
+          14,
+          -4,
+          2
+        ],
+        [
+          4,
+          4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-4",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -4."
+      },
+      {
+        "key": "B",
+        "text": "-6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -6."
+      },
+      {
+        "key": "C",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -2."
+      },
+      {
+        "key": "D",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4."
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 6."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pola rata-rata kolom dengan bilangan negatif: Baris 3 = (Baris 1 + Baris 2) ÷ 2.",
+      "stepByStep": [
+        "Uji kolom 1: (−6 + 14) ÷ 2 = 8 ÷ 2 = 4 (cocok).",
+        "Uji kolom 2: (12 + (−4)) ÷ 2 = 8 ÷ 2 = 4 (cocok).",
+        "Terapkan pada kolom 3: x = (−10 + 2) ÷ 2 = −8 ÷ 2 = -4."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -4.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -6.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -2.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 6."
+      },
+      "quickTrick": "Hati-hati tanda negatif saat menjumlahkan (−10 + 2 = −8), lalu bagi 2 menjadi −4.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-003",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom (Posisi Tengah)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Berdasarkan pola konsisten tiap kolom pada matriks 3×3 berikut, tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -8,
+          5,
+          11
+        ],
+        [
+          2,
+          9,
+          "x"
+        ],
+        [
+          12,
+          13,
+          -5
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -3."
+      },
+      {
+        "key": "B",
+        "text": "3",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 3."
+      },
+      {
+        "key": "C",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 6."
+      },
+      {
+        "key": "D",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 8."
+      },
+      {
+        "key": "E",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -8."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola rata-rata simetris kolom: elemen tengah (Baris 2) adalah rata-rata elemen paling atas (Baris 1) dan paling bawah (Baris 3).",
+      "stepByStep": [
+        "Uji kolom 1: (−8 + 12) ÷ 2 = 4 ÷ 2 = 2 (cocok dengan Baris 2).",
+        "Uji kolom 2: (5 + 13) ÷ 2 = 18 ÷ 2 = 9 (cocok).",
+        "Terapkan pada kolom 3: x = (11 + (−5)) ÷ 2 = 6 ÷ 2 = 3."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 3.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -3.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 6.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 8.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -8."
+      },
+      "quickTrick": "Jika baris tengah terlihat konstan meningkat/berada di antara angka atas-bawah, uji (Atas + Bawah) ÷ 2 = Tengah.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-004",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom Mencari Sel Atas",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Amati pola vertikal setiap kolom pada matriks 3×3 berikut. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -4,
+          15,
+          "x"
+        ],
+        [
+          10,
+          -3,
+          8
+        ],
+        [
+          3,
+          6,
+          -3
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -10."
+      },
+      {
+        "key": "B",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -2."
+      },
+      {
+        "key": "C",
+        "text": "-14",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -14."
+      },
+      {
+        "key": "D",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan 2."
+      },
+      {
+        "key": "E",
+        "text": "-18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -18."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Operasi balik rata-rata kolom: karena (Baris 1 + Baris 2) ÷ 2 = Baris 3, maka Baris 1 = 2 × Baris 3 − Baris 2.",
+      "stepByStep": [
+        "Uji kolom 1: (−4 + 10) ÷ 2 = 3 (cocok).",
+        "Uji kolom 2: (15 + (−3)) ÷ 2 = 6 (cocok).",
+        "Terapkan pada kolom 3: (x + 8) ÷ 2 = −3 → x + 8 = −6 → x = -14."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -14.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -10.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -2.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan 2.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -14, bukan -18."
+      },
+      "quickTrick": "Kalikan sel bawah dengan 2 dulu (−3 × 2 = −6), lalu kurangi sel tengah (−6 − 8 = −14).",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-005",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom Mencari Sel Bawah Tengah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan hubungan antarbilangan pada setiap kolom matriks 3×3 di bawah ini. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          18,
+          -12,
+          7
+        ],
+        [
+          -6,
+          -4,
+          15
+        ],
+        [
+          6,
+          "x",
+          11
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-16",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan -16."
+      },
+      {
+        "key": "B",
+        "text": "-8",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -8."
+      },
+      {
+        "key": "C",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan -4."
+      },
+      {
+        "key": "D",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan 4."
+      },
+      {
+        "key": "E",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan 8."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola rata-rata kolom: Baris 3 = (Baris 1 + Baris 2) ÷ 2 berlaku konsisten di ketiga kolom.",
+      "stepByStep": [
+        "Uji kolom 1: (18 + (−6)) ÷ 2 = 12 ÷ 2 = 6 (cocok).",
+        "Uji kolom 3: (7 + 15) ÷ 2 = 22 ÷ 2 = 11 (cocok).",
+        "Terapkan pada kolom 2: x = (−12 + (−4)) ÷ 2 = −16 ÷ 2 = -8."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -8.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan -16.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan -4.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan 4.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -8, bukan 8."
+      },
+      "quickTrick": "Kolom 1 dan 3 langsung membuktikan aturan rata-rata; jumlahkan −12 + (−4) = −16 lalu bagi 2.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-006",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Baris dengan Bilangan Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Setiap baris pada matriks 3×3 berikut menerapkan pola mendatar yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -4,
+          10,
+          3
+        ],
+        [
+          14,
+          -8,
+          3
+        ],
+        [
+          -12,
+          4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -8."
+      },
+      {
+        "key": "B",
+        "text": "0",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 0."
+      },
+      {
+        "key": "C",
+        "text": "-4",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -4."
+      },
+      {
+        "key": "D",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4."
+      },
+      {
+        "key": "E",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 8."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola rata-rata baris: angka paling kanan (Kolom 3) adalah rata-rata dari dua angka di sebelah kirinya: (Kolom 1 + Kolom 2) ÷ 2 = Kolom 3.",
+      "stepByStep": [
+        "Uji baris 1: (−4 + 10) ÷ 2 = 6 ÷ 2 = 3 (cocok).",
+        "Uji baris 2: (14 + (−8)) ÷ 2 = 6 ÷ 2 = 3 (cocok).",
+        "Terapkan pada baris 3: x = (−12 + 4) ÷ 2 = −8 ÷ 2 = -4."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -4.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -8.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 0.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 8."
+      },
+      "quickTrick": "Jika pola vertikal gagal di baris 1 & 2, segera cek pola mendatar (Kiri + Tengah) ÷ 2 = Kanan.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-007",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Baris (Posisi Tengah)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Tentukan nilai x berdasarkan pola horizontal setiap baris pada matriks 3×3 berikut.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          8,
+          1,
+          -6
+        ],
+        [
+          -5,
+          2,
+          9
+        ],
+        [
+          -11,
+          "x",
+          5
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan -6."
+      },
+      {
+        "key": "B",
+        "text": "-1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan -1."
+      },
+      {
+        "key": "C",
+        "text": "3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan 3."
+      },
+      {
+        "key": "D",
+        "text": "-3",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -3."
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan 6."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola rata-rata baris simetris: Kolom 2 = (Kolom 1 + Kolom 3) ÷ 2.",
+      "stepByStep": [
+        "Uji baris 1: (8 + (−6)) ÷ 2 = 2 ÷ 2 = 1 (cocok).",
+        "Uji baris 2: (−5 + 9) ÷ 2 = 4 ÷ 2 = 2 (cocok).",
+        "Terapkan pada baris 3: x = (−11 + 5) ÷ 2 = −6 ÷ 2 = -3."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -3.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan -6.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan -1.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan 3.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -3, bukan 6."
+      },
+      "quickTrick": "Jumlahkan ujung kiri dan kanan baris ke-3 (−11 + 5 = −6), lalu bagi 2 menjadi −3.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-008",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Baris dengan Bobot",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap baris pada tabel matriks 3×3 berikut mengikuti pola rata-rata berbobot yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          3,
+          9,
+          7
+        ],
+        [
+          -6,
+          9,
+          4
+        ],
+        [
+          12,
+          -3,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan -2."
+      },
+      {
+        "key": "B",
+        "text": "3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 3."
+      },
+      {
+        "key": "C",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 4."
+      },
+      {
+        "key": "D",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 6."
+      },
+      {
+        "key": "E",
+        "text": "2",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 2."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Rata-rata berbobot baris: Kolom 3 = (Kolom 1 + 2 × Kolom 2) ÷ 3.",
+      "stepByStep": [
+        "Uji baris 1: (3 + 2 × 9) ÷ 3 = 21 ÷ 3 = 7 (cocok).",
+        "Uji baris 2: (−6 + 2 × 9) ÷ 3 = 12 ÷ 3 = 4 (cocok).",
+        "Terapkan pada baris 3: x = (12 + 2 × (−3)) ÷ 3 = (12 − 6) ÷ 3 = 2."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 2.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan -2.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 3.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 4.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 6."
+      },
+      "quickTrick": "Perhatikan baris 1 dan 2: Kolom 2 bernilai sama (9), perubahan −9 di Kolom 1 menggeser hasil sebanyak −3 → bobot Kolom 1 = 1/3 dan Kolom 2 = 2/3!",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-009",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata 3 Baris (Mencari Sel Tengah)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap baris pada matriks 3×3 berikut memiliki nilai rata-rata baris yang selalu sama, yaitu 4. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          9,
+          -2,
+          5
+        ],
+        [
+          -3,
+          7,
+          8
+        ],
+        [
+          10,
+          "x",
+          6
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -8."
+      },
+      {
+        "key": "B",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -2."
+      },
+      {
+        "key": "C",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 2."
+      },
+      {
+        "key": "D",
+        "text": "-4",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -4."
+      },
+      {
+        "key": "E",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Rata-rata baris konstan: jika rata-rata 3 elemen dalam satu baris adalah 4, maka jumlah ketiga elemen baris tersebut harus 3 × 4 = 12.",
+      "stepByStep": [
+        "Cek jumlah baris 1: 9 + (−2) + 5 = 12 (rata-rata 12 ÷ 3 = 4).",
+        "Cek jumlah baris 2: −3 + 7 + 8 = 12 (rata-rata 12 ÷ 3 = 4).",
+        "Baris 3 harus berjumlah 12: 10 + x + 6 = 12 → 16 + x = 12 → x = -4."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -4.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -8.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan -2.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 2.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -4, bukan 4."
+      },
+      "quickTrick": "Rata-rata 4 dari 3 sel langsung berarti jumlah baris = 12; kurangi 12 dengan (10 + 6) = −4.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-010",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Kolom Kelipatan 3",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap kolom pada matriks 3×3 di bawah ini memiliki rata-rata yang identik. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          11,
+          -7,
+          8
+        ],
+        [
+          -5,
+          13,
+          -11
+        ],
+        [
+          3,
+          3,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 6."
+      },
+      {
+        "key": "B",
+        "text": "12",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 12."
+      },
+      {
+        "key": "C",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 9."
+      },
+      {
+        "key": "D",
+        "text": "10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 10."
+      },
+      {
+        "key": "E",
+        "text": "-12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan -12."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Rata-rata kolom identik berarti jumlah seluruh elemen dalam setiap kolom bernilai sama.",
+      "stepByStep": [
+        "Hitung jumlah kolom 1: 11 + (−5) + 3 = 9 (rata-rata = 3).",
+        "Hitung jumlah kolom 2: −7 + 13 + 3 = 9 (rata-rata = 3).",
+        "Samakan jumlah kolom 3 menjadi 9: 8 + (−11) + x = 9 → −3 + x = 9 → x = 12."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 12.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 6.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 9.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan 10.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 12, bukan -12."
+      },
+      "quickTrick": "Tidak perlu membagi 3 saat mengerjakan: langsung samakan jumlah kolom 1 = kolom 2 = 9.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-011",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Jumlah Baris Konstan (Bilangan Negatif)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Setiap baris pada matriks angka 3×3 berikut memiliki jumlah yang tetap. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -7,
+          4,
+          3
+        ],
+        [
+          9,
+          -11,
+          2
+        ],
+        [
+          -5,
+          12,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-7",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -7."
+      },
+      {
+        "key": "B",
+        "text": "-17",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -17."
+      },
+      {
+        "key": "C",
+        "text": "-5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -5."
+      },
+      {
+        "key": "D",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 5."
+      },
+      {
+        "key": "E",
+        "text": "7",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 7."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kesamaan jumlah baris: jumlah seluruh bilangan pada masing-masing baris bernilai konstan, yaitu 0.",
+      "stepByStep": [
+        "Jumlah baris 1: −7 + 4 + 3 = 0.",
+        "Jumlah baris 2: 9 + (−11) + 2 = 0.",
+        "Jumlah baris 3: −5 + 12 + x = 0 → 7 + x = 0 → x = -7."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -7.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -17.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -5.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 5.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 7."
+      },
+      "quickTrick": "Cek jumlah baris 1 dan 2 lebih dulu; keduanya tepat nol sehingga x adalah lawan dari (−5 + 12 = 7), yakni −7.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-012",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Persegi Ajaib (Magic Square) Bertanda Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pada matriks 3×3 berikut, jumlah ketiga angka pada setiap baris, setiap kolom, dan setiap diagonal sama besar. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          2,
+          -5,
+          0
+        ],
+        [
+          -3,
+          -1,
+          1
+        ],
+        [
+          -2,
+          "x",
+          -4
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -3."
+      },
+      {
+        "key": "B",
+        "text": "-1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -1."
+      },
+      {
+        "key": "C",
+        "text": "3",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 3."
+      },
+      {
+        "key": "D",
+        "text": "1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 1."
+      },
+      {
+        "key": "E",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 5."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Magic Square 3×3: jumlah baris = jumlah kolom = jumlah diagonal = 3 × elemen pusat (3 × −1 = −3).",
+      "stepByStep": [
+        "Hitung jumlah baris 1: 2 + (−5) + 0 = −3.",
+        "Cek kolom 2: −5 + (−1) + x = −3 → −6 + x = −3 → x = 3.",
+        "Verifikasi baris 3: −2 + 3 + (−4) = −3 (tepat konsisten)."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 3.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -3.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan -1.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 1.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 3, bukan 5."
+      },
+      "quickTrick": "Pada magic square 3×3, konstanta jumlah selalu 3 kali angka di kotak tengah (3 × −1 = −3)!",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-013",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Selisih Terurut Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Setiap kolom pada matriks 3×3 berikut memiliki pola pengurangan berurutan. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          15,
+          4,
+          -3
+        ],
+        [
+          7,
+          -4,
+          -11
+        ],
+        [
+          -1,
+          -12,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-17",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -17."
+      },
+      {
+        "key": "B",
+        "text": "-15",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -15."
+      },
+      {
+        "key": "C",
+        "text": "-13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -13."
+      },
+      {
+        "key": "D",
+        "text": "-19",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -19."
+      },
+      {
+        "key": "E",
+        "text": "-21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -21."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Barisan aritmetika vertikal: tiap langkah turun ke bawah pada setiap kolom selalu berkurang 8 (−8).",
+      "stepByStep": [
+        "Kolom 1: 15 → 7 (−8) → −1 (−8).",
+        "Kolom 2: 4 → −4 (−8) → −12 (−8).",
+        "Kolom 3: −3 → −11 (−8) → x = −11 − 8 = -19."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -19.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -17.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -15.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -13.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -19, bukan -21."
+      },
+      "quickTrick": "Cek beda vertikal 7 − 15 = −8; terapkan langsung ke −11 − 8 = −19.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-014",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Jumlah Diagonal & Kolom Seimbang",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Jumlah baris pertama, kedua, dan ketiga pada matriks 3×3 berikut membentuk kelipatan bertingkat 5, 10, dan 15. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          8,
+          -6,
+          3
+        ],
+        [
+          -2,
+          9,
+          3
+        ],
+        [
+          14,
+          -8,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 3."
+      },
+      {
+        "key": "B",
+        "text": "9",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 9."
+      },
+      {
+        "key": "C",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 6."
+      },
+      {
+        "key": "D",
+        "text": "7",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 7."
+      },
+      {
+        "key": "E",
+        "text": "11",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 11."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Jumlah per baris meningkat konstan sebesar +5 (Baris 1 = 5, Baris 2 = 10, Baris 3 = 15).",
+      "stepByStep": [
+        "Baris 1: 8 + (−6) + 3 = 5.",
+        "Baris 2: −2 + 9 + 3 = 10.",
+        "Baris 3 berjumlah 15: 14 + (−8) + x = 15 → 6 + x = 15 → x = 9."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 9.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 3.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 6.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 7.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 9, bukan 11."
+      },
+      "quickTrick": "Hitung jumlah sementara baris ke-3 (14 − 8 = 6), lalu selisihkan dari target 15 untuk mendapat x = 9.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-015",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Keseimbangan Kolom Bertanda Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pada matriks 3×3 berikut, hasil perkalian baris ke-1 dan baris ke-2 selalu dijumlahkan dengan baris ke-3 sehingga total setiap kolom bernilai 10. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          3,
+          -4,
+          -2
+        ],
+        [
+          4,
+          -3,
+          6
+        ],
+        [
+          -2,
+          -2,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "22",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 22."
+      },
+      {
+        "key": "B",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan -2."
+      },
+      {
+        "key": "C",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 2."
+      },
+      {
+        "key": "D",
+        "text": "12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 12."
+      },
+      {
+        "key": "E",
+        "text": "20",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 20."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Invarian kolom: (Baris 1 × Baris 2) + Baris 3 = 10 pada setiap kolom.",
+      "stepByStep": [
+        "Kolom 1: (3 × 4) + (−2) = 12 − 2 = 10.",
+        "Kolom 2: ((−4) × (−3)) + (−2) = 12 − 2 = 10.",
+        "Kolom 3: ((−2) × 6) + x = 10 → −12 + x = 10 → x = 22."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 22.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan -2.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 2.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 12.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 22, bukan 20."
+      },
+      "quickTrick": "Waspada perkalian tanda: (−2) × 6 = −12, bukan +12! Pindah ruas memberi x = 10 + 12 = 22.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-016",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Operasi Linear Kolom (2·r1 − r2 = r3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap kolom pada matriks 3×3 berikut mengikuti pola operasi vertikal yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          7,
+          -3,
+          5
+        ],
+        [
+          5,
+          4,
+          -8
+        ],
+        [
+          9,
+          -10,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 2."
+      },
+      {
+        "key": "B",
+        "text": "10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 10."
+      },
+      {
+        "key": "C",
+        "text": "-18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan -18."
+      },
+      {
+        "key": "D",
+        "text": "16",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 16."
+      },
+      {
+        "key": "E",
+        "text": "18",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 18."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi linear kolom: Baris 3 = (2 × Baris 1) − Baris 2.",
+      "stepByStep": [
+        "Uji kolom 1: (2 × 7) − 5 = 14 − 5 = 9 (cocok).",
+        "Uji kolom 2: (2 × (−3)) − 4 = −6 − 4 = −10 (cocok).",
+        "Terapkan pada kolom 3: x = (2 × 5) − (−8) = 10 + 8 = 18."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 18.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 2.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 10.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan -18.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 18, bukan 16."
+      },
+      "quickTrick": "Ingat minus bertemu negatif berubah menjadi tambah: 10 − (−8) = 10 + 8 = 18.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-017",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Operasi Linear Kolom (3·r1 + r2 = r3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Amati pola angka vertikal pada matriks 3×3 berikut ini. Nilai pengganti x adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -2,
+          5,
+          -4
+        ],
+        [
+          11,
+          -6,
+          7
+        ],
+        [
+          5,
+          9,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-19",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -19."
+      },
+      {
+        "key": "B",
+        "text": "-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -3."
+      },
+      {
+        "key": "C",
+        "text": "3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 3."
+      },
+      {
+        "key": "D",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 5."
+      },
+      {
+        "key": "E",
+        "text": "-5",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -5."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi linear kolom: Baris 3 = (3 × Baris 1) + Baris 2.",
+      "stepByStep": [
+        "Uji kolom 1: (3 × (−2)) + 11 = −6 + 11 = 5 (cocok).",
+        "Uji kolom 2: (3 × 5) + (−6) = 15 − 6 = 9 (cocok).",
+        "Terapkan pada kolom 3: x = (3 × (−4)) + 7 = −12 + 7 = -5."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -5.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -19.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -3.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 3.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 5."
+      },
+      "quickTrick": "Kalikan baris paling atas dengan 3 lalu tambahkan langsung ke angka tengah di kolom tersebut.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-018",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Operasi Linear Kolom (Mencari Baris Tengah)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tentukan nilai x berdasarkan aturan kolom pada matriks angka 3×3 di bawah ini.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          6,
+          -5,
+          4
+        ],
+        [
+          -3,
+          8,
+          "x"
+        ],
+        [
+          15,
+          -18,
+          15
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-7",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -7."
+      },
+      {
+        "key": "B",
+        "text": "-9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -9."
+      },
+      {
+        "key": "C",
+        "text": "7",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 7."
+      },
+      {
+        "key": "D",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 9."
+      },
+      {
+        "key": "E",
+        "text": "-5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -5."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Aturan kolom 2 × Baris 1 − Baris 2 = Baris 3 → sehingga Baris 2 = 2 × Baris 1 − Baris 3.",
+      "stepByStep": [
+        "Uji kolom 1: 2 × 6 − (−3) = 12 + 3 = 15 (cocok).",
+        "Uji kolom 2: 2 × (−5) − 8 = −10 − 8 = −18 (cocok).",
+        "Terapkan pada kolom 3: 2 × 4 − x = 15 → 8 − x = 15 → x = -7."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -7.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -9.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 7.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan 9.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -7, bukan -5."
+      },
+      "quickTrick": "Gunakan rumus balik langsung x = (2 × 4) − 15 = 8 − 15 = −7.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-019",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Selisih Terkali Kolom ((r1 − r2) × 3 = r3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap kolom pada matriks 3×3 berikut menerapkan pola aritmetika vertikal yang sama. Nilai x adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          5,
+          -2,
+          -6
+        ],
+        [
+          -1,
+          4,
+          -2
+        ],
+        [
+          18,
+          -18,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-12",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -12."
+      },
+      {
+        "key": "B",
+        "text": "-24",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan -24."
+      },
+      {
+        "key": "C",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan -8."
+      },
+      {
+        "key": "D",
+        "text": "12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan 12."
+      },
+      {
+        "key": "E",
+        "text": "24",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan 24."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pola selisih dikalikan konstanta: Baris 3 = (Baris 1 − Baris 2) × 3.",
+      "stepByStep": [
+        "Uji kolom 1: (5 − (−1)) × 3 = 6 × 3 = 18 (cocok).",
+        "Uji kolom 2: (−2 − 4) × 3 = −6 × 3 = −18 (cocok).",
+        "Terapkan pada kolom 3: x = (−6 − (−2)) × 3 = (−4) × 3 = -12."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -12.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan -24.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan -8.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan 12.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -12, bukan 24."
+      },
+      "quickTrick": "Hitung selisih atas kurangi tengah dulu: −6 + 2 = −4, lalu kali 3 menjadi −12.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-020",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Rata-Rata Terbobot & Pembagian Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pola bilangan vertikal pada matriks 3×3 berikut ini. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -12,
+          16,
+          -20
+        ],
+        [
+          8,
+          -4,
+          8
+        ],
+        [
+          2,
+          4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -4."
+      },
+      {
+        "key": "B",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 2."
+      },
+      {
+        "key": "C",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 18."
+      },
+      {
+        "key": "D",
+        "text": "-18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -18."
+      },
+      {
+        "key": "E",
+        "text": "-2",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -2."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Operasi pembagian dan penjumlahan kolom: Baris 3 = (Baris 1 ÷ 2) + Baris 2.",
+      "stepByStep": [
+        "Uji kolom 1: (−12 ÷ 2) + 8 = −6 + 8 = 2 (cocok).",
+        "Uji kolom 2: (16 ÷ 2) + (−4) = 8 − 4 = 4 (cocok).",
+        "Terapkan pada kolom 3: x = (−20 ÷ 2) + 8 = −10 + 8 = -2."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -2.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -4.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 2.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 18.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -18."
+      },
+      "quickTrick": "Bagi angka atas dengan 2 lalu jumlahkan ke angka tengah: (−20 ÷ 2) + 8 = −10 + 8 = −2.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-021",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Operasi Linear Baris (2·c1 + c2 = c3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap baris pada matriks angka 3×3 berikut mengikuti pola mendatar yang konsisten. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          4,
+          -5,
+          3
+        ],
+        [
+          -3,
+          10,
+          4
+        ],
+        [
+          -6,
+          7,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-19",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -19."
+      },
+      {
+        "key": "B",
+        "text": "1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 1."
+      },
+      {
+        "key": "C",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 5."
+      },
+      {
+        "key": "D",
+        "text": "19",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 19."
+      },
+      {
+        "key": "E",
+        "text": "-5",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -5."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi linear baris: Kolom 3 = (2 × Kolom 1) + Kolom 2.",
+      "stepByStep": [
+        "Uji baris 1: (2 × 4) + (−5) = 8 − 5 = 3 (cocok).",
+        "Uji baris 2: (2 × (−3)) + 10 = −6 + 10 = 4 (cocok).",
+        "Terapkan pada baris 3: x = (2 × (−6)) + 7 = −12 + 7 = -5."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -5.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan -19.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 1.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 5.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -5, bukan 19."
+      },
+      "quickTrick": "Gandakan angka kolom paling kiri lalu jumlahkan ke kolom tengah.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-022",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Operasi Linear Baris (c1 − 2·c2 = c3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tentukan nilai x yang memenuhi pola mendatar pada setiap baris matriks 3×3 berikut.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          -3,
+          -5,
+          7
+        ],
+        [
+          4,
+          -6,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan -8."
+      },
+      {
+        "key": "B",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan -2."
+      },
+      {
+        "key": "C",
+        "text": "16",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 16."
+      },
+      {
+        "key": "D",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan 8."
+      },
+      {
+        "key": "E",
+        "text": "10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan 10."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola pengurangan terkelipat baris: Kolom 3 = Kolom 1 − (2 × Kolom 2).",
+      "stepByStep": [
+        "Uji baris 1: 9 − (2 × 4) = 9 − 8 = 1 (cocok).",
+        "Uji baris 2: −3 − (2 × (−5)) = −3 + 10 = 7 (cocok).",
+        "Terapkan pada baris 3: x = 4 − (2 × (−6)) = 4 + 12 = 16."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 16.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan -8.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan -2.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan 8.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 16, bukan 10."
+      },
+      "quickTrick": "Karena Kolom 2 negatif (−6), mengurangkan 2 × (−6) berubah menjadi menambah +12!",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-023",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pembagian Hasil Kali Baris ((c1 × c2) ÷ 2 = c3)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola operasi mendatar pada matriks 3×3 berikut ini. Nilai x yang tepat adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -6,
+          4,
+          -12
+        ],
+        [
+          5,
+          -8,
+          -20
+        ],
+        [
+          -7,
+          -6,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan -42."
+      },
+      {
+        "key": "B",
+        "text": "-21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan -21."
+      },
+      {
+        "key": "C",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan 13."
+      },
+      {
+        "key": "D",
+        "text": "42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan 42."
+      },
+      {
+        "key": "E",
+        "text": "21",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 21."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Pola setengah hasil kali baris: Kolom 3 = (Kolom 1 × Kolom 2) ÷ 2.",
+      "stepByStep": [
+        "Uji baris 1: (−6 × 4) ÷ 2 = −24 ÷ 2 = −12 (cocok).",
+        "Uji baris 2: (5 × (−8)) ÷ 2 = −40 ÷ 2 = −20 (cocok).",
+        "Terapkan pada baris 3: x = ((−7) × (−6)) ÷ 2 = 42 ÷ 2 = 21."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 21.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan -42.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan -21.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan 13.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 21, bukan 42."
+      },
+      "quickTrick": "Perkalian dua bilangan negatif (−7 × −6) menghasilkan positif (+42), lalu bagi 2 menjadi 21.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-024",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Selisih Kali Baris (Mencari Kolom Pertama)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap baris pada matriks 3×3 berikut menerapkan pola operasi mendatar yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          6,
+          -3,
+          18
+        ],
+        [
+          -5,
+          4,
+          -18
+        ],
+        [
+          "x",
+          -5,
+          26
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan -8."
+      },
+      {
+        "key": "B",
+        "text": "3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 3."
+      },
+      {
+        "key": "C",
+        "text": "8",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 8."
+      },
+      {
+        "key": "D",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 13."
+      },
+      {
+        "key": "E",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 18."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Aturan baris: 2 × (Kolom 1 − Kolom 2) = Kolom 3, sehingga Kolom 1 = (Kolom 3 ÷ 2) + Kolom 2.",
+      "stepByStep": [
+        "Uji baris 1: 2 × (6 − (−3)) = 2 × 9 = 18 (cocok).",
+        "Uji baris 2: 2 × (−5 − 4) = 2 × (−9) = −18 (cocok).",
+        "Terapkan pada baris 3: 2 × (x − (−5)) = 26 → x + 5 = 13 → x = 8."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 8.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan -8.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 3.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 13.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 8, bukan 18."
+      },
+      "quickTrick": "Bagi angka kanan dengan 2 dulu (26 ÷ 2 = 13), lalu kurangi 5 karena x − (−5) = x + 5.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-025",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Kombinasi Rata-Rata & Pengurangan Baris",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Cermati pola mendatar setiap baris pada matriks 3×3 berikut ini. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          10,
+          -4,
+          9
+        ],
+        [
+          -8,
+          6,
+          -10
+        ],
+        [
+          14,
+          -12,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan -5."
+      },
+      {
+        "key": "B",
+        "text": "19",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 19."
+      },
+      {
+        "key": "C",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 5."
+      },
+      {
+        "key": "D",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 13."
+      },
+      {
+        "key": "E",
+        "text": "26",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 26."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola baris: Kolom 3 = (Kolom 1 ÷ 2) − Kolom 2.",
+      "stepByStep": [
+        "Uji baris 1: (10 ÷ 2) − (−4) = 5 + 4 = 9 (cocok).",
+        "Uji baris 2: (−8 ÷ 2) − 6 = −4 − 6 = −10 (cocok).",
+        "Terapkan pada baris 3: x = (14 ÷ 2) − (−12) = 7 + 12 = 19."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 19.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan -5.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 5.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 13.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 19, bukan 26."
+      },
+      "quickTrick": "Setengah dari 14 adalah 7; karena dikurangi −12, hasilnya bertambah menjadi 7 + 12 = 19.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-026",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Perkalian Ditambah Offset Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Setiap kolom pada matriks 3×3 berikut menerapkan pola perkalian yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          4,
+          -3,
+          -5
+        ],
+        [
+          5,
+          6,
+          4
+        ],
+        [
+          15,
+          -23,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-25",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -25."
+      },
+      {
+        "key": "B",
+        "text": "-20",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -20."
+      },
+      {
+        "key": "C",
+        "text": "-15",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -15."
+      },
+      {
+        "key": "D",
+        "text": "-6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -6."
+      },
+      {
+        "key": "E",
+        "text": "15",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan 15."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pola hasil kali dikurangi konstanta: Baris 3 = (Baris 1 × Baris 2) − 5.",
+      "stepByStep": [
+        "Uji kolom 1: (4 × 5) − 5 = 20 − 5 = 15 (cocok).",
+        "Uji kolom 2: ((−3) × 6) − 5 = −18 − 5 = −23 (cocok).",
+        "Terapkan pada kolom 3: x = ((−5) × 4) − 5 = −20 − 5 = -25."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -25.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -20.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -15.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan -6.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -25, bukan 15."
+      },
+      "quickTrick": "Kalikan dua bilangan atas lebih dulu (−5 × 4 = −20), lalu kurangi 5 menjadi −25.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-027",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Selisih Harga Mutlak Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Perhatikan pola operasi pada tiap kolom matriks 3×3 berikut ini. Nilai pengganti x adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -7,
+          12,
+          -11
+        ],
+        [
+          5,
+          -3,
+          5
+        ],
+        [
+          24,
+          30,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-32",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan -32."
+      },
+      {
+        "key": "B",
+        "text": "12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 12."
+      },
+      {
+        "key": "C",
+        "text": "16",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 16."
+      },
+      {
+        "key": "D",
+        "text": "32",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 32."
+      },
+      {
+        "key": "E",
+        "text": "28",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 28."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Jarak dua bilangan di kolom dikali 2: Baris 3 = 2 × |Baris 1 − Baris 2|.",
+      "stepByStep": [
+        "Uji kolom 1: 2 × |−7 − 5| = 2 × 12 = 24 (cocok).",
+        "Uji kolom 2: 2 × |12 − (−3)| = 2 × 15 = 30 (cocok).",
+        "Terapkan pada kolom 3: x = 2 × |−11 − 5| = 2 × 16 = 32."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 32.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan -32.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 12.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 16.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 32, bukan 28."
+      },
+      "quickTrick": "Jarak dari −11 ke +5 pada garis bilangan adalah 16 langkah; gandakan menjadi 32.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-028",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Perkalian Tiga Bilangan Konstan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Pada matriks 3×3 berikut, hasil perkalian ketiga bilangan dalam setiap baris selalu sama besar. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -3,
+          4,
+          2
+        ],
+        [
+          6,
+          -1,
+          4
+        ],
+        [
+          -8,
+          -3,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan -2."
+      },
+      {
+        "key": "B",
+        "text": "-1",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -1."
+      },
+      {
+        "key": "C",
+        "text": "1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan 1."
+      },
+      {
+        "key": "D",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan 2."
+      },
+      {
+        "key": "E",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan -4."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Hasil kali baris invarian: perkalian ketiga elemen di setiap baris selalu bernilai −24.",
+      "stepByStep": [
+        "Hasil kali baris 1: (−3) × 4 × 2 = −24.",
+        "Hasil kali baris 2: 6 × (−1) × 4 = −24.",
+        "Hasil kali baris 3 harus −24: (−8) × (−3) × x = −24 → 24 × x = −24 → x = -1."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -1.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan -2.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan 1.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan 2.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -1, bukan -4."
+      },
+      "quickTrick": "Karena (−8) × (−3) = +24, agar hasil akhirnya −24 maka x wajib bernilai −1.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-029",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pembagian Eksak Antar-Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Setiap baris pada matriks angka 3×3 berikut menerapkan pola pembagian dan penjumlahan yang sama. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -24,
+          6,
+          -7
+        ],
+        [
+          36,
+          -4,
+          -17
+        ],
+        [
+          -40,
+          -8,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-11",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -11."
+      },
+      {
+        "key": "B",
+        "text": "-9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -9."
+      },
+      {
+        "key": "C",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 9."
+      },
+      {
+        "key": "D",
+        "text": "11",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 11."
+      },
+      {
+        "key": "E",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 13."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola hasil bagi bertingkat: Kolom 3 = 2 × (Kolom 1 ÷ Kolom 2) + 1.",
+      "stepByStep": [
+        "Uji baris 1: 2 × (−24 ÷ 6) + 1 = 2 × (−4) + 1 = −7 (cocok).",
+        "Uji baris 2: 2 × (36 ÷ (−4)) + 1 = 2 × (−9) + 1 = −17 (cocok).",
+        "Terapkan pada baris 3: x = 2 × (−40 ÷ (−8)) + 1 = 2 × 5 + 1 = 11."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 11.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -11.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -9.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 9.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 13."
+      },
+      "quickTrick": "Negatif dibagi negatif = positif: −40 ÷ (−8) = +5, lalu (2 × 5) + 1 = 11.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-030",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Produk Silang Baris & Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Cermati aturan operasi vertikal tiap kolom pada matriks 3×3 berikut ini. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -4,
+          5,
+          -6
+        ],
+        [
+          3,
+          -2,
+          -5
+        ],
+        [
+          -6,
+          -14,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "20",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 20."
+      },
+      {
+        "key": "B",
+        "text": "-20",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan -20."
+      },
+      {
+        "key": "C",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 18."
+      },
+      {
+        "key": "D",
+        "text": "22",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 22."
+      },
+      {
+        "key": "E",
+        "text": "30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 30."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Operasi faktor beroffset kolom: Baris 3 = (Baris 1 + 2) × Baris 2.",
+      "stepByStep": [
+        "Uji kolom 1: (−4 + 2) × 3 = (−2) × 3 = −6 (cocok).",
+        "Uji kolom 2: (5 + 2) × (−2) = 7 × (−2) = −14 (cocok).",
+        "Terapkan pada kolom 3: x = (−6 + 2) × (−5) = (−4) × (−5) = 20."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 20.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan -20.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 18.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 22.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 20, bukan 30."
+      },
+      "quickTrick": "Tambahkan 2 pada sel paling atas (−6 + 2 = −4), lalu kalikan dengan −5 menghasilkan +20.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-031",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pola Kuadrat dengan Bilangan Negatif",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tentukan nilai x berdasarkan pola operasi kuadrat mendatar pada matriks 3×3 berikut ini.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -4,
+          5,
+          21
+        ],
+        [
+          -6,
+          -3,
+          33
+        ],
+        [
+          -7,
+          -4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-53",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan -53."
+      },
+      {
+        "key": "B",
+        "text": "-45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan -45."
+      },
+      {
+        "key": "C",
+        "text": "49",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan 49."
+      },
+      {
+        "key": "D",
+        "text": "45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 45."
+      },
+      {
+        "key": "E",
+        "text": "53",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan 53."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Pola kuadrat bilangan negatif: Kolom 3 = (Kolom 1)² + Kolom 2. Ingat bahwa kuadrat bilangan negatif selalu bernilai positif.",
+      "stepByStep": [
+        "Uji baris 1: (−4)² + 5 = 16 + 5 = 21 (cocok).",
+        "Uji baris 2: (−6)² + (−3) = 36 − 3 = 33 (cocok).",
+        "Terapkan pada baris 3: x = (−7)² + (−4) = 49 − 4 = 45."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 45.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan -53.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan -45.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan 49.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 45, bukan 53."
+      },
+      "quickTrick": "Kuadratkan −7 menjadi +49 (selalu positif), lalu tambahkan −4 menjadi 45.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-032",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pola Selisih Kuadrat Vertikal",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Setiap kolom pada matriks 3×3 berikut menerapkan pola selisih kuadrat. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          7,
+          -6,
+          8
+        ],
+        [
+          -5,
+          4,
+          -9
+        ],
+        [
+          24,
+          20,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan -1."
+      },
+      {
+        "key": "B",
+        "text": "1",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 1."
+      },
+      {
+        "key": "C",
+        "text": "17",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 17."
+      },
+      {
+        "key": "D",
+        "text": "145",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 145."
+      },
+      {
+        "key": "E",
+        "text": "-17",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -17."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Identitas selisih kuadrat kolom: Baris 3 = (Baris 1)² − (Baris 2)².",
+      "stepByStep": [
+        "Uji kolom 1: 7² − (−5)² = 49 − 25 = 24 (cocok).",
+        "Uji kolom 2: (−6)² − 4² = 36 − 16 = 20 (cocok).",
+        "Terapkan pada kolom 3: x = 8² − (−9)² = 64 − 81 = -17."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -17.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan -1.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 1.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 17.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -17, bukan 145."
+      },
+      "quickTrick": "Ingat (−9)² = +81, sehingga 64 − 81 bernilai negatif (−17), bukan 64 + 81.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-033",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pola Kuadrat Baris (Mencari Kolom Tengah)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Amati pola operasi baris pada matriks 3×3 berikut ini. Nilai pengganti x adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          3,
+          -4,
+          13
+        ],
+        [
+          -5,
+          2,
+          23
+        ],
+        [
+          -4,
+          "x",
+          22
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-16",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan -16."
+      },
+      {
+        "key": "B",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan -2."
+      },
+      {
+        "key": "C",
+        "text": "-6",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -6."
+      },
+      {
+        "key": "D",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan 6."
+      },
+      {
+        "key": "E",
+        "text": "38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan 38."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Pola kuadrat baris: Kolom 3 = (Kolom 1)² − Kolom 2 → sehingga Kolom 2 = (Kolom 1)² − Kolom 3.",
+      "stepByStep": [
+        "Uji baris 1: 3² − (−4) = 9 + 4 = 13 (cocok).",
+        "Uji baris 2: (−5)² − 2 = 25 − 2 = 23 (cocok).",
+        "Terapkan pada baris 3: (−4)² − x = 22 → 16 − x = 22 → x = -6."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -6.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan -16.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan -2.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan 6.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -6, bukan 38."
+      },
+      "quickTrick": "Karena hasil kanan 22 lebih besar dari 16, maka x wajib bertanda negatif (−6) agar 16 − (−6) = 22.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-034",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Pola Kubik Sederhana Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Setiap kolom pada matriks 3×3 berikut mengikuti pola pangkat tiga yang konsisten. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          5,
+          -7,
+          14
+        ],
+        [
+          -3,
+          20,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-50",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -50."
+      },
+      {
+        "key": "B",
+        "text": "-78",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan -78."
+      },
+      {
+        "key": "C",
+        "text": "50",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan 50."
+      },
+      {
+        "key": "D",
+        "text": "78",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan 78."
+      },
+      {
+        "key": "E",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan -2."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Pola pangkat tiga bertanda: Baris 3 = (Baris 1)³ + Baris 2. Berbeda dengan pangkat genap, pangkat ganjil bilangan negatif tetap negatif.",
+      "stepByStep": [
+        "Uji kolom 1: (−2)³ + 5 = −8 + 5 = −3 (cocok).",
+        "Uji kolom 2: 3³ + (−7) = 27 − 7 = 20 (cocok).",
+        "Terapkan pada kolom 3: x = (−4)³ + 14 = −64 + 14 = -50."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -50.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan -78.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan 50.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan 78.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -50, bukan -2."
+      },
+      "quickTrick": "Hati-hati: (−4)³ = −64 (tetap negatif!), bukan +64. Tambahkan 14 menjadi −50.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-035",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3: Kuadrat Penjumlahan Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Tentukan nilai x berdasarkan aturan kuadrat jumlah pada setiap kolom matriks 3×3 berikut.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          5,
+          -7,
+          -6
+        ],
+        [
+          -2,
+          3,
+          1
+        ],
+        [
+          9,
+          16,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan -25."
+      },
+      {
+        "key": "B",
+        "text": "-10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan -10."
+      },
+      {
+        "key": "C",
+        "text": "25",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 25."
+      },
+      {
+        "key": "D",
+        "text": "10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan 10."
+      },
+      {
+        "key": "E",
+        "text": "49",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan 49."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kuadrat jumlah kolom: Baris 3 = (Baris 1 + Baris 2)².",
+      "stepByStep": [
+        "Uji kolom 1: (5 + (−2))² = 3² = 9 (cocok).",
+        "Uji kolom 2: (−7 + 3)² = (−4)² = 16 (cocok).",
+        "Terapkan pada kolom 3: x = (−6 + 1)² = (−5)² = 25."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 25.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan -25.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan -10.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan 10.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 25, bukan 49."
+      },
+      "quickTrick": "Jumlahkan dua angka atas (−6 + 1 = −5) lalu kuadratkan menjadi +25.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-036",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3 HOTS: Menentukan Nilai Ekspresi 2x − 3",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pola rata-rata pada setiap kolom matriks 3×3 berikut. Jika nilai pada sel kanan bawah adalah x, berapakah nilai dari 2x − 3?",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -10,
+          14,
+          -12
+        ],
+        [
+          4,
+          -6,
+          2
+        ],
+        [
+          -3,
+          4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan -5."
+      },
+      {
+        "key": "B",
+        "text": "-13",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -13."
+      },
+      {
+        "key": "C",
+        "text": "-7",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan -7."
+      },
+      {
+        "key": "D",
+        "text": "7",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan 7."
+      },
+      {
+        "key": "E",
+        "text": "13",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan 13."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kombinasi rata-rata kolom dan substitusi aljabar: temukan nilai x dari pola matriks terlebih dahulu, lalu hitung 2x − 3.",
+      "stepByStep": [
+        "Cek pola kolom 1 & 2: (−10 + 4) ÷ 2 = −3 dan (14 − 6) ÷ 2 = 4 → Baris 3 = (Baris 1 + Baris 2) ÷ 2.",
+        "Hitung sel x: x = (−12 + 2) ÷ 2 = −10 ÷ 2 = -5.",
+        "Substitusi ke ekspresi yang ditanyakan: 2x − 3 = 2(-5) − 3 = -13."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -13.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan -5.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan -7.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan 7.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -13, bukan 13."
+      },
+      "quickTrick": "Waspada! Jangan berhenti setelah mendapat x = −5 (opsi pengecoh biasanya mencantumkan −5)—cek kembali pertanyaan akhir \"2x − 3\"!",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-037",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3 HOTS: Dua Variabel (x dan y) Rata-Rata Baris & Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Setiap baris pada matriks 3×3 berikut mengikuti pola rata-rata mendatar yang sama (Kolom 3 = (Kolom 1 + Kolom 2) ÷ 2). Tentukan nilai x + y.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -8,
+          12,
+          2
+        ],
+        [
+          14,
+          -6,
+          "y"
+        ],
+        [
+          -16,
+          4,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -10."
+      },
+      {
+        "key": "B",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -4."
+      },
+      {
+        "key": "C",
+        "text": "2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 2."
+      },
+      {
+        "key": "D",
+        "text": "-2",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir -2."
+      },
+      {
+        "key": "E",
+        "text": "10",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 10."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Evaluasi dua sel hilang pada matriks menggunakan aturan rata-rata baris sebelum menjumlahkan hasilnya.",
+      "stepByStep": [
+        "Verifikasi baris 1: (−8 + 12) ÷ 2 = 2 (terpenuhi).",
+        "Hitung y pada baris 2: y = (14 + (−6)) ÷ 2 = 8 ÷ 2 = 4.",
+        "Hitung x pada baris 3: x = (−16 + 4) ÷ 2 = −12 ÷ 2 = −6.",
+        "Maka nilai x + y = −6 + 4 = -2."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah -2.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -10.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan -4.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 2.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah -2, bukan 10."
+      },
+      "quickTrick": "Karena keduanya rata-rata 2 angka kiri, (x + y) langsung sama dengan setengah dari jumlah keempat angka kiri bawah: ((14 − 6) + (−16 + 4)) ÷ 2 = −4 ÷ 2 = −2!",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-038",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3 HOTS: Nilai Tengah & Rata-Rata Seluruh Matriks",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Diketahui rata-rata dari keseluruhan sembilan bilangan di dalam matriks 3×3 berikut adalah 2. Tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          5,
+          -3,
+          4
+        ],
+        [
+          -7,
+          6,
+          8
+        ],
+        [
+          -4,
+          7,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan -2."
+      },
+      {
+        "key": "B",
+        "text": "0",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 0."
+      },
+      {
+        "key": "C",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 4."
+      },
+      {
+        "key": "D",
+        "text": "2",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 2."
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 6."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Rata-rata keseluruhan 9 sel matriks sama dengan (Jumlah seluruh 9 bilangan) ÷ 9.",
+      "stepByStep": [
+        "Total jumlah 9 sel wajib bernilai 9 × rata-rata = 9 × 2 = 18.",
+        "Jumlahkan 8 sel yang diketahui: (5 − 3 + 4) + (−7 + 6 + 8) + (−4 + 7) = 6 + 7 + 3 = 16.",
+        "Maka x = 18 − 16 = 2."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 2.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan -2.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 0.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 4.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 2, bukan 6."
+      },
+      "quickTrick": "Kelompokkan penjumlahan per baris (6, 7, dan 3 + x) agar bebas salah tanda; total harus 18.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-039",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3 HOTS: Persamaan Kuadrat & Nilai Positif x",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Setiap kolom pada matriks 3×3 berikut menerapkan pola perkalian dan penjumlahan vertikal yang sama. Jika x > 0, tentukan nilai x.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          3,
+          -4,
+          "x"
+        ],
+        [
+          7,
+          5,
+          "x"
+        ],
+        [
+          18,
+          -23,
+          33
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 5."
+      },
+      {
+        "key": "B",
+        "text": "8",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 8."
+      },
+      {
+        "key": "C",
+        "text": "9",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 9."
+      },
+      {
+        "key": "D",
+        "text": "18",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 18."
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 6."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Pola perkalian kolom dengan variabel berulang: Baris 3 = (Baris 1 × Baris 2) − 3.",
+      "stepByStep": [
+        "Uji kolom 1: (3 × 7) − 3 = 21 − 3 = 18 (cocok).",
+        "Uji kolom 2: ((−4) × 5) − 3 = −20 − 3 = −23 (cocok).",
+        "Terapkan pada kolom 3: x × x − 3 = 33 → x² = 36. Karena syarat x > 0, maka x = 6."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 6.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 5.",
+        "B": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 8.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 9.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 6, bukan 18."
+      },
+      "quickTrick": "Tebak cepat bilangan kuadrat: tambahkan 3 ke sel bawah (33 + 3 = 36), lalu tarik akarnya √36 = 6.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-MAT-040",
+    "subject": "TIU",
+    "topic": "Deret Angka",
+    "topicSlug": "deret-angka",
+    "subtopic": "Matriks 3×3 HOTS: Penentuan x pada Pola Campuran Baris & Kolom",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Perhatikan pola operasi antarbaris pada matriks 3×3 di bawah ini. Jika x adalah bilangan pada pojok kanan bawah, nilai dari x² − 5 adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [],
+      "rows": [
+        [
+          -6,
+          10,
+          -2
+        ],
+        [
+          9,
+          -15,
+          3
+        ],
+        [
+          -12,
+          20,
+          "x"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "-21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -21."
+      },
+      {
+        "key": "B",
+        "text": "11",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: pola matriks menghasilkan nilai akhir 11."
+      },
+      {
+        "key": "C",
+        "text": "-4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -4."
+      },
+      {
+        "key": "D",
+        "text": "4",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 4."
+      },
+      {
+        "key": "E",
+        "text": "21",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 21."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Pola konsisten baris dan rasio kolom: Baris 3 = 2 × Baris 1 (dan juga Kolom 3 = (Kolom 1 + Kolom 2) ÷ (−2)), menghasilkan nilai x tunggal yang konsisten.",
+      "stepByStep": [
+        "Dari rasio baris ke-1 ke baris ke-3: −6 × 2 = −12 dan 10 × 2 = 20, sehingga x = −2 × 2 = −4.",
+        "Verifikasi pola mendatar baris ke-3: (−12 + 20) ÷ (−2) = 8 ÷ (−2) = −4 (konsisten).",
+        "Hitung ekspresi akhir: x² − 5 = (-4)² − 5 = 16 − 5 = 11."
+      ],
+      "correctReason": "Nilai yang tepat sesuai pola konsisten matriks 3×3 adalah 11.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -21.",
+        "C": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan -4.",
+        "D": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 4.",
+        "E": "Keliru: nilai yang memenuhi aturan matriks adalah 11, bukan 21."
+      },
+      "quickTrick": "Pola mendatar dan vertikal memberi x = −4; ingat (−4)² = +16 sehingga 16 − 5 = 11.",
+      "commonMistakes": "Salah tanda saat menghitung bilangan negatif (misalnya (−a)² atau − − b) atau hanya menguji pola pada 1 kolom/baris tanpa memverifikasi kolom/baris kedua.",
+      "studyMaterialTip": "Selalu verifikasi pola di dua kolom atau dua baris yang lengkap sebelum menghitung sel x."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Pola Matriks & Tabel Angka TIU",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

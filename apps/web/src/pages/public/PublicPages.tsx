@@ -30,6 +30,7 @@ import {
 } from 'lucide-react';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { InstansiCompetitionSection } from '../../components/public/InstansiCompetitionSection';
+import { KisiKisiSkdSection } from '../../components/public/KisiKisiSkdSection';
 import { TimelineTrackingSection } from '../../components/public/TimelineTrackingSection';
 import { Badge, Button, Card, CardContent } from '../../components/ui';
 import { NippiaLogo } from '../../components/ui/NippiaLogo';
@@ -83,55 +84,6 @@ export function LandingPage() {
       badge: 'Adaptif + Kualitas',
       title: 'Perencana 14 Hari, Streak & Report Soal',
       desc: 'Jadwal belajar otomatis menyesuaikan target skor dan tanggal ujian Anda, dilengkapi pengingat streak harian serta ikon bendera report soal untuk validasi tim admin.',
-    },
-  ];
-
-  const kisiKisiGroups = [
-    {
-      code: 'TWK',
-      badge: 'navy' as const,
-      title: 'Tes Wawasan Kebangsaan',
-      subtitle: '8 Topik Inti • Penilaian +5 / 0',
-      topics: [
-        'Nasionalisme',
-        'Integritas & Antikorupsi',
-        'Bela Negara (UU PSDN)',
-        'Pancasila (Dasar, Instrumental, Praksis)',
-        'UUD 1945 & Kelembagaan',
-        'NKRI & Wawasan Nusantara',
-        'Bhinneka Tunggal Ika',
-        'Bahasa Indonesia (EYD V & KBBI)',
-      ],
-    },
-    {
-      code: 'TIU',
-      badge: 'indigo' as const,
-      title: 'Tes Intelegensia Umum',
-      subtitle: '10 Topik Verbal, Numerik & Figural',
-      topics: [
-        'Silogisme & Kontraposisi',
-        'Penalaran Induktif',
-        'Penalaran Analitis (Urutan & Jadwal)',
-        'Berhitung Cepat & Pecahan',
-        'Deret Angka Multi-Larik',
-        'Perbandingan Kuantitatif (P vs Q)',
-        'Soal Cerita Aplikatif',
-        'Figural Serial, Analogi & Matriks 3×3',
-      ],
-    },
-    {
-      code: 'TKP',
-      badge: 'success' as const,
-      title: 'Tes Karakteristik Pribadi',
-      subtitle: '6 Kompetensi ASN • Skala 1–5',
-      topics: [
-        'Pelayanan Publik Ramah & Taat SOP',
-        'Jejaring Kerja & Kolaborasi Lintas Unit',
-        'Sosial Budaya & Perekat Bangsa',
-        'Adaptasi TIK, SPBE & Keamanan Data',
-        'Profesionalisme & Netralitas ASN',
-        'Anti Radikalisme & Ketahanan Ideologi',
-      ],
     },
   ];
 
@@ -468,40 +420,8 @@ export function LandingPage() {
         </div>
       </section>
 
-      {/* 5. 24 Topik Resmi Kisi-Kisi SKD */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto">
-          <Badge variant="navy">Kisi-Kisi Lengkap TWK • TIU • TKP</Badge>
-          <h2 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
-            Cakupan 24 Topik Sesuai Struktur Ujian SKD
-          </h2>
-          <p className="mt-2 text-sm sm:text-base text-slate-600">
-            Seluruh bank soal, Pusat Materi, Kartu Hafalan, dan Campaign disusun mengikuti kisi-kisi terbaru.
-          </p>
-        </div>
-
-        <div className="mt-10 grid gap-5 lg:grid-cols-3">
-          {kisiKisiGroups.map((g) => (
-            <Card key={g.code}>
-              <CardContent className="p-6 space-y-4">
-                <div>
-                  <Badge variant={g.badge}>{g.code}</Badge>
-                  <h3 className="mt-2.5 text-lg font-bold text-slate-900">{g.title}</h3>
-                  <p className="text-xs text-slate-500">{g.subtitle}</p>
-                </div>
-                <ul className="space-y-2 border-t border-slate-100 pt-3">
-                  {g.topics.map((tp) => (
-                    <li key={tp} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-                      <span>{tp}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
+      {/* 5. Kisi-Kisi Resmi SKD CPNS 2026 (KepmenPAN-RB No. 674 Tahun 2026) */}
+      <KisiKisiSkdSection id="kisi-kisi" />
 
       {/* 6. Timeline Tracking Seleksi CPNS */}
       <TimelineTrackingSection id="timeline" />
@@ -603,6 +523,14 @@ export function LandingPage() {
           </div>
         </div>
       </section>
+    </PublicLayout>
+  );
+}
+
+export function KisiKisiPage() {
+  return (
+    <PublicLayout>
+      <KisiKisiSkdSection id="kisi-kisi" headingLevel="h1" />
     </PublicLayout>
   );
 }

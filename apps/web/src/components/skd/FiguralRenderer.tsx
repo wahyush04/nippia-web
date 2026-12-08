@@ -342,8 +342,10 @@ export function FiguralRenderer({
                 <tr key={rIdx} className={rIdx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}>
                   {row.map((cell, cIdx) => {
                     const text = String(cell);
+                    const trimmed = text.trim();
                     const isFirstColHeader = rowHeaderCol && cIdx === 0;
-                    const isQuestionMark = text.trim() === '?';
+                    const isQuestionMark =
+                      trimmed === '?' || (headers.length === 0 && /^[a-z]$/i.test(trimmed));
                     return (
                       <td
                         key={cIdx}
@@ -357,7 +359,7 @@ export function FiguralRenderer({
                               : 'font-medium text-slate-800'
                         }`}
                       >
-                        {text}
+                        {isQuestionMark && trimmed !== '?' ? <span className="italic">{text}</span> : text}
                       </td>
                     );
                   })}

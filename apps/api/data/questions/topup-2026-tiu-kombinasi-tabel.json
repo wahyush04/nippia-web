@@ -1,0 +1,2936 @@
+[
+  {
+    "id": "TIU-KOMB-001",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kapasitas dan Sisa Ruang",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebanyak 480 pegawai instansi daerah akan mengikuti rapat koordinasi di luar kota. Panitia menyediakan tiga jenis bus dengan kapasitas berikut:\n\nDengan ketentuan:\n(1) Seluruh 480 pegawai harus terangkut.\n(2) Jumlah kursi kosong dari seluruh bus tidak boleh lebih dari 20 kursi.\nKombinasi bus yang memenuhi ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Bus",
+        "Kapasitas"
+      ],
+      "rows": [
+        [
+          "Bus A",
+          "40 orang"
+        ],
+        [
+          "Bus B",
+          "60 orang"
+        ],
+        [
+          "Bus C",
+          "80 orang"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "3 Bus A, 2 Bus B, dan 3 Bus C",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Bus A, 2 Bus B, dan 3 Bus C memenuhi seluruh syarat — total kursi 480 dari kebutuhan 480; kursi kosong 0 (maks 20)."
+      },
+      {
+        "key": "B",
+        "text": "2 Bus A, 2 Bus B, dan 3 Bus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Bus A, 2 Bus B, dan 3 Bus C gagal memenuhi syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480)."
+      },
+      {
+        "key": "C",
+        "text": "4 Bus A, 2 Bus B, dan 2 Bus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Bus A, 2 Bus B, dan 2 Bus C gagal memenuhi syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480)."
+      },
+      {
+        "key": "D",
+        "text": "1 Bus A, 5 Bus B, dan 3 Bus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Bus A, 5 Bus B, dan 3 Bus C gagal memenuhi syarat (2) kursi kosong <= 20 (kursi kosong 100 (maks 20))."
+      },
+      {
+        "key": "E",
+        "text": "5 Bus A dan 3 Bus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 5 Bus A dan 3 Bus C gagal memenuhi syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480)."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Evaluasi pertidaksamaan majemuk pada kombinasi diskrit: 480 <= total kursi <= 500.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Bus A, 2 Bus B, dan 3 Bus C: total kursi 480 dari kebutuhan 480; kursi kosong 0 (maks 20).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Bus A, 2 Bus B, dan 3 Bus C memenuhi seluruh syarat secara bersamaan (total kursi 480 dari kebutuhan 480; kursi kosong 0 (maks 20)).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 2 Bus A, 2 Bus B, dan 3 Bus C gugur karena syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480).",
+        "C": "Kombinasi 4 Bus A, 2 Bus B, dan 2 Bus C gugur karena syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480).",
+        "D": "Kombinasi 1 Bus A, 5 Bus B, dan 3 Bus C gugur karena syarat (2) kursi kosong <= 20 (kursi kosong 100 (maks 20)).",
+        "E": "Kombinasi 5 Bus A dan 3 Bus C gugur karena syarat (1) seluruh pegawai terangkut (total kursi 440 dari kebutuhan 480)."
+      },
+      "quickTrick": "Gabungkan syarat (1) dan (2) menjadi rentang target tunggal: 480 <= 40A + 60B + 80C <= 500.",
+      "commonMistakes": "Mengabaikan batas maksimal kursi kosong sehingga memilih opsi yang kapasitasnya jauh berlebih.",
+      "studyMaterialTip": "Selalu ubah dua batasan kapasitas & sisa menjadi satu interval [min, max] sebelum menguji opsi."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-002",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Muatan Logistik",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah gudang logistik harus mengirim tepat 52 ton bantuan pangan menggunakan tiga jenis truk dengan daya angkut sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 52 ton bantuan harus habis terangkut dalam satu kali pemberangkatan.\n(2) Sisa kapasitas kosong seluruh truk maksimal 2 ton.\nKombinasi truk yang memenuhi kedua ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Truk",
+        "Daya Angkut"
+      ],
+      "rows": [
+        [
+          "Truk Kecil",
+          "3 ton"
+        ],
+        [
+          "Truk Sedang",
+          "5 ton"
+        ],
+        [
+          "Truk Besar",
+          "8 ton"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar gagal memenuhi syarat (1) total daya angkut >= 52 ton (kapasitas 50 ton (min 52 ton))."
+      },
+      {
+        "key": "B",
+        "text": "3 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar memenuhi seluruh syarat — kapasitas 53 ton (min 52 ton); sisa kapasitas 1 ton (maks 2 ton)."
+      },
+      {
+        "key": "C",
+        "text": "4 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar gagal memenuhi syarat (2) sisa kapasitas <= 2 ton (sisa kapasitas 4 ton (maks 2 ton))."
+      },
+      {
+        "key": "D",
+        "text": "3 Truk Kecil, 3 Truk Sedang, dan 4 Truk Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Truk Kecil, 3 Truk Sedang, dan 4 Truk Besar gagal memenuhi syarat (2) sisa kapasitas <= 2 ton (sisa kapasitas 4 ton (maks 2 ton))."
+      },
+      {
+        "key": "E",
+        "text": "3 Truk Kecil, 3 Truk Sedang, dan 3 Truk Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Truk Kecil, 3 Truk Sedang, dan 3 Truk Besar gagal memenuhi syarat (1) total daya angkut >= 52 ton (kapasitas 48 ton (min 52 ton))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kombinasi muatan berada dalam selang 52 <= 3A + 5B + 8C <= 54.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar: kapasitas 53 ton (min 52 ton); sisa kapasitas 1 ton (maks 2 ton).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar memenuhi seluruh syarat secara bersamaan (kapasitas 53 ton (min 52 ton); sisa kapasitas 1 ton (maks 2 ton)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar gugur karena syarat (1) total daya angkut >= 52 ton (kapasitas 50 ton (min 52 ton)).",
+        "C": "Kombinasi 4 Truk Kecil, 4 Truk Sedang, dan 3 Truk Besar gugur karena syarat (2) sisa kapasitas <= 2 ton (sisa kapasitas 4 ton (maks 2 ton)).",
+        "D": "Kombinasi 3 Truk Kecil, 3 Truk Sedang, dan 4 Truk Besar gugur karena syarat (2) sisa kapasitas <= 2 ton (sisa kapasitas 4 ton (maks 2 ton)).",
+        "E": "Kombinasi 3 Truk Kecil, 3 Truk Sedang, dan 3 Truk Besar gugur karena syarat (1) total daya angkut >= 52 ton (kapasitas 48 ton (min 52 ton))."
+      },
+      "quickTrick": "Jumlahkan kelipatan 8 paling besar dulu, baru tambahkan kelipatan 5 dan 3 agar langsung terlihat masuk interval 52–54 ton atau tidak.",
+      "commonMistakes": "Salah mengira 50 ton cukup atau 56 ton masih ditoleransi karena fokus hanya pada angka puluhan.",
+      "studyMaterialTip": "Latih penjumlahan cepat kombinasi 3 suku untuk menyaring opsi yang melenceng jauh."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-003",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kapasitas Ruang Ujian",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Panitia seleksi akan menempatkan 295 peserta ujian ke dalam beberapa ruang komputer dengan kapasitas sebagai berikut:\n\nDengan ketentuan:\n(1) Semua 295 peserta harus mendapat tempat duduk.\n(2) Jumlah kursi kosong tidak boleh lebih dari 10 kursi.\nKombinasi ruang yang memenuhi ketentuan panitia adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Ruang",
+        "Kapasitas Peserta"
+      ],
+      "rows": [
+        [
+          "Ruang Mawar",
+          "25 orang"
+        ],
+        [
+          "Ruang Melati",
+          "40 orang"
+        ],
+        [
+          "Ruang Anggrek",
+          "60 orang"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Ruang Mawar, 2 Ruang Melati, dan 3 Ruang Anggrek",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Ruang Mawar, 2 Ruang Melati, dan 3 Ruang Anggrek gagal memenuhi syarat (2) kursi kosong <= 10 (kursi kosong 15 (maks 10))."
+      },
+      {
+        "key": "B",
+        "text": "2 Ruang Mawar, 3 Ruang Melati, dan 2 Ruang Anggrek",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Ruang Mawar, 3 Ruang Melati, dan 2 Ruang Anggrek gagal memenuhi syarat (1) total kursi >= 295 (kapasitas 290 kursi (min 295))."
+      },
+      {
+        "key": "C",
+        "text": "3 Ruang Mawar, 1 Ruang Melati, dan 3 Ruang Anggrek",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Ruang Mawar, 1 Ruang Melati, dan 3 Ruang Anggrek memenuhi seluruh syarat — kapasitas 295 kursi (min 295); kursi kosong 0 (maks 10)."
+      },
+      {
+        "key": "D",
+        "text": "1 Ruang Mawar, 3 Ruang Melati, dan 3 Ruang Anggrek",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Ruang Mawar, 3 Ruang Melati, dan 3 Ruang Anggrek gagal memenuhi syarat (2) kursi kosong <= 10 (kursi kosong 30 (maks 10))."
+      },
+      {
+        "key": "E",
+        "text": "2 Ruang Mawar, 4 Ruang Melati, dan 1 Ruang Anggrek",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Ruang Mawar, 4 Ruang Melati, dan 1 Ruang Anggrek gagal memenuhi syarat (1) total kursi >= 295 (kapasitas 270 kursi (min 295))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Rentang kapasitas ruangan yang diperbolehkan adalah 295 sampai 305 kursi.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Ruang Mawar, 1 Ruang Melati, dan 3 Ruang Anggrek: kapasitas 295 kursi (min 295); kursi kosong 0 (maks 10).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Ruang Mawar, 1 Ruang Melati, dan 3 Ruang Anggrek memenuhi seluruh syarat secara bersamaan (kapasitas 295 kursi (min 295); kursi kosong 0 (maks 10)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Ruang Mawar, 2 Ruang Melati, dan 3 Ruang Anggrek gugur karena syarat (2) kursi kosong <= 10 (kursi kosong 15 (maks 10)).",
+        "B": "Kombinasi 2 Ruang Mawar, 3 Ruang Melati, dan 2 Ruang Anggrek gugur karena syarat (1) total kursi >= 295 (kapasitas 290 kursi (min 295)).",
+        "D": "Kombinasi 1 Ruang Mawar, 3 Ruang Melati, dan 3 Ruang Anggrek gugur karena syarat (2) kursi kosong <= 10 (kursi kosong 30 (maks 10)).",
+        "E": "Kombinasi 2 Ruang Mawar, 4 Ruang Melati, dan 1 Ruang Anggrek gugur karena syarat (1) total kursi >= 295 (kapasitas 270 kursi (min 295))."
+      },
+      "quickTrick": "Cek digit satuan: 25a berakhir 0 atau 5, sedangkan 40b + 60c selalu berakhir 0. Target 295–305 memberi cek cepat.",
+      "commonMistakes": "Terburu-buru memilih 310 kursi karena merasa selisihnya kecil tanpa menghitung 310 - 295 = 15 (> 10).",
+      "studyMaterialTip": "Kurangi selalu total kapasitas dengan jumlah peserta untuk memastikan sisa kursi benar-benar <= batas."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-004",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Paket Konsumsi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah seminar nasional dihadiri 275 peserta. Panitia memesan paket konsumsi siap antar dalam tiga ukuran boks berikut:\n\nDengan ketentuan:\n(1) Setiap peserta harus memperoleh minimal satu kotak konsumsi.\n(2) Kelebihan jumlah konsumsi tidak boleh melebihi 10 kotak.\nKombinasi pemesanan boks yang sesuai dengan ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Paket",
+        "Isi per Boks"
+      ],
+      "rows": [
+        [
+          "Paket Hemat",
+          "20 kotak"
+        ],
+        [
+          "Paket Standar",
+          "35 kotak"
+        ],
+        [
+          "Paket Jumbo",
+          "50 kotak"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Paket Hemat, 2 Paket Standar, dan 3 Paket Jumbo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Paket Hemat, 2 Paket Standar, dan 3 Paket Jumbo gagal memenuhi syarat (1) total kotak >= 275 (total 260 kotak (min 275))."
+      },
+      {
+        "key": "B",
+        "text": "1 Paket Hemat, 4 Paket Standar, dan 3 Paket Jumbo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Paket Hemat, 4 Paket Standar, dan 3 Paket Jumbo gagal memenuhi syarat (2) kelebihan <= 10 kotak (kelebihan 35 kotak (maks 10))."
+      },
+      {
+        "key": "C",
+        "text": "4 Paket Hemat, 2 Paket Standar, dan 2 Paket Jumbo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Paket Hemat, 2 Paket Standar, dan 2 Paket Jumbo gagal memenuhi syarat (1) total kotak >= 275 (total 250 kotak (min 275))."
+      },
+      {
+        "key": "D",
+        "text": "2 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo memenuhi seluruh syarat — total 280 kotak (min 275); kelebihan 5 kotak (maks 10)."
+      },
+      {
+        "key": "E",
+        "text": "3 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo gagal memenuhi syarat (2) kelebihan <= 10 kotak (kelebihan 25 kotak (maks 10))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kombinasi pemesanan harus menghasilkan total di antara 275 dan 285 kotak.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo: total 280 kotak (min 275); kelebihan 5 kotak (maks 10).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo memenuhi seluruh syarat secara bersamaan (total 280 kotak (min 275); kelebihan 5 kotak (maks 10)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Paket Hemat, 2 Paket Standar, dan 3 Paket Jumbo gugur karena syarat (1) total kotak >= 275 (total 260 kotak (min 275)).",
+        "B": "Kombinasi 1 Paket Hemat, 4 Paket Standar, dan 3 Paket Jumbo gugur karena syarat (2) kelebihan <= 10 kotak (kelebihan 35 kotak (maks 10)).",
+        "C": "Kombinasi 4 Paket Hemat, 2 Paket Standar, dan 2 Paket Jumbo gugur karena syarat (1) total kotak >= 275 (total 250 kotak (min 275)).",
+        "E": "Kombinasi 3 Paket Hemat, 4 Paket Standar, dan 2 Paket Jumbo gugur karena syarat (2) kelebihan <= 10 kotak (kelebihan 25 kotak (maks 10))."
+      },
+      "quickTrick": "Jumlah kotak harus berada di [275, 285]. Hitung cepat Paket Jumbo (×50) dulu lalu tambahkan Paket Standar dan Hemat.",
+      "commonMistakes": "Mengalikan 35 secara tergesa-gesa sehingga keliru membedakan 4×35=140 dengan 120.",
+      "studyMaterialTip": "Untuk pengali 35, pasangkan dua unit menjadi 70 agar perhitungan mental jauh lebih cepat dan minim salah."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-005",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Penyimpanan Arsip",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Bagian tata usaha perlu menyimpan 345 map arsip ke dalam lemari dengan kapasitas masing-masing tipe rak sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 345 map arsip harus muat tersimpan.\n(2) Ruang kosong tersisa maksimal untuk 15 map.\nKombinasi rak yang memenuhi kebutuhan penyimpanan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Rak",
+        "Kapasitas"
+      ],
+      "rows": [
+        [
+          "Rak Mini",
+          "30 map"
+        ],
+        [
+          "Rak Sedang",
+          "45 map"
+        ],
+        [
+          "Rak Besar",
+          "75 map"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar gagal memenuhi syarat (1) total kapasitas >= 345 map (kapasitas 330 map (min 345))."
+      },
+      {
+        "key": "B",
+        "text": "4 Rak Mini, 1 Rak Sedang, dan 2 Rak Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Rak Mini, 1 Rak Sedang, dan 2 Rak Besar gagal memenuhi syarat (1) total kapasitas >= 345 map (kapasitas 315 map (min 345))."
+      },
+      {
+        "key": "C",
+        "text": "1 Rak Mini, 4 Rak Sedang, dan 3 Rak Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Rak Mini, 4 Rak Sedang, dan 3 Rak Besar gagal memenuhi syarat (2) ruang kosong <= 15 map (sisa 90 map (maks 15))."
+      },
+      {
+        "key": "D",
+        "text": "2 Rak Mini, 3 Rak Sedang, dan 3 Rak Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Rak Mini, 3 Rak Sedang, dan 3 Rak Besar gagal memenuhi syarat (2) ruang kosong <= 15 map (sisa 75 map (maks 15))."
+      },
+      {
+        "key": "E",
+        "text": "3 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar memenuhi seluruh syarat — kapasitas 360 map (min 345); sisa 15 map (maks 15)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Semua kombinasi memiliki total kelipatan 15; rentang valid adalah [345, 360].",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar: kapasitas 360 map (min 345); sisa 15 map (maks 15).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar memenuhi seluruh syarat secara bersamaan (kapasitas 360 map (min 345); sisa 15 map (maks 15)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Rak Mini, 1 Rak Sedang, dan 3 Rak Besar gugur karena syarat (1) total kapasitas >= 345 map (kapasitas 330 map (min 345)).",
+        "B": "Kombinasi 4 Rak Mini, 1 Rak Sedang, dan 2 Rak Besar gugur karena syarat (1) total kapasitas >= 345 map (kapasitas 315 map (min 345)).",
+        "C": "Kombinasi 1 Rak Mini, 4 Rak Sedang, dan 3 Rak Besar gugur karena syarat (2) ruang kosong <= 15 map (sisa 90 map (maks 15)).",
+        "D": "Kombinasi 2 Rak Mini, 3 Rak Sedang, dan 3 Rak Besar gugur karena syarat (2) ruang kosong <= 15 map (sisa 75 map (maks 15))."
+      },
+      "quickTrick": "Sederhanakan dengan membagi semua angka dengan 15: target menjadi [23, 24] untuk kombinasi 2a + 3b + 5c!",
+      "commonMistakes": "Lupa mengecek batas atas 360 atau tergelincir menghitung 45×3 dan 75×3.",
+      "studyMaterialTip": "Jika semua bilangan pada tabel punya FPB besar (seperti 15), bagi dulu dengan FPB-nya agar angka mengecil drastis."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-006",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Pengemasan Bibit",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Dinas Pertanian akan mendistribusikan 192 bibit pohon buah dalam tiga ukuran kardus pengiriman berikut:\n\nDengan ketentuan:\n(1) Semua 192 bibit harus masuk dalam kardus.\n(2) Total kapasitas kardus tidak boleh melebihi 198 bibit.\nKombinasi kardus yang tepat sesuai ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Ukuran Kardus",
+        "Kapasitas"
+      ],
+      "rows": [
+        [
+          "Kardus A",
+          "12 bibit"
+        ],
+        [
+          "Kardus B",
+          "18 bibit"
+        ],
+        [
+          "Kardus C",
+          "24 bibit"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "3 Kardus A, 2 Kardus B, dan 5 Kardus C",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Kardus A, 2 Kardus B, dan 5 Kardus C memenuhi seluruh syarat — muatan 192 bibit (min 192); muatan 192 bibit (maks 198)."
+      },
+      {
+        "key": "B",
+        "text": "2 Kardus A, 2 Kardus B, dan 5 Kardus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Kardus A, 2 Kardus B, dan 5 Kardus C gagal memenuhi syarat (1) total muatan >= 192 (muatan 180 bibit (min 192))."
+      },
+      {
+        "key": "C",
+        "text": "4 Kardus A, 2 Kardus B, dan 5 Kardus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Kardus A, 2 Kardus B, dan 5 Kardus C gagal memenuhi syarat (2) total muatan <= 198 (muatan 204 bibit (maks 198))."
+      },
+      {
+        "key": "D",
+        "text": "1 Kardus A, 4 Kardus B, dan 4 Kardus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Kardus A, 4 Kardus B, dan 4 Kardus C gagal memenuhi syarat (1) total muatan >= 192 (muatan 180 bibit (min 192))."
+      },
+      {
+        "key": "E",
+        "text": "3 Kardus A, 4 Kardus B, dan 4 Kardus C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Kardus A, 4 Kardus B, dan 4 Kardus C gagal memenuhi syarat (2) total muatan <= 198 (muatan 204 bibit (maks 198))."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Semua angka adalah kelipatan 6; dibagi 6 menjadi 2a + 3b + 4c di selang [32, 33].",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Kardus A, 2 Kardus B, dan 5 Kardus C: muatan 192 bibit (min 192); muatan 192 bibit (maks 198).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Kardus A, 2 Kardus B, dan 5 Kardus C memenuhi seluruh syarat secara bersamaan (muatan 192 bibit (min 192); muatan 192 bibit (maks 198)).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 2 Kardus A, 2 Kardus B, dan 5 Kardus C gugur karena syarat (1) total muatan >= 192 (muatan 180 bibit (min 192)).",
+        "C": "Kombinasi 4 Kardus A, 2 Kardus B, dan 5 Kardus C gugur karena syarat (2) total muatan <= 198 (muatan 204 bibit (maks 198)).",
+        "D": "Kombinasi 1 Kardus A, 4 Kardus B, dan 4 Kardus C gugur karena syarat (1) total muatan >= 192 (muatan 180 bibit (min 192)).",
+        "E": "Kombinasi 3 Kardus A, 4 Kardus B, dan 4 Kardus C gugur karena syarat (2) total muatan <= 198 (muatan 204 bibit (maks 198))."
+      },
+      "quickTrick": "Bagi semua angka dengan 6 sehingga cukup memeriksa 2a + 3b + 4c = 32 atau 33.",
+      "commonMistakes": "Salah menghitung 18×4 (72) atau 24×5 (120) saat berhitung di bawah tekanan waktu.",
+      "studyMaterialTip": "Gunakan faktor penyederhanaan (FPB = 6) agar aritmetika berubah menjadi bilangan satu digit."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-007",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kapasitas dan Anggaran",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah panitia kunjungan kerja kepulauan akan menyewa kapal penyeberangan untuk 310 peserta dengan rincian tarif dan daya tampung sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 310 peserta harus terangkut.\n(2) Total biaya sewa kapal maksimal Rp10,8 juta.\nKombinasi kapal yang memenuhi kedua ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Kapal",
+        "Kapasitas",
+        "Biaya Sewa"
+      ],
+      "rows": [
+        [
+          "Perahu X",
+          "30 penumpang",
+          "Rp1,2 juta"
+        ],
+        [
+          "Kapal Y",
+          "50 penumpang",
+          "Rp1,8 juta"
+        ],
+        [
+          "Feri Z",
+          "90 penumpang",
+          "Rp3,0 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Perahu X, 2 Kapal Y, dan 2 Feri Z",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Perahu X, 2 Kapal Y, dan 2 Feri Z gagal memenuhi syarat (2) biaya <= Rp10,8 juta (biaya Rp12 juta (maks Rp10,8 juta))."
+      },
+      {
+        "key": "B",
+        "text": "1 Perahu X, 2 Kapal Y, dan 2 Feri Z",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Perahu X, 2 Kapal Y, dan 2 Feri Z memenuhi seluruh syarat — kapasitas 310 penumpang (min 310); biaya Rp10,8 juta (maks Rp10,8 juta)."
+      },
+      {
+        "key": "C",
+        "text": "1 Perahu X, 1 Kapal Y, dan 2 Feri Z",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Perahu X, 1 Kapal Y, dan 2 Feri Z gagal memenuhi syarat (1) kapasitas >= 310 (kapasitas 260 penumpang (min 310))."
+      },
+      {
+        "key": "D",
+        "text": "3 Perahu X, 2 Kapal Y, dan 1 Feri Z",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Perahu X, 2 Kapal Y, dan 1 Feri Z gagal memenuhi syarat (1) kapasitas >= 310 (kapasitas 280 penumpang (min 310))."
+      },
+      {
+        "key": "E",
+        "text": "4 Perahu X, 2 Kapal Y, dan 1 Feri Z",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Perahu X, 2 Kapal Y, dan 1 Feri Z gagal memenuhi syarat (2) biaya <= Rp10,8 juta (biaya Rp11,4 juta (maks Rp10,8 juta))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Optimasi dua variabel: memenuhi batas minimal kapasitas (>= 310) sekaligus batas maksimal biaya (<= 10,8 juta).",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Perahu X, 2 Kapal Y, dan 2 Feri Z: kapasitas 310 penumpang (min 310); biaya Rp10,8 juta (maks Rp10,8 juta).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Perahu X, 2 Kapal Y, dan 2 Feri Z memenuhi seluruh syarat secara bersamaan (kapasitas 310 penumpang (min 310); biaya Rp10,8 juta (maks Rp10,8 juta)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Perahu X, 2 Kapal Y, dan 2 Feri Z gugur karena syarat (2) biaya <= Rp10,8 juta (biaya Rp12 juta (maks Rp10,8 juta)).",
+        "C": "Kombinasi 1 Perahu X, 1 Kapal Y, dan 2 Feri Z gugur karena syarat (1) kapasitas >= 310 (kapasitas 260 penumpang (min 310)).",
+        "D": "Kombinasi 3 Perahu X, 2 Kapal Y, dan 1 Feri Z gugur karena syarat (1) kapasitas >= 310 (kapasitas 280 penumpang (min 310)).",
+        "E": "Kombinasi 4 Perahu X, 2 Kapal Y, dan 1 Feri Z gugur karena syarat (2) biaya <= Rp10,8 juta (biaya Rp11,4 juta (maks Rp10,8 juta))."
+      },
+      "quickTrick": "Bandingkan efisiensi biaya per penumpang: Feri Z (3,0/90 = 33,3rb), Kapal Y (1,8/50 = 36rb), Perahu X (40rb). Opsi yang terlalu banyak memakai Perahu X cenderung melewati anggaran.",
+      "commonMistakes": "Hanya mengecek kapasitas 310 tanpa memeriksa biaya sewa, sehingga terjebak memilih 4 Perahu X, 2 Kapal Y, 1 Feri Z.",
+      "studyMaterialTip": "Saat ada kendala kapasitas vs biaya, eliminasi dulu opsi dengan unit berbiaya satuan termahal sebelum menghitung penuh."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-008",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Daya Listrik dan Armada",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah gedung pelayanan publik membutuhkan pasokan daya cadangan minimal 145 kVA dari kombinasi unit genset berikut:\n\nDengan ketentuan:\n(1) Total daya minimal 145 kVA.\n(2) Anggaran sewa harian maksimal Rp7,0 juta.\n(3) Jumlah total unit genset yang disewa tidak boleh lebih dari 5 unit.\nKombinasi genset yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Genset",
+        "Daya Output",
+        "Sewa Harian"
+      ],
+      "rows": [
+        [
+          "Tipe P",
+          "15 kVA",
+          "Rp0,8 juta"
+        ],
+        [
+          "Tipe Q",
+          "25 kVA",
+          "Rp1,2 juta"
+        ],
+        [
+          "Tipe R",
+          "40 kVA",
+          "Rp1,9 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Tipe P, 2 Tipe Q, dan 2 Tipe R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tipe P, 2 Tipe Q, dan 2 Tipe R gagal memenuhi syarat (2) biaya <= Rp7,0 juta (biaya Rp7,8 juta (maks Rp7 juta)) dan syarat (3) jumlah unit <= 5 (6 unit (maks 5 unit))."
+      },
+      {
+        "key": "B",
+        "text": "1 Tipe P, 1 Tipe Q, dan 3 Tipe R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Tipe P, 1 Tipe Q, dan 3 Tipe R gagal memenuhi syarat (2) biaya <= Rp7,0 juta (biaya Rp7,7 juta (maks Rp7 juta))."
+      },
+      {
+        "key": "C",
+        "text": "1 Tipe P, 2 Tipe Q, dan 2 Tipe R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Tipe P, 2 Tipe Q, dan 2 Tipe R memenuhi seluruh syarat — daya 145 kVA (min 145); biaya Rp7 juta (maks Rp7 juta); 5 unit (maks 5 unit)."
+      },
+      {
+        "key": "D",
+        "text": "2 Tipe P, 3 Tipe Q, dan 1 Tipe R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tipe P, 3 Tipe Q, dan 1 Tipe R gagal memenuhi syarat (2) biaya <= Rp7,0 juta (biaya Rp7,1 juta (maks Rp7 juta)) dan syarat (3) jumlah unit <= 5 (6 unit (maks 5 unit))."
+      },
+      {
+        "key": "E",
+        "text": "1 Tipe P, 3 Tipe Q, dan 1 Tipe R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Tipe P, 3 Tipe Q, dan 1 Tipe R gagal memenuhi syarat (1) daya >= 145 kVA (daya 130 kVA (min 145))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kombinasi harus memenuhi tiga syarat sekaligus: batas minimal output, batas anggaran, dan batas cacah unit.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Tipe P, 2 Tipe Q, dan 2 Tipe R: daya 145 kVA (min 145); biaya Rp7 juta (maks Rp7 juta); 5 unit (maks 5 unit).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Tipe P, 2 Tipe Q, dan 2 Tipe R memenuhi seluruh syarat secara bersamaan (daya 145 kVA (min 145); biaya Rp7 juta (maks Rp7 juta); 5 unit (maks 5 unit)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Tipe P, 2 Tipe Q, dan 2 Tipe R gugur karena syarat (2) biaya <= Rp7,0 juta (biaya Rp7,8 juta (maks Rp7 juta)); syarat (3) jumlah unit <= 5 (6 unit (maks 5 unit)).",
+        "B": "Kombinasi 1 Tipe P, 1 Tipe Q, dan 3 Tipe R gugur karena syarat (2) biaya <= Rp7,0 juta (biaya Rp7,7 juta (maks Rp7 juta)).",
+        "D": "Kombinasi 2 Tipe P, 3 Tipe Q, dan 1 Tipe R gugur karena syarat (2) biaya <= Rp7,0 juta (biaya Rp7,1 juta (maks Rp7 juta)); syarat (3) jumlah unit <= 5 (6 unit (maks 5 unit)).",
+        "E": "Kombinasi 1 Tipe P, 3 Tipe Q, dan 1 Tipe R gugur karena syarat (1) daya >= 145 kVA (daya 130 kVA (min 145))."
+      },
+      "quickTrick": "Syarat (3) jumlah unit <= 5 paling cepat menyaring opsi! Langsung coret opsi berjumlah 6 unit, lalu cek daya dan biaya pada opsi tersisa.",
+      "commonMistakes": "Melewatkan syarat jumlah maksimal unit karena fokus langsung pada perhitungan kVA dan harga.",
+      "studyMaterialTip": "Urutkan pengujian syarat dari yang paling ringan dihitung: jumlah unit -> daya output -> biaya."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-009",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kecepatan Produksi dan Komposisi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah percetakan negara harus menghasilkan minimal 5.200 lembar formulir per jam dengan menggabungkan tiga tipe mesin cetak berikut:\n\nDengan ketentuan:\n(1) Kecepatan cetak total minimal 5.200 lembar/jam.\n(2) Jumlah mesin yang beroperasi maksimal 7 unit.\n(3) Ketiga tipe mesin wajib digunakan masing-masing minimal 1 unit.\nKombinasi mesin yang memenuhi ketiga ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Mesin",
+        "Kecepatan Cetak"
+      ],
+      "rows": [
+        [
+          "Mesin Alfa",
+          "400 lembar/jam"
+        ],
+        [
+          "Mesin Beta",
+          "700 lembar/jam"
+        ],
+        [
+          "Mesin Gamma",
+          "1.000 lembar/jam"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "3 Mesin Beta dan 4 Mesin Gamma",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Mesin Beta dan 4 Mesin Gamma gagal memenuhi syarat (3) ketiga tipe dipakai (>=1 tiap tipe) (komposisi (0, 3, 4) wajib >= 1 tiap tipe)."
+      },
+      {
+        "key": "B",
+        "text": "2 Mesin Alfa, 2 Mesin Beta, dan 4 Mesin Gamma",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Mesin Alfa, 2 Mesin Beta, dan 4 Mesin Gamma gagal memenuhi syarat (2) total mesin <= 7 unit (8 unit (maks 7))."
+      },
+      {
+        "key": "C",
+        "text": "2 Mesin Alfa, 3 Mesin Beta, dan 2 Mesin Gamma",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Mesin Alfa, 3 Mesin Beta, dan 2 Mesin Gamma gagal memenuhi syarat (1) produksi >= 5.200 lembar/jam (kapasitas 4.900 lbr/jam (min 5.200))."
+      },
+      {
+        "key": "D",
+        "text": "1 Mesin Alfa, 3 Mesin Beta, dan 3 Mesin Gamma",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Mesin Alfa, 3 Mesin Beta, dan 3 Mesin Gamma memenuhi seluruh syarat — kapasitas 5.500 lbr/jam (min 5.200); 7 unit (maks 7); komposisi (1, 3, 3) wajib >= 1 tiap tipe."
+      },
+      {
+        "key": "E",
+        "text": "3 Mesin Alfa, 2 Mesin Beta, dan 2 Mesin Gamma",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Mesin Alfa, 2 Mesin Beta, dan 2 Mesin Gamma gagal memenuhi syarat (1) produksi >= 5.200 lembar/jam (kapasitas 4.600 lbr/jam (min 5.200))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kendala komposisi (semua tipe >= 1), kendala jumlah unit (<= 7), dan target keluaran (>= 5.200).",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Mesin Alfa, 3 Mesin Beta, dan 3 Mesin Gamma: kapasitas 5.500 lbr/jam (min 5.200); 7 unit (maks 7); komposisi (1, 3, 3) wajib >= 1 tiap tipe.",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Mesin Alfa, 3 Mesin Beta, dan 3 Mesin Gamma memenuhi seluruh syarat secara bersamaan (kapasitas 5.500 lbr/jam (min 5.200); 7 unit (maks 7); komposisi (1, 3, 3) wajib >= 1 tiap tipe).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 3 Mesin Beta dan 4 Mesin Gamma gugur karena syarat (3) ketiga tipe dipakai (>=1 tiap tipe) (komposisi (0, 3, 4) wajib >= 1 tiap tipe).",
+        "B": "Kombinasi 2 Mesin Alfa, 2 Mesin Beta, dan 4 Mesin Gamma gugur karena syarat (2) total mesin <= 7 unit (8 unit (maks 7)).",
+        "C": "Kombinasi 2 Mesin Alfa, 3 Mesin Beta, dan 2 Mesin Gamma gugur karena syarat (1) produksi >= 5.200 lembar/jam (kapasitas 4.900 lbr/jam (min 5.200)).",
+        "E": "Kombinasi 3 Mesin Alfa, 2 Mesin Beta, dan 2 Mesin Gamma gugur karena syarat (1) produksi >= 5.200 lembar/jam (kapasitas 4.600 lbr/jam (min 5.200))."
+      },
+      "quickTrick": "Syarat (3) langsung menggugurkan opsi yang hanya punya dua jenis mesin; syarat (2) menggugurkan opsi berjumlah 8 mesin.",
+      "commonMistakes": "Memilih opsi 3 Beta + 4 Gamma (6.100 lembar) tanpa sadar Mesin Alfa bernilai nol.",
+      "studyMaterialTip": "Periksa syarat kualitatif (\"semua jenis wajib ada\") lebih dulu karena bisa langsung menyisihkan satu opsi dalam dua detik."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-010",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kontainer Ekspor",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang eksportir kopi perlu mengemas minimal 26 ton biji kopi ke dalam tiga ukuran peti kemas dengan tarif pengiriman sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh muatan minimal terangkut 26 ton.\n(2) Jumlah total peti yang digunakan maksimal 6 peti.\n(3) Total biaya pengiriman tidak melebihi Rp45 juta.\nKombinasi peti kemas yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Ukuran Peti",
+        "Kapasitas",
+        "Biaya Kirim"
+      ],
+      "rows": [
+        [
+          "Peti S",
+          "2 ton",
+          "Rp4 juta"
+        ],
+        [
+          "Peti M",
+          "4 ton",
+          "Rp7 juta"
+        ],
+        [
+          "Peti L",
+          "6 ton",
+          "Rp10 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Peti S, 2 Peti M, dan 3 Peti L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Peti S, 2 Peti M, dan 3 Peti L gagal memenuhi syarat (2) jumlah peti <= 6 (7 peti (maks 6)) dan syarat (3) biaya <= Rp45 juta (biaya Rp52 juta (maks Rp45 juta))."
+      },
+      {
+        "key": "B",
+        "text": "1 Peti S, 2 Peti M, dan 3 Peti L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Peti S, 2 Peti M, dan 3 Peti L gagal memenuhi syarat (3) biaya <= Rp45 juta (biaya Rp48 juta (maks Rp45 juta))."
+      },
+      {
+        "key": "C",
+        "text": "2 Peti S, 2 Peti M, dan 2 Peti L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Peti S, 2 Peti M, dan 2 Peti L gagal memenuhi syarat (1) muatan >= 26 ton (kapasitas 24 ton (min 26 ton))."
+      },
+      {
+        "key": "D",
+        "text": "1 Peti S, 1 Peti M, dan 4 Peti L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Peti S, 1 Peti M, dan 4 Peti L gagal memenuhi syarat (3) biaya <= Rp45 juta (biaya Rp51 juta (maks Rp45 juta))."
+      },
+      {
+        "key": "E",
+        "text": "1 Peti S, 3 Peti M, dan 2 Peti L",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Peti S, 3 Peti M, dan 2 Peti L memenuhi seluruh syarat — kapasitas 26 ton (min 26 ton); 6 peti (maks 6); biaya Rp45 juta (maks Rp45 juta)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kendala ganda kapasitas, jumlah unit, dan anggaran pada pilihan diskrit.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Peti S, 3 Peti M, dan 2 Peti L: kapasitas 26 ton (min 26 ton); 6 peti (maks 6); biaya Rp45 juta (maks Rp45 juta).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Peti S, 3 Peti M, dan 2 Peti L memenuhi seluruh syarat secara bersamaan (kapasitas 26 ton (min 26 ton); 6 peti (maks 6); biaya Rp45 juta (maks Rp45 juta)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Peti S, 2 Peti M, dan 3 Peti L gugur karena syarat (2) jumlah peti <= 6 (7 peti (maks 6)); syarat (3) biaya <= Rp45 juta (biaya Rp52 juta (maks Rp45 juta)).",
+        "B": "Kombinasi 1 Peti S, 2 Peti M, dan 3 Peti L gugur karena syarat (3) biaya <= Rp45 juta (biaya Rp48 juta (maks Rp45 juta)).",
+        "C": "Kombinasi 2 Peti S, 2 Peti M, dan 2 Peti L gugur karena syarat (1) muatan >= 26 ton (kapasitas 24 ton (min 26 ton)).",
+        "D": "Kombinasi 1 Peti S, 1 Peti M, dan 4 Peti L gugur karena syarat (3) biaya <= Rp45 juta (biaya Rp51 juta (maks Rp45 juta))."
+      },
+      "quickTrick": "Peti L memakan Rp10 juta per unit: bila ada 3 atau 4 Peti L, biaya cepat mendekati atau melewati Rp45 juta.",
+      "commonMistakes": "Mengira 1 Peti S, 2 Peti M, 3 Peti L sah karena jumlahnya 6 peti dan muatannya 28 ton, padahal biayanya Rp48 juta.",
+      "studyMaterialTip": "Jangan berhenti saat dua syarat sudah terpenuhi; verifikasi selalu syarat terakhir sebelum memilih jawaban."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-011",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Tenda Pengungsian",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tim tanggap bencana hendak mendirikan tenda untuk menampung minimal 115 pengungsi dengan berat angkut terbatas. Spesifikasi tenda adalah sebagai berikut:\n\nDengan ketentuan:\n(1) Daya tampung minimal 115 orang.\n(2) Total bobot tenda tidak melebihi 268 kg.\n(3) Minimal harus terdapat 3 unit Tenda Peleton.\nKombinasi tenda yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Tenda",
+        "Kapasitas",
+        "Bobot Unit"
+      ],
+      "rows": [
+        [
+          "Tenda Keluarga",
+          "8 orang",
+          "20 kg"
+        ],
+        [
+          "Tenda Regu",
+          "15 orang",
+          "35 kg"
+        ],
+        [
+          "Tenda Peleton",
+          "30 orang",
+          "65 kg"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Tenda Regu dan 3 Tenda Peleton",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Tenda Regu dan 3 Tenda Peleton memenuhi seluruh syarat — kapasitas 120 orang (min 115); bobot 265 kg (maks 268); Tenda Peleton 3 unit (min 3)."
+      },
+      {
+        "key": "B",
+        "text": "1 Tenda Keluarga, 2 Tenda Regu, dan 3 Tenda Peleton",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Tenda Keluarga, 2 Tenda Regu, dan 3 Tenda Peleton gagal memenuhi syarat (2) bobot <= 268 kg (bobot 285 kg (maks 268))."
+      },
+      {
+        "key": "C",
+        "text": "2 Tenda Keluarga, 1 Tenda Regu, dan 3 Tenda Peleton",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tenda Keluarga, 1 Tenda Regu, dan 3 Tenda Peleton gagal memenuhi syarat (2) bobot <= 268 kg (bobot 270 kg (maks 268))."
+      },
+      {
+        "key": "D",
+        "text": "3 Tenda Keluarga dan 3 Tenda Peleton",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Tenda Keluarga dan 3 Tenda Peleton gagal memenuhi syarat (1) kapasitas >= 115 orang (kapasitas 114 orang (min 115))."
+      },
+      {
+        "key": "E",
+        "text": "1 Tenda Keluarga, 4 Tenda Regu, dan 2 Tenda Peleton",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Tenda Keluarga, 4 Tenda Regu, dan 2 Tenda Peleton gagal memenuhi syarat (2) bobot <= 268 kg (bobot 290 kg (maks 268)) dan syarat (3) Tenda Peleton >= 3 (Tenda Peleton 2 unit (min 3))."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Optimasi kapasitas >= 115 sekaligus bobot <= 268 kg dengan minimal 3 Tenda Peleton.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Tenda Regu dan 3 Tenda Peleton: kapasitas 120 orang (min 115); bobot 265 kg (maks 268); Tenda Peleton 3 unit (min 3).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Tenda Regu dan 3 Tenda Peleton memenuhi seluruh syarat secara bersamaan (kapasitas 120 orang (min 115); bobot 265 kg (maks 268); Tenda Peleton 3 unit (min 3)).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 1 Tenda Keluarga, 2 Tenda Regu, dan 3 Tenda Peleton gugur karena syarat (2) bobot <= 268 kg (bobot 285 kg (maks 268)).",
+        "C": "Kombinasi 2 Tenda Keluarga, 1 Tenda Regu, dan 3 Tenda Peleton gugur karena syarat (2) bobot <= 268 kg (bobot 270 kg (maks 268)).",
+        "D": "Kombinasi 3 Tenda Keluarga dan 3 Tenda Peleton gugur karena syarat (1) kapasitas >= 115 orang (kapasitas 114 orang (min 115)).",
+        "E": "Kombinasi 1 Tenda Keluarga, 4 Tenda Regu, dan 2 Tenda Peleton gugur karena syarat (2) bobot <= 268 kg (bobot 290 kg (maks 268)); syarat (3) Tenda Peleton >= 3 (Tenda Peleton 2 unit (min 3))."
+      },
+      "quickTrick": "Syarat (3) langsung menggugurkan opsi dengan Tenda Peleton < 3, lalu bandingkan bobot opsi ber-3 Tenda Peleton (sudah memakan 195 kg, sisa jatah bobot tinggal 73 kg).",
+      "commonMistakes": "Mengira 2 Tenda Keluarga + 1 Tenda Regu + 3 Tenda Peleton muat di batas bobot padahal 40+35+195 = 270 kg (> 268 kg).",
+      "studyMaterialTip": "Kurangkan dulu kontribusi unit wajib (3×65 = 195 kg) dari batas maksimal agar sisa angka lebih kecil untuk dihitung."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-012",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kapasitas Server Cloud",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tim infrastruktur TI merencanakan pengadaan node komputasi untuk memperoleh minimal 52 vCPU dengan rincian spesifikasi berikut:\n\nDengan ketentuan:\n(1) Total kapasitas minimal 52 vCPU.\n(2) Anggaran bulanan maksimal Rp17,6 juta.\n(3) Jumlah Node Ultra maksimal 2 unit.\nKombinasi node komputasi yang memenuhi ketiga ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Node",
+        "Kapasitas vCPU",
+        "Biaya Bulanan"
+      ],
+      "rows": [
+        [
+          "Node Lite",
+          "4 vCPU",
+          "Rp1,5 juta"
+        ],
+        [
+          "Node Pro",
+          "8 vCPU",
+          "Rp2,8 juta"
+        ],
+        [
+          "Node Ultra",
+          "16 vCPU",
+          "Rp5,2 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Node Lite, 2 Node Pro, dan 2 Node Ultra",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Node Lite, 2 Node Pro, dan 2 Node Ultra gagal memenuhi syarat (2) biaya <= Rp17,6 juta (biaya Rp19 juta (maks Rp17,6 juta))."
+      },
+      {
+        "key": "B",
+        "text": "1 Node Lite, 2 Node Pro, dan 2 Node Ultra",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Node Lite, 2 Node Pro, dan 2 Node Ultra memenuhi seluruh syarat — total 52 vCPU (min 52); biaya Rp17,5 juta (maks Rp17,6 juta); Node Ultra 2 unit (maks 2)."
+      },
+      {
+        "key": "C",
+        "text": "1 Node Lite, 1 Node Pro, dan 3 Node Ultra",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Node Lite, 1 Node Pro, dan 3 Node Ultra gagal memenuhi syarat (2) biaya <= Rp17,6 juta (biaya Rp19,9 juta (maks Rp17,6 juta)) dan syarat (3) Node Ultra <= 2 (Node Ultra 3 unit (maks 2))."
+      },
+      {
+        "key": "D",
+        "text": "2 Node Lite, 3 Node Pro, dan 1 Node Ultra",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Node Lite, 3 Node Pro, dan 1 Node Ultra gagal memenuhi syarat (1) vCPU >= 52 (total 48 vCPU (min 52))."
+      },
+      {
+        "key": "E",
+        "text": "3 Node Lite, 1 Node Pro, dan 2 Node Ultra",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Node Lite, 1 Node Pro, dan 2 Node Ultra gagal memenuhi syarat (2) biaya <= Rp17,6 juta (biaya Rp17,7 juta (maks Rp17,6 juta))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Kombinasi harus mencapai >= 52 vCPU dengan biaya <= Rp17,6 juta dan Node Ultra maksimal 2.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Node Lite, 2 Node Pro, dan 2 Node Ultra: total 52 vCPU (min 52); biaya Rp17,5 juta (maks Rp17,6 juta); Node Ultra 2 unit (maks 2).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Node Lite, 2 Node Pro, dan 2 Node Ultra memenuhi seluruh syarat secara bersamaan (total 52 vCPU (min 52); biaya Rp17,5 juta (maks Rp17,6 juta); Node Ultra 2 unit (maks 2)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Node Lite, 2 Node Pro, dan 2 Node Ultra gugur karena syarat (2) biaya <= Rp17,6 juta (biaya Rp19 juta (maks Rp17,6 juta)).",
+        "C": "Kombinasi 1 Node Lite, 1 Node Pro, dan 3 Node Ultra gugur karena syarat (2) biaya <= Rp17,6 juta (biaya Rp19,9 juta (maks Rp17,6 juta)); syarat (3) Node Ultra <= 2 (Node Ultra 3 unit (maks 2)).",
+        "D": "Kombinasi 2 Node Lite, 3 Node Pro, dan 1 Node Ultra gugur karena syarat (1) vCPU >= 52 (total 48 vCPU (min 52)).",
+        "E": "Kombinasi 3 Node Lite, 1 Node Pro, dan 2 Node Ultra gugur karena syarat (2) biaya <= Rp17,6 juta (biaya Rp17,7 juta (maks Rp17,6 juta))."
+      },
+      "quickTrick": "Bandingkan biaya per 4 vCPU: Ultra (5,2/4 = 1,30 jt), Pro (2,8/2 = 1,40 jt), Lite (1,50 jt). Jadi makin banyak Node Lite makin mahal biaya per vCPU.",
+      "commonMistakes": "Melewatkan selisih tipis Rp17,7 juta pada 3 Node Lite, 1 Node Pro, dan 2 Node Ultra.",
+      "studyMaterialTip": "Hitung nilai desimal per sepuluh juta secara bulat (misal ×10 menjadi 15, 28, 52 <= 176) untuk menghindari salah koma."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-013",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Wadah Air Bersih",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Petugas pengairan desa akan menampung 470 liter air bersih ke dalam tiga jenis wadah penyimpanan berikut:\n\nDengan ketentuan:\n(1) Seluruh 470 liter air harus tertampung.\n(2) Kelebihan kapasitas wadah maksimal 20 liter.\n(3) Jumlah total wadah tidak lebih dari 8 buah.\nKombinasi wadah yang sesuai dengan seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Wadah",
+        "Volume"
+      ],
+      "rows": [
+        [
+          "Galon A",
+          "20 liter"
+        ],
+        [
+          "Drum B",
+          "50 liter"
+        ],
+        [
+          "Tangki C",
+          "120 liter"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "4 Galon A, 3 Drum B, dan 2 Tangki C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Galon A, 3 Drum B, dan 2 Tangki C gagal memenuhi syarat (3) jumlah wadah <= 8 (9 wadah (maks 8))."
+      },
+      {
+        "key": "B",
+        "text": "1 Galon A, 3 Drum B, dan 2 Tangki C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Galon A, 3 Drum B, dan 2 Tangki C gagal memenuhi syarat (1) volume >= 470 liter (volume 410 liter (min 470))."
+      },
+      {
+        "key": "C",
+        "text": "2 Galon A, 4 Drum B, dan 2 Tangki C",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Galon A, 4 Drum B, dan 2 Tangki C memenuhi seluruh syarat — volume 480 liter (min 470); kelebihan 10 liter (maks 20); 8 wadah (maks 8)."
+      },
+      {
+        "key": "D",
+        "text": "2 Galon A, 5 Drum B, dan 2 Tangki C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Galon A, 5 Drum B, dan 2 Tangki C gagal memenuhi syarat (2) kelebihan <= 20 liter (kelebihan 60 liter (maks 20)) dan syarat (3) jumlah wadah <= 8 (9 wadah (maks 8))."
+      },
+      {
+        "key": "E",
+        "text": "1 Galon A, 5 Drum B, dan 2 Tangki C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Galon A, 5 Drum B, dan 2 Tangki C gagal memenuhi syarat (2) kelebihan <= 20 liter (kelebihan 40 liter (maks 20))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kombinasi wadah harus menghasilkan volume di interval [470, 490] liter dengan jumlah total <= 8 buah.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Galon A, 4 Drum B, dan 2 Tangki C: volume 480 liter (min 470); kelebihan 10 liter (maks 20); 8 wadah (maks 8).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Galon A, 4 Drum B, dan 2 Tangki C memenuhi seluruh syarat secara bersamaan (volume 480 liter (min 470); kelebihan 10 liter (maks 20); 8 wadah (maks 8)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 4 Galon A, 3 Drum B, dan 2 Tangki C gugur karena syarat (3) jumlah wadah <= 8 (9 wadah (maks 8)).",
+        "B": "Kombinasi 1 Galon A, 3 Drum B, dan 2 Tangki C gugur karena syarat (1) volume >= 470 liter (volume 410 liter (min 470)).",
+        "D": "Kombinasi 2 Galon A, 5 Drum B, dan 2 Tangki C gugur karena syarat (2) kelebihan <= 20 liter (kelebihan 60 liter (maks 20)); syarat (3) jumlah wadah <= 8 (9 wadah (maks 8)).",
+        "E": "Kombinasi 1 Galon A, 5 Drum B, dan 2 Tangki C gugur karena syarat (2) kelebihan <= 20 liter (kelebihan 40 liter (maks 20))."
+      },
+      "quickTrick": "Bagi volume dengan 10 (target 47–49 untuk 2a + 5b + 12c) sekaligus hitung total a + b + c <= 8.",
+      "commonMistakes": "Memilih kombinasi yang volumenya pas 470 liter (4 Galon A + 3 Drum B + 2 Tangki C) padahal jumlah wadahnya 9 buah.",
+      "studyMaterialTip": "Jangan pernah melewatkan syarat jumlah total unit saat sebuah opsi kebetulan memberi angka target yang pas."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-014",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Tim Layanan Vaksinasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dinas Kesehatan menargetkan penyuntikan minimal 430 dosis vaksin per jam menggunakan kombinasi tiga tipe tim medis berikut:\n\nDengan ketentuan:\n(1) Target minimal 430 dosis/jam harus tercapai.\n(2) Jumlah total tim yang diturunkan tepat 6 tim.\n(3) Ketiga tipe tim harus terwakili minimal 1 tim.\nKombinasi tim medis yang memenuhi ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Tim",
+        "Kapasitas Layanan"
+      ],
+      "rows": [
+        [
+          "Tim A",
+          "40 dosis/jam"
+        ],
+        [
+          "Tim B",
+          "65 dosis/jam"
+        ],
+        [
+          "Tim C",
+          "95 dosis/jam"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Tim A, 2 Tim B, dan 2 Tim C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tim A, 2 Tim B, dan 2 Tim C gagal memenuhi syarat (1) kapasitas >= 430 dosis/jam (kapasitas 400 dosis/jam (min 430))."
+      },
+      {
+        "key": "B",
+        "text": "2 Tim B dan 4 Tim C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tim B dan 4 Tim C gagal memenuhi syarat (3) ketiga tipe >= 1 (komposisi (0, 2, 4) wajib >= 1 tiap tipe)."
+      },
+      {
+        "key": "C",
+        "text": "1 Tim A, 3 Tim B, dan 3 Tim C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Tim A, 3 Tim B, dan 3 Tim C gagal memenuhi syarat (2) total tim tepat 6 (7 tim (harus tepat 6))."
+      },
+      {
+        "key": "D",
+        "text": "1 Tim A, 2 Tim B, dan 3 Tim C",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Tim A, 2 Tim B, dan 3 Tim C memenuhi seluruh syarat — kapasitas 455 dosis/jam (min 430); 6 tim (harus tepat 6); komposisi (1, 2, 3) wajib >= 1 tiap tipe."
+      },
+      {
+        "key": "E",
+        "text": "2 Tim A, 3 Tim B, dan 1 Tim C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Tim A, 3 Tim B, dan 1 Tim C gagal memenuhi syarat (1) kapasitas >= 430 dosis/jam (kapasitas 370 dosis/jam (min 430))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kombinasi tepat 6 tim dari 3 tipe (masing-masing >= 1) yang menghasilkan minimal 430 dosis/jam.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Tim A, 2 Tim B, dan 3 Tim C: kapasitas 455 dosis/jam (min 430); 6 tim (harus tepat 6); komposisi (1, 2, 3) wajib >= 1 tiap tipe.",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Tim A, 2 Tim B, dan 3 Tim C memenuhi seluruh syarat secara bersamaan (kapasitas 455 dosis/jam (min 430); 6 tim (harus tepat 6); komposisi (1, 2, 3) wajib >= 1 tiap tipe).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Tim A, 2 Tim B, dan 2 Tim C gugur karena syarat (1) kapasitas >= 430 dosis/jam (kapasitas 400 dosis/jam (min 430)).",
+        "B": "Kombinasi 2 Tim B dan 4 Tim C gugur karena syarat (3) ketiga tipe >= 1 (komposisi (0, 2, 4) wajib >= 1 tiap tipe).",
+        "C": "Kombinasi 1 Tim A, 3 Tim B, dan 3 Tim C gugur karena syarat (2) total tim tepat 6 (7 tim (harus tepat 6)).",
+        "E": "Kombinasi 2 Tim A, 3 Tim B, dan 1 Tim C gugur karena syarat (1) kapasitas >= 430 dosis/jam (kapasitas 370 dosis/jam (min 430))."
+      },
+      "quickTrick": "Syarat (2) tepat 6 tim dan (3) semua tipe >= 1 menyaring opsi dengan cepat; sisanya tinggal hitung dosis total.",
+      "commonMistakes": "Tidak menyadari syarat \"tepat 6 tim\" berbeda dengan \"maksimal 6 tim\", atau lupa mengecek keterwakilan semua tipe.",
+      "studyMaterialTip": "Bedakan kata kunci \"tepat\", \"minimal\", dan \"maksimal\" dalam setiap poin ketentuan."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-015",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Kotak Donasi Buku",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah komunitas literasi akan mengirim minimal 320 buku ke daerah 3T menggunakan tiga ukuran dus dengan rincian biaya kardus berikut:\n\nDengan ketentuan:\n(1) Minimal 320 buku harus tertampung.\n(2) Total biaya pembelian dus maksimal Rp178 ribu.\n(3) Jumlah total dus tidak melebihi 7 dus.\nKombinasi pembelian dus yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Ukuran Dus",
+        "Muatan Buku",
+        "Harga Dus"
+      ],
+      "rows": [
+        [
+          "Dus Kecil",
+          "25 buku",
+          "Rp15 ribu"
+        ],
+        [
+          "Dus Sedang",
+          "45 buku",
+          "Rp25 ribu"
+        ],
+        [
+          "Dus Besar",
+          "70 buku",
+          "Rp38 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar gagal memenuhi syarat (2) biaya <= Rp178 ribu (biaya Rp179 ribu (maks Rp178 ribu))."
+      },
+      {
+        "key": "B",
+        "text": "2 Dus Kecil, 1 Dus Sedang, dan 3 Dus Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Dus Kecil, 1 Dus Sedang, dan 3 Dus Besar gagal memenuhi syarat (1) muatan >= 320 buku (muatan 305 buku (min 320))."
+      },
+      {
+        "key": "C",
+        "text": "2 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar gagal memenuhi syarat (2) biaya <= Rp178 ribu (biaya Rp194 ribu (maks Rp178 ribu))."
+      },
+      {
+        "key": "D",
+        "text": "3 Dus Kecil, 4 Dus Sedang, dan 1 Dus Besar",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Dus Kecil, 4 Dus Sedang, dan 1 Dus Besar gagal memenuhi syarat (2) biaya <= Rp178 ribu (biaya Rp183 ribu (maks Rp178 ribu)) dan syarat (3) jumlah dus <= 7 (8 dus (maks 7))."
+      },
+      {
+        "key": "E",
+        "text": "4 Dus Sedang dan 2 Dus Besar",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 4 Dus Sedang dan 2 Dus Besar memenuhi seluruh syarat — muatan 320 buku (min 320); biaya Rp176 ribu (maks Rp178 ribu); 6 dus (maks 7)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi dus memenuhi target >= 320 buku, anggaran <= Rp178 ribu, dan cacah unit <= 7.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 4 Dus Sedang dan 2 Dus Besar: muatan 320 buku (min 320); biaya Rp176 ribu (maks Rp178 ribu); 6 dus (maks 7).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 4 Dus Sedang dan 2 Dus Besar memenuhi seluruh syarat secara bersamaan (muatan 320 buku (min 320); biaya Rp176 ribu (maks Rp178 ribu); 6 dus (maks 7)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar gugur karena syarat (2) biaya <= Rp178 ribu (biaya Rp179 ribu (maks Rp178 ribu)).",
+        "B": "Kombinasi 2 Dus Kecil, 1 Dus Sedang, dan 3 Dus Besar gugur karena syarat (1) muatan >= 320 buku (muatan 305 buku (min 320)).",
+        "C": "Kombinasi 2 Dus Kecil, 2 Dus Sedang, dan 3 Dus Besar gugur karena syarat (2) biaya <= Rp178 ribu (biaya Rp194 ribu (maks Rp178 ribu)).",
+        "D": "Kombinasi 3 Dus Kecil, 4 Dus Sedang, dan 1 Dus Besar gugur karena syarat (2) biaya <= Rp178 ribu (biaya Rp183 ribu (maks Rp178 ribu)); syarat (3) jumlah dus <= 7 (8 dus (maks 7))."
+      },
+      "quickTrick": "Perhatikan perbandingan harga per buku: Dus Besar paling murah (38/70 ≈ 0,543), disusul Dus Sedang (25/45 ≈ 0,556), sedangkan Dus Kecil paling mahal (0,600).",
+      "commonMistakes": "Mengira 1 Dus Kecil, 2 Dus Sedang, 3 Dus Besar memenuhi anggaran, padahal biayanya 15+50+114 = Rp179 ribu (melebihi Rp1 ribu).",
+      "studyMaterialTip": "Saat anggaran sangat ketat (selisih Rp1–2 ribu), hitung ulang penjumlahan biaya hingga digit satuan."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-016",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Lampu Penerangan Jalan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pemerintah desa memasang lampu penerangan jalan tenaga surya dengan target total daya minimal 410 watt. Spesifikasi dan harga unit adalah sebagai berikut:\n\nDengan ketentuan:\n(1) Total daya penerangan minimal 410 W.\n(2) Anggaran pengadaan maksimal Rp14,4 juta.\n(3) Jumlah Lampu 80W tidak boleh lebih dari 3 unit.\nKombinasi lampu yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Lampu",
+        "Daya",
+        "Harga per Unit"
+      ],
+      "rows": [
+        [
+          "Lampu 30W",
+          "30 W",
+          "Rp1,2 juta"
+        ],
+        [
+          "Lampu 50W",
+          "50 W",
+          "Rp1,8 juta"
+        ],
+        [
+          "Lampu 80W",
+          "80 W",
+          "Rp2,6 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Lampu 30W, 3 Lampu 50W, dan 3 Lampu 80W",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Lampu 30W, 3 Lampu 50W, dan 3 Lampu 80W memenuhi seluruh syarat — daya 420 W (min 410 W); biaya Rp14,4 juta (maks Rp14,4 juta); Lampu 80W berjumlah 3 unit (maks 3)."
+      },
+      {
+        "key": "B",
+        "text": "2 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W gagal memenuhi syarat (1) total daya >= 410 W (daya 400 W (min 410 W))."
+      },
+      {
+        "key": "C",
+        "text": "4 Lampu 50W dan 3 Lampu 80W",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Lampu 50W dan 3 Lampu 80W gagal memenuhi syarat (2) biaya <= Rp14,4 juta (biaya Rp15 juta (maks Rp14,4 juta))."
+      },
+      {
+        "key": "D",
+        "text": "1 Lampu 30W, 2 Lampu 50W, dan 4 Lampu 80W",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Lampu 30W, 2 Lampu 50W, dan 4 Lampu 80W gagal memenuhi syarat (2) biaya <= Rp14,4 juta (biaya Rp15,2 juta (maks Rp14,4 juta)) dan syarat (3) Lampu 80W <= 3 unit (Lampu 80W berjumlah 4 unit (maks 3))."
+      },
+      {
+        "key": "E",
+        "text": "3 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W gagal memenuhi syarat (2) biaya <= Rp14,4 juta (biaya Rp15 juta (maks Rp14,4 juta))."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Optimasi tiga syarat pada dua metrik numerik (watt dan biaya) plus batasan unit tipe tertentu.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Lampu 30W, 3 Lampu 50W, dan 3 Lampu 80W: daya 420 W (min 410 W); biaya Rp14,4 juta (maks Rp14,4 juta); Lampu 80W berjumlah 3 unit (maks 3).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Lampu 30W, 3 Lampu 50W, dan 3 Lampu 80W memenuhi seluruh syarat secara bersamaan (daya 420 W (min 410 W); biaya Rp14,4 juta (maks Rp14,4 juta); Lampu 80W berjumlah 3 unit (maks 3)).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 2 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W gugur karena syarat (1) total daya >= 410 W (daya 400 W (min 410 W)).",
+        "C": "Kombinasi 4 Lampu 50W dan 3 Lampu 80W gugur karena syarat (2) biaya <= Rp14,4 juta (biaya Rp15 juta (maks Rp14,4 juta)).",
+        "D": "Kombinasi 1 Lampu 30W, 2 Lampu 50W, dan 4 Lampu 80W gugur karena syarat (2) biaya <= Rp14,4 juta (biaya Rp15,2 juta (maks Rp14,4 juta)); syarat (3) Lampu 80W <= 3 unit (Lampu 80W berjumlah 4 unit (maks 3)).",
+        "E": "Kombinasi 3 Lampu 30W, 2 Lampu 50W, dan 3 Lampu 80W gugur karena syarat (2) biaya <= Rp14,4 juta (biaya Rp15 juta (maks Rp14,4 juta))."
+      },
+      "quickTrick": "Karena Lampu 80W punya biaya per watt paling hemat, pilih yang memakai tepat 3 Lampu 80W lalu uji daya dan biaya sisa unit.",
+      "commonMistakes": "Melebihi anggaran Rp14,4 juta sebesar Rp0,6 juta karena memilih kapasitas daya yang terlalu berlebih (430–440 W).",
+      "studyMaterialTip": "Jika dua syarat memakai besaran berbanding lurus seperti daya dan biaya, kombinasi paling hemat biasanya berada tepat di batas bawah daya."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-017",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Penataan Kursi Aula",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Panitia acara mengisi aula berukuran terbatas dengan bangku untuk minimal 60 tamu undangan. Data ukuran tiap jenis bangku adalah sebagai berikut:\n\nDengan ketentuan:\n(1) Kapasitas tempat duduk minimal 60 orang.\n(2) Luas lantai yang terpakai maksimal 26,0 m².\n(3) Jumlah Bangku Panjang minimal 8 unit.\nKombinasi bangku yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Bangku",
+        "Kapasitas",
+        "Luas Lantai"
+      ],
+      "rows": [
+        [
+          "Bangku Tunggal",
+          "1 orang",
+          "0,5 m²"
+        ],
+        [
+          "Bangku Ganda",
+          "2 orang",
+          "0,9 m²"
+        ],
+        [
+          "Bangku Panjang",
+          "4 orang",
+          "1,7 m²"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Bangku Tunggal, 9 Bangku Ganda, dan 10 Bangku Panjang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Bangku Tunggal, 9 Bangku Ganda, dan 10 Bangku Panjang gagal memenuhi syarat (2) luas <= 26,0 m² (luas 26,1 m² (maks 26,0 m²))."
+      },
+      {
+        "key": "B",
+        "text": "10 Bangku Ganda dan 10 Bangku Panjang",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 10 Bangku Ganda dan 10 Bangku Panjang memenuhi seluruh syarat — kapasitas 60 orang (min 60); luas 26,0 m² (maks 26,0 m²); Bangku Panjang 10 unit (min 8)."
+      },
+      {
+        "key": "C",
+        "text": "1 Bangku Tunggal, 10 Bangku Ganda, dan 10 Bangku Panjang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Bangku Tunggal, 10 Bangku Ganda, dan 10 Bangku Panjang gagal memenuhi syarat (2) luas <= 26,0 m² (luas 26,5 m² (maks 26,0 m²))."
+      },
+      {
+        "key": "D",
+        "text": "2 Bangku Tunggal, 11 Bangku Ganda, dan 9 Bangku Panjang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Bangku Tunggal, 11 Bangku Ganda, dan 9 Bangku Panjang gagal memenuhi syarat (2) luas <= 26,0 m² (luas 26,2 m² (maks 26,0 m²))."
+      },
+      {
+        "key": "E",
+        "text": "2 Bangku Tunggal, 12 Bangku Ganda, dan 7 Bangku Panjang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Bangku Tunggal, 12 Bangku Ganda, dan 7 Bangku Panjang gagal memenuhi syarat (1) kapasitas >= 60 orang (kapasitas 54 orang (min 60)) dan syarat (3) Bangku Panjang >= 8 unit (Bangku Panjang 7 unit (min 8))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Efisiensi ruang: Bangku Panjang hanya butuh 0,425 m²/orang, Bangku Ganda 0,45 m²/orang, dan Bangku Tunggal 0,50 m²/orang.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 10 Bangku Ganda dan 10 Bangku Panjang: kapasitas 60 orang (min 60); luas 26,0 m² (maks 26,0 m²); Bangku Panjang 10 unit (min 8).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 10 Bangku Ganda dan 10 Bangku Panjang memenuhi seluruh syarat secara bersamaan (kapasitas 60 orang (min 60); luas 26,0 m² (maks 26,0 m²); Bangku Panjang 10 unit (min 8)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Bangku Tunggal, 9 Bangku Ganda, dan 10 Bangku Panjang gugur karena syarat (2) luas <= 26,0 m² (luas 26,1 m² (maks 26,0 m²)).",
+        "C": "Kombinasi 1 Bangku Tunggal, 10 Bangku Ganda, dan 10 Bangku Panjang gugur karena syarat (2) luas <= 26,0 m² (luas 26,5 m² (maks 26,0 m²)).",
+        "D": "Kombinasi 2 Bangku Tunggal, 11 Bangku Ganda, dan 9 Bangku Panjang gugur karena syarat (2) luas <= 26,0 m² (luas 26,2 m² (maks 26,0 m²)).",
+        "E": "Kombinasi 2 Bangku Tunggal, 12 Bangku Ganda, dan 7 Bangku Panjang gugur karena syarat (1) kapasitas >= 60 orang (kapasitas 54 orang (min 60)); syarat (3) Bangku Panjang >= 8 unit (Bangku Panjang 7 unit (min 8))."
+      },
+      "quickTrick": "Bangku Tunggal paling boros ruang (0,5 m²/orang). Untuk tepat 60 orang di bawah 26,0 m², nyaris tidak boleh menyisakan kursi boros.",
+      "commonMistakes": "Mengira 2 Bangku Tunggal + 9 Bangku Ganda + 10 Bangku Panjang muat karena 60 orang, padahal luasnya 26,1 m².",
+      "studyMaterialTip": "Bandingkan rasio luas per kursi; itu langsung menunjukkan mengapa opsi dengan Bangku Tunggal berlebih akan melampaui 26 m²."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-018",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Paket Gizi Posyandu",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Puskesmas menyalurkan paket suplemen gizi untuk menjangkau minimal 210 balita dengan ketentuan biaya per dus sebagai berikut:\n\nDengan ketentuan:\n(1) Jangkauan minimal 210 balita.\n(2) Total anggaran maksimal Rp2.420 ribu.\n(3) Minimal harus memesan 2 unit Paket S.\nKombinasi paket yang sesuai dengan seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Paket",
+        "Jangkauan",
+        "Biaya Paket"
+      ],
+      "rows": [
+        [
+          "Paket S",
+          "15 balita",
+          "Rp180 ribu"
+        ],
+        [
+          "Paket M",
+          "25 balita",
+          "Rp290 ribu"
+        ],
+        [
+          "Paket L",
+          "40 balita",
+          "Rp450 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Paket S, 2 Paket M, dan 3 Paket L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Paket S, 2 Paket M, dan 3 Paket L gagal memenuhi syarat (1) jangkauan >= 210 balita (jangkauan 200 balita (min 210))."
+      },
+      {
+        "key": "B",
+        "text": "1 Paket S, 3 Paket M, dan 3 Paket L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Paket S, 3 Paket M, dan 3 Paket L gagal memenuhi syarat (3) Paket S >= 2 unit (Paket S sebanyak 1 unit (min 2))."
+      },
+      {
+        "key": "C",
+        "text": "2 Paket S, 4 Paket M, dan 2 Paket L",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Paket S, 4 Paket M, dan 2 Paket L memenuhi seluruh syarat — jangkauan 210 balita (min 210); biaya Rp2.420 ribu (maks Rp2.420 ribu); Paket S sebanyak 2 unit (min 2)."
+      },
+      {
+        "key": "D",
+        "text": "2 Paket S, 3 Paket M, dan 3 Paket L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Paket S, 3 Paket M, dan 3 Paket L gagal memenuhi syarat (2) anggaran <= Rp2.420 ribu (biaya Rp2.580 ribu (maks Rp2.420 ribu))."
+      },
+      {
+        "key": "E",
+        "text": "3 Paket S, 2 Paket M, dan 3 Paket L",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Paket S, 2 Paket M, dan 3 Paket L gagal memenuhi syarat (2) anggaran <= Rp2.420 ribu (biaya Rp2.470 ribu (maks Rp2.420 ribu))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Kombinasi harus memenuhi minimal 210 balita, biaya <= Rp2.420 ribu, dan Paket S minimal 2.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Paket S, 4 Paket M, dan 2 Paket L: jangkauan 210 balita (min 210); biaya Rp2.420 ribu (maks Rp2.420 ribu); Paket S sebanyak 2 unit (min 2).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Paket S, 4 Paket M, dan 2 Paket L memenuhi seluruh syarat secara bersamaan (jangkauan 210 balita (min 210); biaya Rp2.420 ribu (maks Rp2.420 ribu); Paket S sebanyak 2 unit (min 2)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Paket S, 2 Paket M, dan 3 Paket L gugur karena syarat (1) jangkauan >= 210 balita (jangkauan 200 balita (min 210)).",
+        "B": "Kombinasi 1 Paket S, 3 Paket M, dan 3 Paket L gugur karena syarat (3) Paket S >= 2 unit (Paket S sebanyak 1 unit (min 2)).",
+        "D": "Kombinasi 2 Paket S, 3 Paket M, dan 3 Paket L gugur karena syarat (2) anggaran <= Rp2.420 ribu (biaya Rp2.580 ribu (maks Rp2.420 ribu)).",
+        "E": "Kombinasi 3 Paket S, 2 Paket M, dan 3 Paket L gugur karena syarat (2) anggaran <= Rp2.420 ribu (biaya Rp2.470 ribu (maks Rp2.420 ribu))."
+      },
+      "quickTrick": "Syarat (3) langsung menggugurkan opsi dengan hanya 1 Paket S meskipun jangkauan dan biayanya terlihat ideal.",
+      "commonMistakes": "Lupa memeriksa syarat minimal 2 unit Paket S sehingga tergoda oleh 1 Paket S + 3 Paket M + 3 Paket L.",
+      "studyMaterialTip": "Beri tanda centang pada syarat ke-(3) di atas setiap opsi sebelum repot menghitung perkalian ratusan ribu."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-019",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Armada Distribusi Kotak",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "KPU kabupaten menyewa armada untuk mengangkut minimal 235 kotak logistik pemilu dengan spesifikasi kendaraan berikut:\n\nDengan ketentuan:\n(1) Total muatan minimal 235 kotak.\n(2) Anggaran sewa maksimal Rp7.400 ribu.\n(3) Jumlah seluruh kendaraan maksimal 7 unit.\nKombinasi armada yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Kendaraan",
+        "Muatan",
+        "Biaya Sewa"
+      ],
+      "rows": [
+        [
+          "Pick-up",
+          "18 kotak",
+          "Rp600 ribu"
+        ],
+        [
+          "Blind Van",
+          "28 kotak",
+          "Rp900 ribu"
+        ],
+        [
+          "Box Sedang",
+          "45 kotak",
+          "Rp1.400 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Pick-up, 3 Blind Van, dan 3 Box Sedang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Pick-up, 3 Blind Van, dan 3 Box Sedang gagal memenuhi syarat (2) biaya <= Rp7.400 ribu (biaya Rp7.500 ribu (maks Rp7.400 ribu))."
+      },
+      {
+        "key": "B",
+        "text": "2 Pick-up, 2 Blind Van, dan 3 Box Sedang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Pick-up, 2 Blind Van, dan 3 Box Sedang gagal memenuhi syarat (1) muatan >= 235 kotak (muatan 227 kotak (min 235))."
+      },
+      {
+        "key": "C",
+        "text": "1 Pick-up, 1 Blind Van, dan 4 Box Sedang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Pick-up, 1 Blind Van, dan 4 Box Sedang gagal memenuhi syarat (1) muatan >= 235 kotak (muatan 226 kotak (min 235))."
+      },
+      {
+        "key": "D",
+        "text": "2 Blind Van dan 4 Box Sedang",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Blind Van dan 4 Box Sedang memenuhi seluruh syarat — muatan 236 kotak (min 235); biaya Rp7.400 ribu (maks Rp7.400 ribu); 6 unit (maks 7)."
+      },
+      {
+        "key": "E",
+        "text": "4 Blind Van dan 3 Box Sedang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Blind Van dan 3 Box Sedang gagal memenuhi syarat (2) biaya <= Rp7.400 ribu (biaya Rp7.800 ribu (maks Rp7.400 ribu))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kendala kapasitas >= 235, anggaran <= Rp7.400 ribu, dan armada <= 7 unit.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Blind Van dan 4 Box Sedang: muatan 236 kotak (min 235); biaya Rp7.400 ribu (maks Rp7.400 ribu); 6 unit (maks 7).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Blind Van dan 4 Box Sedang memenuhi seluruh syarat secara bersamaan (muatan 236 kotak (min 235); biaya Rp7.400 ribu (maks Rp7.400 ribu); 6 unit (maks 7)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Pick-up, 3 Blind Van, dan 3 Box Sedang gugur karena syarat (2) biaya <= Rp7.400 ribu (biaya Rp7.500 ribu (maks Rp7.400 ribu)).",
+        "B": "Kombinasi 2 Pick-up, 2 Blind Van, dan 3 Box Sedang gugur karena syarat (1) muatan >= 235 kotak (muatan 227 kotak (min 235)).",
+        "C": "Kombinasi 1 Pick-up, 1 Blind Van, dan 4 Box Sedang gugur karena syarat (1) muatan >= 235 kotak (muatan 226 kotak (min 235)).",
+        "E": "Kombinasi 4 Blind Van dan 3 Box Sedang gugur karena syarat (2) biaya <= Rp7.400 ribu (biaya Rp7.800 ribu (maks Rp7.400 ribu))."
+      },
+      "quickTrick": "Box Sedang sangat efisien (Rp1.400 rb / 45 kotak ≈ Rp31,1 rb/kotak), sedangkan Pick-up Rp33,3 rb/kotak. Eliminasi opsi ber-anggaran > 7.400 dengan menghitung Box Sedang dan Blind Van dulu.",
+      "commonMistakes": "Menganggap 1 Pick-up, 3 Blind Van, dan 3 Box Sedang sah karena muatannya 237 kotak, padahal biayanya Rp7.500 ribu.",
+      "studyMaterialTip": "Bagi semua harga dengan 100 ribu (6, 9, 14 <= 74) agar lebih ringan saat menghitung di kertas buram."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-020",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Modul Baterai BTS",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Operator menara telekomunikasi akan memasang baterai cadangan berkapasitas minimal 85 kWh dengan daftar spesifikasi modul berikut:\n\nDengan ketentuan:\n(1) Total daya cadangan minimal 85 kWh.\n(2) Anggaran pengadaan maksimal Rp92 juta.\n(3) Ketiga tipe modul wajib dibeli masing-masing minimal 1 unit.\nKombinasi modul baterai yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Modul",
+        "Kapasitas",
+        "Harga Unit"
+      ],
+      "rows": [
+        [
+          "Modul 5 kWh",
+          "5 kWh",
+          "Rp6 juta"
+        ],
+        [
+          "Modul 10 kWh",
+          "10 kWh",
+          "Rp11 juta"
+        ],
+        [
+          "Modul 20 kWh",
+          "20 kWh",
+          "Rp21 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Modul 10 kWh dan 4 Modul 20 kWh",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Modul 10 kWh dan 4 Modul 20 kWh gagal memenuhi syarat (2) biaya <= Rp92 juta (biaya Rp95 juta (maks Rp92 juta)) dan syarat (3) ketiga tipe wajib ada (>=1) (komposisi (0, 1, 4) wajib >= 1 tiap tipe)."
+      },
+      {
+        "key": "B",
+        "text": "2 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh gagal memenuhi syarat (2) biaya <= Rp92 juta (biaya Rp97 juta (maks Rp92 juta))."
+      },
+      {
+        "key": "C",
+        "text": "2 Modul 5 kWh, 1 Modul 10 kWh, dan 3 Modul 20 kWh",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Modul 5 kWh, 1 Modul 10 kWh, dan 3 Modul 20 kWh gagal memenuhi syarat (1) kapasitas >= 85 kWh (kapasitas 80 kWh (min 85))."
+      },
+      {
+        "key": "D",
+        "text": "1 Modul 5 kWh, 3 Modul 10 kWh, dan 2 Modul 20 kWh",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Modul 5 kWh, 3 Modul 10 kWh, dan 2 Modul 20 kWh gagal memenuhi syarat (1) kapasitas >= 85 kWh (kapasitas 75 kWh (min 85))."
+      },
+      {
+        "key": "E",
+        "text": "1 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh memenuhi seluruh syarat — kapasitas 85 kWh (min 85); biaya Rp91 juta (maks Rp92 juta); komposisi (1, 2, 3) wajib >= 1 tiap tipe."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kombinasi memenuhi tiga syarat: kapasitas >= 85 kWh, biaya <= Rp92 juta, dan tiap tipe >= 1 unit.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh: kapasitas 85 kWh (min 85); biaya Rp91 juta (maks Rp92 juta); komposisi (1, 2, 3) wajib >= 1 tiap tipe.",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh memenuhi seluruh syarat secara bersamaan (kapasitas 85 kWh (min 85); biaya Rp91 juta (maks Rp92 juta); komposisi (1, 2, 3) wajib >= 1 tiap tipe).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Modul 10 kWh dan 4 Modul 20 kWh gugur karena syarat (2) biaya <= Rp92 juta (biaya Rp95 juta (maks Rp92 juta)); syarat (3) ketiga tipe wajib ada (>=1) (komposisi (0, 1, 4) wajib >= 1 tiap tipe).",
+        "B": "Kombinasi 2 Modul 5 kWh, 2 Modul 10 kWh, dan 3 Modul 20 kWh gugur karena syarat (2) biaya <= Rp92 juta (biaya Rp97 juta (maks Rp92 juta)).",
+        "C": "Kombinasi 2 Modul 5 kWh, 1 Modul 10 kWh, dan 3 Modul 20 kWh gugur karena syarat (1) kapasitas >= 85 kWh (kapasitas 80 kWh (min 85)).",
+        "D": "Kombinasi 1 Modul 5 kWh, 3 Modul 10 kWh, dan 2 Modul 20 kWh gugur karena syarat (1) kapasitas >= 85 kWh (kapasitas 75 kWh (min 85))."
+      },
+      "quickTrick": "Angka 85 berakhir 5, sedangkan Modul 10 dan 20 selalu berakhir 0; maka Modul 5 kWh harus berjumlah ganjil (jika ingin pas 85) atau jumlah besar.",
+      "commonMistakes": "Tidak menguji total biaya pada kombinasi 90 kWh yang mudah melompati batas Rp92 juta.",
+      "studyMaterialTip": "Gunakan sifat paritas/digit akhir (berakhir 5 atau 0) untuk menebak kebutuhan unit terkecil."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-021",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Lemari Pendingin Vaksin",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah gudang farmasi harus menyimpan minimal 3.500 vial vaksin pada lemari pendingin khusus dengan spesifikasi daya listrik berikut:\n\nDengan ketentuan:\n(1) Kapasitas penyimpanan minimal 3.500 vial.\n(2) Konsumsi daya total tidak melebihi 1.300 Watt.\n(3) Jumlah Kulkas R paling banyak 3 unit.\nKombinasi lemari pendingin yang memenuhi ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Pendingin",
+        "Kapasitas Vial",
+        "Daya Listrik"
+      ],
+      "rows": [
+        [
+          "Kulkas P",
+          "300 vial",
+          "120 Watt"
+        ],
+        [
+          "Kulkas Q",
+          "500 vial",
+          "190 Watt"
+        ],
+        [
+          "Kulkas R",
+          "800 vial",
+          "290 Watt"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R memenuhi seluruh syarat — kapasitas 3.500 vial (min 3.500); daya 1.300 Watt (maks 1.300); Kulkas R berjumlah 3 unit (maks 3)."
+      },
+      {
+        "key": "B",
+        "text": "1 Kulkas P, 2 Kulkas Q, dan 3 Kulkas R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Kulkas P, 2 Kulkas Q, dan 3 Kulkas R gagal memenuhi syarat (2) daya listrik <= 1.300 Watt (daya 1.370 Watt (maks 1.300))."
+      },
+      {
+        "key": "C",
+        "text": "1 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R gagal memenuhi syarat (1) kapasitas >= 3.500 vial (kapasitas 3.200 vial (min 3.500))."
+      },
+      {
+        "key": "D",
+        "text": "1 Kulkas Q dan 4 Kulkas R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Kulkas Q dan 4 Kulkas R gagal memenuhi syarat (2) daya listrik <= 1.300 Watt (daya 1.350 Watt (maks 1.300)) dan syarat (3) Kulkas R <= 3 unit (Kulkas R berjumlah 4 unit (maks 3))."
+      },
+      {
+        "key": "E",
+        "text": "3 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R gagal memenuhi syarat (2) daya listrik <= 1.300 Watt (daya 1.420 Watt (maks 1.300))."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kendala ganda kapasitas vial (>= 3.500), batas daya listrik (<= 1.300 W), dan batas Kulkas R (<= 3).",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R: kapasitas 3.500 vial (min 3.500); daya 1.300 Watt (maks 1.300); Kulkas R berjumlah 3 unit (maks 3).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R memenuhi seluruh syarat secara bersamaan (kapasitas 3.500 vial (min 3.500); daya 1.300 Watt (maks 1.300); Kulkas R berjumlah 3 unit (maks 3)).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 1 Kulkas P, 2 Kulkas Q, dan 3 Kulkas R gugur karena syarat (2) daya listrik <= 1.300 Watt (daya 1.370 Watt (maks 1.300)).",
+        "C": "Kombinasi 1 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R gugur karena syarat (1) kapasitas >= 3.500 vial (kapasitas 3.200 vial (min 3.500)).",
+        "D": "Kombinasi 1 Kulkas Q dan 4 Kulkas R gugur karena syarat (2) daya listrik <= 1.300 Watt (daya 1.350 Watt (maks 1.300)); syarat (3) Kulkas R <= 3 unit (Kulkas R berjumlah 4 unit (maks 3)).",
+        "E": "Kombinasi 3 Kulkas P, 1 Kulkas Q, dan 3 Kulkas R gugur karena syarat (2) daya listrik <= 1.300 Watt (daya 1.420 Watt (maks 1.300))."
+      },
+      "quickTrick": "Kulkas R maksimal 3 unit (2.400 vial, 870 W); sisa minimal 1.100 vial dengan jatah daya hanya 430 W!",
+      "commonMistakes": "Menggunakan 1 Kulkas P + 2 Kulkas Q yang dayanya 500 W sehingga total menjadi 1.370 W (> 1.300 W).",
+      "studyMaterialTip": "Hitung dulu sisa kapasitas & sisa batas dari unit maksimalnya (3.500 - 2.400 = 1.100 dan 1.300 - 870 = 430) agar opsi tersaring sangat cepat."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-022",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Pemasangan Panel Surya",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah gedung sekolah memasang panel surya atap untuk menghasilkan minimal 3.300 Wp dengan keterbatasan luas atap sebagai berikut:\n\nDengan ketentuan:\n(1) Total daya minimal 3.300 Wp.\n(2) Luas atap yang terpakai maksimal 18,2 m².\n(3) Panel 250Wp wajib dipasang minimal 2 unit.\nKombinasi panel surya yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Panel",
+        "Kapasitas Daya",
+        "Luas Penampang"
+      ],
+      "rows": [
+        [
+          "Panel 250Wp",
+          "250 Wp",
+          "1,5 m²"
+        ],
+        [
+          "Panel 400Wp",
+          "400 Wp",
+          "2,2 m²"
+        ],
+        [
+          "Panel 550Wp",
+          "550 Wp",
+          "2,8 m²"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Panel 250Wp, 2 Panel 400Wp, dan 4 Panel 550Wp",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Panel 250Wp, 2 Panel 400Wp, dan 4 Panel 550Wp gagal memenuhi syarat (2) luas <= 18,2 m² (luas 18,6 m² (maks 18,2 m²))."
+      },
+      {
+        "key": "B",
+        "text": "2 Panel 250Wp, 3 Panel 400Wp, dan 3 Panel 550Wp",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Panel 250Wp, 3 Panel 400Wp, dan 3 Panel 550Wp memenuhi seluruh syarat — daya 3.350 Wp (min 3.300); luas 18,0 m² (maks 18,2 m²); Panel 250Wp berjumlah 2 unit (min 2)."
+      },
+      {
+        "key": "C",
+        "text": "2 Panel 250Wp dan 5 Panel 550Wp",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Panel 250Wp dan 5 Panel 550Wp gagal memenuhi syarat (1) daya >= 3.300 Wp (daya 3.250 Wp (min 3.300))."
+      },
+      {
+        "key": "D",
+        "text": "1 Panel 250Wp, 3 Panel 400Wp, dan 4 Panel 550Wp",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Panel 250Wp, 3 Panel 400Wp, dan 4 Panel 550Wp gagal memenuhi syarat (2) luas <= 18,2 m² (luas 19,3 m² (maks 18,2 m²)) dan syarat (3) Panel 250Wp >= 2 unit (Panel 250Wp berjumlah 1 unit (min 2))."
+      },
+      {
+        "key": "E",
+        "text": "3 Panel 250Wp, 2 Panel 400Wp, dan 3 Panel 550Wp",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Panel 250Wp, 2 Panel 400Wp, dan 3 Panel 550Wp gagal memenuhi syarat (1) daya >= 3.300 Wp (daya 3.200 Wp (min 3.300))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Optimasi daya surya >= 3.300 Wp di dalam batas luas 18,2 m² dengan minimal 2 Panel 250Wp.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Panel 250Wp, 3 Panel 400Wp, dan 3 Panel 550Wp: daya 3.350 Wp (min 3.300); luas 18,0 m² (maks 18,2 m²); Panel 250Wp berjumlah 2 unit (min 2).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Panel 250Wp, 3 Panel 400Wp, dan 3 Panel 550Wp memenuhi seluruh syarat secara bersamaan (daya 3.350 Wp (min 3.300); luas 18,0 m² (maks 18,2 m²); Panel 250Wp berjumlah 2 unit (min 2)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Panel 250Wp, 2 Panel 400Wp, dan 4 Panel 550Wp gugur karena syarat (2) luas <= 18,2 m² (luas 18,6 m² (maks 18,2 m²)).",
+        "C": "Kombinasi 2 Panel 250Wp dan 5 Panel 550Wp gugur karena syarat (1) daya >= 3.300 Wp (daya 3.250 Wp (min 3.300)).",
+        "D": "Kombinasi 1 Panel 250Wp, 3 Panel 400Wp, dan 4 Panel 550Wp gugur karena syarat (2) luas <= 18,2 m² (luas 19,3 m² (maks 18,2 m²)); syarat (3) Panel 250Wp >= 2 unit (Panel 250Wp berjumlah 1 unit (min 2)).",
+        "E": "Kombinasi 3 Panel 250Wp, 2 Panel 400Wp, dan 3 Panel 550Wp gugur karena syarat (1) daya >= 3.300 Wp (daya 3.200 Wp (min 3.300))."
+      },
+      "quickTrick": "2 unit Panel 250Wp langsung memakai 500 Wp dan 3,0 m². Maka kombinasi Panel 400Wp & 550Wp sisanya harus menghasilkan >= 2.800 Wp dengan luas <= 15,2 m².",
+      "commonMistakes": "Salah menghitung perkalian koma 2,2×3 dan 2,8×3 atau mengira 3.250 Wp cukup mendekati target.",
+      "studyMaterialTip": "Kalikan luas dengan 10 (15a + 22b + 28c <= 182) supaya bebas dari kesalahan titik desimal."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-023",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Transportasi Empat Syarat",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebanyak 230 peserta upacara tingkat provinsi diberangkatkan menggunakan tiga jenis kendaraan sewaan dengan tarif sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 230 peserta harus terangkut.\n(2) Jumlah kursi kosong maksimal 12 kursi.\n(3) Total biaya sewa maksimal Rp9.000 ribu.\n(4) Ketiga jenis armada wajib digunakan minimal 1 unit.\nKombinasi armada yang memenuhi keempat ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Armada",
+        "Kapasitas",
+        "Tarif Sewa"
+      ],
+      "rows": [
+        [
+          "Minibus A",
+          "16 orang",
+          "Rp700 ribu"
+        ],
+        [
+          "Bus Medium B",
+          "32 orang",
+          "Rp1.300 ribu"
+        ],
+        [
+          "Bus Besar C",
+          "50 orang",
+          "Rp1.900 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C gagal memenuhi syarat (2) kursi kosong <= 12 (kursi kosong 16 (maks 12)) dan syarat (3) biaya <= Rp9.000 ribu (biaya Rp9.700 ribu (maks Rp9.000 ribu))."
+      },
+      {
+        "key": "B",
+        "text": "1 Minibus A, 3 Bus Medium B, dan 2 Bus Besar C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Minibus A, 3 Bus Medium B, dan 2 Bus Besar C gagal memenuhi syarat (1) kapasitas >= 230 (kapasitas 212 orang (min 230))."
+      },
+      {
+        "key": "C",
+        "text": "1 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C memenuhi seluruh syarat — kapasitas 230 orang (min 230); kursi kosong 0 (maks 12); biaya Rp9.000 ribu (maks Rp9.000 ribu); komposisi (1, 2, 3) wajib >= 1 tiap jenis."
+      },
+      {
+        "key": "D",
+        "text": "1 Bus Medium B dan 4 Bus Besar C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Bus Medium B dan 4 Bus Besar C gagal memenuhi syarat (4) semua jenis wajib >= 1 (komposisi (0, 1, 4) wajib >= 1 tiap jenis)."
+      },
+      {
+        "key": "E",
+        "text": "3 Minibus A, 1 Bus Medium B, dan 3 Bus Besar C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Minibus A, 1 Bus Medium B, dan 3 Bus Besar C gagal memenuhi syarat (3) biaya <= Rp9.000 ribu (biaya Rp9.100 ribu (maks Rp9.000 ribu))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Evaluasi 4 batasan sekaligus: interval kapasitas [230, 242], anggaran <= Rp9.000 ribu, dan komposisi lengkap.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C: kapasitas 230 orang (min 230); kursi kosong 0 (maks 12); biaya Rp9.000 ribu (maks Rp9.000 ribu); komposisi (1, 2, 3) wajib >= 1 tiap jenis.",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C memenuhi seluruh syarat secara bersamaan (kapasitas 230 orang (min 230); kursi kosong 0 (maks 12); biaya Rp9.000 ribu (maks Rp9.000 ribu); komposisi (1, 2, 3) wajib >= 1 tiap jenis).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Minibus A, 2 Bus Medium B, dan 3 Bus Besar C gugur karena syarat (2) kursi kosong <= 12 (kursi kosong 16 (maks 12)); syarat (3) biaya <= Rp9.000 ribu (biaya Rp9.700 ribu (maks Rp9.000 ribu)).",
+        "B": "Kombinasi 1 Minibus A, 3 Bus Medium B, dan 2 Bus Besar C gugur karena syarat (1) kapasitas >= 230 (kapasitas 212 orang (min 230)).",
+        "D": "Kombinasi 1 Bus Medium B dan 4 Bus Besar C gugur karena syarat (4) semua jenis wajib >= 1 (komposisi (0, 1, 4) wajib >= 1 tiap jenis).",
+        "E": "Kombinasi 3 Minibus A, 1 Bus Medium B, dan 3 Bus Besar C gugur karena syarat (3) biaya <= Rp9.000 ribu (biaya Rp9.100 ribu (maks Rp9.000 ribu))."
+      },
+      "quickTrick": "Opsi [0, 1, 4] gugur instan oleh syarat (4). Bandingkan [1, 2, 3] dan [3, 1, 3] yang sama-sama berkapasitas 230: menukar 1 Bus Medium (1.300) dengan 2 Minibus (1.400) bikin biaya naik Rp100 ribu melampaui anggaran!",
+      "commonMistakes": "Lupa syarat ketiga jenis armada wajib dipakai atau terjebak memilih 3 Minibus A + 1 Bus Medium B + 3 Bus Besar C karena pas 230 orang.",
+      "studyMaterialTip": "Saat dua opsi punya total kapasitas sama, bandingkan biaya substitusi antarunit untuk langsung tahu mana yang melebihi anggaran."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-024",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Angkutan Logistik Pulau Terluar",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Badan logistik mengirim 74 ton bahan pokok ke pulau terluar melalui pelabuhan perintis dengan tiga jenis kapal berikut:\n\nDengan ketentuan:\n(1) Seluruh 74 ton muatan harus terangkut.\n(2) Kelebihan kapasitas muatan maksimal 4 ton.\n(3) Total biaya pelayaran maksimal Rp79 juta.\n(4) Jumlah kapal yang berlayar maksimal 7 unit.\nKombinasi kapal yang memenuhi keempat ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Kapal",
+        "Kapasitas",
+        "Biaya Pelayaran"
+      ],
+      "rows": [
+        [
+          "Perahu Cepat",
+          "4 ton",
+          "Rp5 juta"
+        ],
+        [
+          "Tongkang Kecil",
+          "10 ton",
+          "Rp11 juta"
+        ],
+        [
+          "Kapal Kargo",
+          "18 ton",
+          "Rp19 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Perahu Cepat, 2 Tongkang Kecil, dan 3 Kapal Kargo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Perahu Cepat, 2 Tongkang Kecil, dan 3 Kapal Kargo gagal memenuhi syarat (3) biaya <= Rp79 juta (biaya Rp84 juta (maks Rp79 juta))."
+      },
+      {
+        "key": "B",
+        "text": "1 Perahu Cepat, 4 Tongkang Kecil, dan 2 Kapal Kargo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Perahu Cepat, 4 Tongkang Kecil, dan 2 Kapal Kargo gagal memenuhi syarat (2) kelebihan <= 4 ton (kelebihan 6 ton (maks 4)) dan syarat (3) biaya <= Rp79 juta (biaya Rp87 juta (maks Rp79 juta))."
+      },
+      {
+        "key": "C",
+        "text": "1 Perahu Cepat dan 4 Kapal Kargo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Perahu Cepat dan 4 Kapal Kargo gagal memenuhi syarat (3) biaya <= Rp79 juta (biaya Rp81 juta (maks Rp79 juta))."
+      },
+      {
+        "key": "D",
+        "text": "2 Tongkang Kecil dan 3 Kapal Kargo",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Tongkang Kecil dan 3 Kapal Kargo memenuhi seluruh syarat — kapasitas 74 ton (min 74); kelebihan 0 ton (maks 4); biaya Rp79 juta (maks Rp79 juta); 5 kapal (maks 7)."
+      },
+      {
+        "key": "E",
+        "text": "2 Perahu Cepat, 3 Tongkang Kecil, dan 2 Kapal Kargo",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Perahu Cepat, 3 Tongkang Kecil, dan 2 Kapal Kargo gagal memenuhi syarat (3) biaya <= Rp79 juta (biaya Rp81 juta (maks Rp79 juta))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Optimasi 4 kendala sekaligus pada transportasi laut: [74, 78] ton, biaya <= Rp79 juta, unit <= 7.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Tongkang Kecil dan 3 Kapal Kargo: kapasitas 74 ton (min 74); kelebihan 0 ton (maks 4); biaya Rp79 juta (maks Rp79 juta); 5 kapal (maks 7).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Tongkang Kecil dan 3 Kapal Kargo memenuhi seluruh syarat secara bersamaan (kapasitas 74 ton (min 74); kelebihan 0 ton (maks 4); biaya Rp79 juta (maks Rp79 juta); 5 kapal (maks 7)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Perahu Cepat, 2 Tongkang Kecil, dan 3 Kapal Kargo gugur karena syarat (3) biaya <= Rp79 juta (biaya Rp84 juta (maks Rp79 juta)).",
+        "B": "Kombinasi 1 Perahu Cepat, 4 Tongkang Kecil, dan 2 Kapal Kargo gugur karena syarat (2) kelebihan <= 4 ton (kelebihan 6 ton (maks 4)); syarat (3) biaya <= Rp79 juta (biaya Rp87 juta (maks Rp79 juta)).",
+        "C": "Kombinasi 1 Perahu Cepat dan 4 Kapal Kargo gugur karena syarat (3) biaya <= Rp79 juta (biaya Rp81 juta (maks Rp79 juta)).",
+        "E": "Kombinasi 2 Perahu Cepat, 3 Tongkang Kecil, dan 2 Kapal Kargo gugur karena syarat (3) biaya <= Rp79 juta (biaya Rp81 juta (maks Rp79 juta))."
+      },
+      "quickTrick": "Biaya per ton Kapal Kargo = 19/18 ≈ 1,056 jt/ton, Tongkang Kecil = 1,10 jt/ton, Perahu Cepat = 1,25 jt/ton. Anggaran Rp79 juta bagi 74 ton hanya mengizinkan rata-rata <= 1,067 jt/ton, artinya Perahu Cepat tidak mungkin ikut!",
+      "commonMistakes": "Terjebak pada 2 Perahu Cepat + 3 Tongkang Kecil + 2 Kapal Kargo karena tepat 74 ton dan 7 unit, padahal biayanya Rp81 juta.",
+      "studyMaterialTip": "Bandingkan biaya per ton terhadap anggaran rata-rata (79/74); teknik rasio ini menyingkirkan unit paling boros seketika."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-025",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Pengadaan Meja Laboratorium",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah sekolah kejuruan menata laboratorium untuk tepat 46 unit komputer dengan pilihan tiga tipe meja sebagai berikut:\n\nDengan ketentuan:\n(1) Kapasitas total minimal untuk 46 komputer.\n(2) Sisa slot kosong maksimal 2 tempat.\n(3) Total anggaran pembelian maksimal Rp18.750 ribu.\n(4) Jumlah Meja Baris paling banyak 8 unit.\nKombinasi pembelian meja yang memenuhi keempat ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Meja",
+        "Kapasitas",
+        "Harga Unit"
+      ],
+      "rows": [
+        [
+          "Meja Tunggal",
+          "1 komputer",
+          "Rp450 ribu"
+        ],
+        [
+          "Meja Ganda",
+          "2 komputer",
+          "Rp850 ribu"
+        ],
+        [
+          "Meja Baris",
+          "4 komputer",
+          "Rp1.600 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris gagal memenuhi syarat (1) kapasitas >= 46 (kapasitas 45 unit (min 46))."
+      },
+      {
+        "key": "B",
+        "text": "5 Meja Ganda dan 9 Meja Baris",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 5 Meja Ganda dan 9 Meja Baris gagal memenuhi syarat (4) Meja Baris <= 8 (Meja Baris 9 unit (maks 8))."
+      },
+      {
+        "key": "C",
+        "text": "2 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris gagal memenuhi syarat (3) anggaran <= Rp18.750 ribu (biaya Rp18.800 ribu (maks Rp18.750 ribu))."
+      },
+      {
+        "key": "D",
+        "text": "8 Meja Ganda dan 8 Meja Baris",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 8 Meja Ganda dan 8 Meja Baris gagal memenuhi syarat (3) anggaran <= Rp18.750 ribu (biaya Rp19.600 ribu (maks Rp18.750 ribu))."
+      },
+      {
+        "key": "E",
+        "text": "7 Meja Ganda dan 8 Meja Baris",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 7 Meja Ganda dan 8 Meja Baris memenuhi seluruh syarat — kapasitas 46 unit (min 46); slot kosong 0 (maks 2); biaya Rp18.750 ribu (maks Rp18.750 ribu); Meja Baris 8 unit (maks 8)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Kapasitas [46, 48] dengan Meja Baris <= 8 dan anggaran <= Rp18.750 ribu.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 7 Meja Ganda dan 8 Meja Baris: kapasitas 46 unit (min 46); slot kosong 0 (maks 2); biaya Rp18.750 ribu (maks Rp18.750 ribu); Meja Baris 8 unit (maks 8).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 7 Meja Ganda dan 8 Meja Baris memenuhi seluruh syarat secara bersamaan (kapasitas 46 unit (min 46); slot kosong 0 (maks 2); biaya Rp18.750 ribu (maks Rp18.750 ribu); Meja Baris 8 unit (maks 8)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris gugur karena syarat (1) kapasitas >= 46 (kapasitas 45 unit (min 46)).",
+        "B": "Kombinasi 5 Meja Ganda dan 9 Meja Baris gugur karena syarat (4) Meja Baris <= 8 (Meja Baris 9 unit (maks 8)).",
+        "C": "Kombinasi 2 Meja Tunggal, 6 Meja Ganda, dan 8 Meja Baris gugur karena syarat (3) anggaran <= Rp18.750 ribu (biaya Rp18.800 ribu (maks Rp18.750 ribu)).",
+        "D": "Kombinasi 8 Meja Ganda dan 8 Meja Baris gugur karena syarat (3) anggaran <= Rp18.750 ribu (biaya Rp19.600 ribu (maks Rp18.750 ribu))."
+      },
+      "quickTrick": "Harga per komputer Meja Baris = Rp400 rb, Ganda = Rp425 rb, Tunggal = Rp450 rb. Dengan batas Meja Baris <= 8 (32 slot = Rp12.800 rb), 14 slot tersisa hanya cukup dibeli dengan 7 Meja Ganda (7×850 = Rp5.950 rb), karena menyertakan 2 Meja Tunggal langsung menambah Rp50 rb melewati anggaran.",
+      "commonMistakes": "Salah menghitung 50 ribu selisih antara 2 Meja Tunggal (Rp900 rb) dan 1 Meja Ganda (Rp850 rb).",
+      "studyMaterialTip": "Bandingkan harga ekuivalen per kursi (Rp400 rb vs Rp425 rb vs Rp450 rb) agar kombinasi termurah langsung terlihat."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-026",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Lini Produksi dan Tenaga Kerja",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Pabrik air minum mengoperasikan tiga jenis mesin pengemas untuk mencapai target produksi dengan jumlah operator terbatas:\n\nDengan ketentuan:\n(1) Total produksi minimal 3.400 botol/jam.\n(2) Kelebihan kapasitas produksi maksimal 200 botol/jam.\n(3) Jumlah operator yang bertugas maksimal 40 orang.\n(4) Ketiga tipe lini harus dioperasikan minimal 1 unit.\nKombinasi mesin yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Lini",
+        "Kapasitas/Jam",
+        "Kebutuhan Operator"
+      ],
+      "rows": [
+        [
+          "Lini-1",
+          "300 botol",
+          "4 operator"
+        ],
+        [
+          "Lini-2",
+          "500 botol",
+          "6 operator"
+        ],
+        [
+          "Lini-3",
+          "800 botol",
+          "9 operator"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Lini-1, 3 Lini-2, dan 2 Lini-3",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Lini-1, 3 Lini-2, dan 2 Lini-3 memenuhi seluruh syarat — produksi 3.400 btl/jam (min 3.400); kelebihan 0 btl/jam (maks 200); 40 operator (maks 40); komposisi (1, 3, 2) wajib >= 1 tiap tipe."
+      },
+      {
+        "key": "B",
+        "text": "1 Lini-1, 2 Lini-2, dan 3 Lini-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Lini-1, 2 Lini-2, dan 3 Lini-3 gagal memenuhi syarat (2) kelebihan <= 200 botol/jam (kelebihan 300 btl/jam (maks 200)) dan syarat (3) operator <= 40 orang (43 operator (maks 40))."
+      },
+      {
+        "key": "C",
+        "text": "1 Lini-1, 1 Lini-2, dan 3 Lini-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Lini-1, 1 Lini-2, dan 3 Lini-3 gagal memenuhi syarat (1) produksi >= 3.400 botol/jam (produksi 3.200 btl/jam (min 3.400))."
+      },
+      {
+        "key": "D",
+        "text": "2 Lini-1, 2 Lini-2, dan 2 Lini-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Lini-1, 2 Lini-2, dan 2 Lini-3 gagal memenuhi syarat (1) produksi >= 3.400 botol/jam (produksi 3.200 btl/jam (min 3.400))."
+      },
+      {
+        "key": "E",
+        "text": "2 Lini-2 dan 3 Lini-3",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Lini-2 dan 3 Lini-3 gagal memenuhi syarat (4) semua tipe lini >= 1 (komposisi (0, 2, 3) wajib >= 1 tiap tipe)."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Kombinasi di interval produksi [3.400, 3.600], batasan tenaga kerja <= 40 operator, dan tiap tipe >= 1.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Lini-1, 3 Lini-2, dan 2 Lini-3: produksi 3.400 btl/jam (min 3.400); kelebihan 0 btl/jam (maks 200); 40 operator (maks 40); komposisi (1, 3, 2) wajib >= 1 tiap tipe.",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Lini-1, 3 Lini-2, dan 2 Lini-3 memenuhi seluruh syarat secara bersamaan (produksi 3.400 btl/jam (min 3.400); kelebihan 0 btl/jam (maks 200); 40 operator (maks 40); komposisi (1, 3, 2) wajib >= 1 tiap tipe).",
+      "distractorAnalysis": {
+        "B": "Kombinasi 1 Lini-1, 2 Lini-2, dan 3 Lini-3 gugur karena syarat (2) kelebihan <= 200 botol/jam (kelebihan 300 btl/jam (maks 200)); syarat (3) operator <= 40 orang (43 operator (maks 40)).",
+        "C": "Kombinasi 1 Lini-1, 1 Lini-2, dan 3 Lini-3 gugur karena syarat (1) produksi >= 3.400 botol/jam (produksi 3.200 btl/jam (min 3.400)).",
+        "D": "Kombinasi 2 Lini-1, 2 Lini-2, dan 2 Lini-3 gugur karena syarat (1) produksi >= 3.400 botol/jam (produksi 3.200 btl/jam (min 3.400)).",
+        "E": "Kombinasi 2 Lini-2 dan 3 Lini-3 gugur karena syarat (4) semua tipe lini >= 1 (komposisi (0, 2, 3) wajib >= 1 tiap tipe)."
+      },
+      "quickTrick": "Opsi [0, 2, 3] gugur oleh syarat (4). Lini-1 paling boros operator (4 org per 300 btl), sehingga jumlah Lini-1 idealnya hanya 1 unit.",
+      "commonMistakes": "Tidak menyadari bahwa 0 Lini-1 + 2 Lini-2 + 3 Lini-3 melanggar syarat keterwakilan seluruh lini.",
+      "studyMaterialTip": "Sederhanakan produksi dengan membagi 100 (target 34–36 untuk 3a + 5b + 8c) agar hitungannya cepat."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-027",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Penataan Stan Pameran",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Panitia pameran UMKM menyewa area dengan total luas minimal 82 m² menggunakan tiga tipe stan dengan rincian tarif sewa berikut:\n\nDengan ketentuan:\n(1) Total luas seluruh stan minimal 82 m².\n(2) Anggaran sewa maksimal Rp25,5 juta.\n(3) Jumlah total stan paling banyak 8 unit.\n(4) Minimal harus tersedia 2 unit Stan Reguler.\nKombinasi stan yang memenuhi keempat ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Stan",
+        "Luas Stan",
+        "Biaya Sewa"
+      ],
+      "rows": [
+        [
+          "Stan Reguler",
+          "6 m²",
+          "Rp2,0 juta"
+        ],
+        [
+          "Stan Sudut",
+          "10 m²",
+          "Rp3,2 juta"
+        ],
+        [
+          "Stan Utama",
+          "16 m²",
+          "Rp4,8 juta"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "2 Stan Reguler, 2 Stan Sudut, dan 3 Stan Utama",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Stan Reguler, 2 Stan Sudut, dan 3 Stan Utama gagal memenuhi syarat (1) luas >= 82 m² (luas 80 m² (min 82))."
+      },
+      {
+        "key": "B",
+        "text": "3 Stan Reguler dan 4 Stan Utama",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 3 Stan Reguler dan 4 Stan Utama memenuhi seluruh syarat — luas 82 m² (min 82); biaya Rp25,2 juta (maks Rp25,5 juta); 7 stan (maks 8); Stan Reguler 3 unit (min 2)."
+      },
+      {
+        "key": "C",
+        "text": "2 Stan Reguler, 1 Stan Sudut, dan 4 Stan Utama",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Stan Reguler, 1 Stan Sudut, dan 4 Stan Utama gagal memenuhi syarat (2) biaya <= Rp25,5 juta (biaya Rp26,4 juta (maks Rp25,5 juta))."
+      },
+      {
+        "key": "D",
+        "text": "1 Stan Reguler, 3 Stan Sudut, dan 3 Stan Utama",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Stan Reguler, 3 Stan Sudut, dan 3 Stan Utama gagal memenuhi syarat (2) biaya <= Rp25,5 juta (biaya Rp26 juta (maks Rp25,5 juta)) dan syarat (4) Stan Reguler >= 2 (Stan Reguler 1 unit (min 2))."
+      },
+      {
+        "key": "E",
+        "text": "2 Stan Reguler, 4 Stan Sudut, dan 2 Stan Utama",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Stan Reguler, 4 Stan Sudut, dan 2 Stan Utama gagal memenuhi syarat (2) biaya <= Rp25,5 juta (biaya Rp26,4 juta (maks Rp25,5 juta))."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Optimasi empat syarat pada luas >= 82 m², biaya <= Rp25,5 juta, unit <= 8, dan Stan Reguler >= 2.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 3 Stan Reguler dan 4 Stan Utama: luas 82 m² (min 82); biaya Rp25,2 juta (maks Rp25,5 juta); 7 stan (maks 8); Stan Reguler 3 unit (min 2).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 3 Stan Reguler dan 4 Stan Utama memenuhi seluruh syarat secara bersamaan (luas 82 m² (min 82); biaya Rp25,2 juta (maks Rp25,5 juta); 7 stan (maks 8); Stan Reguler 3 unit (min 2)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 2 Stan Reguler, 2 Stan Sudut, dan 3 Stan Utama gugur karena syarat (1) luas >= 82 m² (luas 80 m² (min 82)).",
+        "C": "Kombinasi 2 Stan Reguler, 1 Stan Sudut, dan 4 Stan Utama gugur karena syarat (2) biaya <= Rp25,5 juta (biaya Rp26,4 juta (maks Rp25,5 juta)).",
+        "D": "Kombinasi 1 Stan Reguler, 3 Stan Sudut, dan 3 Stan Utama gugur karena syarat (2) biaya <= Rp25,5 juta (biaya Rp26 juta (maks Rp25,5 juta)); syarat (4) Stan Reguler >= 2 (Stan Reguler 1 unit (min 2)).",
+        "E": "Kombinasi 2 Stan Reguler, 4 Stan Sudut, dan 2 Stan Utama gugur karena syarat (2) biaya <= Rp25,5 juta (biaya Rp26,4 juta (maks Rp25,5 juta))."
+      },
+      "quickTrick": "Stan Utama adalah Rp0,30 jt/m² (16 m² seharga Rp4,8 jt), jauh lebih murah daripada Sudut (Rp0,32 jt/m²) dan Reguler (Rp0,333 jt/m²). Karena itu komposisi harus memaksimalkan Stan Utama (4 unit) dan nol Stan Sudut agar biaya masih muat Rp25,5 juta.",
+      "commonMistakes": "Melewatkan pembengkakan anggaran ke Rp26,0–26,4 juta pada opsi dengan Stan Sudut.",
+      "studyMaterialTip": "Hitung biaya per meter persegi setiap tipe; saat anggaran ketat, tipe dengan rasio biaya terkecil harus mendominasi."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-028",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Armada Angkut Sampah",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Dinas kebersihan kota menjadwalkan pengangkutan 31,5 ton sampah harian dengan tiga jenis armada dan biaya operasional berikut:\n\nDengan ketentuan:\n(1) Seluruh 31,5 ton sampah harus terangkut.\n(2) Kelebihan kapasitas angkut maksimal 1,5 ton.\n(3) Total biaya harian maksimal Rp4.650 ribu.\n(4) Jumlah kendaraan maksimal 7 unit.\nKombinasi armada yang memenuhi keempat ketentuan tersebut adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Armada",
+        "Kapasitas",
+        "Biaya Harian"
+      ],
+      "rows": [
+        [
+          "Gerobak Motor",
+          "1,5 ton",
+          "Rp250 ribu"
+        ],
+        [
+          "Truk Engkel",
+          "4,0 ton",
+          "Rp600 ribu"
+        ],
+        [
+          "Dump Truck",
+          "7,0 ton",
+          "Rp1.000 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Gerobak Motor, 3 Truk Engkel, dan 2 Dump Truck",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Gerobak Motor, 3 Truk Engkel, dan 2 Dump Truck gagal memenuhi syarat (1) kapasitas >= 31,5 ton (kapasitas 27,5 ton (min 31,5))."
+      },
+      {
+        "key": "B",
+        "text": "2 Gerobak Motor, 2 Truk Engkel, dan 3 Dump Truck",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Gerobak Motor, 2 Truk Engkel, dan 3 Dump Truck gagal memenuhi syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.700 ribu (maks Rp4.650 ribu))."
+      },
+      {
+        "key": "C",
+        "text": "1 Gerobak Motor, 4 Truk Engkel, dan 2 Dump Truck",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 1 Gerobak Motor, 4 Truk Engkel, dan 2 Dump Truck memenuhi seluruh syarat — kapasitas 31,5 ton (min 31,5); kelebihan 0,0 ton (maks 1,5); biaya Rp4.650 ribu (maks Rp4.650 ribu); 7 unit (maks 7)."
+      },
+      {
+        "key": "D",
+        "text": "3 Truk Engkel dan 3 Dump Truck",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Truk Engkel dan 3 Dump Truck gagal memenuhi syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.800 ribu (maks Rp4.650 ribu))."
+      },
+      {
+        "key": "E",
+        "text": "1 Gerobak Motor, 1 Truk Engkel, dan 4 Dump Truck",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Gerobak Motor, 1 Truk Engkel, dan 4 Dump Truck gagal memenuhi syarat (2) kelebihan <= 1,5 ton (kelebihan 2,0 ton (maks 1,5)) dan syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.850 ribu (maks Rp4.650 ribu))."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Evaluasi 4 kendala pada data pecahan (1,5 ton & 31,5 ton): interval [31,5; 33,0] ton, biaya <= Rp4.650 ribu, unit <= 7.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 1 Gerobak Motor, 4 Truk Engkel, dan 2 Dump Truck: kapasitas 31,5 ton (min 31,5); kelebihan 0,0 ton (maks 1,5); biaya Rp4.650 ribu (maks Rp4.650 ribu); 7 unit (maks 7).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 1 Gerobak Motor, 4 Truk Engkel, dan 2 Dump Truck memenuhi seluruh syarat secara bersamaan (kapasitas 31,5 ton (min 31,5); kelebihan 0,0 ton (maks 1,5); biaya Rp4.650 ribu (maks Rp4.650 ribu); 7 unit (maks 7)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Gerobak Motor, 3 Truk Engkel, dan 2 Dump Truck gugur karena syarat (1) kapasitas >= 31,5 ton (kapasitas 27,5 ton (min 31,5)).",
+        "B": "Kombinasi 2 Gerobak Motor, 2 Truk Engkel, dan 3 Dump Truck gugur karena syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.700 ribu (maks Rp4.650 ribu)).",
+        "D": "Kombinasi 3 Truk Engkel dan 3 Dump Truck gugur karena syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.800 ribu (maks Rp4.650 ribu)).",
+        "E": "Kombinasi 1 Gerobak Motor, 1 Truk Engkel, dan 4 Dump Truck gugur karena syarat (2) kelebihan <= 1,5 ton (kelebihan 2,0 ton (maks 1,5)); syarat (3) biaya <= Rp4.650 ribu (biaya Rp4.850 ribu (maks Rp4.650 ribu))."
+      },
+      "quickTrick": "Karena target berakhir ,5 ton dan hanya Gerobak Motor kelipatan 1,5 ton, jumlah Gerobak Motor yang menghasilkan tepat 31,5 ton harus ganjil (1 atau 3); 2 Gerobak Motor menghasilkan bilangan bulat 32 ton namun biayanya Rp4.700 ribu (melampaui Rp50 ribu).",
+      "commonMistakes": "Memilih 2 Gerobak Motor + 2 Truk Engkel + 3 Dump Truck karena kapasitasnya 32 ton, tanpa menghitung biayanya mencapai Rp4.700 ribu.",
+      "studyMaterialTip": "Perhatikan tanda koma (,5) pada angka target karena langsung membatasi paritas unit terkecil."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-029",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Alokasi Kamar Diklat",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Panitia diklat memesan kamar penginapan untuk 53 peserta dengan tarif per malam sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 53 peserta memperoleh tempat tidur.\n(2) Tempat tidur kosong paling banyak 1 buah.\n(3) Total biaya sewa per malam maksimal Rp12.400 ribu.\n(4) Jumlah total kamar maksimal 16 kamar, dengan ketiga tipe kamar masing-masing minimal 1 unit.\nKombinasi kamar yang memenuhi seluruh ketentuan adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Kamar",
+        "Kapasitas",
+        "Tarif per Malam"
+      ],
+      "rows": [
+        [
+          "Kamar Twin",
+          "2 orang",
+          "Rp500 ribu"
+        ],
+        [
+          "Kamar Triple",
+          "3 orang",
+          "Rp720 ribu"
+        ],
+        [
+          "Kamar Quad",
+          "4 orang",
+          "Rp920 ribu"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Kamar Twin, 3 Kamar Triple, dan 11 Kamar Quad",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Kamar Twin, 3 Kamar Triple, dan 11 Kamar Quad gagal memenuhi syarat (2) tempat tidur kosong <= 1 (kosong 2 (maks 1)) dan syarat (3) biaya <= Rp12.400 ribu (biaya Rp12.780 ribu (maks Rp12.400 ribu))."
+      },
+      {
+        "key": "B",
+        "text": "3 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad gagal memenuhi syarat (2) tempat tidur kosong <= 1 (kosong 2 (maks 1)) dan syarat (3) biaya <= Rp12.400 ribu (biaya Rp12.860 ribu (maks Rp12.400 ribu))."
+      },
+      {
+        "key": "C",
+        "text": "3 Kamar Triple dan 11 Kamar Quad",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Kamar Triple dan 11 Kamar Quad gagal memenuhi syarat (4) total kamar <= 16 & semua tipe >= 1 (14 kamar (maks 16), komposisi (0, 3, 11))."
+      },
+      {
+        "key": "D",
+        "text": "2 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad memenuhi seluruh syarat — kapasitas 53 orang (min 53); kosong 0 (maks 1); biaya Rp12.360 ribu (maks Rp12.400 ribu); 15 kamar (maks 16), komposisi (2, 3, 10)."
+      },
+      {
+        "key": "E",
+        "text": "2 Kamar Twin, 2 Kamar Triple, dan 10 Kamar Quad",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Kamar Twin, 2 Kamar Triple, dan 10 Kamar Quad gagal memenuhi syarat (1) kapasitas >= 53 (kapasitas 50 orang (min 53))."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Kapasitas [53, 54], anggaran <= Rp12.400 ribu, total kamar <= 16, dan semua tipe >= 1.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad: kapasitas 53 orang (min 53); kosong 0 (maks 1); biaya Rp12.360 ribu (maks Rp12.400 ribu); 15 kamar (maks 16), komposisi (2, 3, 10).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad memenuhi seluruh syarat secara bersamaan (kapasitas 53 orang (min 53); kosong 0 (maks 1); biaya Rp12.360 ribu (maks Rp12.400 ribu); 15 kamar (maks 16), komposisi (2, 3, 10)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 1 Kamar Twin, 3 Kamar Triple, dan 11 Kamar Quad gugur karena syarat (2) tempat tidur kosong <= 1 (kosong 2 (maks 1)); syarat (3) biaya <= Rp12.400 ribu (biaya Rp12.780 ribu (maks Rp12.400 ribu)).",
+        "B": "Kombinasi 3 Kamar Twin, 3 Kamar Triple, dan 10 Kamar Quad gugur karena syarat (2) tempat tidur kosong <= 1 (kosong 2 (maks 1)); syarat (3) biaya <= Rp12.400 ribu (biaya Rp12.860 ribu (maks Rp12.400 ribu)).",
+        "C": "Kombinasi 3 Kamar Triple dan 11 Kamar Quad gugur karena syarat (4) total kamar <= 16 & semua tipe >= 1 (14 kamar (maks 16), komposisi (0, 3, 11)).",
+        "E": "Kombinasi 2 Kamar Twin, 2 Kamar Triple, dan 10 Kamar Quad gugur karena syarat (1) kapasitas >= 53 (kapasitas 50 orang (min 53))."
+      },
+      "quickTrick": "Syarat (4) langsung mencoret opsi tanpa Kamar Twin, lalu batas maksimal 54 tempat tidur langsung menyisihkan kombinasi yang berlebih 2 tempat tidur.",
+      "commonMistakes": "Menggunakan 11 Kamar Quad yang cepat mendorong total tempat tidur melewati batas 54 atau salah menjumlahkan tarif ratusan ribu.",
+      "studyMaterialTip": "Urutkan pengecekan dari jumlah unit & syarat kualitatif -> kapasitas [53, 54] -> barulah biaya total."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KOMB-030",
+    "subject": "TIU",
+    "topic": "Analitis",
+    "topicSlug": "analitis",
+    "subtopic": "Kombinasi Keputusan Bertabel: Ruang Ujian dan Pengawas",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Panitia ujian seleksi menampung 285 peserta ke dalam tiga tipe ruangan dengan kebutuhan jumlah pengawas per ruangan sebagai berikut:\n\nDengan ketentuan:\n(1) Seluruh 285 peserta mendapat tempat duduk.\n(2) Kursi kosong dari seluruh ruangan paling banyak 15 kursi.\n(3) Jumlah pengawas yang tersedia maksimal 25 orang.\n(4) Jumlah ruangan yang dipakai paling banyak 8 ruangan.\nKombinasi ruangan yang memenuhi seluruh ketentuan panitia adalah...",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Ruangan",
+        "Kapasitas",
+        "Kebutuhan Pengawas"
+      ],
+      "rows": [
+        [
+          "Ruang Kelas",
+          "20 peserta",
+          "2 pengawas"
+        ],
+        [
+          "Aula Kecil",
+          "35 peserta",
+          "3 pengawas"
+        ],
+        [
+          "Auditorium",
+          "60 peserta",
+          "5 pengawas"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "3 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 3 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium gagal memenuhi syarat (2) kursi kosong <= 15 (kursi kosong 25 (maks 15)) dan syarat (3) pengawas <= 25 orang (27 pengawas (maks 25))."
+      },
+      {
+        "key": "B",
+        "text": "1 Ruang Kelas, 4 Aula Kecil, dan 3 Auditorium",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 1 Ruang Kelas, 4 Aula Kecil, dan 3 Auditorium gagal memenuhi syarat (2) kursi kosong <= 15 (kursi kosong 55 (maks 15)) dan syarat (3) pengawas <= 25 orang (29 pengawas (maks 25))."
+      },
+      {
+        "key": "C",
+        "text": "4 Ruang Kelas, 1 Aula Kecil, dan 3 Auditorium",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4 Ruang Kelas, 1 Aula Kecil, dan 3 Auditorium gagal memenuhi syarat (3) pengawas <= 25 orang (26 pengawas (maks 25))."
+      },
+      {
+        "key": "D",
+        "text": "2 Ruang Kelas, 5 Aula Kecil, dan 1 Auditorium",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2 Ruang Kelas, 5 Aula Kecil, dan 1 Auditorium gagal memenuhi syarat (1) kapasitas >= 285 (kapasitas 275 kursi (min 285))."
+      },
+      {
+        "key": "E",
+        "text": "2 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 2 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium memenuhi seluruh syarat — kapasitas 290 kursi (min 285); kursi kosong 5 (maks 15); 25 pengawas (maks 25); 7 ruang (maks 8)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Empat batasan serentak: kapasitas [285, 300], pengawas <= 25, dan ruangan <= 8.",
+      "stepByStep": [
+        "Catat nilai tiap tipe dari tabel dan tuliskan seluruh pertidaksamaan atau syarat batasan.",
+        "Saring opsi dari syarat yang paling cepat dihitung terlebih dahulu (misal batas jumlah unit atau jenis wajib), lalu hitung total kapasitas/biaya.",
+        "Uji 2 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium: kapasitas 290 kursi (min 285); kursi kosong 5 (maks 15); 25 pengawas (maks 25); 7 ruang (maks 8).",
+        "Pastikan seluruh opsi lain melanggar minimal satu ketentuan sehingga pilihan benar bersifat tunggal."
+      ],
+      "correctReason": "Kombinasi 2 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium memenuhi seluruh syarat secara bersamaan (kapasitas 290 kursi (min 285); kursi kosong 5 (maks 15); 25 pengawas (maks 25); 7 ruang (maks 8)).",
+      "distractorAnalysis": {
+        "A": "Kombinasi 3 Ruang Kelas, 2 Aula Kecil, dan 3 Auditorium gugur karena syarat (2) kursi kosong <= 15 (kursi kosong 25 (maks 15)); syarat (3) pengawas <= 25 orang (27 pengawas (maks 25)).",
+        "B": "Kombinasi 1 Ruang Kelas, 4 Aula Kecil, dan 3 Auditorium gugur karena syarat (2) kursi kosong <= 15 (kursi kosong 55 (maks 15)); syarat (3) pengawas <= 25 orang (29 pengawas (maks 25)).",
+        "C": "Kombinasi 4 Ruang Kelas, 1 Aula Kecil, dan 3 Auditorium gugur karena syarat (3) pengawas <= 25 orang (26 pengawas (maks 25)).",
+        "D": "Kombinasi 2 Ruang Kelas, 5 Aula Kecil, dan 1 Auditorium gugur karena syarat (1) kapasitas >= 285 (kapasitas 275 kursi (min 285))."
+      },
+      "quickTrick": "Rasio peserta per pengawas adalah Auditorium = 12, Aula Kecil = 11,67, dan Ruang Kelas = 10. Karena 285 / 25 = 11,4 peserta per pengawas, kombinasi yang memakai terlalu banyak Ruang Kelas (seperti 4 Ruang Kelas + 1 Aula + 3 Auditorium) pasti kekurangan pengawas.",
+      "commonMistakes": "Mengira 4 Ruang Kelas + 1 Aula Kecil + 3 Auditorium memenuhi syarat karena total 295 kursi masih dalam batas, padahal pengawasnya 26 orang (> 25).",
+      "studyMaterialTip": "Gunakan nilai ambang rata-rata (285/25 = 11,4 peserta/pengawas) untuk melihat cepat opsi mana yang memakai terlalu banyak ruangan ber-rasio rendah."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Kemampuan Verbal Analitis (Evaluasi Kombinasi & Batasan)",
+        "source": "PermenPAN-RB / Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

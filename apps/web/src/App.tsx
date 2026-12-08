@@ -12,6 +12,7 @@ import {
   FaqPage,
   FeaturesPage,
   KeketatanPage,
+  KisiKisiPage,
   LandingPage,
   PrivacyPage,
   RefundPolicyPage,
@@ -220,6 +221,7 @@ function AppRoutes() {
               {/* Public */}
               <Route path="/" element={<LandingPage />} />
               <Route path="/features" element={<FeaturesPage />} />
+              <Route path="/kisi-kisi" element={<KisiKisiPage />} />
               <Route path="/timeline" element={<TimelinePage />} />
               <Route path="/keketatan" element={<KeketatanPage />} />
               <Route path="/about" element={<AboutPage />} />

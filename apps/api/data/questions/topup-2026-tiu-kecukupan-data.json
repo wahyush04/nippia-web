@@ -1,0 +1,3346 @@
+[
+  {
+    "id": "TIU-KD-001",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Sistem Persamaan Linear",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Diketahui variabel x dan y merupakan bilangan real yang memenuhi persamaan x + y = 7. Berapakah nilai dari 2x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Diketahui x − y = 1\n(2) Diketahui 2x − y = 5",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja juga cukup menentukan (x, y) secara tunggal."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja juga cukup menentukan (x, y) secara tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu menggabungkan (1) dan (2) karena masing-masing persamaan bersifat independen dari x + y = 7."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan x + y = 7, pernyataan (1) menghasilkan x = 4, y = 3 (2x + y = 11), dan pernyataan (2) saja juga menghasilkan x = 4, y = 3 (2x + y = 11). Jadi salah satu saja sudah cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai 2x + y dapat ditentukan secara pasti sebesar 11."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1) saja bersama x + y = 7: jumlahkan keduanya → 2x = 8 → x = 4, y = 3 → 2x + y = 11 (CUKUP).",
+        "Uji (2) saja bersama x + y = 7: jumlahkan keduanya → 3x = 12 → x = 4, y = 3 → 2x + y = 11 (CUKUP).",
+        "Karena (1) saja cukup dan (2) saja cukup, jawabannya D."
+      ],
+      "correctReason": "Tepat: dengan x + y = 7, pernyataan (1) menghasilkan x = 4, y = 3 (2x + y = 11), dan pernyataan (2) saja juga menghasilkan x = 4, y = 3 (2x + y = 11). Jadi salah satu saja sudah cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) saja juga cukup menentukan (x, y) secara tunggal.",
+        "B": "Keliru: pernyataan (1) saja juga cukup menentukan (x, y) secara tunggal.",
+        "C": "Keliru: tidak perlu menggabungkan (1) dan (2) karena masing-masing persamaan bersifat independen dari x + y = 7.",
+        "E": "Keliru: nilai 2x + y dapat ditentukan secara pasti sebesar 11."
+      },
+      "quickTrick": "Cek determinan / kelipatan koefisien: selama persamaan baru bukan kelipatan x + y = 7, ia membentuk 2 persamaan unik untuk 2 variabel → cukup!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-002",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Persamaan Ekuivalen (Dependen)",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Variabel x dan y merupakan bilangan real yang memenuhi persamaan 2x + 3y = 12. Berapakah nilai x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 4x + 6y = 24\n(2) x = 6 − (3/2)y",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 4x + 6y = 24 hanyalah kelipatan 2 dari 2x + 3y = 12 sehingga tidak menambah informasi baru."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: x = 6 − (3/2)y adalah penyusunan ulang aljabar dari 2x + 3y = 12."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: meski digabung, ketiganya identik sehingga tetap menyisakan tak hingga pasangan (x, y)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: baik (1) maupun (2) bukan persamaan independen."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: baik (1) maupun (2) ekuivalen dengan 2x + 3y = 12. Nilai x + y masih beragam (mis. jika x=6, y=0 → x+y=6; jika x=0, y=4 → x+y=4). Keduanya tidak cukup."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): bagi 4x + 6y = 24 dengan 2 → 2x + 3y = 12 (identik dengan persamaan awal → TIDAK CUKUP).",
+        "Uji (2): kalikan x = 6 − (3/2)y dengan 2 → 2x = 12 − 3y → 2x + 3y = 12 (juga identik → TIDAK CUKUP).",
+        "Gabungan (1) & (2) tetap menghasilkan satu persamaan yang sama → tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: baik (1) maupun (2) ekuivalen dengan 2x + 3y = 12. Nilai x + y masih beragam (mis. jika x=6, y=0 → x+y=6; jika x=0, y=4 → x+y=4). Keduanya tidak cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: 4x + 6y = 24 hanyalah kelipatan 2 dari 2x + 3y = 12 sehingga tidak menambah informasi baru.",
+        "B": "Keliru: x = 6 − (3/2)y adalah penyusunan ulang aljabar dari 2x + 3y = 12.",
+        "C": "Keliru: meski digabung, ketiganya identik sehingga tetap menyisakan tak hingga pasangan (x, y).",
+        "D": "Keliru: baik (1) maupun (2) bukan persamaan independen."
+      },
+      "quickTrick": "Waspadai jebakan persamaan kelipatan atau pindah ruas! Sederhanakan dulu (1) dan (2) sebelum menyimpulkan cukup.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-003",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Laju Kerja Pompa",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah tangki air sedang dikosongkan menggunakan beberapa pompa air berkemampuan identik. Jika jumlah pompa ditambah 5 unit, apakah waktu pengosongan tangki menjadi kurang dari 6 jam?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 15 pompa dapat mengosongkan tangki penuh dalam waktu 8 jam.\n(2) Volume air yang terdapat di dalam tangki adalah 24.000 liter.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), beban = 15 × 8 = 120 pompa-jam. Tambah 5 menjadi 20 pompa → waktu = 120 ÷ 20 = 6 jam (pasti TIDAK kurang dari 6 jam). Sedangkan (2) tanpa debit tiap pompa tidak memberi informasi waktu."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: mengetahui volume 24.000 liter tanpa kecepatan sedot pompa tidak menentukan lama pengosongan."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) sudah berdiri sendiri menjawab \"tidak\" secara pasti tanpa butuh volume."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) cukup memberi jawaban pasti."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 15 pompa → 8 jam (beban = 120). Dengan +5 pompa = 20 pompa → waktu = 120 ÷ 20 = 6 jam. Karena \"kurang dari 6 jam\" berarti < 6, jawabannya pasti TIDAK (CUKUP).",
+        "Uji (2): 24.000 liter tanpa debit per pompa dan jumlah pompa awal tidak menentukan durasi (TIDAK CUKUP).",
+        "Maka (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), beban = 15 × 8 = 120 pompa-jam. Tambah 5 menjadi 20 pompa → waktu = 120 ÷ 20 = 6 jam (pasti TIDAK kurang dari 6 jam). Sedangkan (2) tanpa debit tiap pompa tidak memberi informasi waktu.",
+      "distractorAnalysis": {
+        "B": "Keliru: mengetahui volume 24.000 liter tanpa kecepatan sedot pompa tidak menentukan lama pengosongan.",
+        "C": "Keliru: pernyataan (1) sudah berdiri sendiri menjawab \"tidak\" secara pasti tanpa butuh volume.",
+        "D": "Keliru: pernyataan (2) tidak cukup.",
+        "E": "Keliru: pernyataan (1) cukup memberi jawaban pasti."
+      },
+      "quickTrick": "Ingat dalam Kecukupan Data, jawaban pasti \"Tidak\" (6 jam tidak < 6 jam) juga bernilai CUKUP!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-004",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Aritmetika Sosial",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah toko memberikan potongan harga tetap sebesar p% dari harga label untuk sebuah printer. Berapakah harga bersih yang harus dibayar pembeli?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Harga label printer sebelum diskon adalah Rp2.000.000.\n(2) Pembeli hemat Rp400.000 yang setara dengan 20% dari harga label.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa tahu persentase diskon p%, harga bersih belum dapat ditentukan."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (2), 20% harga label = Rp400.000 → harga label = 5 × Rp400.000 = Rp2.000.000 → harga bersih = Rp2.000.000 − Rp400.000 = Rp1.600.000. Jadi (2) saja cukup!"
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu (1) karena harga label sudah terhitung dari (2)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja tidak cukup karena p% belum diketahui."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja sudah cukup menentukan Rp1.600.000."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): hanya diketahui harga label = Rp2.000.000, p% bebas → TIDAK CUKUP.",
+        "Uji (2): 20% × Harga Label = Rp400.000 → Harga Label = Rp2.000.000 → Harga Bersih = Rp1.600.000 (CUKUP).",
+        "Maka pernyataan (2) saja cukup (B)."
+      ],
+      "correctReason": "Tepat: dari (2), 20% harga label = Rp400.000 → harga label = 5 × Rp400.000 = Rp2.000.000 → harga bersih = Rp2.000.000 − Rp400.000 = Rp1.600.000. Jadi (2) saja cukup!",
+      "distractorAnalysis": {
+        "A": "Keliru: tanpa tahu persentase diskon p%, harga bersih belum dapat ditentukan.",
+        "C": "Keliru: tidak perlu (1) karena harga label sudah terhitung dari (2).",
+        "D": "Keliru: (1) saja tidak cukup karena p% belum diketahui.",
+        "E": "Keliru: pernyataan (2) saja sudah cukup menentukan Rp1.600.000."
+      },
+      "quickTrick": "Jika nominal diskon sekaligus persentasenya diketahui di satu pernyataan, harga awal dan harga akhir otomatis terkunci.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-005",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Sifat Bilangan Bulat",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Apakah bilangan bulat n lebih besar daripada 15?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) n merupakan bilangan ganjil kelipatan 3 di antara 10 dan 25.\n(2) Jika dibagi 4, n bersisa 1 dan bernilai kurang dari 28.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (1), n ∈ {15, 21}. Jika n = 15 maka n TIDAK > 15; jika n = 21 maka n > 15."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (2), n ∈ {..., 9, 13, 17, 21, 25} sehingga masih bisa ≤ 15 atau > 15."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: irisan antara {15, 21} dan bilangan bersisa 1 saat dibagi 4 (< 28) adalah satu-satunya bilangan n = 21 (karena 15 mod 4 = 3, sedangkan 21 mod 4 = 1). Pasti n > 15!"
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: satu pernyataan saja masih menyisakan nilai ≤ 15 dan > 15."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: irisan (1) dan (2) mengunci tunggal n = 21."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): ganjil kelipatan 3 antara 10 dan 25 adalah {15, 21}. Karena 15 tidak > 15 sedangkan 21 > 15 → TIDAK CUKUP.",
+        "Uji (2): bersisa 1 dibagi 4 (< 28) memuat {1, 5, 9, 13, 17, 21, 25} → TIDAK CUKUP.",
+        "Gabung (1) + (2): cek 15 ÷ 4 sisa 3 (gugur), 21 ÷ 4 sisa 1 (memenuhi) → n = 21 > 15 pasti Ya (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: irisan antara {15, 21} dan bilangan bersisa 1 saat dibagi 4 (< 28) adalah satu-satunya bilangan n = 21 (karena 15 mod 4 = 3, sedangkan 21 mod 4 = 1). Pasti n > 15!",
+      "distractorAnalysis": {
+        "A": "Keliru: dari (1), n ∈ {15, 21}. Jika n = 15 maka n TIDAK > 15; jika n = 21 maka n > 15.",
+        "B": "Keliru: dari (2), n ∈ {..., 9, 13, 17, 21, 25} sehingga masih bisa ≤ 15 atau > 15.",
+        "D": "Keliru: satu pernyataan saja masih menyisakan nilai ≤ 15 dan > 15.",
+        "E": "Keliru: irisan (1) dan (2) mengunci tunggal n = 21."
+      },
+      "quickTrick": "Uji elemen kecil himpunan (1) terhadap syarat sisa pembagian di (2): hanya 21 yang tersisa!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-006",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Persamaan Kuadrat & Akar",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Diketahui x adalah bilangan real. Berapakah nilai tunggal dari x + 4?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) (x − 3)² = 0\n(2) x² − 9 = 0",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), (x − 3)² = 0 hanya memiliki satu solusi x = 3 → x + 4 = 7. Sedangkan (2) menghasilkan dua nilai x = 3 (x + 4 = 7) atau x = −3 (x + 4 = 1)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: x² − 9 = 0 memberi dua solusi berbeda (x = 3 dan x = −3)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja sudah mengunci x = 3 secara tunggal."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak menghasilkan nilai tunggal."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): (x − 3)² = 0 → x − 3 = 0 → x = 3 tunggal → x + 4 = 7 (CUKUP).",
+        "Uji (2): x² = 9 → x = 3 atau x = −3 → x + 4 bisa 7 atau 1 (TIDAK CUKUP).",
+        "Maka (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), (x − 3)² = 0 hanya memiliki satu solusi x = 3 → x + 4 = 7. Sedangkan (2) menghasilkan dua nilai x = 3 (x + 4 = 7) atau x = −3 (x + 4 = 1).",
+      "distractorAnalysis": {
+        "B": "Keliru: x² − 9 = 0 memberi dua solusi berbeda (x = 3 dan x = −3).",
+        "C": "Keliru: pernyataan (1) saja sudah mengunci x = 3 secara tunggal.",
+        "D": "Keliru: pernyataan (2) tidak menghasilkan nilai tunggal.",
+        "E": "Keliru: pernyataan (1) cukup."
+      },
+      "quickTrick": "Kuadrat sempurna = 0 menghasilkan tepat 1 akar tunggal; sedangkan x² = k (k > 0) selalu punya dua akar (+ dan −).",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-007",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Identitas Aljabar",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Jika a dan b bilangan real positif yang memenuhi a − b = 4, berapakah nilai dari a + b?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 2a − 2b = 8\n(2) a² − b² = 48",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 2a − 2b = 8 hanyalah kelipatan 2 dari a − b = 4."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: a² − b² = (a + b)(a − b) → 48 = (a + b)(4) → a + b = 12 tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) saja bersama premis awal sudah cukup."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) ekuivalen dengan informasi soal."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) cukup menentukan a + b = 12."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 2a − 2b = 8 jika dibagi 2 menjadi a − b = 4 (identik dengan premis → TIDAK CUKUP).",
+        "Uji (2): faktorkan a² − b² = (a + b)(a − b) = 48. Substitusi a − b = 4 → 4(a + b) = 48 → a + b = 12 (CUKUP).",
+        "Maka (2) saja cukup (B)."
+      ],
+      "correctReason": "Tepat: a² − b² = (a + b)(a − b) → 48 = (a + b)(4) → a + b = 12 tunggal.",
+      "distractorAnalysis": {
+        "A": "Keliru: 2a − 2b = 8 hanyalah kelipatan 2 dari a − b = 4.",
+        "C": "Keliru: (2) saja bersama premis awal sudah cukup.",
+        "D": "Keliru: (1) ekuivalen dengan informasi soal.",
+        "E": "Keliru: (2) cukup menentukan a + b = 12."
+      },
+      "quickTrick": "Ingat a² − b² = (a + b)(a − b)! Begitu selisih (a − b) diketahui, mengetahui selisih kuadrat langsung mengunci (a + b).",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-008",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Geometri Persegi Panjang",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah aula berbentuk persegi panjang dengan panjang p meter dan lebar l meter. Berapakah luas lantai aula tersebut?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Keliling lantai aula adalah 56 meter.\n(2) Selisih panjang dan lebar lantai aula adalah 8 meter.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (1), p + l = 28 memiliki banyak kemungkinan (mis. 20×8 = 160 m² atau 18×10 = 180 m²)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (2), p − l = 8 tanpa batas keliling/sisi bisa menghasilkan tak hingga ukuran."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan p + l = 28 dan p − l = 8 menghasilkan p = 18 m dan l = 10 m, sehingga luas = 180 m² tunggal."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing pernyataan saja menyisakan banyak ukuran berbeda."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan (1) dan (2) mengunci panjang & lebar secara unik."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 2(p + l) = 56 → p + l = 28 (luas bervariasi: 20×8 = 160 atau 15×13 = 195 → TIDAK CUKUP).",
+        "Uji (2): p − l = 8 (mis. 10×2 = 20 atau 12×4 = 48 → TIDAK CUKUP).",
+        "Gabung (1) + (2): p + l = 28 dan p − l = 8 → p = 18, l = 10 → Luas = 180 m² (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: gabungan p + l = 28 dan p − l = 8 menghasilkan p = 18 m dan l = 10 m, sehingga luas = 180 m² tunggal.",
+      "distractorAnalysis": {
+        "A": "Keliru: dari (1), p + l = 28 memiliki banyak kemungkinan (mis. 20×8 = 160 m² atau 18×10 = 180 m²).",
+        "B": "Keliru: dari (2), p − l = 8 tanpa batas keliling/sisi bisa menghasilkan tak hingga ukuran.",
+        "D": "Keliru: masing-masing pernyataan saja menyisakan banyak ukuran berbeda.",
+        "E": "Keliru: gabungan (1) dan (2) mengunci panjang & lebar secara unik."
+      },
+      "quickTrick": "Dua ukuran (p dan l) membutuhkan dua hubungan independen: jumlah (keliling) + selisih.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-009",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Rata-Rata Nilai",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Nilai rata-rata ujian TIU dari 20 peserta adalah 78. Lima peserta baru kemudian mengikuti ujian susulan dan nilainya digabungkan. Berapakah rata-rata nilai keseluruhan 25 peserta sekarang?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah nilai kelima peserta susulan adalah 415.\n(2) Rata-rata nilai kelima peserta susulan adalah 83.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) juga langsung memberi jumlah nilai 5 × 83 = 415."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) juga langsung memberi jumlah nilai 415."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu keduanya karena (1) dan (2) memberi nilai informasi yang sama."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1) jumlah total = 20(78) + 415 = 1.975 → rata-rata = 79. Dari (2), jumlah 5 peserta = 5 × 83 = 415 → rata-rata juga 79. Salah satu saja cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing cukup menghasilkan rata-rata 79."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Jumlah awal 20 peserta = 20 × 78 = 1.560.",
+        "Uji (1): total 25 peserta = 1.560 + 415 = 1.975 → rata-rata = 1.975 ÷ 25 = 79 (CUKUP).",
+        "Uji (2): jumlah 5 peserta susulan = 5 × 83 = 415 → rata-rata total juga = 79 (CUKUP).",
+        "Jadi salah satu pernyataan saja cukup (D)."
+      ],
+      "correctReason": "Tepat: dari (1) jumlah total = 20(78) + 415 = 1.975 → rata-rata = 79. Dari (2), jumlah 5 peserta = 5 × 83 = 415 → rata-rata juga 79. Salah satu saja cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) juga langsung memberi jumlah nilai 5 × 83 = 415.",
+        "B": "Keliru: pernyataan (1) juga langsung memberi jumlah nilai 415.",
+        "C": "Keliru: tidak perlu keduanya karena (1) dan (2) memberi nilai informasi yang sama.",
+        "E": "Keliru: masing-masing cukup menghasilkan rata-rata 79."
+      },
+      "quickTrick": "Jumlah = Banyak data × Rata-rata; mengetahui jumlah kelompok susulan setara dengan mengetahui rata-rata kelompok susulan.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-010",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Tanda Bilangan & Pangkat",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Apakah x + y > 0 untuk bilangan real x dan y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) x² = 16\n(2) y² = 9",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: x bisa +4 atau −4, dan y belum diketahui."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: y bisa +3 atau −3, dan x belum diketahui."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: meski digabung, x ∈ {−4, 4} dan y ∈ {−3, 3}. Jika x = 4, y = 3 → x + y = 7 > 0; jika x = −4, y = 3 → x + y = −1 < 0."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanda x dan y tidak terkunci."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan (1) dan (2) menghasilkan x = ±4 dan y = ±3 sehingga x + y bisa positif (+7 atau +1) maupun negatif (−7 atau −1)."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): x = ±4, y bebas → TIDAK CUKUP.",
+        "Uji (2): y = ±3, x bebas → TIDAK CUKUP.",
+        "Gabung (1) + (2): jika x = 4, y = 3 → x + y = 7 (> 0); jika x = −4, y = 3 → x + y = −1 (< 0). Tetap tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: gabungan (1) dan (2) menghasilkan x = ±4 dan y = ±3 sehingga x + y bisa positif (+7 atau +1) maupun negatif (−7 atau −1).",
+      "distractorAnalysis": {
+        "A": "Keliru: x bisa +4 atau −4, dan y belum diketahui.",
+        "B": "Keliru: y bisa +3 atau −3, dan x belum diketahui.",
+        "C": "Keliru: meski digabung, x ∈ {−4, 4} dan y ∈ {−3, 3}. Jika x = 4, y = 3 → x + y = 7 > 0; jika x = −4, y = 3 → x + y = −1 < 0.",
+        "D": "Keliru: tanda x dan y tidak terkunci."
+      },
+      "quickTrick": "Kuadrat (x² = 16) menyembunyikan tanda (+ atau −); selama tanda nilai mutlak terbesar bebas, hasil penjumlahan belum pasti positif atau negatif.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-011",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Gerak Lurus Berpapasan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Mobil A berangkat dari Kota P menuju Kota Q pukul 07.00 dengan kecepatan tetap 60 km/jam. Pada pukul 07.30, Mobil B berangkat dari Kota Q menuju Kota P melalui jalur yang sama. Pukul berapakah kedua mobil berpapasan?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jarak Kota P dan Kota Q adalah 250 km dan kecepatan Mobil B tetap 50 km/jam.\n(2) Kedua mobil melintasi jalan bebas hambatan sepanjang perjalanan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), jarak tersisa pukul 07.30 = 250 − 30 = 220 km; waktu papasan = 220 ÷ (60 + 50) = 2 jam → pukul 09.30. Sedangkan (2) tidak memberi jarak maupun kecepatan Mobil B."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jenis jalan tidak memberi angka jarak maupun kecepatan."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) sudah mandiri menyelesaikan soal."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak mengandung besaran kuantitatif."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): pada pukul 07.30 Mobil A sudah menempuh 0,5 × 60 = 30 km, tersisa jarak 220 km. t = 220 ÷ (60 + 50) = 2 jam → berpapasan pukul 09.30 (CUKUP).",
+        "Uji (2): tidak diketahui jarak P–Q maupun kecepatan Mobil B (TIDAK CUKUP).",
+        "Jadi (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), jarak tersisa pukul 07.30 = 250 − 30 = 220 km; waktu papasan = 220 ÷ (60 + 50) = 2 jam → pukul 09.30. Sedangkan (2) tidak memberi jarak maupun kecepatan Mobil B.",
+      "distractorAnalysis": {
+        "B": "Keliru: jenis jalan tidak memberi angka jarak maupun kecepatan.",
+        "C": "Keliru: pernyataan (1) sudah mandiri menyelesaikan soal.",
+        "D": "Keliru: pernyataan (2) tidak mengandung besaran kuantitatif.",
+        "E": "Keliru: pernyataan (1) cukup."
+      },
+      "quickTrick": "Rumus papasan butuh 3 data: jarak total, selisih waktu berangkat, dan kedua kecepatan. Cek apakah (1) melengkapi semuanya.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-012",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Perbandingan Dua Nilai",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Perbandingan uang tabungan Rina dan Sinta adalah 5 : 3. Berapakah jumlah uang tabungan Rina?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Tabungan Sinta merupakan bilangan kelipatan Rp50.000.\n(2) Selisih uang tabungan Rina dan Sinta adalah Rp120.000.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kelipatan Rp50.000 memiliki banyak kemungkinan nilai (Rp50.000, Rp150.000, dst.)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: selisih 5 − 3 = 2 bagian = Rp120.000 → 1 bagian = Rp60.000 → tabungan Rina = 5 × Rp60.000 = Rp300.000 tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja sudah mengunci nominal Rp300.000."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) tidak menentukan angka unik."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) cukup."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): tabungan Sinta bisa Rp150.000, Rp300.000, Rp450.000, dst. (TIDAK CUKUP).",
+        "Uji (2): selisih rasio 5 − 3 = 2 bagian bernilai Rp120.000 → 1 bagian = Rp60.000 → Rina = 5 × Rp60.000 = Rp300.000 (CUKUP).",
+        "Jadi (2) saja cukup (B)."
+      ],
+      "correctReason": "Tepat: selisih 5 − 3 = 2 bagian = Rp120.000 → 1 bagian = Rp60.000 → tabungan Rina = 5 × Rp60.000 = Rp300.000 tunggal.",
+      "distractorAnalysis": {
+        "A": "Keliru: kelipatan Rp50.000 memiliki banyak kemungkinan nilai (Rp50.000, Rp150.000, dst.).",
+        "C": "Keliru: pernyataan (2) saja sudah mengunci nominal Rp300.000.",
+        "D": "Keliru: pernyataan (1) tidak menentukan angka unik.",
+        "E": "Keliru: pernyataan (2) cukup."
+      },
+      "quickTrick": "Jika rasio A : B diketahui, satu nilai nyata apa pun (selisih, jumlah, atau nilai salah satu) cukup membuka nilai semuanya.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-013",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Segitiga Siku-Siku",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Pada segitiga siku-siku ABC (siku-siku di B), sisi miring AC lebih panjang daripada kedua sisi siku-sikunya. Berapakah luas segitiga ABC (dalam cm²)?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Panjang sisi miring AC = 13 cm.\n(2) Keliling segitiga ABC = 30 cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dengan sisi miring 13 cm saja, AB dan BC bisa bernilai desimal bervariasi (mis. 5 dan 12 atau √69 dan 10) dengan luas berbeda."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: keliling 30 cm saja bisa membentuk banyak segitiga siku-siku berbeda."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan AC = 13 dan AB + BC + 13 = 30 → a + b = 17 serta Pythagoras a² + b² = 169 → (a+b)² − 2ab = 169 → 289 − 2ab = 169 → 2ab = 120 → Luas = ab/2 = 30 cm² tunggal!"
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: satu pernyataan saja menyisakan banyak ukuran luas."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan (1) + (2) menentukan ab/2 = 30 cm² secara eksak meski tanpa mencari a dan b satu per satu."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): AC = 13 cm tidak mengunci panjang AB dan BC karena AB, BC bisa bernilai bilangan real berbeda (luas berubah-ubah → TIDAK CUKUP).",
+        "Uji (2): a + b + c = 30 saja memiliki banyak kemungkinan ukuran → TIDAK CUKUP.",
+        "Gabung (1) + (2): c = 13 → a + b = 17 dan a² + b² = 13² = 169. Pakai (a+b)² = a²+b²+2ab → 289 = 169 + 2ab → ab = 60 → Luas = ab/2 = 30 cm² (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: dengan AC = 13 dan AB + BC + 13 = 30 → a + b = 17 serta Pythagoras a² + b² = 169 → (a+b)² − 2ab = 169 → 289 − 2ab = 169 → 2ab = 120 → Luas = ab/2 = 30 cm² tunggal!",
+      "distractorAnalysis": {
+        "A": "Keliru: dengan sisi miring 13 cm saja, AB dan BC bisa bernilai desimal bervariasi (mis. 5 dan 12 atau √69 dan 10) dengan luas berbeda.",
+        "B": "Keliru: keliling 30 cm saja bisa membentuk banyak segitiga siku-siku berbeda.",
+        "D": "Keliru: satu pernyataan saja menyisakan banyak ukuran luas.",
+        "E": "Keliru: gabungan (1) + (2) menentukan ab/2 = 30 cm² secara eksak meski tanpa mencari a dan b satu per satu."
+      },
+      "quickTrick": "Tidak perlu mencari a dan b terpisah! Cukup pakai (a + b)² − (a² + b²) = 2ab untuk langsung mendapat 4 × Luas segitiga.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-014",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Eksponen & Logika Bilangan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Diketahui x adalah bilangan real. Berapakah nilai dari x + 2?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 2^(3x − 1) = 32\n(2) 3^(x + 1) = 27",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: persamaan (2) saja juga mengunci x = 2."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: persamaan (1) saja juga mengunci x = 2."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu menggabungkan keduanya."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), 3x − 1 = 5 → x = 2 → x + 2 = 4. Dari (2), x + 1 = 3 → x = 2 → x + 2 = 4. Masing-masing saja cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai x = 2 tunggal dapat diperoleh dari (1) maupun (2)."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 2^(3x − 1) = 2⁵ → 3x − 1 = 5 → x = 2 → x + 2 = 4 (CUKUP).",
+        "Uji (2): 3^(x + 1) = 3³ → x + 1 = 3 → x = 2 → x + 2 = 4 (CUKUP).",
+        "Maka salah satu pernyataan saja cukup (D)."
+      ],
+      "correctReason": "Tepat: dari (1), 3x − 1 = 5 → x = 2 → x + 2 = 4. Dari (2), x + 1 = 3 → x = 2 → x + 2 = 4. Masing-masing saja cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: persamaan (2) saja juga mengunci x = 2.",
+        "B": "Keliru: persamaan (1) saja juga mengunci x = 2.",
+        "C": "Keliru: tidak perlu menggabungkan keduanya.",
+        "E": "Keliru: nilai x = 2 tunggal dapat diperoleh dari (1) maupun (2)."
+      },
+      "quickTrick": "Persamaan eksponen berbasis tunggal > 1 bersifat satu-satu sehingga langsung mengunci nilai pangkat secara unik.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-015",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Himpunan Dua Kelompok",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Di sebuah kantor terdapat sejumlah pegawai yang mengikuti pelatihan bahasa Inggris atau pelatihan analisis data. Berapa banyak pegawai yang mengikuti KEDUA pelatihan tersebut?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Sebanyak 28 pegawai mengikuti bahasa Inggris dan 24 pegawai mengikuti analisis data.\n(2) Terdapat 6 pegawai yang tidak mengikuti salah satu pun dari kedua pelatihan tersebut.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa tahu jumlah total seluruh pegawai kantor, irisan belum bisa dihitung."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: hanya mengetahui yang tidak ikut keduanya tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: meski digabung, rumus Total = 28 + 24 − Irisan + 6 masih memiliki dua besaran tak diketahui (Total dan Irisan)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: Total pegawai keseluruhan di kantor tidak diketahui dalam soal maupun (1) dan (2), sehingga jumlah yang ikut keduanya masih bisa bervariasi."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Rumus Diagram Venn: Total = n(Inggris) + n(Data) − n(Keduanya) + n(Tidak Keduanya).",
+        "Uji (1) & (2) bersama: Total = 28 + 24 − n(Keduanya) + 6 = 58 − n(Keduanya).",
+        "Karena Total pegawai di kantor tidak diberikan, nilai n(Keduanya) bisa bermacam-macam (mis. jika Total=45 maka irisan=13; jika Total=50 maka irisan=8). Tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: Total pegawai keseluruhan di kantor tidak diketahui dalam soal maupun (1) dan (2), sehingga jumlah yang ikut keduanya masih bisa bervariasi.",
+      "distractorAnalysis": {
+        "A": "Keliru: tanpa tahu jumlah total seluruh pegawai kantor, irisan belum bisa dihitung.",
+        "B": "Keliru: hanya mengetahui yang tidak ikut keduanya tidak cukup.",
+        "C": "Keliru: meski digabung, rumus Total = 28 + 24 − Irisan + 6 masih memiliki dua besaran tak diketahui (Total dan Irisan).",
+        "D": "Keliru."
+      },
+      "quickTrick": "Diagram Venn punya 4 komponen + 1 Total = 5 variabel; harus diketahui 4 di antaranya agar variabel ke-5 terkunci!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-016",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Bunga Tunggal Koperasi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Rina menabung modal awal M rupiah di koperasi dengan bunga tunggal r% per tahun. Berapa total tabungan Rina setelah 18 bulan?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) M = Rp4.000.000 dan setelah 6 bulan bunga yang terkumpul adalah Rp180.000.\n(2) Suku bunga koperasi sebesar 9% per tahun.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), bunga 6 bulan = Rp180.000 (konstan bunga tunggal → bunga 18 bulan = 3 × Rp180.000 = Rp540.000), sehingga total 18 bulan = Rp4.000.000 + Rp540.000 = Rp4.540.000. Sedangkan (2) tanpa modal M tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa modal M, total tabungan dalam rupiah belum diketahui."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja sudah mengunci modal sekaligus laju bunga per 6 bulan."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) saja tidak memiliki nilai nominal modal M."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): M = Rp4.000.000 dan bunga 6 bulan = Rp180.000. Karena bunga tunggal linear terhadap waktu, bunga 18 bulan = (18/6) × 180.000 = Rp540.000 → Total = Rp4.540.000 (CUKUP).",
+        "Uji (2): hanya r = 9%, M tidak diketahui (TIDAK CUKUP).",
+        "Jadi (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), bunga 6 bulan = Rp180.000 (konstan bunga tunggal → bunga 18 bulan = 3 × Rp180.000 = Rp540.000), sehingga total 18 bulan = Rp4.000.000 + Rp540.000 = Rp4.540.000. Sedangkan (2) tanpa modal M tidak cukup.",
+      "distractorAnalysis": {
+        "B": "Keliru: tanpa modal M, total tabungan dalam rupiah belum diketahui.",
+        "C": "Keliru: (1) saja sudah mengunci modal sekaligus laju bunga per 6 bulan.",
+        "D": "Keliru: (2) saja tidak memiliki nilai nominal modal M.",
+        "E": "Keliru: (1) saja cukup."
+      },
+      "quickTrick": "Pada bunga tunggal, bunga berbanding lurus dengan waktu; tahu bunga 6 bulan otomatis memberi bunga 18 bulan tanpa harus hitung r% dulu!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-017",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Ketaksamaan Pangkat Pecahan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Diketahui x > 0. Apakah x² < x?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) x < 2\n(2) 0 < 3x < 2",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: untuk x < 2 dengan x > 0, jika x = 0,5 maka x² < x (Ya), tetapi jika x = 1,5 maka x² > x (Tidak)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: 0 < 3x < 2 berarti 0 < x < 2/3, sehingga x berada mutlak di selang (0, 1) di mana x² < x selalu benar!"
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) saja sudah lebih ketat dari (1) sehingga tidak perlu digabung."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) mencakup nilai x ≥ 1."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) cukup."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Syarat x² < x untuk x > 0 setara dengan 0 < x < 1.",
+        "Uji (1): 0 < x < 2 mencakup x = 0,5 (x² < x) sekaligus x = 1,5 (x² > x) → TIDAK CUKUP.",
+        "Uji (2): 0 < 3x < 2 → 0 < x < 2/3. Seluruh selang (0, 2/3) berada di dalam (0, 1) → pasti x² < x (CUKUP → B)."
+      ],
+      "correctReason": "Tepat: 0 < 3x < 2 berarti 0 < x < 2/3, sehingga x berada mutlak di selang (0, 1) di mana x² < x selalu benar!",
+      "distractorAnalysis": {
+        "A": "Keliru: untuk x < 2 dengan x > 0, jika x = 0,5 maka x² < x (Ya), tetapi jika x = 1,5 maka x² > x (Tidak).",
+        "C": "Keliru: (2) saja sudah lebih ketat dari (1) sehingga tidak perlu digabung.",
+        "D": "Keliru: (1) mencakup nilai x ≥ 1.",
+        "E": "Keliru: (2) cukup."
+      },
+      "quickTrick": "Ingat sifat x² < x ⇔ 0 < x < 1; cek apakah selang di (1) atau (2) sepenuhnya masuk di (0, 1).",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-018",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Untung & Rugi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Seorang pedagang menjual dua unit barang identik masing-masing seharga H rupiah dan memperoleh keuntungan p% dari harga beli. Berapakah harga beli per unit barang tersebut?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Hasil penjualan seluruh 2 unit barang adalah Rp600.000.\n(2) Keuntungan per unit adalah Rp50.000.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (1) hanya didapat H = Rp300.000, p% belum diketahui."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (2) hanya didapat selisih H − HB = Rp50.000 tanpa harga jual H atau persen p%."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1) diperoleh H = Rp600.000 ÷ 2 = Rp300.000; digabung (2) untung Rp50.000 → harga beli HB = 300.000 − 50.000 = Rp250.000."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: satu pernyataan saja tidak cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan (1) dan (2) mengunci HB = Rp250.000."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): Harga Jual H = Rp300.000, untung belum tahu → TIDAK CUKUP.",
+        "Uji (2): Untung = Rp50.000, Harga Jual H belum tahu → TIDAK CUKUP.",
+        "Gabung (1) + (2): HB = H − Untung = 300.000 − 50.000 = Rp250.000 (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: dari (1) diperoleh H = Rp600.000 ÷ 2 = Rp300.000; digabung (2) untung Rp50.000 → harga beli HB = 300.000 − 50.000 = Rp250.000.",
+      "distractorAnalysis": {
+        "A": "Keliru: dari (1) hanya didapat H = Rp300.000, p% belum diketahui.",
+        "B": "Keliru: dari (2) hanya didapat selisih H − HB = Rp50.000 tanpa harga jual H atau persen p%.",
+        "D": "Keliru: satu pernyataan saja tidak cukup.",
+        "E": "Keliru: gabungan (1) dan (2) mengunci HB = Rp250.000."
+      },
+      "quickTrick": "Harga Beli = Harga Jual − Untung; membutuhkan keduanya bila p% tidak dinyatakan.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-019",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Masalah Umur",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Saat ini jumlah umur Ayah dan Beni adalah 52 tahun. Berapakah umur Beni saat ini?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Enam tahun lalu, umur Ayah sama dengan 4 kali umur Beni.\n(2) Empat tahun lagi, selisih umur Ayah dan Beni adalah 24 tahun.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja juga langsung memberi selisih umur konstan = 24 tahun sehingga umur Beni = (52 − 24) ÷ 2 = 14 tahun."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja bersama A + B = 52 juga langsung memberi umur Beni = 14 tahun."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu menggabungkan (1) dan (2)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), 6 tahun lalu jumlah umur = 40 dengan rasio 4 : 1 → B − 6 = 8 → B = 14 tahun. Dari (2), selisih umur selalu tetap 24 tahun → B = (52 − 24) ÷ 2 = 14 tahun. Salah satu saja cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kedua pernyataan berdiri sendiri cukup."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 6 tahun lalu jumlah umur = 52 − 12 = 40 tahun dan A − 6 = 4(B − 6) → 5(B − 6) = 40 → B = 14 tahun (CUKUP).",
+        "Uji (2): selisih umur selalu tetap = 24 tahun; bersama A + B = 52 diperoleh B = (52 − 24) ÷ 2 = 14 tahun (CUKUP).",
+        "Keduanya berdiri sendiri cukup → D."
+      ],
+      "correctReason": "Tepat: dari (1), 6 tahun lalu jumlah umur = 40 dengan rasio 4 : 1 → B − 6 = 8 → B = 14 tahun. Dari (2), selisih umur selalu tetap 24 tahun → B = (52 − 24) ÷ 2 = 14 tahun. Salah satu saja cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) saja juga langsung memberi selisih umur konstan = 24 tahun sehingga umur Beni = (52 − 24) ÷ 2 = 14 tahun.",
+        "B": "Keliru: pernyataan (1) saja bersama A + B = 52 juga langsung memberi umur Beni = 14 tahun.",
+        "C": "Keliru: tidak perlu menggabungkan (1) dan (2).",
+        "E": "Keliru: kedua pernyataan berdiri sendiri cukup."
+      },
+      "quickTrick": "Selisih umur dua orang selalu konstan sepanjang waktu; baik selisih maupun rasio umur di tahun berbeda sudah mengunci umur sekarang.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-020",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data: Proyek & Tenaga Kerja",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Suatu proyek pengarsipan berkas direncanakan selesai oleh p pekerja dalam 30 hari. Di tengah proyek ditambahkan sejumlah pekerja baru sehingga proyek rampung lebih cepat. Berapa hari proyek tersebut selesai seluruhnya?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah pekerja awal p = 12 orang dan proyek sempat terhenti libur selama 3 hari setelah berjalan 10 hari.\n(2) Pekerja tambahan yang masuk berjumlah 6 orang berkemampuan kerja sama.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: belum diketahui kapan pekerja tambahan mulai masuk maupun berapa jumlah pekerja tambahan."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jumlah pekerja awal p dan kapan tambahan pekerja masuk tidak diketahui."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: meskipun (1) dan (2) digabung (tahu p = 12, libur 3 hari setelah hari ke-10, dan tambahan 6 orang), masih tidak diketahui pada hari ke berapa ke-6 pekerja tambahan mulai masuk (apakah hari ke-1, ke-11, atau ke-20) sehingga total durasi tetap berubah-ubah."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak ada pernyataan yang cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan (1) dan (2) tidak menyebutkan hari ke berapa 6 pekerja tambahan mulai bergabung, sehingga durasi total belum dapat ditentukan."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): tahu p = 12 dan libur 3 hari setelah hari ke-10, namun tidak tahu kapan/berapa pekerja tambahan (TIDAK CUKUP).",
+        "Uji (2): hanya tahu tambahan 6 orang, tidak tahu p maupun waktu masuknya (TIDAK CUKUP).",
+        "Gabung (1) + (2): titik waktu masuknya 6 pekerja tambahan tidak dinyatakan dalam soal → total hari tidak dapat dipastikan (E)."
+      ],
+      "correctReason": "Tepat: gabungan (1) dan (2) tidak menyebutkan hari ke berapa 6 pekerja tambahan mulai bergabung, sehingga durasi total belum dapat ditentukan.",
+      "distractorAnalysis": {
+        "A": "Keliru: belum diketahui kapan pekerja tambahan mulai masuk maupun berapa jumlah pekerja tambahan.",
+        "B": "Keliru: jumlah pekerja awal p dan kapan tambahan pekerja masuk tidak diketahui.",
+        "C": "Keliru: meskipun (1) dan (2) digabung (tahu p = 12, libur 3 hari setelah hari ke-10, dan tambahan 6 orang), masih tidak diketahui pada hari ke berapa ke-6 pekerja tambahan mulai masuk (apakah hari ke-1, ke-11, atau ke-20) sehingga total durasi tetap berubah-ubah.",
+        "D": "Keliru: tidak ada pernyataan yang cukup."
+      },
+      "quickTrick": "Cek apakah waktu mulai berlakunya penambahan pekerja disebutkan; tanpa titik waktu bergabung, tambahan 6 orang menghasilkan waktu akhir yang berbeda.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-021",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Kapasitas Angkut Kendaraan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Sebuah perusahaan travel menggunakan dua jenis kendaraan untuk mengangkut rombongan wisata. Diketahui jumlah minibus yang digunakan adalah 3 kali jumlah van. Berapa jumlah maksimum penumpang yang dapat diangkut seluruh kendaraan tersebut?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah seluruh kendaraan yang digunakan adalah 32 unit.\n(2) Jumlah minibus yang digunakan lebih dari 20 unit.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jenis Kendaraan",
+        "Kapasitas per Kendaraan",
+        "Jumlah Kendaraan"
+      ],
+      "rows": [
+        [
+          "Minibus",
+          "18 penumpang",
+          "x"
+        ],
+        [
+          "Van",
+          "12 penumpang",
+          "y"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan x = 3y, dari (1) diperoleh 3y + y = 32 → y = 8, x = 24, kapasitas total = 24(18) + 8(12) = 528 penumpang. Sedangkan (2) x > 20 menghasilkan banyak kemungkinan (mis. x = 21, y = 7 atau x = 24, y = 8)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pertidaksamaan x > 20 masih menyisakan banyak kelipatan 3 yang berbeda."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja sudah mengunci jumlah unit secara tunggal."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak menghasilkan nilai tunggal."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Dari premis diketahui x = 3y dan total penumpang = 18x + 12y.",
+        "Uji (1): x + y = 32 → 4y = 32 → y = 8 dan x = 24 → Total = 24(18) + 8(12) = 432 + 96 = 528 (CUKUP).",
+        "Uji (2): x > 20 dengan x = 3y memberi banyak pasangan (x = 21, y = 7; x = 24, y = 8; dst.) → TIDAK CUKUP.",
+        "Jadi pernyataan (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dengan x = 3y, dari (1) diperoleh 3y + y = 32 → y = 8, x = 24, kapasitas total = 24(18) + 8(12) = 528 penumpang. Sedangkan (2) x > 20 menghasilkan banyak kemungkinan (mis. x = 21, y = 7 atau x = 24, y = 8).",
+      "distractorAnalysis": {
+        "B": "Keliru: pertidaksamaan x > 20 masih menyisakan banyak kelipatan 3 yang berbeda.",
+        "C": "Keliru: pernyataan (1) saja sudah mengunci jumlah unit secara tunggal.",
+        "D": "Keliru: pernyataan (2) tidak menghasilkan nilai tunggal.",
+        "E": "Keliru: pernyataan (1) cukup."
+      },
+      "quickTrick": "Kalimat \"lebih dari 20\" di (2) membentuk pertidaksamaan sehingga nilainya tidak tunggal jika ditanya \"Berapakah...\".",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-022",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Produksi Mesin Cetak",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah percetakan memakai dua sistem produksi untuk menyelesaikan pesanan buku yang berbeda. Apakah sistem produksi ekspres dapat menyelesaikan pesanannya dalam waktu maksimal 9 jam?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Setiap mesin pada kedua sistem berkemampuan sama dan sistem ekspres menggunakan 12 mesin.\n(2) Jumlah buku yang harus dicetak oleh sistem reguler dan sistem ekspres sama besar.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Sistem Produksi",
+        "Jumlah Mesin",
+        "Waktu Penyelesaian"
+      ],
+      "rows": [
+        [
+          "Produksi Reguler",
+          "6 mesin",
+          "18 jam"
+        ],
+        [
+          "Produksi Ekspres",
+          "m mesin",
+          "t jam"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pada premis awal disebut dua sistem menyelesaikan \"pesanan yang berbeda\", sehingga tanpa tahu apakah beban bukunya sama, perbandingan berbalik nilai belum sah diterapkan."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa tahu jumlah mesin m dan kesetaraan kemampuan tiap mesin, waktu t tidak dapat dihitung."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: (1) memastikan kemampuan mesin setara & m = 12, sedangkan (2) memastikan beban cetak keduanya sama. Gabungan keduanya memberi 6 × 18 = 12 × t → t = 9 jam (memenuhi maksimal 9 jam → Ya, CUKUP)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: salah satu pernyataan saja belum cukup menghubungkan beban kerja maupun kapasitas mesin."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kedua pernyataan bersama-sama cukup menentukan t = 9 jam."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Cek kata kunci soal: \"pesanan yang berbeda\" dan tidak disebut kecepatan mesin sama.",
+        "Uji (1) saja: tahu m = 12 dan mesin setara, tetapi beban pesanan ekspres belum tentu sama dengan reguler (TIDAK CUKUP).",
+        "Uji (2) saja: tahu beban buku sama, tetapi nilai m belum diketahui (TIDAK CUKUP).",
+        "Gabung (1) + (2): 6 × 18 = 12 × t → t = 9 jam (pasti ≤ 9 jam → CUKUP → C)."
+      ],
+      "correctReason": "Tepat: (1) memastikan kemampuan mesin setara & m = 12, sedangkan (2) memastikan beban cetak keduanya sama. Gabungan keduanya memberi 6 × 18 = 12 × t → t = 9 jam (memenuhi maksimal 9 jam → Ya, CUKUP).",
+      "distractorAnalysis": {
+        "A": "Keliru: pada premis awal disebut dua sistem menyelesaikan \"pesanan yang berbeda\", sehingga tanpa tahu apakah beban bukunya sama, perbandingan berbalik nilai belum sah diterapkan.",
+        "B": "Keliru: tanpa tahu jumlah mesin m dan kesetaraan kemampuan tiap mesin, waktu t tidak dapat dihitung.",
+        "D": "Keliru: salah satu pernyataan saja belum cukup menghubungkan beban kerja maupun kapasitas mesin.",
+        "E": "Keliru: kedua pernyataan bersama-sama cukup menentukan t = 9 jam."
+      },
+      "quickTrick": "Selalu baca kata \"pesanan yang berbeda / bagian taman yang berbeda\" di pengantar tabel! Itu menuntut dua pernyataan digabung agar beban & laju kerja bisa disamakan.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-023",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Efisiensi Tim Kerja",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tim A dan Tim B mengerjakan bagian taman kota yang berbeda. Apakah Tim B dapat menyelesaikan pekerjaannya dalam waktu maksimal 10 hari?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Tim B terdiri atas 10 petugas dengan kecepatan kerja per orang sama dengan petugas Tim A.\n(2) Luas taman yang ditata Tim B sama persis dengan luas taman yang ditata Tim A.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tim",
+        "Jumlah Petugas",
+        "Waktu Penyelesaian"
+      ],
+      "rows": [
+        [
+          "Tim Penataan A",
+          "6 orang",
+          "15 hari"
+        ],
+        [
+          "Tim Penataan B",
+          "x orang",
+          "t hari"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa tahu luas taman B sama dengan A (pada soal disebut bagian berbeda), waktu t tetap belum dapat dihitung."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tanpa jumlah petugas x dan kecepatan per orang, waktu t tidak diketahui."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan (1) x = 10 orang berkecepatan sama dan (2) luas pekerjaan sama menghasilkan 6 × 15 = 10 × t → t = 9 hari (pasti ≤ 10 hari)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: satu pernyataan saja kurang informasi x atau kurang kesamaan luas."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: bersama-sama keduanya cukup menjawab Ya (9 hari ≤ 10 hari)."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): x = 10 dan laju sama, tapi luas area Tim B belum diketahui apakah sama dengan A (TIDAK CUKUP).",
+        "Uji (2): luas taman sama, tetapi x dan laju petugas B belum diketahui (TIDAK CUKUP).",
+        "Gabung (1) + (2): beban total = 6 × 15 = 90 orang-hari → t = 90 ÷ 10 = 9 hari ≤ 10 hari (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: gabungan (1) x = 10 orang berkecepatan sama dan (2) luas pekerjaan sama menghasilkan 6 × 15 = 10 × t → t = 9 hari (pasti ≤ 10 hari).",
+      "distractorAnalysis": {
+        "A": "Keliru: tanpa tahu luas taman B sama dengan A (pada soal disebut bagian berbeda), waktu t tetap belum dapat dihitung.",
+        "B": "Keliru: tanpa jumlah petugas x dan kecepatan per orang, waktu t tidak diketahui.",
+        "D": "Keliru: satu pernyataan saja kurang informasi x atau kurang kesamaan luas.",
+        "E": "Keliru: bersama-sama keduanya cukup menjawab Ya (9 hari ≤ 10 hari)."
+      },
+      "quickTrick": "Perbandingan berbalik nilai (Petugas × Hari = konstan) hanya berlaku jika beban kerja sama DAN laju tiap pekerja setara.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-024",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Biaya Pengiriman",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "EASY",
+    "stem": "Tabel berikut menunjukkan biaya pengiriman barang per kilogram melalui dua jalur ekspedisi. Berapakah total biaya pengiriman barang seberat w kg menggunakan Jalur Ekspres?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Berat paket w merupakan bilangan bulat kelipatan 5 lebih dari 10 kg.\n(2) Pengiriman paket yang sama menggunakan Jalur Reguler memakan biaya tepat Rp300.000.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Jalur Pengiriman",
+        "Tarif per Kg",
+        "Berat Paket"
+      ],
+      "rows": [
+        [
+          "Jalur Reguler",
+          "Rp15.000",
+          "w kg"
+        ],
+        [
+          "Jalur Ekspres",
+          "Rp24.000",
+          "w kg"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kelipatan 5 lebih dari 10 (15 kg, 20 kg, 25 kg, ...) memberi biaya berbeda-beda."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (2), berat w = 300.000 ÷ 15.000 = 20 kg → biaya Jalur Ekspres = 20 × 24.000 = Rp480.000 tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja sudah mengunci w = 20 kg."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) menyisakan tak hingga pilihan w."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) cukup."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): w ∈ {15, 20, 25, ...} tidak tunggal (TIDAK CUKUP).",
+        "Uji (2): w = Rp300.000 ÷ Rp15.000/kg = 20 kg → biaya Ekspres = 20 × Rp24.000 = Rp480.000 (CUKUP → B)."
+      ],
+      "correctReason": "Tepat: dari (2), berat w = 300.000 ÷ 15.000 = 20 kg → biaya Jalur Ekspres = 20 × 24.000 = Rp480.000 tunggal.",
+      "distractorAnalysis": {
+        "A": "Keliru: kelipatan 5 lebih dari 10 (15 kg, 20 kg, 25 kg, ...) memberi biaya berbeda-beda.",
+        "C": "Keliru: pernyataan (2) saja sudah mengunci w = 20 kg.",
+        "D": "Keliru: pernyataan (1) menyisakan tak hingga pilihan w.",
+        "E": "Keliru: pernyataan (2) cukup."
+      },
+      "quickTrick": "Dari biaya jalur reguler langsung bagi dengan tarif/kg untuk memperoleh berat paket w secara pasti.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-025",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Kapasitas Produksi",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah toko kue memproduksi dua varian roti dengan kapasitas loyang sesuai tabel. Berapa total potong roti yang dihasilkan hari ini jika diproduksi x loyang Roti Keju dan y loyang Roti Cokelat?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Hari ini diproduksi 10 loyang Roti Keju dan jumlah seluruh loyang kedua varian adalah 25 loyang.\n(2) Rasio loyang x : y = 2 : 3 dengan total isi Roti Cokelat yang dihasilkan tepat 270 potong.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Varian Roti",
+        "Isi per Loyang",
+        "Jumlah Loyang"
+      ],
+      "rows": [
+        [
+          "Roti Keju",
+          "24 potong",
+          "x"
+        ],
+        [
+          "Roti Cokelat",
+          "18 potong",
+          "y"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) juga langsung mengunci y = 270 ÷ 18 = 15 dan x = (2/3) × 15 = 10."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) juga mengunci x = 10 dan y = 15."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak perlu menggabungkan keduanya."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), x = 10, y = 15 → total = 240 + 270 = 510 potong. Dari (2), y = 270 ÷ 18 = 15 dan x = 10 → total juga 510 potong."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing pernyataan saja cukup menghasilkan 510 potong."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): x = 10 dan y = 25 − 10 = 15 → Total = 10(24) + 15(18) = 240 + 270 = 510 (CUKUP).",
+        "Uji (2): y = 270 ÷ 18 = 15; karena x : y = 2 : 3 maka x = 10 → Total = 510 (CUKUP).",
+        "Keduanya berdiri sendiri cukup → D."
+      ],
+      "correctReason": "Tepat: dari (1), x = 10, y = 15 → total = 240 + 270 = 510 potong. Dari (2), y = 270 ÷ 18 = 15 dan x = 10 → total juga 510 potong.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) juga langsung mengunci y = 270 ÷ 18 = 15 dan x = (2/3) × 15 = 10.",
+        "B": "Keliru: pernyataan (1) juga mengunci x = 10 dan y = 15.",
+        "C": "Keliru: tidak perlu menggabungkan keduanya.",
+        "E": "Keliru: masing-masing pernyataan saja cukup menghasilkan 510 potong."
+      },
+      "quickTrick": "Cek kedua pernyataan secara terpisah: jangan terkecoh bentuk kalimat berbeda bila keduanya sama-sama mengunci x = 10 dan y = 15.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-026",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Rekap Honorarium",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel berikut mencatat tarif honorarium harian dua posisi konsultan proyek. Berapakah total honorarium yang dibayarkan kepada seluruh Tim Konsultan dalam proyek ini?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Konsultan Senior bekerja selama 12 hari dan terdapat total 10 orang di dalam tim.\n(2) Konsultan Junior bekerja selama 15 hari dalam proyek yang sama.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Posisi",
+        "Tarif per Hari",
+        "Jumlah Orang"
+      ],
+      "rows": [
+        [
+          "Konsultan Senior",
+          "Rp800.000",
+          "p"
+        ],
+        [
+          "Konsultan Junior",
+          "Rp500.000",
+          "q"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai p dan q masing-masing serta lama hari Junior belum diketahui."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jumlah orang p dan q maupun hari Senior belum diketahui."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: meski digabung, diketahui p + q = 10 namun komposisi banyaknya Senior (p) vs Junior (q) tidak diketahui (bisa 2 Senior + 8 Junior atau 5 Senior + 5 Junior)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing tidak cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: walaupun (1) dan (2) digabung memberi p + q = 10 dan durasi hari masing-masing, banyaknya p dan q secara terpisah tetap belum diketahui."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Total honor = 12 × 800.000 × p + 15 × 500.000 × q = 9.600.000p + 7.500.000q.",
+        "Dari (1) & (2) hanya didapat p + q = 10.",
+        "Jika p = 2, q = 8 hasilnya berbeda dengan p = 5, q = 5. Maka (1) dan (2) tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: walaupun (1) dan (2) digabung memberi p + q = 10 dan durasi hari masing-masing, banyaknya p dan q secara terpisah tetap belum diketahui.",
+      "distractorAnalysis": {
+        "A": "Keliru: nilai p dan q masing-masing serta lama hari Junior belum diketahui.",
+        "B": "Keliru: jumlah orang p dan q maupun hari Senior belum diketahui.",
+        "C": "Keliru: meski digabung, diketahui p + q = 10 namun komposisi banyaknya Senior (p) vs Junior (q) tidak diketahui (bisa 2 Senior + 8 Junior atau 5 Senior + 5 Junior).",
+        "D": "Keliru: masing-masing tidak cukup."
+      },
+      "quickTrick": "Tahu jumlah total orang (p + q = 10) tidak cukup jika bobot/tarif p dan q berbeda dan rasionya tidak diberikan.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-027",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Sewa Ruang",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Panitia menyewa beberapa Ruang Besar dan Ruang Sedang selama 1 hari penuh. Berapakah total biaya sewa seluruh ruangan yang digunakan?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Setiap Ruang Besar dan Ruang Sedang terisi penuh tepat oleh 220 peserta secara keseluruhan dengan hanya menyewa 2 Ruang Sedang.\n(2) Biaya sewa total tidak melebihi Rp7.000.000.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Ruang",
+        "Kapasitas",
+        "Tarif Sewa / Hari"
+      ],
+      "rows": [
+        [
+          "Ruang Besar",
+          "80 orang",
+          "Rp2.500.000"
+        ],
+        [
+          "Ruang Sedang",
+          "30 orang",
+          "Rp1.100.000"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), 2 Ruang Sedang menampung 2 × 30 = 60 orang, sisa 220 − 60 = 160 orang terisi penuh di Ruang Besar → tepat 160 ÷ 80 = 2 Ruang Besar. Total biaya = 2(2,5 jt) + 2(1,1 jt) = Rp7.200.000."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: batas maksimal Rp7.000.000 masih memungkinkan berbagai kombinasi jumlah ruang."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja sudah mengunci jumlah tiap jenis ruang."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak memberi nilai unik."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): kapasitas 2 Ruang Sedang = 2 × 30 = 60 peserta. Karena semua terisi penuh 220 peserta, Ruang Besar menampung 160 peserta → 160 ÷ 80 = 2 ruang. Biaya = 2(2.500.000) + 2(1.100.000) = Rp7.200.000 (CUKUP).",
+        "Uji (2): batas atas ≤ Rp7.000.000 tidak menentukan kombinasi unik (TIDAK CUKUP).",
+        "Maka (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), 2 Ruang Sedang menampung 2 × 30 = 60 orang, sisa 220 − 60 = 160 orang terisi penuh di Ruang Besar → tepat 160 ÷ 80 = 2 Ruang Besar. Total biaya = 2(2,5 jt) + 2(1,1 jt) = Rp7.200.000.",
+      "distractorAnalysis": {
+        "B": "Keliru: batas maksimal Rp7.000.000 masih memungkinkan berbagai kombinasi jumlah ruang.",
+        "C": "Keliru: pernyataan (1) saja sudah mengunci jumlah tiap jenis ruang.",
+        "D": "Keliru: pernyataan (2) tidak memberi nilai unik.",
+        "E": "Keliru: pernyataan (1) cukup."
+      },
+      "quickTrick": "Kata kunci \"terisi penuh\" bersama jumlah salah satu ruangan otomatis mengunci jumlah ruangan satunya.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-028",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Jarak & Kecepatan Kurir",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dua kurir menempuh rute pengiriman berbeda sesuai tabel berikut. Manakah kurir yang tiba lebih cepat jika keduanya berangkat pukul 08.00?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Kurir B melaju dengan kecepatan tetap lebih dari 50 km/jam.\n(2) Kurir B berangkat pada pukul 08.00 dengan kecepatan tetap 60 km/jam dan menempuh jarak 180 km.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Kurir",
+        "Jarak Tempuh",
+        "Kecepatan Rata-Rata"
+      ],
+      "rows": [
+        [
+          "Kurir A",
+          "140 km",
+          "56 km/jam"
+        ],
+        [
+          "Kurir B",
+          "s km",
+          "v km/jam"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jarak s belum diketahui sehingga waktu tempuh Kurir B tidak dapat dibandingkan dengan 2,5 jam milik Kurir A."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: waktu Kurir A = 140 ÷ 56 = 2,5 jam. Dari (2), waktu Kurir B = 180 ÷ 60 = 3 jam → pasti Kurir A tiba lebih cepat."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) saja sudah memberi jarak s dan kecepatan v."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) tidak memberi jarak s."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) cukup menentukan waktu keduanya (2,5 jam vs 3 jam)."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Waktu Kurir A = 140 ÷ 56 = 2,5 jam.",
+        "Uji (1): jarak s tidak diketahui (TIDAK CUKUP).",
+        "Uji (2): waktu Kurir B = 180 ÷ 60 = 3 jam → 2,5 jam < 3 jam → pasti Kurir A tiba lebih dulu (CUKUP → B)."
+      ],
+      "correctReason": "Tepat: waktu Kurir A = 140 ÷ 56 = 2,5 jam. Dari (2), waktu Kurir B = 180 ÷ 60 = 3 jam → pasti Kurir A tiba lebih cepat.",
+      "distractorAnalysis": {
+        "A": "Keliru: jarak s belum diketahui sehingga waktu tempuh Kurir B tidak dapat dibandingkan dengan 2,5 jam milik Kurir A.",
+        "C": "Keliru: (2) saja sudah memberi jarak s dan kecepatan v.",
+        "D": "Keliru: (1) tidak memberi jarak s.",
+        "E": "Keliru: (2) cukup menentukan waktu keduanya (2,5 jam vs 3 jam)."
+      },
+      "quickTrick": "Bandingkan waktu tempuh = Jarak ÷ Kecepatan; satu variabel yang hilang (s) harus dilengkapi bersama v.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-029",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Efisiensi BBM Armada",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Dua armada dinas menempuh perjalanan lintas kabupaten sesuai tabel. Apakah total konsumsi BBM Armada Y lebih hemat dibanding Armada X?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jarak tempuh Armada Y adalah 240 km.\n(2) Armada Y mampu menempuh jarak 12 km per liter BBM sepanjang perjalanan.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Armada",
+        "Jarak Tempuh",
+        "Konsumsi BBM",
+        "Total BBM"
+      ],
+      "rows": [
+        [
+          "Armada X",
+          "180 km",
+          "10 km/liter",
+          "18 liter"
+        ],
+        [
+          "Armada Y",
+          "d km",
+          "k km/liter",
+          "L liter"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jarak 240 km tanpa rasio konsumsi k tidak menentukan total liter BBM."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: rasio 12 km/liter tanpa jarak tempuh d tidak menentukan total liter BBM."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan (1) d = 240 km dan (2) k = 12 km/liter menghasilkan L = 240 ÷ 12 = 20 liter (> 18 liter milik Armada X → pasti TIDAK lebih hemat)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: diperlukan baik jarak d maupun efisiensi k."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: keduanya bersama cukup menghitung tepat 20 liter vs 18 liter."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Armada X menghabiskan tepat 18 liter.",
+        "Uji (1) saja: hanya d = 240 km → L = 240/k bergantung pada k (TIDAK CUKUP).",
+        "Uji (2) saja: hanya k = 12 km/L → L = d/12 bergantung pada d (TIDAK CUKUP).",
+        "Gabung (1) + (2): L = 240 ÷ 12 = 20 liter (> 18 liter → jawabannya pasti TIDAK lebih hemat → C)."
+      ],
+      "correctReason": "Tepat: gabungan (1) d = 240 km dan (2) k = 12 km/liter menghasilkan L = 240 ÷ 12 = 20 liter (> 18 liter milik Armada X → pasti TIDAK lebih hemat).",
+      "distractorAnalysis": {
+        "A": "Keliru: jarak 240 km tanpa rasio konsumsi k tidak menentukan total liter BBM.",
+        "B": "Keliru: rasio 12 km/liter tanpa jarak tempuh d tidak menentukan total liter BBM.",
+        "D": "Keliru: diperlukan baik jarak d maupun efisiensi k.",
+        "E": "Keliru: keduanya bersama cukup menghitung tepat 20 liter vs 18 liter."
+      },
+      "quickTrick": "Total konsumsi BBM = Jarak ÷ Efisiensi; membutuhkan pembilang (d) dan penyebut (k) dari (1) dan (2).",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-030",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Harga Paket & Diskon",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Toko buku memberikan diskon r% untuk setiap pembelian Paket B. Manakah paket yang harga bersihnya lebih murah setelah diskon?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Harga bersih Paket B tepat sama dengan harga bersih Paket A.\n(2) Nilai diskon Paket B sebesar r = 20%.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Paket",
+        "Harga Label",
+        "Diskon",
+        "Harga Bersih"
+      ],
+      "rows": [
+        [
+          "Paket A",
+          "Rp200.000",
+          "10%",
+          "Rp180.000"
+        ],
+        [
+          "Paket B",
+          "Rp225.000",
+          "r%",
+          "?"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (2), r = 20% → Harga bersih B = 80% × 225.000 = Rp180.000 juga menjawab perbandingan dengan jelas."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (1) langsung terjawab bahwa keduanya sama harga bersihnya (tidak ada yang lebih murah)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing pernyataan saja sudah cukup."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: baik (1) maupun (2) langsung memastikan harga bersih Paket B = Rp180.000 (sama dengan Paket A, sehingga tidak ada yang lebih murah)."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kedua pernyataan berdiri sendiri cukup."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Harga bersih Paket A = Rp180.000.",
+        "Uji (1): langsung dinyatakan harga bersih B = A → pasti tidak ada yang lebih murah (CUKUP).",
+        "Uji (2): dengan r = 20%, harga bersih B = 0,8 × 225.000 = Rp180.000 = Paket A (CUKUP).",
+        "Maka salah satu saja cukup (D)."
+      ],
+      "correctReason": "Tepat: baik (1) maupun (2) langsung memastikan harga bersih Paket B = Rp180.000 (sama dengan Paket A, sehingga tidak ada yang lebih murah).",
+      "distractorAnalysis": {
+        "A": "Keliru: dari (2), r = 20% → Harga bersih B = 80% × 225.000 = Rp180.000 juga menjawab perbandingan dengan jelas.",
+        "B": "Keliru: dari (1) langsung terjawab bahwa keduanya sama harga bersihnya (tidak ada yang lebih murah).",
+        "C": "Keliru: masing-masing pernyataan saja sudah cukup.",
+        "E": "Keliru: kedua pernyataan berdiri sendiri cukup."
+      },
+      "quickTrick": "Jika ditanya perbandingan A vs B dan (1) sudah menyatakan keduanya sama, (1) langsung CUKUP tanpa perlu cari r%.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-031",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Skor SKD & Passing Grade",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Tabel berikut mencatat perolehan skor sementara seorang peserta CAT SKD pada tiga subtes. Diketahui ambang batas kelulusan (passing grade) adalah TWK ≥ 65, TIU ≥ 80, dan TKP ≥ 166. Apakah total skor peserta melampaui 330?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Peserta lulus seluruh ambang batas ketiga subtes tersebut.\n(2) Skor TKP peserta bernilai di antara 170 hingga 200.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Subtes",
+        "Skor Diperoleh"
+      ],
+      "rows": [
+        [
+          "TWK",
+          "75"
+        ],
+        [
+          "TIU",
+          "85"
+        ],
+        [
+          "TKP",
+          "z"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: syarat lulus TKP ≥ 166 memberi minimum total = 75 + 85 + 166 = 326 (bisa ≤ 330 atau > 330)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: z = 170 memberi total = 160 + 170 = 330 (tidak melampaui 330), sedangkan z = 200 memberi 360 (melampaui 330)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan z ≥ 166 dan 170 ≤ z ≤ 200 tetap menyisakan z = 170 (total = 330, tidak > 330) maupun z = 180 (total = 340, > 330)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan TWK + TIU = 160, nilai z = 170 menghasilkan total tepat 330 (tidak > 330), sedangkan z = 180 menghasilkan 340 (> 330). Kedua pernyataan belum cukup."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Jumlah TWK + TIU = 75 + 85 = 160, sehingga butuh z > 170 agar total > 330.",
+        "Uji (1): lulus TKP ≥ 166 → bisa z = 166 (total 326 ≤ 330) atau z = 185 (total 345 > 330) → TIDAK CUKUP.",
+        "Uji (2): 170 ≤ z ≤ 200 → saat z = 170, total = 330 (TIDAK > 330); saat z = 175, total = 335 (> 330) → TIDAK CUKUP.",
+        "Gabungan (1) + (2) tetap mengizinkan z = 170 (330) dan z = 175 (335) → tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: dengan TWK + TIU = 160, nilai z = 170 menghasilkan total tepat 330 (tidak > 330), sedangkan z = 180 menghasilkan 340 (> 330). Kedua pernyataan belum cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: syarat lulus TKP ≥ 166 memberi minimum total = 75 + 85 + 166 = 326 (bisa ≤ 330 atau > 330).",
+        "B": "Keliru: z = 170 memberi total = 160 + 170 = 330 (tidak melampaui 330), sedangkan z = 200 memberi 360 (melampaui 330).",
+        "C": "Keliru: gabungan z ≥ 166 dan 170 ≤ z ≤ 200 tetap menyisakan z = 170 (total = 330, tidak > 330) maupun z = 180 (total = 340, > 330).",
+        "D": "Keliru."
+      },
+      "quickTrick": "Cek batas tepi \"di antara 170 hingga 200\": kata \"melampaui 330\" berarti ketat > 330, sedangkan 160 + 170 = 330 belum melampaui!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-032",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Debit Keran",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah bak penampungan penuh akan diisi dari keadaan kosong memakai Keran P dan Keran Q secara bersamaan. Berapa menit bak tersebut penuh seluruhnya?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Volume total bak adalah 1.200 liter.\n(2) Keran Q menyala dua kali lebih lama dibanding waktu pengisian Keran P sendirian.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Keran",
+        "Debit Aliran"
+      ],
+      "rows": [
+        [
+          "Keran P",
+          "40 liter/menit"
+        ],
+        [
+          "Keran Q",
+          "20 liter/menit"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: debit gabungan = 40 + 20 = 60 liter/menit. Dari (1), waktu = 1.200 ÷ 60 = 20 menit. Sedangkan (2) hanya mengulang hubungan debit 20 vs 40 tanpa memberi volume bak."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: tidak diketahui volume bak sehingga durasi dalam menit tidak dapat ditentukan."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja sudah cukup menghitung 20 menit."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) tidak memuat ukuran volume bak."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Debit gabungan P + Q = 40 + 20 = 60 liter/menit.",
+        "Uji (1): Waktu = 1.200 ÷ 60 = 20 menit (CUKUP).",
+        "Uji (2): tidak diketahui kapasitas volume bak (TIDAK CUKUP).",
+        "Jadi (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: debit gabungan = 40 + 20 = 60 liter/menit. Dari (1), waktu = 1.200 ÷ 60 = 20 menit. Sedangkan (2) hanya mengulang hubungan debit 20 vs 40 tanpa memberi volume bak.",
+      "distractorAnalysis": {
+        "B": "Keliru: tidak diketahui volume bak sehingga durasi dalam menit tidak dapat ditentukan.",
+        "C": "Keliru: (1) saja sudah cukup menghitung 20 menit.",
+        "D": "Keliru: (2) tidak memuat ukuran volume bak.",
+        "E": "Keliru: (1) saja cukup."
+      },
+      "quickTrick": "Kedua debit sudah tercatat di tabel; satu-satunya besaran yang kurang adalah volume total bak.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-033",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Bruto, Neto, dan Tara",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Pedagang menyimpan dua merek karung beras sesuai tabel. Berapakah total berat bersih (neto) seluruh karung beras Merek B?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Total berat kotor (bruto) seluruh karung Merek A adalah 500 kg.\n(2) Banyak karung Merek B sama dengan banyak karung Merek A, dan total bruto Merek A adalah 500 kg.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Merek",
+        "Bruto per Karung",
+        "Tara",
+        "Jumlah Karung"
+      ],
+      "rows": [
+        [
+          "Merek A",
+          "50 kg",
+          "2%",
+          "n"
+        ],
+        [
+          "Merek B",
+          "40 kg",
+          "2,5%",
+          "m"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: dari (1) hanya didapat n = 10 karung, namun hubungan n dengan m (jumlah karung Merek B) belum diketahui."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (2), n = 500 ÷ 50 = 10 karung = m. Neto per karung B = 40 × 97,5% = 39 kg → Total neto B = 10 × 39 = 390 kg."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja sudah mengandung seluruh isi (1) ditambah kesamaan jumlah m = n."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) tidak menentukan m."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) cukup."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): n = 500 ÷ 50 = 10, tapi m belum diketahui (TIDAK CUKUP).",
+        "Uji (2): n = 10 dan m = n = 10. Neto/karung B = 40 − (2,5% × 40) = 39 kg → Total neto B = 10 × 39 = 390 kg (CUKUP → B)."
+      ],
+      "correctReason": "Tepat: dari (2), n = 500 ÷ 50 = 10 karung = m. Neto per karung B = 40 × 97,5% = 39 kg → Total neto B = 10 × 39 = 390 kg.",
+      "distractorAnalysis": {
+        "A": "Keliru: dari (1) hanya didapat n = 10 karung, namun hubungan n dengan m (jumlah karung Merek B) belum diketahui.",
+        "C": "Keliru: pernyataan (2) saja sudah mengandung seluruh isi (1) ditambah kesamaan jumlah m = n.",
+        "D": "Keliru: pernyataan (1) tidak menentukan m.",
+        "E": "Keliru: pernyataan (2) cukup."
+      },
+      "quickTrick": "Jika (2) sudah menyertakan fakta di (1) plus info penghubung tambahan, pastikan tidak salah memilih C padahal (2) berdiri sendiri sudah cukup!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-034",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Kapasitas Ruang Ujian",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah lokasi ujian CAT memiliki dua tipe ruangan sesuai tabel. Apakah total daya tampung seluruh ruang di lokasi tersebut lebih dari 450 peserta?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah keseluruhan Ruang Utama dan Ruang Cadangan adalah 10 unit.\n(2) Banyak Ruang Utama lebih banyak daripada Ruang Cadangan (keduanya minimal ada 1 unit).",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Tipe Ruang",
+        "Kapasitas / Ruang",
+        "Jumlah Ruang"
+      ],
+      "rows": [
+        [
+          "Ruang Utama",
+          "60 peserta",
+          "u"
+        ],
+        [
+          "Ruang Cadangan",
+          "30 peserta",
+          "c"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jika u = 1, c = 9 total hanya 60 + 270 = 330 (≤ 450); jika u = 9, c = 1 total 540 + 30 = 570 (> 450)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: jika u = 2, c = 1 total 150 (≤ 450); jika u = 8, c = 1 total 510 (> 450)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan u + c = 10 dan u > c (u minimal 6), nilai minimum total kapasitas terjadi saat u = 6, c = 4 → 6(60) + 4(30) = 360 + 120 = 480 peserta (> 450). Pasti Ya!"
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: satu pernyataan saja menghasilkan kasus ≤ 450 dan > 450."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan (1) dan (2) mengunci minimum total = 480 > 450."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): u + c = 10 → u = 1, c = 9 memberi 330 (≤ 450); u = 9, c = 1 memberi 570 (> 450) → TIDAK CUKUP.",
+        "Uji (2): u > c ≥ 1 → u = 2, c = 1 memberi 150 (≤ 450) → TIDAK CUKUP.",
+        "Gabung (1) + (2): u + c = 10 dengan u > c (bilangan bulat) memaksa u ≥ 6 dan c ≤ 4. Kapasitas minimum = 6(60) + 4(30) = 480 > 450 → pasti Ya (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: dengan u + c = 10 dan u > c (u minimal 6), nilai minimum total kapasitas terjadi saat u = 6, c = 4 → 6(60) + 4(30) = 360 + 120 = 480 peserta (> 450). Pasti Ya!",
+      "distractorAnalysis": {
+        "A": "Keliru: jika u = 1, c = 9 total hanya 60 + 270 = 330 (≤ 450); jika u = 9, c = 1 total 540 + 30 = 570 (> 450).",
+        "B": "Keliru: jika u = 2, c = 1 total 150 (≤ 450); jika u = 8, c = 1 total 510 (> 450).",
+        "D": "Keliru: satu pernyataan saja menghasilkan kasus ≤ 450 dan > 450.",
+        "E": "Keliru: gabungan (1) dan (2) mengunci minimum total = 480 > 450."
+      },
+      "quickTrick": "Untuk soal pertidaksamaan (\"apakah > 450?\"), cukup cek nilai MINIMUM yang mungkin terjadi saat (1) dan (2) digabung.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-035",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Sistem Poin Pertandingan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Tabel berikut mencatat aturan poin kompetisi: Menang = 3 poin, Seri = 1 poin, Kalah = 0 poin. Diketahui total poin Tim Garuda saat ini adalah 29 dengan mencatat tepat 2 kekalahan (k = 2). Berapa banyak pertandingan yang dimenangkan (m) Tim Garuda?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Total seluruh pertandingan yang telah dimainkan Tim Garuda adalah 13 laga.\n(2) Jumlah pertandingan menang lebih banyak 7 laga dibanding pertandingan seri (m − s = 7).",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Hasil Laga",
+        "Jumlah Laga",
+        "Poin Tim"
+      ],
+      "rows": [
+        [
+          "Menang",
+          "m",
+          "3m"
+        ],
+        [
+          "Seri",
+          "s",
+          "s"
+        ],
+        [
+          "Kalah",
+          "k = 2",
+          "0"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja juga mengunci m = 9 melalui 3m + s = 29 dan m − s = 7."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) saja juga mengunci m = 9 melalui m + s = 11 dan 3m + s = 29."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing berdiri sendiri sudah cukup."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dengan 3m + s = 29, pernyataan (1) memberi m + s = 11 → 2m = 18 → m = 9. Pernyataan (2) memberi m − s = 7 → 4m = 36 → m = 9. Salah satu saja cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing pernyataan saja cukup."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Dari soal & tabel: 3m + s = 29 dan k = 2.",
+        "Uji (1): m + s + 2 = 13 → m + s = 11. Kurangkan dari 3m + s = 29 → 2m = 18 → m = 9 (CUKUP).",
+        "Uji (2): jumlahkan 3m + s = 29 dan m − s = 7 → 4m = 36 → m = 9 (CUKUP).",
+        "Jadi salah satu pernyataan saja cukup (D)."
+      ],
+      "correctReason": "Tepat: dengan 3m + s = 29, pernyataan (1) memberi m + s = 11 → 2m = 18 → m = 9. Pernyataan (2) memberi m − s = 7 → 4m = 36 → m = 9. Salah satu saja cukup.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) saja juga mengunci m = 9 melalui 3m + s = 29 dan m − s = 7.",
+        "B": "Keliru: pernyataan (1) saja juga mengunci m = 9 melalui m + s = 11 dan 3m + s = 29.",
+        "C": "Keliru: masing-masing berdiri sendiri sudah cukup.",
+        "E": "Keliru: masing-masing pernyataan saja cukup."
+      },
+      "quickTrick": "Eliminasi variabel s cepat baik dari (1) maupun (2) langsung menghasilkan m = 9.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-036",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Tarif Jam Sewa",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Sebuah gedung olahraga menyewakan lapangan dengan tarif berbeda untuk jam siang dan jam malam sesuai tabel. Seorang penyewa menyewa beberapa jam siang (p) dan jam malam (q). Berapa jam penyewa tersebut menggunakan lapangan pada jam malam (q)?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Total biaya sewa yang dibayar penyewa adalah Rp700.000.\n(2) Penyewa membayar dengan dua kali tarif rata-rata gabungan (p dan q masing-masing minimal 1 jam).",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Waktu Sewa",
+        "Tarif per Jam",
+        "Durasi"
+      ],
+      "rows": [
+        [
+          "Jam Siang (08.00–17.00)",
+          "Rp100.000",
+          "p jam"
+        ],
+        [
+          "Jam Malam (17.00–22.00)",
+          "Rp150.000",
+          "q jam"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 100.000p + 150.000q = 700.000 memiliki dua solusi bulat positif: (p = 4, q = 2) maupun (p = 1, q = 4)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) tidak mengunci durasi jam yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: gabungan tetap menyisakan pasangan bulat (p = 4, q = 2) dan (p = 1, q = 4) (atau p, q bilangan bulat tetap lebih dari 1 solusi)."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: persamaan 2p + 3q = 14 memiliki lebih dari satu pasangan bilangan bulat positif, yaitu (p = 4, q = 2) dan (p = 1, q = 4), sehingga nilai q belum tunggal."
+      }
+    ],
+    "correctOption": "E",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): 100.000p + 150.000q = 700.000 disederhanakan menjadi 2p + 3q = 14.",
+        "Solusi bulat ≥ 1 yang memenuhi: q = 2 (p = 4) atau q = 4 (p = 1).",
+        "Pernyataan (2) tidak memberi batas tambahan yang membedakan q = 2 dan q = 4 → keduanya tidak cukup (E)."
+      ],
+      "correctReason": "Tepat: persamaan 2p + 3q = 14 memiliki lebih dari satu pasangan bilangan bulat positif, yaitu (p = 4, q = 2) dan (p = 1, q = 4), sehingga nilai q belum tunggal.",
+      "distractorAnalysis": {
+        "A": "Keliru: 100.000p + 150.000q = 700.000 memiliki dua solusi bulat positif: (p = 4, q = 2) maupun (p = 1, q = 4).",
+        "B": "Keliru: pernyataan (2) tidak mengunci durasi jam yang jelas.",
+        "C": "Keliru: gabungan tetap menyisakan pasangan bulat (p = 4, q = 2) dan (p = 1, q = 4) (atau p, q bilangan bulat tetap lebih dari 1 solusi).",
+        "D": "Keliru."
+      },
+      "quickTrick": "Selalu cek apakah persamaan Diophantine (ax + by = c) untuk bilangan bulat positif punya > 1 pasangan solusi!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-037",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Target Produksi Mingguan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Tabel berikut mencatat jumlah dokumen yang selesai diverifikasi staf selama empat hari pertama (Senin–Kamis). Agar rata-rata selama 5 hari kerja (Senin–Jumat) mencapai minimal 40 dokumen per hari, berapakah jumlah minimal dokumen yang harus diselesaikan pada hari Jumat?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Pada hari Kamis, jumlah dokumen yang diselesaikan 25% lebih banyak dibanding hari Rabu.\n(2) Hari Senin dan Selasa masing-masing berjarak selisih 6 dokumen dari rata-rata 40.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Hari",
+        "Jumlah Dokumen"
+      ],
+      "rows": [
+        [
+          "Senin",
+          "34"
+        ],
+        [
+          "Selasa",
+          "46"
+        ],
+        [
+          "Rabu",
+          "40"
+        ],
+        [
+          "Kamis",
+          "d"
+        ],
+        [
+          "Jumat",
+          "f"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1), d = 125% × 40 = 50 dokumen. Jumlah 4 hari = 34 + 46 + 40 + 50 = 170. Target 5 hari = 5 × 40 = 200 → Jumat minimal = 200 − 170 = 30 dokumen. Sedangkan (2) hanya mengulang angka Senin–Selasa tanpa memberi nilai d."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: nilai Kamis (d) belum diketahui pada (2)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) saja sudah mengunci d = 50 dan Jumat minimal = 30."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (2) tidak menginformasikan nilai Kamis."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: (1) cukup."
+      }
+    ],
+    "correctOption": "A",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Target 5 hari = 5 × 40 = 200 dokumen.",
+        "Uji (1): d = 40 + 25%(40) = 50 → jumlah 4 hari = 34 + 46 + 40 + 50 = 170 → f minimal = 200 − 170 = 30 (CUKUP).",
+        "Uji (2): hanya mengulang info Senin (34) & Selasa (46), d tetap kosong (TIDAK CUKUP).",
+        "Jadi (1) saja cukup (A)."
+      ],
+      "correctReason": "Tepat: dari (1), d = 125% × 40 = 50 dokumen. Jumlah 4 hari = 34 + 46 + 40 + 50 = 170. Target 5 hari = 5 × 40 = 200 → Jumat minimal = 200 − 170 = 30 dokumen. Sedangkan (2) hanya mengulang angka Senin–Selasa tanpa memberi nilai d.",
+      "distractorAnalysis": {
+        "B": "Keliru: nilai Kamis (d) belum diketahui pada (2).",
+        "C": "Keliru: (1) saja sudah mengunci d = 50 dan Jumat minimal = 30.",
+        "D": "Keliru: (2) tidak menginformasikan nilai Kamis.",
+        "E": "Keliru: (1) cukup."
+      },
+      "quickTrick": "Gunakan selisih terhadap rata-rata 40: (−6) + (+6) + (0) + (+10) = +10, sehingga Jumat minimal hanya butuh 40 − 10 = 30!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-038",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Campuran Bahan Baku",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah pabrik minuman mencampur Sirup A dan Air Mineral B sesuai tabel. Berapa persen kadar sirup murni di dalam campuran akhir?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Volume total campuran akhir adalah 15 liter.\n(2) Perbandingan volume yang digunakan adalah V₁ : V₂ = 2 : 3.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Bahan",
+        "Kadar Sirup Murni",
+        "Volume Dipakai"
+      ],
+      "rows": [
+        [
+          "Sirup A",
+          "50%",
+          "V₁ liter"
+        ],
+        [
+          "Air Mineral B",
+          "0%",
+          "V₂ liter"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: V₁ + V₂ = 15 liter tidak menentukan perbandingan porsi Sirup A dan Air Mineral B."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: kadar campuran hanya bergantung pada rasio V₁ : V₂ = 2 : 3 → Kadar = (2 × 50% + 3 × 0%) ÷ (2 + 3) = 100% ÷ 5 = 20%."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: mengetahui total volume 15 liter tidak diperlukan jika rasio sudah diketahui."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) tidak memberi rasio campuran."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) saja cukup menghasilkan 20%."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): V₁ + V₂ = 15 bisa berupa 3 L + 12 L (kadar 10%) atau 6 L + 9 L (kadar 20%) → TIDAK CUKUP.",
+        "Uji (2): V₁ : V₂ = 2 : 3 → Kadar rata-rata tertimbang = (2×50% + 3×0%) ÷ (2+3) = 20% (CUKUP → B)."
+      ],
+      "correctReason": "Tepat: kadar campuran hanya bergantung pada rasio V₁ : V₂ = 2 : 3 → Kadar = (2 × 50% + 3 × 0%) ÷ (2 + 3) = 100% ÷ 5 = 20%.",
+      "distractorAnalysis": {
+        "A": "Keliru: V₁ + V₂ = 15 liter tidak menentukan perbandingan porsi Sirup A dan Air Mineral B.",
+        "C": "Keliru: mengetahui total volume 15 liter tidak diperlukan jika rasio sudah diketahui.",
+        "D": "Keliru: pernyataan (1) tidak memberi rasio campuran.",
+        "E": "Keliru: pernyataan (2) saja cukup menghasilkan 20%."
+      },
+      "quickTrick": "Pada soal persentase/rata-rata tertimbang campuran, RASIO volume saja sudah cukup—volume total dalam liter tidak wajib diketahui!",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-039",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Tiket Masuk Wahana",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "HARD",
+    "stem": "Panitia acara menjual tiket Dewasa dan Anak sesuai tarif pada tabel. Berapa banyak tiket Dewasa (d) yang terjual hari ini?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah seluruh tiket Dewasa dan Anak yang terjual hari ini tepat 100 lembar.\n(2) Total pendapatan seluruh penjualan tiket hari ini adalah Rp4.100.000.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Kategori Tiket",
+        "Harga Tiket",
+        "Jumlah Terjual"
+      ],
+      "rows": [
+        [
+          "Dewasa",
+          "Rp50.000",
+          "d lembar"
+        ],
+        [
+          "Anak",
+          "Rp30.000",
+          "a lembar"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: d + a = 100 masih memiliki banyak pasangan nilai (d, a)."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: 50.000d + 30.000a = 4.100.000 memiliki banyak solusi bulat positif (mis. d = 82, a = 0; d = 55, a = 45; d = 52, a = 50)."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: gabungan d + a = 100 dan 5d + 3a = 410 menghasilkan 2d = 410 − 300 = 110 → d = 55 lembar tunggal!"
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing saja menyisakan lebih dari satu kemungkinan nilai d."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: kedua pernyataan bersama-sama cukup."
+      }
+    ],
+    "correctOption": "C",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): d + a = 100 → banyak nilai d (TIDAK CUKUP).",
+        "Uji (2): 5d + 3a = 410 → banyak nilai d (mis. d = 55, a = 45 atau d = 70, a = 20) (TIDAK CUKUP).",
+        "Gabung (1) + (2): substitusi a = 100 − d → 5d + 3(100 − d) = 410 → 2d = 110 → d = 55 lembar (CUKUP → C)."
+      ],
+      "correctReason": "Tepat: gabungan d + a = 100 dan 5d + 3a = 410 menghasilkan 2d = 410 − 300 = 110 → d = 55 lembar tunggal!",
+      "distractorAnalysis": {
+        "A": "Keliru: d + a = 100 masih memiliki banyak pasangan nilai (d, a).",
+        "B": "Keliru: 50.000d + 30.000a = 4.100.000 memiliki banyak solusi bulat positif (mis. d = 82, a = 0; d = 55, a = 45; d = 52, a = 50).",
+        "D": "Keliru: masing-masing saja menyisakan lebih dari satu kemungkinan nilai d.",
+        "E": "Keliru: kedua pernyataan bersama-sama cukup."
+      },
+      "quickTrick": "Untuk dua variabel (d dan a) dengan tarif berbeda, sistem SPLDV membutuhkan persamaan jumlah (1) dan persamaan nilai total (2).",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  },
+  {
+    "id": "TIU-KD-040",
+    "subject": "TIU",
+    "topic": "Perbandingan Kuantitatif",
+    "topicSlug": "perbandingan-kuantitatif",
+    "subtopic": "Kecukupan Data Tabel: Logistik & Perjalanan",
+    "questionType": "MULTIPLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "stem": "Sebuah truk ekspedisi mengirim barang sesuai rincian pada tabel. Berapakah total berat barang (dalam kg) yang berhasil diangkut truk dalam seluruh perjalanan?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Rata-rata muatan per perjalanan adalah 350 kg untuk total 12 kali perjalanan.\n(2) Truk melakukan 12 perjalanan di mana muatan tiap perjalanan selalu tepat sama dengan muatan Perjalanan 1 ditambah 50 kg.",
+    "visualSpec": {
+      "kind": "table",
+      "headers": [
+        "Keterangan",
+        "Nilai"
+      ],
+      "rows": [
+        [
+          "Muatan Perjalanan 1",
+          "300 kg"
+        ],
+        [
+          "Jumlah Perjalanan",
+          "n kali"
+        ]
+      ]
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (2) juga langsung memberi muatan tetap = 300 + 50 = 350 kg selama 12 kali."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: pernyataan (1) juga langsung memberi 12 × 350 = 4.200 kg."
+      },
+      {
+        "key": "C",
+        "text": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: masing-masing berdiri sendiri sudah cukup."
+      },
+      {
+        "key": "D",
+        "text": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Tepat: dari (1) total = 12 × 350 = 4.200 kg. Dari (2), tiap perjalanan 300 + 50 = 350 kg untuk 12 kali → total = 4.200 kg."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru: salah satu saja cukup."
+      }
+    ],
+    "correctOption": "D",
+    "explanation": {
+      "concept": "Soal Kecukupan Data menguji kelengkapan pernyataan (1) dan pernyataan (2) secara terpisah lalu bersama-sama untuk menentukan jawaban tunggal atau keputusan pasti Ya/Tidak.",
+      "stepByStep": [
+        "Uji (1): Total = 12 × 350 = 4.200 kg (CUKUP).",
+        "Uji (2): Muatan tiap perjalanan = 300 + 50 = 350 kg × 12 = 4.200 kg (CUKUP).",
+        "Keduanya berdiri sendiri cukup → D."
+      ],
+      "correctReason": "Tepat: dari (1) total = 12 × 350 = 4.200 kg. Dari (2), tiap perjalanan 300 + 50 = 350 kg untuk 12 kali → total = 4.200 kg.",
+      "distractorAnalysis": {
+        "A": "Keliru: pernyataan (2) juga langsung memberi muatan tetap = 300 + 50 = 350 kg selama 12 kali.",
+        "B": "Keliru: pernyataan (1) juga langsung memberi 12 × 350 = 4.200 kg.",
+        "C": "Keliru: masing-masing berdiri sendiri sudah cukup.",
+        "E": "Keliru: salah satu saja cukup."
+      },
+      "quickTrick": "Total = Jumlah perjalanan × Rata-rata muatan; kedua pernyataan memberi nilai 12 dan 350 kg secara terpisah.",
+      "commonMistakes": "Menguji (1) dan (2) sekaligus sejak awal sehingga memilih C padahal (1) saja atau (2) saja sudah cukup, atau mengira jawaban pasti \"Tidak\" berarti informasi tidak cukup.",
+      "studyMaterialTip": "Biasakan menguji (1) terpisah, lalu lupakan (1) dan uji (2) terpisah sebelum mempertimbangkan penggabungan (C atau E)."
+    },
+    "references": [
+      {
+        "title": "Kisi-Kisi SKD CPNS 2026 — Perbandingan & Kecukupan Data Kuantitatif",
+        "source": "Kisi-Kisi BKN"
+      }
+    ],
+    "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
+  }
+]

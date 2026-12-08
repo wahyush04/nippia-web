@@ -32,6 +32,16 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
     ogDescription:
       'Campaign harian, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan 75 Kartu Hafalan 3D untuk persiapan CPNS SKD.',
   },
+  '/kisi-kisi': {
+    title: 'Kisi-Kisi Resmi SKD CPNS 2026 (KepmenPAN-RB No. 674/2026) — Nippia SKD Master',
+    description:
+      'Kisi-kisi resmi materi Seleksi Kompetensi Dasar (SKD) CPNS 2026 berdasarkan KepmenPAN-RB Nomor 674 Tahun 2026: 5 materi TWK, 10 submateri TIU, dan 6 aspek TKP (total 21 submateri).',
+    canonicalPath: '/kisi-kisi',
+    robots: 'index, follow',
+    ogTitle: 'Kisi-Kisi Resmi SKD CPNS 2026 (KepmenPAN-RB No. 674/2026) — Nippia SKD Master',
+    ogDescription:
+      'Daftar lengkap 21 submateri resmi SKD CPNS 2026 (TWK, TIU, TKP) berdasarkan Keputusan Menteri PAN-RB Nomor 674 Tahun 2026.',
+  },
   '/timeline': {
     title: 'Timeline Tracking Seleksi CPNS 2026–2027 — Nippia SKD Master',
     description:
@@ -191,6 +201,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
 export const PRERENDER_ROUTES = [
   '/',
   '/features',
+  '/kisi-kisi',
   '/timeline',
   '/keketatan',
   '/about',
