@@ -720,6 +720,17 @@ export function AboutPage() {
               <div className="space-y-1">
                 <p className="font-bold text-slate-900">Identitas Pengembang</p>
                 <p>Nama Usaha / Pengelola: <strong>Kulitech</strong></p>
+                <p>
+                  Website Kulitech:{' '}
+                  <a
+                    href="https://kulitech.my.id"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-semibold text-indigo-600 hover:underline"
+                  >
+                    https://kulitech.my.id
+                  </a>
+                </p>
                 <p>Alamat Usaha: <strong>Lombok Timur, Nusa Tenggara Barat, Indonesia</strong></p>
                 <p>
                   Email Kulitech:{' '}
@@ -1330,7 +1341,7 @@ export function ContactPage() {
               </div>
               <div className="space-y-1">
                 <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                  Email Pengelola (Kulitech)
+                  Pengelola &amp; Email Kulitech
                 </p>
                 <a
                   href="mailto:support@kulitech.my.id"
@@ -1341,6 +1352,14 @@ export function ContactPage() {
                 <p className="text-xs text-slate-600">
                   Kontak resmi pengembang &amp; pemilik usaha Kulitech untuk administrasi, legal, dan kemitraan.
                 </p>
+                <a
+                  href="https://kulitech.my.id"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-violet-700 hover:underline"
+                >
+                  Website Kulitech (kulitech.my.id) →
+                </a>
               </div>
             </CardContent>
           </Card>
@@ -1388,7 +1407,16 @@ export function ContactPage() {
                   Lombok Timur, Nusa Tenggara Barat, Indonesia
                 </p>
                 <p className="text-xs text-slate-600">
-                  Dikelola oleh <strong className="font-semibold text-slate-800">Kulitech</strong> — Pengembang Platform Edukasi Nippia (https://nippia.my.id).
+                  Dikelola oleh{' '}
+                  <a
+                    href="https://kulitech.my.id"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-semibold text-indigo-600 hover:underline"
+                  >
+                    Kulitech (kulitech.my.id)
+                  </a>{' '}
+                  — Pengembang Platform Edukasi Nippia (https://nippia.my.id).
                 </p>
               </div>
             </CardContent>
