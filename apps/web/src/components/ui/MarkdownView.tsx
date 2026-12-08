@@ -31,7 +31,7 @@ function renderInline(text: string): React.ReactNode[] {
     } else if (raw.startsWith('*') && raw.endsWith('*')) {
       tokens.push(
         <em key={key++} className="italic text-slate-700">
-          {raw.slice(1, -1)}
+          {renderInline(raw.slice(1, -1))}
         </em>,
       );
     }
@@ -126,18 +126,83 @@ export function MarkdownView({
       continue;
     }
 
-    // Ordered list (1. 2. ...)
-    if (/^\s*\d+\.\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
-        items.push(lines[i].replace(/^\s*\d+\.\s+/, '').trim());
+    // Markdown pipe table (| col1 | col2 |)
+    if (
+      line.trimStart().startsWith('|') &&
+      i + 1 < lines.length &&
+      /^\s*\|[\s:-]+\|/.test(lines[i + 1])
+    ) {
+      const parseCells = (rowLine: string) =>
+        rowLine
+          .trim()
+          .replace(/^\|/, '')
+          .replace(/\|$/, '')
+          .split('|')
+          .map((c) => c.trim());
+      const headers = parseCells(line);
+      i += 2; // skip header + separator
+      const rows: string[][] = [];
+      while (i < lines.length && lines[i].trimStart().startsWith('|')) {
+        rows.push(parseCells(lines[i]));
         i++;
       }
       blocks.push(
-        <ol key={key++} className="space-y-1.5 pl-5 list-decimal marker:font-semibold marker:text-indigo-600">
+        <div key={key++} className="overflow-x-auto my-1">
+          <table className="w-auto min-w-[220px] border-collapse overflow-hidden rounded-lg border border-slate-200 text-xs">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800">
+                {headers.map((h, idx) => (
+                  <th key={idx} className="border-b border-r last:border-r-0 border-slate-200 px-3 py-1.5 text-left font-bold">
+                    {renderInline(h)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r, rIdx) => (
+                <tr key={rIdx} className="bg-white even:bg-slate-50/70">
+                  {r.map((cell, cIdx) => (
+                    <td key={cIdx} className="border-t border-r last:border-r-0 border-slate-200 px-3 py-1 text-slate-700">
+                      {renderInline(cell)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
+      continue;
+    }
+
+    // Ordered list (1. 2. ...) with optional indented sub-bullets
+    if (/^\s*\d+\.\s+/.test(line)) {
+      const items: Array<{ main: string; subs: string[] }> = [];
+      while (i < lines.length) {
+        if (/^\s*\d+\.\s+/.test(lines[i])) {
+          items.push({ main: lines[i].replace(/^\s*\d+\.\s+/, '').trim(), subs: [] });
+          i++;
+        } else if (items.length > 0 && /^\s{2,}[-*]\s+/.test(lines[i])) {
+          items[items.length - 1].subs.push(lines[i].replace(/^\s*[-*]\s+/, '').trim());
+          i++;
+        } else {
+          break;
+        }
+      }
+      blocks.push(
+        <ol key={key++} className="space-y-2 pl-5 list-decimal marker:font-semibold marker:text-indigo-600">
           {items.map((item, idx) => (
             <li key={idx} className="text-[13px] leading-relaxed text-slate-700">
-              {renderInline(item)}
+              <span>{renderInline(item.main)}</span>
+              {item.subs.length > 0 && (
+                <ul className="mt-1 space-y-1 pl-4 list-disc marker:text-slate-400">
+                  {item.subs.map((sub, sIdx) => (
+                    <li key={sIdx} className="text-[12.5px] leading-relaxed text-slate-600">
+                      {renderInline(sub)}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </ol>,
@@ -154,7 +219,8 @@ export function MarkdownView({
       !/^(#{1,4})\s+/.test(lines[i]) &&
       !lines[i].trimStart().startsWith('> ') &&
       !/^\s*[-*]\s+/.test(lines[i]) &&
-      !/^\s*\d+\.\s+/.test(lines[i])
+      !/^\s*\d+\.\s+/.test(lines[i]) &&
+      !/^\s*\|/.test(lines[i])
     ) {
       paraLines.push(lines[i].trim());
       i++;
