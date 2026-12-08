@@ -639,18 +639,18 @@ async function main() {
 2. **Cek Rasio Berkebalikan (\`a : c = d : b\`):** Faktor kedua sisi harus saling membalik.
    - \`28 × 320\` vs \`32 × 280\` → angkanya kembar (\`28 × 32 × 10\`), langsung benar.
    - \`16 × 450\` vs \`20 × 360\` → 16:20 dan 360:450 sama-sama **4 : 5** → pasti sama (7.200).
-3. **Uji Faktor 7 atau 11:** Jika satu sisi punya kelipatan 7 (28, 35, 280) sementara sisi lawan tidak punya faktor 7 (`24 × 375` vs `30 × 280`), langsung coret.
-4. **Kompensasi Naik-Turun:** Bila `36 → 40` naik rasio 9:10, pasangannya `240` harus turun ke `216`, bukan `210`.
+3. **Uji Faktor 7 atau 11:** Jika satu sisi punya kelipatan 7 (28, 35, 280) sementara sisi lawan tidak punya faktor 7 (\`24 × 375\` vs \`30 × 280\`), langsung coret.
+4. **Kompensasi Naik-Turun:** Bila \`36 → 40\` naik rasio 9:10, pasangannya \`240\` harus turun ke \`216\`, bukan \`210\`.
 
 ### B. Pola Pembagian & Rasio (\`a : b = c : d\` atau \`a ÷ b = c ÷ d\`)
 1. **Taksir dengan Puluhan Bulat (×30, ×40, ×50):**
-   - `840 ÷ 21` jelas 40, sedangkan `1.120 ÷ 32` pasti **< 40** (karena 32×40 = 1.280) → langsung coret.
+   - \`840 ÷ 21\` jelas 40, sedangkan \`1.120 ÷ 32\` pasti **< 40** (karena 32×40 = 1.280) → langsung coret.
 2. **Potong FPB Kecil Dulu:** Jangan bagi ribuan secara utuh.
-   - `1.120 ÷ 28` (÷7 → `160 ÷ 4 = 40`) setara dengan `1.440 ÷ 36` (÷9 → `160 ÷ 4 = 40`).
+   - \`1.120 ÷ 28\` (÷7 → \`160 ÷ 4 = 40\`) setara dengan \`1.440 ÷ 36\` (÷9 → \`160 ÷ 4 = 40\`).
 3. **Samakan Laju Kenaikan:** Pecahan kenaikan penyebut dan pembilang harus identik.
-   - `28 → 36` naik +2/7, maka `1.120 + (2/7 × 1.120) = 1.440` (tepat!).
-   - `864 ÷ 24` vs `980 ÷ 28` → penyebut naik +1/6, seharusnya 864 + 144 = 1.008, bukan 980.
-4. **Cek Digit Satuan Hasil Bagi:** `945 ÷ 27` berakhiran **5** (7×5 = 35), sedangkan `1.152 ÷ 32` berakhiran **6** → pasti beda.
+   - \`28 → 36\` naik +2/7, maka \`1.120 + (2/7 × 1.120) = 1.440\` (tepat!).
+   - \`864 ÷ 24\` vs \`980 ÷ 28\` → penyebut naik +1/6, seharusnya 864 + 144 = 1.008, bukan 980.
+4. **Cek Digit Satuan Hasil Bagi:** \`945 ÷ 27\` berakhiran **5** (7×5 = 35), sedangkan \`1.152 ÷ 32\` berakhiran **6** → pasti beda.
 
 > **Alur 10 Detik:** Saring dengan digit ekor / taksiran / faktor 7, lalu kunci jawaban lewat rasio silang atau FPB kecil.`,
       keyPoints: [
@@ -682,26 +682,26 @@ Jangan kurangkan kolom Nilai secara langsung bila kolom **Urutan ke-** melompat:
 | 18 | ? |
 | 25 | 72 |
 
-1. **Hitung laju per 1 langkah (`b = ΔNilai / Δn`):**
-   - Baris 1 → 2: `(3 − 0) / (2 − 1) = +3`. Uji baris 2 → 9: 3 + (7 × 3) = 24 (cocok!).
-2. **Trik Lompat Langsung (tanpa cari rumus `Un`):**
-   - Dari urutan ke-9 (24) melompat +9 langkah ke urutan 18 → `24 + (9 × 3) = 51`.
-   - Atau cek mundur dari urutan 25 (72) sejauh −7 langkah → `72 − (7 × 3) = 51`.
+1. **Hitung laju per 1 langkah (\`b = ΔNilai / Δn\`):**
+   - Baris 1 → 2: \`(3 − 0) / (2 − 1) = +3\`. Uji baris 2 → 9: 3 + (7 × 3) = 24 (cocok!).
+2. **Trik Lompat Langsung (tanpa cari rumus \`Un\`):**
+   - Dari urutan ke-9 (24) melompat +9 langkah ke urutan 18 → \`24 + (9 × 3) = 51\`.
+   - Atau cek mundur dari urutan 25 (72) sejauh −7 langkah → \`72 − (7 × 3) = 51\`.
 
 ### 2. Indeks Berurutan & Beda Bertingkat (Target Dekat)
 Diketahui suku ke-4 = **12**, ke-5 = **22**, ke-6 = **35**. Berapa **suku ke-10**?
 
 1. **Baca tingkat kenaikan beda:** Selisih 12 → 22 (+10) dan 22 → 35 (+13) naik tetap **+3** per suku.
 2. **Trik Pasangan Beda (tanpa rumus kuadrat):**
-   - Dari suku ke-6 ke ke-10 tersisa 4 loncatan beda: `16, 19, 22, 25`.
-   - Pasangkan ujung luar-dalam: `(16 + 25) + (19 + 22) = 41 + 41 = 82`.
-   - Hasil akhir: `35 + 82 = 117`.
+   - Dari suku ke-6 ke ke-10 tersisa 4 loncatan beda: \`16, 19, 22, 25\`.
+   - Pasangkan ujung luar-dalam: \`(16 + 25) + (19 + 22) = 41 + 41 = 82\`.
+   - Hasil akhir: \`35 + 82 = 117\`.
 
 ### 3. Jika Target Terlalu Jauh atau Melonjak Kuadrat
-- **Bagi Nilai dengan `n` atau `(n − 1)`:** Pada `4→12, 5→22, 6→35`, membagi Nilai dengan `(n − 1)` menghasilkan `4; 5,5; 7` (naik konstan +1,5). Untuk ke-10 (4 langkah setelah 6): pengalinya 7 + 4(1,5) = 13 → `(10 − 1) × 13 = 117`.
-- **Cek kedekatan `n²`:** Untuk lonjakan cepat seperti `1→3, 3→11, 5→27`, bandingkan dengan `n²` → pola `n² + 2`.
+- **Bagi Nilai dengan \`n\` atau \`(n − 1)\`:** Pada \`4→12, 5→22, 6→35\`, membagi Nilai dengan \`(n − 1)\` menghasilkan \`4; 5,5; 7\` (naik konstan +1,5). Untuk ke-10 (4 langkah setelah 6): pengalinya 7 + 4(1,5) = 13 → \`(10 − 1) × 13 = 117\`.
+- **Cek kedekatan \`n²\`:** Untuk lonjakan cepat seperti \`1→3, 3→11, 5→27\`, bandingkan dengan \`n²\` → pola \`n² + 2\`.
 
-> **Aturan 5 Detik:** Cek dulu apakah nomor urut `n` melompat. Jika laju `ΔNilai / Δn` tetap → **Lompat Langsung**; jika beda bertingkat dan jarak ≤ 6 suku → **Pasangan Beda**.`,
+> **Aturan 5 Detik:** Cek dulu apakah nomor urut \`n\` melompat. Jika laju \`ΔNilai / Δn\` tetap → **Lompat Langsung**; jika beda bertingkat dan jarak ≤ 6 suku → **Pasangan Beda**.`,
       keyPoints: [
         'Bila nomor urut melompat, selalu bagi selisih Nilai dengan selisih urutan (b = ΔNilai / Δn).',
         'Saat laju b konstan, lompat langsung dari baris terdekat: U_target = U_dekat + b × Δn.',
