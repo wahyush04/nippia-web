@@ -1495,8 +1495,8 @@ export function StudyMaterialsPage() {
         {!isPro && (
           <ProUpgradeBanner
             compact
-            title="Paket Free Membuka Paket 1 (9 Modul Inti) • Paket 2–4 Khusus Pro"
-            description="Buka seluruh 24 modul Pusat Materi (termasuk rumus cepat TIU, trik Deret Tabel & Matriks 3×3, peta Amandemen UUD 1945, dan bedah skor TKP lengkap) dengan Nippia Pro."
+            title="Paket Free Membuka Paket 1 (11 Modul Inti) • Paket 2–4 Khusus Pro"
+            description="Buka seluruh 26 modul Pusat Materi (termasuk rumus cepat TIU, trik Deret Tabel & Matriks 3×3, peta Amandemen UUD 1945, dan bedah skor TKP lengkap) dengan Nippia Pro."
           />
         )}
 
@@ -1533,7 +1533,7 @@ export function StudyMaterialsPage() {
                       </p>
                       <Link to="/subscription" className="inline-block">
                         <Button size="sm" variant="indigo">
-                          <Crown className="h-3.5 w-3.5" /> Buka Semua 24 Modul Pro
+                          <Crown className="h-3.5 w-3.5" /> Buka Semua 26 Modul Pro
                         </Button>
                       </Link>
                     </div>

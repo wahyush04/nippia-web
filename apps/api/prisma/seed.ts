@@ -628,6 +628,94 @@ async function main() {
       readMinutes: 6,
     },
     {
+      subjectCode: 'TIU',
+      topicSlug: 'berhitung',
+      slug: 'trik-cepat-nilai-setara-perkalian-perbandingan',
+      title: 'Trik Cepat Nilai Setara: a : b = c : d dan a × b = c × d (Anti Ngali Panjang)',
+      summary: 'Teknik menyaring opsi persamaan perkalian dan pembagian/rasio setara dalam hitungan detik menggunakan uji faktor skala, ekor satuan, faktor prima khas, dan rasio selisih tanpa berhitung panjang.',
+      contentMd: `### Kapan Pola Ini Muncul di TIU CPNS?
+Soal menanyakan kombinasi yang menghasilkan **nilai total sama** (\`a × b = c × d\`, misal *jumlah perjalanan × kapasitas*) atau **nilai rata/perbandingan sama** (\`a : b = c : d\` atau \`a ÷ b = c ÷ d\`, misal *total barang ÷ jumlah rak*). Mengalikan atau membagi semua opsi A–E satu per satu memakan waktu 2 menit lebih — gunakan 4 trik kilat berikut!
+
+### A. Pola Perkalian Setara (\`a × b = c × d\`)
+1. **Cek Digit Ekor Non-Nol (2 Detik)**: Abaikan jumlah nol yang sama di akhir, lalu kalikan digit satuan masing-masing ruas. Jika digit ekor berbeda, **langsung coret!**
+   - Contoh: \`27 × 280\` (*ekor \`7 × 8 = 56\`, digit \`6\`*) vs \`30 × 240\` (*ekor \`3 × 4 = 12\`, digit \`2\`*) → pasti berbeda (\`7.560 ≠ 7.200\`).
+2. **Ubah Jadi Rasio Silang (\`a / c = d / b\`)**: Dua perkalian bernilai sama **hanya jika** rasio antarbilangan kiri dan kanan saling berkebalikan secara tepat.
+   - Contoh kembar langsung: \`28 × 320\` vs \`32 × 280\` → keduanya persis \`28 × 32 × 10\`, nol hitungan!
+   - Contoh beda angka: \`16 × 450\` vs \`20 × 360\` → \`16 : 20 = 4 : 5\`, sementara kebalikannya \`360 : 450 = 4 : 5\` → **pasti sama (\`7.200\`)!**
+3. **Uji Faktor Prima Khas (7, 11, 13)**: Jika ruas kiri punya faktor \`7\` (misal \`28\`, \`35\`, \`280\`) tetapi ruas kanan tidak punya faktor \`7\` sama sekali (misal \`24 × 375\` vs \`30 × 280\`), mustahil bernilai sama!
+4. **Kompensasi Naik-Turun (\`×k\` dan \`÷k\`)**: Bandingkan perubahan menuju angka bulat terdekat. Contoh: \`36 × 240\` vs \`40 × 210\` → dari \`36\` ke \`40\` bernilai \`9 : 10\`, maka \`240\` harus menjadi \`240 × 9/10 = 216\`, bukan \`210\` → coret!
+
+### B. Pola Pembagian & Rasio Setara (\`a : b = c : d\` atau \`a ÷ b = c ÷ d\`)
+1. **Sederhanakan dengan FPB Kecil Sebelum Membagi**: Jangan bagi bilangan ratusan/ribuan langsung; potong dulu pembilang dan penyebut dengan \`4\`, \`7\`, \`9\`, atau \`12\`.
+   - Contoh: \`1.120 ÷ 28\` (*bagi 7* → \`160 ÷ 4 = 40\`) dan \`1.440 ÷ 36\` (*bagi 9* → \`160 ÷ 4 = 40\`) → **sama-sama \`40\`!**
+2. **Cek Kesamaan Laju Kenaikan (\`c / a = d / b\`)**: Persentase/pecahan kenaikan pembilang dan penyebut harus persis sama.
+   - Contoh benar: \`1.120 ÷ 28\` vs \`1.440 ÷ 36\` → \`28 → 36\` naik \`+8\` (\`2/7\` dari \`28\`), dan \`2/7 × 1.120 = +320\` → \`1.120 + 320 = 1.440\` (pas!).
+   - Contoh jebakan: \`864 ÷ 24\` vs \`980 ÷ 28\` → \`24 → 28\` naik \`+1/6\`, seharusnya \`864 + 144 = 1.008\`, bukan \`980\` → coret!
+3. **Taksiran Patokan Bulat (\`×30\`, \`×40\`, \`×50\`)**: Kalikan penyebut dengan puluhan mudah.
+   - Contoh: \`840 ÷ 21\` jelas \`40\`, sedangkan \`1.120 ÷ 32\` pasti \`< 40\` karena \`32 × 40 = 1.280 > 1.120\` → gugur seketika!
+4. **Cek Digit Satuan Hasil Bagi Bulat**: Pada soal pembagian habis, cocokkan digit satuan hasil kali balik \`penyebut × satuan\`. Contoh: \`945 ÷ 27\` pasti berakhir \`5\` (\`7 × 5 = 35\`), sedangkan \`1.152 ÷ 32\` berakhir \`6\` (\`32 × 36 = 1.152\`) → mustahil sama!
+
+### Alur Eksekusi 10 Detik di Layar CAT
+> **Langkah 1:** Saring opsi dengan **ekor digit / taksiran puluhan / faktor 7** (3–5 detik, coret 2–3 opsi) → **Langkah 2:** Uji **rasio silang atau kenaikan pecahan** pada opsi tersisa → **Langkah 3:** Verifikasi cepat nilai akhirnya sebelum klik jawaban.`,
+      keyPoints: [
+        'Untuk a × b = c × d, jangan kalikan dulu: uji digit ekor non-nol, faktor 7/11, dan rasio berkebalikan a : c = d : b.',
+        'Untuk a : b = c : d, sederhanakan masing-masing pecahan dengan FPB kecil atau cek kesamaan pecahan kenaikan penyebut dan pembilang.',
+        'Gunakan patokan pengali bulat (×30, ×40, ×50) untuk langsung mencoret pecahan yang nilainya berada di sisi berlawanan dari patokan tersebut.',
+      ],
+      formulas: [
+        'a × b = c × d ⇔ a : c = d : b',
+        'a : b = c : d ⇔ (c − a)/a = (d − b)/b',
+        'Patokan Cepat: uji ×30, ×40, ×50',
+      ],
+      readMinutes: 6,
+    },
+    {
+      subjectCode: 'TIU',
+      topicSlug: 'deret-angka',
+      slug: 'trik-cepat-deret-tabel-suku-ke-n',
+      title: 'Trik Cepat Deret Tabel (Suku ke-n → Nilai): Pola Melompat & Bertingkat',
+      summary: 'Cara kilat menaklukkan soal deret berbentuk tabel, baik ketika urutan n melompat tidak beraturan (1, 2, 9, 18, 25) maupun saat selisih bertingkat menuju suku ke-n tertentu.',
+      contentMd: `### Mengapa Soal Deret Tabel Sering Menghabiskan Waktu?
+Banyak peserta langsung mengurangkan kolom **Nilai** dari atas ke bawah padahal kolom **Urutan ke-n** melompat tidak berurutan! Akibatnya pola terlihat kacau atau peserta terjebak menghitung rumus kuadrat panjang. Gunakan 3 trik kilat berikut sesuai bentuk tabelnya.
+
+### 1. Tipe Indeks Melompat & Laju Tetap (Pola Linear)
+*Ciri:* Nomor urut \`n\` melompat (misal tabel \`Urutan ke-n → Nilai\`: \`1 → 0\`, \`2 → 3\`, \`9 → 24\`, \`18 → ?\`, \`25 → 72\`).
+- **Langkah 1 — Hitung Laju per 1 Langkah (\`b = ΔNilai / Δn\`)**:
+  - Ambil dua baris paling mudah, misalnya \`n = 1 → 2\`: \`b = (3 − 0) / (2 − 1) = +3\`.
+  - Uji ke baris berikutnya (\`n = 2 → 9\`, lompat \`7\`): \`3 + (7 × 3) = 24\` (**cocok!**). Artinya setiap \`n\` naik \`1\`, nilai selalu bertambah tetap \`+3\`.
+- **Langkah 2 — Trik Lompat Langsung (Tanpa Cari Rumus \`Un\`)**:
+  - Langsung lompat dari baris terdekat: dari \`n = 9\` (\`24\`) ke \`n = 18\` berjarak \`+9\` langkah, maka \`24 + (9 × 3) = 51\`.
+  - Bisa juga cek mundur dari \`n = 25\` (\`72\`), berjarak \`−7\` langkah: \`72 − (7 × 3) = 51\`. *(Verifikasi rumus: \`Un = 3n − 3 → 3(18) − 3 = 51\`.)*
+
+### 2. Tipe Indeks Berurutan & Beda Bertingkat (Menuju Suku Dekat)
+*Ciri:* Tabel memuat suku berurutan (misal \`4 → 12\`, \`5 → 22\`, \`6 → 35\`), lalu menanyakan **suku ke-10**.
+- **Langkah 1 — Cek Selisih Tingkat 1 & 2**:
+  - \`12 → 22\` (\`+10\`), \`22 → 35\` (\`+13\`). Selisihnya bertambah tetap **\`+3\`** setiap naik 1 suku.
+- **Langkah 2 — Trik Pasangan Beda (Tanpa Rumus Kuadrat \`an² + bn + c\`)**:
+  - Dari suku ke-6 ke suku ke-10 hanya ada **4 loncatan beda**: \`+16, +19, +22, +25\`.
+  - Pasangkan ujung luar & ujung dalam agar penjumlahan bebas salah hitung: \`(16 + 25) + (19 + 22) = 41 + 41 = 82\`.
+  - Maka \`U₁₀ = 35 + 82 = 117\`! *(Selesai di bawah 10 detik!)*
+
+### 3. Tipe Target Jauh atau Tabel Kuadrat Acak (\`U₂₀\`, \`U₂₅\`)
+Jika jarak ke suku yang ditanya terlalu jauh untuk dilompati manual (> 8 langkah):
+- **Uji Pembagian dengan \`n\` atau \`(n − 1)\`**: Pada contoh \`4 → 12\`, \`5 → 22\`, \`6 → 35\`, bagi tiap nilai dengan \`(n − 1)\`: \`12/3 = 4\`, \`22/4 = 5,5\`, \`35/5 = 7\` — hasil baginya naik konstan \`+1,5\`! Untuk \`n = 10\` (4 langkah setelah \`6\`), pengalinya \`7 + (4 × 1,5) = 13\`, sehingga \`U₁₀ = (10 − 1) × 13 = 117\`.
+- **Uji Kedekatan Kuadrat \`n²\`**: Bandingkan nilai dengan \`n²\`, \`(n + 1)²\`, atau \`2n²\`. Contoh: \`1 → 3\`, \`3 → 11\`, \`5 → 27\` selalu mengikuti \`n² + 2\`.
+
+### Alur Keputusan 5 Detik di Layar CAT
+> **1.** Cek kolom \`n\`: jika **melompat**, wajib bagi dulu dengan \`Δn\` (\`b = ΔNilai / Δn\`)! **2.** Jika \`b\` sama di seluruh baris, langsung pakai **Trik Lompat Langsung**. **3.** Jika selisih berubah konstan dan jaraknya dekat (≤ 6 suku), pakai **Trik Pasangan Beda**; jika jauh, uji **\`Nilai / n\` atau \`n²\`**.`,
+      keyPoints: [
+        'Jangan pernah langsung mengurangkan kolom Nilai jika kolom Urutan ke-n melompat; selalu hitung laju per langkah b = ΔNilai / Δn.',
+        'Jika laju b konstan, hitung jawaban langsung dari baris terdekat memakai Nilai_target = Nilai_dekat + b × Δn.',
+        'Untuk deret bertingkat dengan jarak <= 6 langkah (misal suku ke-6 ke suku ke-10), jumlahkan barisan bedanya secara berpasangan jauh lebih cepat daripada menyusun persamaan kuadrat.',
+      ],
+      formulas: [
+        'Laju Linear: b = (Nilai₂ − Nilai₁) / (n₂ − n₁)',
+        'Lompat Cepat: U_target = U_dekat + b × (n_target − n_dekat)',
+        'Jumlahan k Beda Bertingkat: k × (beda_awal + beda_akhir) / 2',
+      ],
+      readMinutes: 6,
+    },
+    {
       subjectCode: 'TWK',
       topicSlug: 'uud-1945',
       slug: 'ringkasan-peta-uud-1945-amandemen',

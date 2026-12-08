@@ -33,7 +33,7 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
       'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
       'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
       'Gratis semua event Nippia Live Akbar Premium',
-      '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
+      '75 Kartu Hafalan 3D & 26 Modul Pusat Materi (Paket 1–4)',
       'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
       'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
       'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',

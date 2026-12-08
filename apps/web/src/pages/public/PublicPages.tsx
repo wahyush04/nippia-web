@@ -70,7 +70,7 @@ export function LandingPage() {
     {
       icon: Layers,
       badge: '75 Kartu 3D',
-      title: 'Kartu Hafalan 3D & 24 Modul Materi',
+      title: 'Kartu Hafalan 3D & 26 Modul Materi',
       desc: 'Hafalkan pasal kunci UUD 1945, 9 nilai antikorupsi, rumus cepat numerik, dan strategi poin 5 TKP melalui flashcard interaktif dan Pusat Materi terstruktur.',
     },
     {
@@ -172,7 +172,7 @@ export function LandingPage() {
                 </div>
                 <div>
                   <p className="text-xl font-extrabold text-slate-900">75 Kartu</p>
-                  <p className="text-xs text-slate-500">Hafalan 3D + 24 Modul</p>
+                  <p className="text-xs text-slate-500">Hafalan 3D + 26 Modul</p>
                 </div>
               </div>
             </div>
@@ -576,7 +576,7 @@ export function FeaturesPage() {
       title: 'Buku Kesalahan, Kartu Hafalan 3D & Pusat Materi',
       points: [
         'Jawaban keliru otomatis tersimpan ke Buku Kesalahan lengkap dengan pembahasan langkah demi langkah, gambar figural, dan jadwal ulang berjarak.',
-        '75 Kartu Hafalan 3D interaktif serta 24 modul Pusat Materi untuk pasal UUD 1945, rumus cepat TIU, dan prinsip kompetensi TKP.',
+        '75 Kartu Hafalan 3D interaktif serta 26 modul Pusat Materi untuk pasal UUD 1945, rumus cepat TIU, dan prinsip kompetensi TKP.',
         'Setiap soal dilengkapi tombol laporan kesalahan (ikon bendera) yang langsung masuk panel moderasi Admin.',
       ],
     },

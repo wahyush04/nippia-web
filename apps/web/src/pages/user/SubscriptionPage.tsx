@@ -142,8 +142,8 @@ const COMPARISON_ROWS = [
   },
   {
     feature: 'Kartu Hafalan 3D & Pusat Materi',
-    free: '15 Kartu Hafalan dasar (5 per subtes) & Paket 1 Pusat Materi (9 modul inti)',
-    pro: 'Seluruh 75 Kartu Hafalan 3D (24 topik) & semua 24 Modul Pusat Materi (Paket 1–4)',
+    free: '15 Kartu Hafalan dasar (5 per subtes) & Paket 1 Pusat Materi (11 modul inti)',
+    pro: 'Seluruh 75 Kartu Hafalan 3D (24 topik) & semua 26 Modul Pusat Materi (Paket 1–4)',
   },
   {
     feature: 'Buku Kesalahan & Spaced Repetition',
