@@ -12,12 +12,12 @@ export interface RouteSeoMeta {
 const DEFAULT_SEO: RouteSeoMeta = {
   title: 'Nippia — SKD Master | Platform Persiapan CPNS SKD Terstruktur',
   description:
-    'Nippia — SKD Master adalah platform latihan dan simulasi CAT CPNS SKD (TWK, TIU, TKP) terstruktur dengan 600+ soal pembahasan lengkap, Campaign bertahap, Tryout Live Akbar, dan analitik kelemahan 24 topik.',
+    'Nippia — SKD Master adalah platform latihan dan simulasi CAT CPNS SKD (TWK, TIU, TKP) terstruktur dengan 1.195 soal pembahasan lengkap, Campaign bertahap, Tryout Live Akbar, dan analitik kelemahan 26 topik.',
   canonicalPath: '/',
   robots: 'index, follow',
   ogTitle: 'Nippia — SKD Master | Platform Persiapan CPNS SKD Terstruktur',
   ogDescription:
-    'Latihan harian adaptif, Campaign bertahap, 24 topik kisi-kisi BKN, simulasi CAT 110 soal, dan Tryout Live Akbar serentak.',
+    'Latihan harian adaptif, Campaign bertahap, 26 topik latihan kisi-kisi BKN, simulasi CAT 110 soal, dan Tryout Live Akbar serentak.',
 };
 
 const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
@@ -25,7 +25,7 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
   '/features': {
     title: 'Fitur Lengkap — Nippia SKD Master | Campaign, Simulasi CAT & Live Akbar',
     description:
-      'Jelajahi fitur Nippia — SKD Master: 24 topik TWK, TIU, TKP sesuai kisi-kisi, Campaign 10 soal/unit, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan Kartu Hafalan 3D.',
+      'Jelajahi fitur Nippia — SKD Master: 26 topik latihan TWK, TIU, TKP sesuai kisi-kisi, Campaign 10 soal/unit, Simulasi CAT 110 soal, Tryout Live Akbar, Buku Kesalahan Pintar, dan Kartu Hafalan 3D.',
     canonicalPath: '/features',
     robots: 'noindex, follow',
     ogTitle: 'Fitur Lengkap — Nippia SKD Master',

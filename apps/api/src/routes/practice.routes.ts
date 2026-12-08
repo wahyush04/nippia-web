@@ -373,7 +373,7 @@ practiceRouter.post(
       if (entitlement.usage.todayPracticeSessionsUsed >= FREE_LIMITS.DAILY_PRACTICE_SESSIONS_PER_DAY) {
         throw new AppError(
           403,
-          'Kuota Paket Free: maksimal 1 sesi latihan per hari sudah digunakan. Upgrade ke Nippia Pro untuk Drilling 24 Topik tanpa batas!',
+          'Kuota Paket Free: maksimal 1 sesi latihan per hari sudah digunakan. Upgrade ke Nippia Pro untuk Drilling 26 Topik tanpa batas!',
           'PRO_REQUIRED',
           { feature: 'DAILY_PRACTICE_LIMIT', upgradeUrl: '/subscription', priceIdr: 25000 },
         );

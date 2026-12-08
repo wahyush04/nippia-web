@@ -9,11 +9,41 @@
     "difficulty": "EASY",
     "stem": "Semua peserta yang lulus seleksi administrasi berhak mengikuti ujian CAT. Sebagian pelamar formasi analis adalah peserta yang lulus seleksi administrasi. Kesimpulan yang paling tepat adalah...",
     "options": [
-      { "key": "A", "text": "Semua pelamar formasi analis berhak mengikuti ujian CAT", "score": 0, "isCorrect": false, "rationale": "Hanya sebagian pelamar formasi analis yang lulus administrasi, tidak bisa digeneralisasi ke semua." },
-      { "key": "B", "text": "Sebagian pelamar formasi analis berhak mengikuti ujian CAT", "score": 5, "isCorrect": true, "rationale": "Dari 'Sebagian A adalah B' dan 'Semua B adalah C', kesimpulan sah adalah 'Sebagian A adalah C'." },
-      { "key": "C", "text": "Semua peserta ujian CAT adalah pelamar formasi analis", "score": 0, "isCorrect": false, "rationale": "Konversi universal tidak sah." },
-      { "key": "D", "text": "Tidak ada pelamar formasi analis yang berhak mengikuti ujian CAT", "score": 0, "isCorrect": false, "rationale": "Bertentangan langsung dengan premis kedua." },
-      { "key": "E", "text": "Semua yang tidak mengikuti ujian CAT adalah pelamar formasi analis", "score": 0, "isCorrect": false, "rationale": "Tidak dapat disimpulkan dari premis." }
+      {
+        "key": "A",
+        "text": "Semua pelamar formasi analis berhak mengikuti ujian CAT",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hanya sebagian pelamar formasi analis yang lulus administrasi, tidak bisa digeneralisasi ke semua."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian pelamar formasi analis berhak mengikuti ujian CAT",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Dari 'Sebagian A adalah B' dan 'Semua B adalah C', kesimpulan sah adalah 'Sebagian A adalah C'."
+      },
+      {
+        "key": "C",
+        "text": "Semua peserta ujian CAT adalah pelamar formasi analis",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Konversi universal tidak sah."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada pelamar formasi analis yang berhak mengikuti ujian CAT",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan langsung dengan premis kedua."
+      },
+      {
+        "key": "E",
+        "text": "Semua yang tidak mengikuti ujian CAT adalah pelamar formasi analis",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak dapat disimpulkan dari premis."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -36,7 +66,10 @@
       "studyMaterialTip": "Latih hukum dasar silogisme kategoris (AAA, AII, EAE)."
     },
     "references": [
-      { "title": "Logika Deduktif & Penalaran Analitis", "source": "Modul SKD Nippia" }
+      {
+        "title": "Logika Deduktif & Penalaran Analitis",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -50,11 +83,41 @@
     "difficulty": "MEDIUM",
     "stem": "Jika arsip digital terenkripsi dengan standar terbaru, maka data kepegawaian aman dari kebocoran eksternal. Jika data kepegawaian aman dari kebocoran eksternal, maka tingkat kepercayaan publik meningkat. Ternyata, tingkat kepercayaan publik tidak meningkat. Simpulan yang sah adalah...",
     "options": [
-      { "key": "A", "text": "Arsip digital terenkripsi dengan standar terbaru", "score": 0, "isCorrect": false, "rationale": "Justru dinegasikan melalui modus tollens." },
-      { "key": "B", "text": "Data kepegawaian tetap aman dari kebocoran eksternal", "score": 0, "isCorrect": false, "rationale": "Karena ~R, maka ~Q." },
-      { "key": "C", "text": "Arsip digital tidak terenkripsi dengan standar terbaru", "score": 5, "isCorrect": true, "rationale": "Melalui silogisme hipotetik P->Q dan Q->R diperoleh P->R. Dengan fakta ~R (modus tollens), maka disimpulkan ~P." },
-      { "key": "D", "text": "Tingkat kepercayaan publik menurun karena kesalahan operator", "score": 0, "isCorrect": false, "rationale": "Menambahkan sebab baru ('kesalahan operator') yang tidak ada dalam premis." },
-      { "key": "E", "text": "Tidak ada kesimpulan yang dapat ditarik", "score": 0, "isCorrect": false, "rationale": "Kesimpulan sah tersedia melalui modus tollens." }
+      {
+        "key": "A",
+        "text": "Arsip digital terenkripsi dengan standar terbaru",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru dinegasikan melalui modus tollens."
+      },
+      {
+        "key": "B",
+        "text": "Data kepegawaian tetap aman dari kebocoran eksternal",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Karena ~R, maka ~Q."
+      },
+      {
+        "key": "C",
+        "text": "Arsip digital tidak terenkripsi dengan standar terbaru",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Melalui silogisme hipotetik P->Q dan Q->R diperoleh P->R. Dengan fakta ~R (modus tollens), maka disimpulkan ~P."
+      },
+      {
+        "key": "D",
+        "text": "Tingkat kepercayaan publik menurun karena kesalahan operator",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan sebab baru ('kesalahan operator') yang tidak ada dalam premis."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada kesimpulan yang dapat ditarik",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kesimpulan sah tersedia melalui modus tollens."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -77,7 +140,10 @@
       "studyMaterialTip": "Pahami ekuivalensi P -> Q ≡ ~Q -> ~P ≡ ~P ∨ Q."
     },
     "references": [
-      { "title": "Hukum Penarikan Kesimpulan Logika Proposisi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Hukum Penarikan Kesimpulan Logika Proposisi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -91,11 +157,41 @@
     "difficulty": "MEDIUM",
     "stem": "Setiap pegawai unit layanan wajib mengenakan kartu identitas atau memakai seragam dinas resmi. Hari ini Dika tidak memakai seragam dinas resmi, tetapi ia mengenakan kartu identitas. Kesimpulan yang paling tepat mengenai Dika adalah...",
     "options": [
-      { "key": "A", "text": "Dika melanggar aturan unit layanan karena tidak memakai seragam dinas", "score": 0, "isCorrect": false, "rationale": "Syarat menggunakan kata hubung 'atau' (disjungsi inklusif), cukup satu syarat terpenuhi." },
-      { "key": "B", "text": "Dika tetap memenuhi kewajiban aturan unit layanan", "score": 5, "isCorrect": true, "rationale": "Pernyataan disjungsi (P ∨ Q) bernilai benar selama minimal salah satu komponennya benar. Dika memenuhi syarat mengenakan kartu identitas." },
-      { "key": "C", "text": "Dika bukan pegawai unit layanan", "score": 0, "isCorrect": false, "rationale": "Premis tidak menyatakan demikian." },
-      { "key": "D", "text": "Dika wajib mengenakan keduanya secara bersamaan", "score": 0, "isCorrect": false, "rationale": "Kata hubung adalah 'atau', bukan 'dan'." },
-      { "key": "E", "text": "Dika harus dipulangkan karena atribut tidak lengkap", "score": 0, "isCorrect": false, "rationale": "Tidak berdasar pada premis." }
+      {
+        "key": "A",
+        "text": "Dika melanggar aturan unit layanan karena tidak memakai seragam dinas",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Syarat menggunakan kata hubung 'atau' (disjungsi inklusif), cukup satu syarat terpenuhi."
+      },
+      {
+        "key": "B",
+        "text": "Dika tetap memenuhi kewajiban aturan unit layanan",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Pernyataan disjungsi (P ∨ Q) bernilai benar selama minimal salah satu komponennya benar. Dika memenuhi syarat mengenakan kartu identitas."
+      },
+      {
+        "key": "C",
+        "text": "Dika bukan pegawai unit layanan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Premis tidak menyatakan demikian."
+      },
+      {
+        "key": "D",
+        "text": "Dika wajib mengenakan keduanya secara bersamaan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kata hubung adalah 'atau', bukan 'dan'."
+      },
+      {
+        "key": "E",
+        "text": "Dika harus dipulangkan karena atribut tidak lengkap",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak berdasar pada premis."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -117,7 +213,10 @@
       "studyMaterialTip": "Pelajari tabel kebenaran DAN (∧) vs ATAU (∨) beserta negasinya (Hukum De Morgan)."
     },
     "references": [
-      { "title": "Logika Matematika: Disjungsi dan Konjungsi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Logika Matematika: Disjungsi dan Konjungsi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -131,11 +230,41 @@
     "difficulty": "HARD",
     "stem": "Pernyataan 'Jika semua dokumen terverifikasi dan jadwal ruang tersedia, maka layanan tatap muka dibuka' memiliki pernyataan yang bernilai sama (ekuivalen) dengan...",
     "options": [
-      { "key": "A", "text": "Jika layanan tatap muka tidak dibuka, maka ada dokumen belum terverifikasi atau jadwal ruang tidak tersedia", "score": 5, "isCorrect": true, "rationale": "Kontraposisi dari (A ∧ B) -> C adalah ~C -> ~(A ∧ B), dan menurut Hukum De Morgan ~(A ∧ B) ≡ ~A ∨ ~B. Negasi 'semua terverifikasi' adalah 'ada yang belum terverifikasi'." },
-      { "key": "B", "text": "Jika layanan tatap muka tidak dibuka, maka tidak ada dokumen terverifikasi dan jadwal ruang tidak tersedia", "score": 0, "isCorrect": false, "rationale": "Negasi 'semua' bukan 'tidak ada', dan negasi 'dan' seharusnya menjadi 'atau'." },
-      { "key": "C", "text": "Jika layanan tatap muka dibuka, maka semua dokumen terverifikasi dan jadwal ruang tersedia", "score": 0, "isCorrect": false, "rationale": "Ini adalah konvers (C -> A∧B), tidak ekuivalen dengan implikasi asal." },
-      { "key": "D", "text": "Jika ada dokumen belum terverifikasi atau jadwal ruang tidak tersedia, maka layanan tatap muka tidak dibuka", "score": 0, "isCorrect": false, "rationale": "Ini adalah invers (~P -> ~Q), tidak ekuivalen dengan implikasi asal." },
-      { "key": "E", "text": "Layanan tatap muka dibuka hanya jika semua dokumen tidak terverifikasi", "score": 0, "isCorrect": false, "rationale": "Keliru secara logika." }
+      {
+        "key": "A",
+        "text": "Jika layanan tatap muka tidak dibuka, maka ada dokumen belum terverifikasi atau jadwal ruang tidak tersedia",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Kontraposisi dari (A ∧ B) -> C adalah ~C -> ~(A ∧ B), dan menurut Hukum De Morgan ~(A ∧ B) ≡ ~A ∨ ~B. Negasi 'semua terverifikasi' adalah 'ada yang belum terverifikasi'."
+      },
+      {
+        "key": "B",
+        "text": "Jika layanan tatap muka tidak dibuka, maka tidak ada dokumen terverifikasi dan jadwal ruang tidak tersedia",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Negasi 'semua' bukan 'tidak ada', dan negasi 'dan' seharusnya menjadi 'atau'."
+      },
+      {
+        "key": "C",
+        "text": "Jika layanan tatap muka dibuka, maka semua dokumen terverifikasi dan jadwal ruang tersedia",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Ini adalah konvers (C -> A∧B), tidak ekuivalen dengan implikasi asal."
+      },
+      {
+        "key": "D",
+        "text": "Jika ada dokumen belum terverifikasi atau jadwal ruang tidak tersedia, maka layanan tatap muka tidak dibuka",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Ini adalah invers (~P -> ~Q), tidak ekuivalen dengan implikasi asal."
+      },
+      {
+        "key": "E",
+        "text": "Layanan tatap muka dibuka hanya jika semua dokumen tidak terverifikasi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru secara logika."
+      }
     ],
     "correctOption": "A",
     "explanation": {
@@ -159,7 +288,10 @@
       "studyMaterialTip": "Hafalkan Hukum De Morgan dan negasi kuantor."
     },
     "references": [
-      { "title": "Hukum De Morgan dan Kontraposisi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Hukum De Morgan dan Kontraposisi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -173,11 +305,41 @@
     "difficulty": "EASY",
     "stem": "Selama enam bulan terakhir, setiap kali kantor pelayanan daerah membuka loket akhir pekan, jumlah antrean hari Senin turun rata-rata 35% dan waktu tunggu warga berkurang dari 40 menit menjadi 18 menit. Generalisasi yang paling didukung oleh data tersebut adalah...",
     "options": [
-      { "key": "A", "text": "Loket akhir pekan menghapus seluruh antrean pada hari Senin", "score": 0, "isCorrect": false, "rationale": "Penurunan 35% bukan berarti nol antrean." },
-      { "key": "B", "text": "Pembukaan loket akhir pekan berkorelasi dengan penurunan beban antrean dan waktu tunggu layanan pada hari Senin", "score": 5, "isCorrect": true, "rationale": "Merangkum tren data secara akurat tanpa melebih-lebihkan angka." },
-      { "key": "C", "text": "Seluruh instansi pemerintah wajib tutup pada hari Senin dan buka pada hari Sabtu", "score": 0, "isCorrect": false, "rationale": "Kesimpulan ekstrem yang tidak didukung data." },
-      { "key": "D", "text": "Pegawai pelayanan tidak perlu istirahat pada akhir pekan", "score": 0, "isCorrect": false, "rationale": "Tidak dibahas dalam data." },
-      { "key": "E", "text": "Waktu tunggu warga di seluruh Indonesia selalu 18 menit", "score": 0, "isCorrect": false, "rationale": "Overgeneralisasi ke seluruh Indonesia." }
+      {
+        "key": "A",
+        "text": "Loket akhir pekan menghapus seluruh antrean pada hari Senin",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Penurunan 35% bukan berarti nol antrean."
+      },
+      {
+        "key": "B",
+        "text": "Pembukaan loket akhir pekan berkorelasi dengan penurunan beban antrean dan waktu tunggu layanan pada hari Senin",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Merangkum tren data secara akurat tanpa melebih-lebihkan angka."
+      },
+      {
+        "key": "C",
+        "text": "Seluruh instansi pemerintah wajib tutup pada hari Senin dan buka pada hari Sabtu",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kesimpulan ekstrem yang tidak didukung data."
+      },
+      {
+        "key": "D",
+        "text": "Pegawai pelayanan tidak perlu istirahat pada akhir pekan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak dibahas dalam data."
+      },
+      {
+        "key": "E",
+        "text": "Waktu tunggu warga di seluruh Indonesia selalu 18 menit",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Overgeneralisasi ke seluruh Indonesia."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -198,7 +360,10 @@
       "studyMaterialTip": "Pelajari cara membedakan generalisasi valid dan fallacy of hasty generalization."
     },
     "references": [
-      { "title": "Penalaran Induktif Berbasis Bukti", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Induktif Berbasis Bukti",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -212,11 +377,41 @@
     "difficulty": "MEDIUM",
     "stem": "Di empat kabupaten, penerapan aplikasi antrean daring menurunkan penumpukan warga di ruang tunggu. Namun, di Kabupaten X yang menerapkan aplikasi serupa tetapi memiliki cakupan sinyal seluler di bawah 45%, banyak warga lansia tetap datang pagi hari tanpa mendaftar daring. Prinsip umum yang paling tepat dirumuskan dari kasus tersebut adalah...",
     "options": [
-      { "key": "A", "text": "Aplikasi antrean daring gagal total di semua daerah pedesaan", "score": 0, "isCorrect": false, "rationale": "Terlalu ekstrem; kasus terjadi spesifik saat infrastruktur sinyal rendah dan ada kendala akses lansia." },
-      { "key": "B", "text": "Efektivitas digitalisasi layanan publik bergantung pada kesiapan infrastruktur jaringan dan inklusivitas akses pengguna", "score": 5, "isCorrect": true, "rationale": "Menggabungkan keberhasilan di empat kabupaten dengan faktor penghambat di Kabupaten X (sinyal <45% dan lansia)." },
-      { "key": "C", "text": "Warga lansia tidak diperbolehkan menggunakan layanan publik berbasis aplikasi", "score": 0, "isCorrect": false, "rationale": "Bertentangan dengan asas pelayanan inklusif." },
-      { "key": "D", "text": "Penumpukan ruang tunggu hanya terjadi jika aplikasi dibuka pada siang hari", "score": 0, "isCorrect": false, "rationale": "Tidak ada informasi waktu pembukaan aplikasi." },
-      { "key": "E", "text": "Kabupaten X harus menghapus seluruh layanan tatap muka", "score": 0, "isCorrect": false, "rationale": "Justru layanan tatap muka/pendampingan dibutuhkan di kondisi sinyal lemah." }
+      {
+        "key": "A",
+        "text": "Aplikasi antrean daring gagal total di semua daerah pedesaan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu ekstrem; kasus terjadi spesifik saat infrastruktur sinyal rendah dan ada kendala akses lansia."
+      },
+      {
+        "key": "B",
+        "text": "Efektivitas digitalisasi layanan publik bergantung pada kesiapan infrastruktur jaringan dan inklusivitas akses pengguna",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Menggabungkan keberhasilan di empat kabupaten dengan faktor penghambat di Kabupaten X (sinyal <45% dan lansia)."
+      },
+      {
+        "key": "C",
+        "text": "Warga lansia tidak diperbolehkan menggunakan layanan publik berbasis aplikasi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Bertentangan dengan asas pelayanan inklusif."
+      },
+      {
+        "key": "D",
+        "text": "Penumpukan ruang tunggu hanya terjadi jika aplikasi dibuka pada siang hari",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak ada informasi waktu pembukaan aplikasi."
+      },
+      {
+        "key": "E",
+        "text": "Kabupaten X harus menghapus seluruh layanan tatap muka",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Justru layanan tatap muka/pendampingan dibutuhkan di kondisi sinyal lemah."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -238,7 +433,10 @@
       "studyMaterialTip": "Latih metode persesuaian dan perbedaan (Mill's Methods) dalam penalaran induktif."
     },
     "references": [
-      { "title": "Metode Penalaran Induktif Mill", "source": "Modul SKD Nippia" }
+      {
+        "title": "Metode Penalaran Induktif Mill",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -252,11 +450,41 @@
     "difficulty": "HARD",
     "stem": "Hasil evaluasi lima angkatan pelatihan ASN menunjukkan: Angkatan 1 (modul teks, tanpa simulasi) nilai praktik rata-rata 64; Angkatan 2 (modul video, tanpa simulasi) nilai 68; Angkatan 3 (modul teks + simulasi kasus) nilai 81; Angkatan 4 (modul video + simulasi kasus) nilai 84; Angkatan 5 (tanpa modul, hanya simulasi kasus) nilai 73. Prediksi paling kuat untuk merancang Angkatan 6 agar nilai praktik maksimal adalah...",
     "options": [
-      { "key": "A", "text": "Mengganti seluruh sesi dengan modul video tanpa simulasi karena video lebih tinggi dari teks", "score": 0, "isCorrect": false, "rationale": "Video tanpa simulasi hanya menghasilkan nilai 68, jauh di bawah kombinasi dengan simulasi (84)." },
-      { "key": "B", "text": "Mengombinasikan modul pembelajaran terstruktur (terutama video) dengan simulasi kasus karena kedua komponen saling memperkuat capaian praktik", "score": 5, "isCorrect": true, "rationale": "Data menunjukkan simulasi kasus memberi lonjakan terbesar (+16 sampai +17 poin), dan dikombinasikan modul video mencapai puncak 84." },
-      { "key": "C", "text": "Menghilangkan semua modul teori karena Angkatan 5 tetap memperoleh nilai lebih tinggi daripada Angkatan 1 dan 2", "score": 0, "isCorrect": false, "rationale": "Tanpa modul, nilainya (73) masih jauh di bawah kombinasi modul + simulasi (81 dan 84)." },
-      { "key": "D", "text": "Menambah durasi modul teks menjadi dua kali lipat tanpa simulasi", "score": 0, "isCorrect": false, "rationale": "Tidak ada bukti penambahan durasi teks mengalahkan efek simulasi." },
-      { "key": "E", "text": "Menyelenggarakan evaluasi tanpa pelatihan sama sekali", "score": 0, "isCorrect": false, "rationale": "Tidak berdasar data." }
+      {
+        "key": "A",
+        "text": "Mengganti seluruh sesi dengan modul video tanpa simulasi karena video lebih tinggi dari teks",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Video tanpa simulasi hanya menghasilkan nilai 68, jauh di bawah kombinasi dengan simulasi (84)."
+      },
+      {
+        "key": "B",
+        "text": "Mengombinasikan modul pembelajaran terstruktur (terutama video) dengan simulasi kasus karena kedua komponen saling memperkuat capaian praktik",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Data menunjukkan simulasi kasus memberi lonjakan terbesar (+16 sampai +17 poin), dan dikombinasikan modul video mencapai puncak 84."
+      },
+      {
+        "key": "C",
+        "text": "Menghilangkan semua modul teori karena Angkatan 5 tetap memperoleh nilai lebih tinggi daripada Angkatan 1 dan 2",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tanpa modul, nilainya (73) masih jauh di bawah kombinasi modul + simulasi (81 dan 84)."
+      },
+      {
+        "key": "D",
+        "text": "Menambah durasi modul teks menjadi dua kali lipat tanpa simulasi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak ada bukti penambahan durasi teks mengalahkan efek simulasi."
+      },
+      {
+        "key": "E",
+        "text": "Menyelenggarakan evaluasi tanpa pelatihan sama sekali",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak berdasar data."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -279,7 +507,10 @@
       "studyMaterialTip": "Biasakan membuat tabel kecil 2x2 saat membaca data soal induktif."
     },
     "references": [
-      { "title": "Analisis Data Induktif", "source": "Modul SKD Nippia" }
+      {
+        "title": "Analisis Data Induktif",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -293,11 +524,41 @@
     "difficulty": "EASY",
     "stem": "Lima peserta ujian—Andi, Budi, Citra, Dina, dan Eka—duduk berderet di kursi nomor 1 sampai 5 dari kiri ke kanan. Diketahui: (1) Budi duduk di kursi nomor 3; (2) Dina duduk tepat di sebelah kiri Budi; (3) Eka duduk di kursi paling kanan; (4) Andi tidak duduk di sebelah Dina. Siapakah yang duduk di kursi nomor 1?",
     "options": [
-      { "key": "A", "text": "Andi", "score": 0, "isCorrect": false, "rationale": "Jika Andi di kursi 1, ia duduk tepat di sebelah kiri Dina (kursi 2), melanggar syarat (4)." },
-      { "key": "B", "text": "Budi", "score": 0, "isCorrect": false, "rationale": "Budi sudah pasti di kursi 3." },
-      { "key": "C", "text": "Citra", "score": 5, "isCorrect": true, "rationale": "Kursi 3 = Budi, kursi 2 = Dina (tepat kiri Budi), kursi 5 = Eka. Andi tidak boleh di sebelah Dina (kursi 1), sehingga Andi di kursi 4 dan Citra menempati kursi 1." },
-      { "key": "D", "text": "Dina", "score": 0, "isCorrect": false, "rationale": "Dina di kursi 2." },
-      { "key": "E", "text": "Eka", "score": 0, "isCorrect": false, "rationale": "Eka di kursi 5." }
+      {
+        "key": "A",
+        "text": "Andi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika Andi di kursi 1, ia duduk tepat di sebelah kiri Dina (kursi 2), melanggar syarat (4)."
+      },
+      {
+        "key": "B",
+        "text": "Budi",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Budi sudah pasti di kursi 3."
+      },
+      {
+        "key": "C",
+        "text": "Citra",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Kursi 3 = Budi, kursi 2 = Dina (tepat kiri Budi), kursi 5 = Eka. Andi tidak boleh di sebelah Dina (kursi 1), sehingga Andi di kursi 4 dan Citra menempati kursi 1."
+      },
+      {
+        "key": "D",
+        "text": "Dina",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Dina di kursi 2."
+      },
+      {
+        "key": "E",
+        "text": "Eka",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Eka di kursi 5."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -322,7 +583,10 @@
       "studyMaterialTip": "Selalu tulis diagram slot untuk soal pengurutan."
     },
     "references": [
-      { "title": "Penalaran Analitis Pengurutan", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Analitis Pengurutan",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -336,11 +600,41 @@
     "difficulty": "MEDIUM",
     "stem": "Empat mata uji pelatihan—Etika (E), Hukum (H), Teknologi (T), dan Manajemen (M)—dijadwalkan masing-masing satu kali pada hari Senin, Selasa, Rabu, dan Kamis. Aturannya: (1) H dilaksanakan sebelum T; (2) M tidak boleh pada hari Senin; (3) E dilaksanakan tepat sehari setelah H. Jika T dilaksanakan pada hari Rabu, urutan jadwal dari Senin hingga Kamis adalah...",
     "options": [
-      { "key": "A", "text": "H - E - T - M", "score": 5, "isCorrect": true, "rationale": "T = Rabu. H sebelum T (Senin/Selasa) dan E tepat setelah H. Jika H=Senin maka E=Selasa, T=Rabu, dan M=Kamis (bukan Senin). Semua syarat terpenuhi!" },
-      { "key": "B", "text": "M - H - T - E", "score": 0, "isCorrect": false, "rationale": "Melanggar syarat (2) karena M di Senin, serta T=Rabu namun E di Kamis bukan tepat setelah H." },
-      { "key": "C", "text": "H - T - E - M", "score": 0, "isCorrect": false, "rationale": "E tidak tepat sehari setelah H (terhalang T) dan T menjadi Selasa." },
-      { "key": "D", "text": "E - H - T - M", "score": 0, "isCorrect": false, "rationale": "E sebelum H, melanggar syarat (3)." },
-      { "key": "E", "text": "M - E - T - H", "score": 0, "isCorrect": false, "rationale": "Melanggar syarat (1), (2), dan (3)." }
+      {
+        "key": "A",
+        "text": "H - E - T - M",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "T = Rabu. H sebelum T (Senin/Selasa) dan E tepat setelah H. Jika H=Senin maka E=Selasa, T=Rabu, dan M=Kamis (bukan Senin). Semua syarat terpenuhi!"
+      },
+      {
+        "key": "B",
+        "text": "M - H - T - E",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melanggar syarat (2) karena M di Senin, serta T=Rabu namun E di Kamis bukan tepat setelah H."
+      },
+      {
+        "key": "C",
+        "text": "H - T - E - M",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "E tidak tepat sehari setelah H (terhalang T) dan T menjadi Selasa."
+      },
+      {
+        "key": "D",
+        "text": "E - H - T - M",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "E sebelum H, melanggar syarat (3)."
+      },
+      {
+        "key": "E",
+        "text": "M - E - T - H",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Melanggar syarat (1), (2), dan (3)."
+      }
     ],
     "correctOption": "A",
     "explanation": {
@@ -364,7 +658,10 @@
       "studyMaterialTip": "Bedakan frasa 'sebelum/sesudah' dengan 'tepat sebelum/tepat sesudah'."
     },
     "references": [
-      { "title": "Penalaran Analitis Penjadwalan", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Analitis Penjadwalan",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -378,11 +675,41 @@
     "difficulty": "MEDIUM",
     "stem": "Sebuah tim audit beranggotakan 3 orang akan dipilih dari 5 kandidat: P, Q, R, S, dan T. Syarat pemilihan: (1) Jika P terpilih, Q tidak boleh terpilih; (2) R dan S harus selalu bersama (keduanya terpilih atau keduanya tidak); (3) T harus terpilih jika Q tidak terpilih. Jika R TIDAK terpilih dalam tim, siapa sajakah anggota tim yang pasti terbentuk?",
     "options": [
-      { "key": "A", "text": "P, Q, dan T", "score": 0, "isCorrect": false, "rationale": "P dan Q tidak boleh bersama (syarat 1)." },
-      { "key": "B", "text": "Q, S, dan T", "score": 0, "isCorrect": false, "rationale": "Karena R tidak terpilih, S juga tidak boleh terpilih (syarat 2)." },
-      { "key": "C", "text": "P, S, dan T", "score": 0, "isCorrect": false, "rationale": "S tidak boleh terpilih tanpa R." },
-      { "key": "D", "text": "Tidak mungkin membentuk tim beranggotakan 3 orang", "score": 5, "isCorrect": true, "rationale": "Jika R tidak terpilih, S juga tidak terpilih (sisa kandidat: P, Q, T). Karena butuh 3 orang, ketiganya (P, Q, T) harus masuk semua. Padahal syarat (1) melarang P dan Q bersama! Jadi tim 3 orang mustahil terbentuk jika R tidak terpilih." },
-      { "key": "E", "text": "P, R, dan T", "score": 0, "isCorrect": false, "rationale": "R dinyatakan tidak terpilih." }
+      {
+        "key": "A",
+        "text": "P, Q, dan T",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "P dan Q tidak boleh bersama (syarat 1)."
+      },
+      {
+        "key": "B",
+        "text": "Q, S, dan T",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Karena R tidak terpilih, S juga tidak boleh terpilih (syarat 2)."
+      },
+      {
+        "key": "C",
+        "text": "P, S, dan T",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "S tidak boleh terpilih tanpa R."
+      },
+      {
+        "key": "D",
+        "text": "Tidak mungkin membentuk tim beranggotakan 3 orang",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Jika R tidak terpilih, S juga tidak terpilih (sisa kandidat: P, Q, T). Karena butuh 3 orang, ketiganya (P, Q, T) harus masuk semua. Padahal syarat (1) melarang P dan Q bersama! Jadi tim 3 orang mustahil terbentuk jika R tidak terpilih."
+      },
+      {
+        "key": "E",
+        "text": "P, R, dan T",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "R dinyatakan tidak terpilih."
+      }
     ],
     "correctOption": "D",
     "explanation": {
@@ -406,7 +733,10 @@
       "studyMaterialTip": "Selalu validasi opsi jawaban terhadap SEMUA syarat sebelum memilih."
     },
     "references": [
-      { "title": "Penalaran Analitis Seleksi Tim", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Analitis Seleksi Tim",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -420,11 +750,41 @@
     "difficulty": "HARD",
     "stem": "Enam kepala bidang—A, B, C, D, E, dan F—duduk mengelilingi meja bundar menghadap ke dalam. Ketentuannya: (1) A duduk berhadapan langsung dengan D; (2) B duduk tepat di sebelah kanan A; (3) C duduk tepat di sebelah kiri D; (4) E tidak duduk bersebelahan dengan B. Siapakah yang duduk tepat di sebelah kiri A?",
     "options": [
-      { "key": "A", "text": "B", "score": 0, "isCorrect": false, "rationale": "B duduk tepat di sebelah kanan A." },
-      { "key": "B", "text": "C", "score": 0, "isCorrect": false, "rationale": "C duduk tepat di sebelah kiri D (antara D dan B)." },
-      { "key": "C", "text": "E", "score": 0, "isCorrect": false, "rationale": "E bisa berada di sebelah kiri A maupun di sebelah kanan D karena keduanya tidak bersebelahan dengan B." },
-      { "key": "D", "text": "F", "score": 0, "isCorrect": false, "rationale": "F juga dapat menempati posisi di sebelah kiri A atau di sebelah kanan D." },
-      { "key": "E", "text": "Tidak dapat ditentukan secara unik", "score": 5, "isCorrect": true, "rationale": "Kedua posisi tersisa (sebelah kiri A dan sebelah kanan D) sama-sama tidak bersebelahan dengan B, sehingga E dan F dapat bertukar posisi tanpa melanggar syarat mana pun." }
+      {
+        "key": "A",
+        "text": "B",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "B duduk tepat di sebelah kanan A."
+      },
+      {
+        "key": "B",
+        "text": "C",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "C duduk tepat di sebelah kiri D (antara D dan B)."
+      },
+      {
+        "key": "C",
+        "text": "E",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "E bisa berada di sebelah kiri A maupun di sebelah kanan D karena keduanya tidak bersebelahan dengan B."
+      },
+      {
+        "key": "D",
+        "text": "F",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "F juga dapat menempati posisi di sebelah kiri A atau di sebelah kanan D."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan secara unik",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Kedua posisi tersisa (sebelah kiri A dan sebelah kanan D) sama-sama tidak bersebelahan dengan B, sehingga E dan F dapat bertukar posisi tanpa melanggar syarat mana pun."
+      }
     ],
     "correctOption": "E",
     "explanation": {
@@ -450,7 +810,10 @@
       "studyMaterialTip": "Gunakan model jarum jam (12, 2, 4, 6, 8, 10) untuk meja bundar 6 orang."
     },
     "references": [
-      { "title": "Penalaran Analitis Meja Bundar", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Analitis Meja Bundar",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -464,11 +827,41 @@
     "difficulty": "EASY",
     "stem": "Hasil dari 37,5% dari 240 ditambah 3/4 dari 64 adalah...",
     "options": [
-      { "key": "A", "text": "126", "score": 0, "isCorrect": false, "rationale": "Periksa kembali konversi 37,5% = 3/8." },
-      { "key": "B", "text": "132", "score": 0, "isCorrect": false, "rationale": "90 + 48 bukan 132." },
-      { "key": "C", "text": "138", "score": 5, "isCorrect": true, "rationale": "37,5% = 3/8. (3/8 × 240) + (3/4 × 64) = 90 + 48 = 138." },
-      { "key": "D", "text": "144", "score": 0, "isCorrect": false, "rationale": "Terlalu besar." },
-      { "key": "E", "text": "148", "score": 0, "isCorrect": false, "rationale": "Salah perkalian." }
+      {
+        "key": "A",
+        "text": "126",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Periksa kembali konversi 37,5% = 3/8."
+      },
+      {
+        "key": "B",
+        "text": "132",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "90 + 48 bukan 132."
+      },
+      {
+        "key": "C",
+        "text": "138",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "37,5% = 3/8. (3/8 × 240) + (3/4 × 64) = 90 + 48 = 138."
+      },
+      {
+        "key": "D",
+        "text": "144",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu besar."
+      },
+      {
+        "key": "E",
+        "text": "148",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah perkalian."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -491,7 +884,10 @@
       "studyMaterialTip": "Hafalkan tabel konversi persen-pecahan istimewa (per-3, per-6, per-8, per-9)."
     },
     "references": [
-      { "title": "Aritmetika Cepat SKD", "source": "Modul SKD Nippia" }
+      {
+        "title": "Aritmetika Cepat SKD",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -505,11 +901,41 @@
     "difficulty": "MEDIUM",
     "stem": "Nilai dari (104² - 96²) / 16 adalah...",
     "options": [
-      { "key": "A", "text": "80", "score": 0, "isCorrect": false, "rationale": "1600 / 16 = 100, bukan 80." },
-      { "key": "B", "text": "96", "score": 0, "isCorrect": false, "rationale": "Salah memfaktorkan." },
-      { "key": "C", "text": "100", "score": 5, "isCorrect": true, "rationale": "Gunakan identitas a² - b² = (a + b)(a - b). (104 + 96)(104 - 96) / 16 = (200 × 8) / 16 = 1600 / 16 = 100." },
-      { "key": "D", "text": "104", "score": 0, "isCorrect": false, "rationale": "Salah membagi." },
-      { "key": "E", "text": "200", "score": 0, "isCorrect": false, "rationale": "Lupa membagi dengan 2 dari 8/16." }
+      {
+        "key": "A",
+        "text": "80",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "1600 / 16 = 100, bukan 80."
+      },
+      {
+        "key": "B",
+        "text": "96",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah memfaktorkan."
+      },
+      {
+        "key": "C",
+        "text": "100",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Gunakan identitas a² - b² = (a + b)(a - b). (104 + 96)(104 - 96) / 16 = (200 × 8) / 16 = 1600 / 16 = 100."
+      },
+      {
+        "key": "D",
+        "text": "104",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah membagi."
+      },
+      {
+        "key": "E",
+        "text": "200",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Lupa membagi dengan 2 dari 8/16."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -531,7 +957,10 @@
       "studyMaterialTip": "Kuasai 3 identitas aljabar dasar: (a±b)² dan a² - b²."
     },
     "references": [
-      { "title": "Aljabar Dasar SKD", "source": "Modul SKD Nippia" }
+      {
+        "title": "Aljabar Dasar SKD",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -545,11 +974,41 @@
     "difficulty": "MEDIUM",
     "stem": "Jika x = (2/3 + 1/4) ÷ (5/6 - 1/2), maka nilai dari 3x - 2 adalah...",
     "options": [
-      { "key": "A", "text": "4,50", "score": 0, "isCorrect": false, "rationale": "Cek kembali nilai x = 11/4 = 2,75." },
-      { "key": "B", "text": "5,25", "score": 0, "isCorrect": false, "rationale": "Salah pengurangan 2." },
-      { "key": "C", "text": "6,25", "score": 5, "isCorrect": true, "rationale": "Pembilang: 2/3 + 1/4 = 8/12 + 3/12 = 11/12. Penyebut: 5/6 - 1/2 = 5/6 - 3/6 = 2/6 = 1/3 = 4/12. Maka x = (11/12) ÷ (4/12) = 11/4 = 2,75. Jadi 3x - 2 = 3(2,75) - 2 = 8,25 - 2 = 6,25." },
-      { "key": "D", "text": "7,25", "score": 0, "isCorrect": false, "rationale": "Salah kurang 1 bukan 2." },
-      { "key": "E", "text": "8,25", "score": 0, "isCorrect": false, "rationale": "Ini baru nilai 3x, belum dikurangi 2." }
+      {
+        "key": "A",
+        "text": "4,50",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Cek kembali nilai x = 11/4 = 2,75."
+      },
+      {
+        "key": "B",
+        "text": "5,25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah pengurangan 2."
+      },
+      {
+        "key": "C",
+        "text": "6,25",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Pembilang: 2/3 + 1/4 = 8/12 + 3/12 = 11/12. Penyebut: 5/6 - 1/2 = 5/6 - 3/6 = 2/6 = 1/3 = 4/12. Maka x = (11/12) ÷ (4/12) = 11/4 = 2,75. Jadi 3x - 2 = 3(2,75) - 2 = 8,25 - 2 = 6,25."
+      },
+      {
+        "key": "D",
+        "text": "7,25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah kurang 1 bukan 2."
+      },
+      {
+        "key": "E",
+        "text": "8,25",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Ini baru nilai 3x, belum dikurangi 2."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -573,7 +1032,10 @@
       "studyMaterialTip": "Selalu baca ulang apa yang ditanyakan di akhir kalimat ('nilai dari 3x - 2')."
     },
     "references": [
-      { "title": "Operasi Pecahan Bertingkat", "source": "Modul SKD Nippia" }
+      {
+        "title": "Operasi Pecahan Bertingkat",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -587,11 +1049,41 @@
     "difficulty": "HARD",
     "stem": "Nilai dari √(2,25) + 0,5³ ÷ 0,25 - (1/2)⁻² adalah...",
     "options": [
-      { "key": "A", "text": "-2,0", "score": 5, "isCorrect": true, "rationale": "√(2,25) = 1,5. 0,5³ / 0,25 = 0,125 / 0,25 = 0,5. (1/2)⁻² = 2² = 4. Jadi 1,5 + 0,5 - 4 = 2 - 4 = -2,0." },
-      { "key": "B", "text": "-1,5", "score": 0, "isCorrect": false, "rationale": "Salah hitung 0,5³ / 0,25." },
-      { "key": "C", "text": "1,75", "score": 0, "isCorrect": false, "rationale": "Salah menghitung pangkat negatif menjadi 1/4 bukan 4." },
-      { "key": "D", "text": "2,0", "score": 0, "isCorrect": false, "rationale": "Salah tanda pada -4." },
-      { "key": "E", "text": "6,0", "score": 0, "isCorrect": false, "rationale": "Menjumlahkan 4 alih-alih mengurangkan." }
+      {
+        "key": "A",
+        "text": "-2,0",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "√(2,25) = 1,5. 0,5³ / 0,25 = 0,125 / 0,25 = 0,5. (1/2)⁻² = 2² = 4. Jadi 1,5 + 0,5 - 4 = 2 - 4 = -2,0."
+      },
+      {
+        "key": "B",
+        "text": "-1,5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah hitung 0,5³ / 0,25."
+      },
+      {
+        "key": "C",
+        "text": "1,75",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menghitung pangkat negatif menjadi 1/4 bukan 4."
+      },
+      {
+        "key": "D",
+        "text": "2,0",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah tanda pada -4."
+      },
+      {
+        "key": "E",
+        "text": "6,0",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menjumlahkan 4 alih-alih mengurangkan."
+      }
     ],
     "correctOption": "A",
     "explanation": {
@@ -614,7 +1106,10 @@
       "studyMaterialTip": "Ulangi sifat-sifat eksponen dan akar."
     },
     "references": [
-      { "title": "Sifat Eksponen dan Bentuk Akar", "source": "Modul SKD Nippia" }
+      {
+        "title": "Sifat Eksponen dan Bentuk Akar",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -628,11 +1123,41 @@
     "difficulty": "EASY",
     "stem": "Tentukan angka berikutnya pada deret berikut: 4, 7, 12, 19, 28, ...",
     "options": [
-      { "key": "A", "text": "37", "score": 0, "isCorrect": false, "rationale": "Selisihnya bilangan ganjil berurutan (+3, +5, +7, +9, +11)." },
-      { "key": "B", "text": "38", "score": 0, "isCorrect": false, "rationale": "28 + 10 tidak mengikuti pola ganjil." },
-      { "key": "C", "text": "39", "score": 5, "isCorrect": true, "rationale": "Selisih antarsuku adalah +3, +5, +7, +9. Maka selisih berikutnya +11 -> 28 + 11 = 39." },
-      { "key": "D", "text": "41", "score": 0, "isCorrect": false, "rationale": "28 + 13 terlalu besar." },
-      { "key": "E", "text": "43", "score": 0, "isCorrect": false, "rationale": "Tidak sesuai pola." }
+      {
+        "key": "A",
+        "text": "37",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Selisihnya bilangan ganjil berurutan (+3, +5, +7, +9, +11)."
+      },
+      {
+        "key": "B",
+        "text": "38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "28 + 10 tidak mengikuti pola ganjil."
+      },
+      {
+        "key": "C",
+        "text": "39",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Selisih antarsuku adalah +3, +5, +7, +9. Maka selisih berikutnya +11 -> 28 + 11 = 39."
+      },
+      {
+        "key": "D",
+        "text": "41",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "28 + 13 terlalu besar."
+      },
+      {
+        "key": "E",
+        "text": "43",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sesuai pola."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -655,7 +1180,10 @@
       "studyMaterialTip": "Kenali pola deret kuadrat n² + 3: 1+3=4, 4+3=7, 9+3=12, 16+3=19, 25+3=28, 36+3=39."
     },
     "references": [
-      { "title": "Pola Bilangan dan Deret", "source": "Modul SKD Nippia" }
+      {
+        "title": "Pola Bilangan dan Deret",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -669,11 +1197,41 @@
     "difficulty": "MEDIUM",
     "stem": "Tentukan dua angka berikutnya pada deret berikut: 3, 24, 7, 20, 11, 16, ..., ...",
     "options": [
-      { "key": "A", "text": "15, 12", "score": 5, "isCorrect": true, "rationale": "Larik ganjil (posisi 1,3,5,7): 3, 7, 11 -> +4 -> 15. Larik genap (posisi 2,4,6,8): 24, 20, 16 -> -4 -> 12." },
-      { "key": "B", "text": "14, 12", "score": 0, "isCorrect": false, "rationale": "11 + 4 = 15, bukan 14." },
-      { "key": "C", "text": "15, 14", "score": 0, "isCorrect": false, "rationale": "16 - 4 = 12, bukan 14." },
-      { "key": "D", "text": "17, 12", "score": 0, "isCorrect": false, "rationale": "Salah penambahan pada larik ganjil." },
-      { "key": "E", "text": "12, 15", "score": 0, "isCorrect": false, "rationale": "Urutan terbalik." }
+      {
+        "key": "A",
+        "text": "15, 12",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Larik ganjil (posisi 1,3,5,7): 3, 7, 11 -> +4 -> 15. Larik genap (posisi 2,4,6,8): 24, 20, 16 -> -4 -> 12."
+      },
+      {
+        "key": "B",
+        "text": "14, 12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "11 + 4 = 15, bukan 14."
+      },
+      {
+        "key": "C",
+        "text": "15, 14",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "16 - 4 = 12, bukan 14."
+      },
+      {
+        "key": "D",
+        "text": "17, 12",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah penambahan pada larik ganjil."
+      },
+      {
+        "key": "E",
+        "text": "12, 15",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Urutan terbalik."
+      }
     ],
     "correctOption": "A",
     "explanation": {
@@ -695,7 +1253,10 @@
       "studyMaterialTip": "Latih identifikasi deret 1 larik, 2 larik, dan 3 larik."
     },
     "references": [
-      { "title": "Pola Deret Berselang-Seling", "source": "Modul SKD Nippia" }
+      {
+        "title": "Pola Deret Berselang-Seling",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -709,11 +1270,41 @@
     "difficulty": "MEDIUM",
     "stem": "Lanjutkan deret berikut: 2, 6, 8, 24, 26, 78, ...",
     "options": [
-      { "key": "A", "text": "80", "score": 5, "isCorrect": true, "rationale": "Polanya bergantian ×3, +2: 2×3=6, 6+2=8, 8×3=24, 24+2=26, 26×3=78, berikutnya 78+2 = 80." },
-      { "key": "B", "text": "82", "score": 0, "isCorrect": false, "rationale": "78 + 2 = 80, bukan 82." },
-      { "key": "C", "text": "156", "score": 0, "isCorrect": false, "rationale": "Operasi berikutnya adalah +2, bukan ×2." },
-      { "key": "D", "text": "234", "score": 0, "isCorrect": false, "rationale": "Ini 78 × 3, bukan +2." },
-      { "key": "E", "text": "96", "score": 0, "isCorrect": false, "rationale": "Tidak sesuai pola." }
+      {
+        "key": "A",
+        "text": "80",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Polanya bergantian ×3, +2: 2×3=6, 6+2=8, 8×3=24, 24+2=26, 26×3=78, berikutnya 78+2 = 80."
+      },
+      {
+        "key": "B",
+        "text": "82",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "78 + 2 = 80, bukan 82."
+      },
+      {
+        "key": "C",
+        "text": "156",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Operasi berikutnya adalah +2, bukan ×2."
+      },
+      {
+        "key": "D",
+        "text": "234",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Ini 78 × 3, bukan +2."
+      },
+      {
+        "key": "E",
+        "text": "96",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sesuai pola."
+      }
     ],
     "correctOption": "A",
     "explanation": {
@@ -738,7 +1329,10 @@
       "studyMaterialTip": "Perhatikan rasio antarangka saat lonjakan terjadi mendadak."
     },
     "references": [
-      { "title": "Deret Operasi Campuran", "source": "Modul SKD Nippia" }
+      {
+        "title": "Deret Operasi Campuran",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -752,11 +1346,41 @@
     "difficulty": "HARD",
     "stem": "Tentukan angka yang tepat untuk melengkapi deret berikut: 1, 3, 5, 9, 15, 25, ...",
     "options": [
-      { "key": "A", "text": "38", "score": 0, "isCorrect": false, "rationale": "Cek aturan: 1+3+1=5, 3+5+1=9, 5+9+1=15, 9+15+1=25." },
-      { "key": "B", "text": "40", "score": 0, "isCorrect": false, "rationale": "15 + 25 = 40, lupa menambahkan +1." },
-      { "key": "C", "text": "41", "score": 5, "isCorrect": true, "rationale": "Setiap suku merupakan jumlah dua suku sebelumnya ditambah 1: 1+3+1=5, 3+5+1=9, 5+9+1=15, 9+15+1=25, maka 15+25+1 = 41." },
-      { "key": "D", "text": "42", "score": 0, "isCorrect": false, "rationale": "Kelebihan 1." },
-      { "key": "E", "text": "45", "score": 0, "isCorrect": false, "rationale": "Tidak sesuai pola." }
+      {
+        "key": "A",
+        "text": "38",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Cek aturan: 1+3+1=5, 3+5+1=9, 5+9+1=15, 9+15+1=25."
+      },
+      {
+        "key": "B",
+        "text": "40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "15 + 25 = 40, lupa menambahkan +1."
+      },
+      {
+        "key": "C",
+        "text": "41",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Setiap suku merupakan jumlah dua suku sebelumnya ditambah 1: 1+3+1=5, 3+5+1=9, 5+9+1=15, 9+15+1=25, maka 15+25+1 = 41."
+      },
+      {
+        "key": "D",
+        "text": "42",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Kelebihan 1."
+      },
+      {
+        "key": "E",
+        "text": "45",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak sesuai pola."
+      }
     ],
     "correctOption": "C",
     "explanation": {
@@ -777,7 +1401,10 @@
       "studyMaterialTip": "Uji pola penjumlahan dua suku sebelumnya bila deret tumbuh sedang."
     },
     "references": [
-      { "title": "Deret Fibonacci dan Variasinya", "source": "Modul SKD Nippia" }
+      {
+        "title": "Deret Fibonacci dan Variasinya",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -791,11 +1418,41 @@
     "difficulty": "EASY",
     "stem": "Seorang kurir menempuh jarak 120 km dengan kecepatan rata-rata 60 km/jam. Jika P adalah waktu tempuh kurir tersebut (dalam menit) dan Q = 150, maka hubungan antara P dan Q adalah...",
     "options": [
-      { "key": "A", "text": "P > Q", "score": 0, "isCorrect": false, "rationale": "P = 120 menit < 150." },
-      { "key": "B", "text": "P < Q", "score": 5, "isCorrect": true, "rationale": "Waktu tempuh = 120 km / 60 km/jam = 2 jam = 120 menit. Karena 120 < 150, maka P < Q." },
-      { "key": "C", "text": "P = Q", "score": 0, "isCorrect": false, "rationale": "120 tidak sama dengan 150." },
-      { "key": "D", "text": "P = 2Q", "score": 0, "isCorrect": false, "rationale": "Salah perbandingan." },
-      { "key": "E", "text": "Hubungan P dan Q tidak dapat ditentukan", "score": 0, "isCorrect": false, "rationale": "Nilai P dan Q dapat dihitung pasti." }
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "P = 120 menit < 150."
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Waktu tempuh = 120 km / 60 km/jam = 2 jam = 120 menit. Karena 120 < 150, maka P < Q."
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "120 tidak sama dengan 150."
+      },
+      {
+        "key": "D",
+        "text": "P = 2Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah perbandingan."
+      },
+      {
+        "key": "E",
+        "text": "Hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Nilai P dan Q dapat dihitung pasti."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -817,7 +1474,10 @@
       "studyMaterialTip": "Ulangi rumus dasar Jarak = Kecepatan × Waktu."
     },
     "references": [
-      { "title": "Perbandingan Kuantitatif Dasar", "source": "Modul SKD Nippia" }
+      {
+        "title": "Perbandingan Kuantitatif Dasar",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -831,11 +1491,41 @@
     "difficulty": "MEDIUM",
     "stem": "Diketahui -4 < x < 2 dan 1 < y < 5. Jika P = x² dan Q = y², manakah pernyataan berikut yang paling tepat?",
     "options": [
-      { "key": "A", "text": "P > Q", "score": 0, "isCorrect": false, "rationale": "Jika x = 0 dan y = 4, P = 0 < Q = 16." },
-      { "key": "B", "text": "P < Q", "score": 0, "isCorrect": false, "rationale": "Jika x = -3 dan y = 2, P = 9 > Q = 4." },
-      { "key": "C", "text": "P = Q", "score": 0, "isCorrect": false, "rationale": "Tidak selalu sama." },
-      { "key": "D", "text": "P + Q > 30", "score": 0, "isCorrect": false, "rationale": "Jika x = 0 dan y = 2, P + Q = 4." },
-      { "key": "E", "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan pasti antara P dan Q", "score": 5, "isCorrect": true, "rationale": "Ambil contoh 1: x = -3, y = 2 -> P = 9 > Q = 4. Contoh 2: x = 0, y = 4 -> P = 0 < Q = 16. Karena bisa lebih besar maupun lebih kecil, hubungan tidak dapat ditentukan." }
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika x = 0 dan y = 4, P = 0 < Q = 16."
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika x = -3 dan y = 2, P = 9 > Q = 4."
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Tidak selalu sama."
+      },
+      {
+        "key": "D",
+        "text": "P + Q > 30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Jika x = 0 dan y = 2, P + Q = 4."
+      },
+      {
+        "key": "E",
+        "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan pasti antara P dan Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Ambil contoh 1: x = -3, y = 2 -> P = 9 > Q = 4. Contoh 2: x = 0, y = 4 -> P = 0 < Q = 16. Karena bisa lebih besar maupun lebih kecil, hubungan tidak dapat ditentukan."
+      }
     ],
     "correctOption": "E",
     "explanation": {
@@ -858,7 +1548,10 @@
       "studyMaterialTip": "Pelajari sifat pengkuadratan interval yang melintasi angka 0."
     },
     "references": [
-      { "title": "Pertidaksamaan dan Interval Kuadrat", "source": "Modul SKD Nippia" }
+      {
+        "title": "Pertidaksamaan dan Interval Kuadrat",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -872,11 +1565,41 @@
     "difficulty": "MEDIUM",
     "stem": "Harga awal sebuah printer kantor adalah Rp2.000.000. Toko A memberikan diskon tunggal sebesar 35%. Toko B memberikan diskon bertingkat 20% lalu tambahan diskon 15% dari harga setelah diskon pertama. Jika P adalah harga akhir di Toko A dan Q adalah harga akhir di Toko B, maka...",
     "options": [
-      { "key": "A", "text": "P > Q", "score": 0, "isCorrect": false, "rationale": "Diskon bertingkat 20% + 15% setara 32%, lebih kecil dari diskon tunggal 35%, sehingga harga Toko B lebih mahal." },
-      { "key": "B", "text": "P < Q", "score": 5, "isCorrect": true, "rationale": "P = 65% × 2.000.000 = 1.300.000. Q = 80% × 85% × 2.000.000 = 68% × 2.000.000 = 1.360.000. Jadi P < Q." },
-      { "key": "C", "text": "P = Q", "score": 0, "isCorrect": false, "rationale": "Diskon bertingkat 20%+15% tidak sama dengan 35%." },
-      { "key": "D", "text": "Q - P = Rp100.000", "score": 0, "isCorrect": false, "rationale": "Selisihnya Rp60.000 (3% × 2.000.000)." },
-      { "key": "E", "text": "Tidak dapat ditentukan", "score": 0, "isCorrect": false, "rationale": "Dapat dihitung tepat." }
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Diskon bertingkat 20% + 15% setara 32%, lebih kecil dari diskon tunggal 35%, sehingga harga Toko B lebih mahal."
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "P = 65% × 2.000.000 = 1.300.000. Q = 80% × 85% × 2.000.000 = 68% × 2.000.000 = 1.360.000. Jadi P < Q."
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Diskon bertingkat 20%+15% tidak sama dengan 35%."
+      },
+      {
+        "key": "D",
+        "text": "Q - P = Rp100.000",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Selisihnya Rp60.000 (3% × 2.000.000)."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Dapat dihitung tepat."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -898,7 +1621,10 @@
       "studyMaterialTip": "Pahami cara menghitung persentase beruntun dengan faktor pengali (0,8 × 0,85 = 0,68)."
     },
     "references": [
-      { "title": "Aritmetika Sosial & Diskon Bertingkat", "source": "Modul SKD Nippia" }
+      {
+        "title": "Aritmetika Sosial & Diskon Bertingkat",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -912,11 +1638,41 @@
     "difficulty": "HARD",
     "stem": "Diketahui bilangan positif a, b, dan c memenuhi a/b = 3/4 dan b/c = 2/5. Jika P = (a + c) / b dan Q = 3,5, maka hubungan P dan Q adalah...",
     "options": [
-      { "key": "A", "text": "P > Q", "score": 0, "isCorrect": false, "rationale": "Hitung rasio gabungan: a:b:c = 3:4:10. Maka (3+10)/4 = 13/4 = 3,25 < 3,5." },
-      { "key": "B", "text": "P < Q", "score": 5, "isCorrect": true, "rationale": "Samakan b: a/b = 3/4, b/c = 2/5 = 4/10. Sehingga a : b : c = 3 : 4 : 10. Maka P = (3k + 10k) / 4k = 13/4 = 3,25. Karena 3,25 < 3,5, maka P < Q." },
-      { "key": "C", "text": "P = Q", "score": 0, "isCorrect": false, "rationale": "3,25 tidak sama dengan 3,5." },
-      { "key": "D", "text": "2P = Q", "score": 0, "isCorrect": false, "rationale": "6,5 tidak sama dengan 3,5." },
-      { "key": "E", "text": "Hubungan P dan Q tidak dapat ditentukan", "score": 0, "isCorrect": false, "rationale": "Faktor skala k saling meniadakan dalam pembagian." }
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Hitung rasio gabungan: a:b:c = 3:4:10. Maka (3+10)/4 = 13/4 = 3,25 < 3,5."
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Samakan b: a/b = 3/4, b/c = 2/5 = 4/10. Sehingga a : b : c = 3 : 4 : 10. Maka P = (3k + 10k) / 4k = 13/4 = 3,25. Karena 3,25 < 3,5, maka P < Q."
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "3,25 tidak sama dengan 3,5."
+      },
+      {
+        "key": "D",
+        "text": "2P = Q",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "6,5 tidak sama dengan 3,5."
+      },
+      {
+        "key": "E",
+        "text": "Hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Faktor skala k saling meniadakan dalam pembagian."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -940,7 +1696,10 @@
       "studyMaterialTip": "Latih menyatukan dua perbandingan berantai (a:b dan b:c)."
     },
     "references": [
-      { "title": "Rasio dan Proporsi Lanjutan", "source": "Modul SKD Nippia" }
+      {
+        "title": "Rasio dan Proporsi Lanjutan",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -954,11 +1713,41 @@
     "difficulty": "EASY",
     "stem": "Suatu pekerjaan pengarsipan dokumen dapat diselesaikan oleh 12 petugas dalam waktu 15 hari. Jika pimpinan ingin pekerjaan tersebut selesai dalam 10 hari, berapa banyak tambahan petugas yang diperlukan (dengan asumsi kecepatan kerja semua petugas sama)?",
     "options": [
-      { "key": "A", "text": "4 orang", "score": 0, "isCorrect": false, "rationale": "12 + 4 = 16 orang tidak cukup." },
-      { "key": "B", "text": "6 orang", "score": 5, "isCorrect": true, "rationale": "Total beban kerja = 12 × 15 = 180 orang-hari. Untuk 10 hari butuh 180 / 10 = 18 orang. Tambahan petugas = 18 - 12 = 6 orang." },
-      { "key": "C", "text": "8 orang", "score": 0, "isCorrect": false, "rationale": "Terlalu banyak." },
-      { "key": "D", "text": "18 orang", "score": 0, "isCorrect": false, "rationale": "18 adalah jumlah TOTAL petugas, bukan TAMBAHAN petugas!" },
-      { "key": "E", "text": "20 orang", "score": 0, "isCorrect": false, "rationale": "Salah perhitungan." }
+      {
+        "key": "A",
+        "text": "4 orang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "12 + 4 = 16 orang tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "6 orang",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Total beban kerja = 12 × 15 = 180 orang-hari. Untuk 10 hari butuh 180 / 10 = 18 orang. Tambahan petugas = 18 - 12 = 6 orang."
+      },
+      {
+        "key": "C",
+        "text": "8 orang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu banyak."
+      },
+      {
+        "key": "D",
+        "text": "18 orang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "18 adalah jumlah TOTAL petugas, bukan TAMBAHAN petugas!"
+      },
+      {
+        "key": "E",
+        "text": "20 orang",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah perhitungan."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -981,7 +1770,10 @@
       "studyMaterialTip": "Latih perbandingan senilai dan berbalik nilai serta soal modifikasi libur kerja."
     },
     "references": [
-      { "title": "Perbandingan Berbalik Nilai", "source": "Modul SKD Nippia" }
+      {
+        "title": "Perbandingan Berbalik Nilai",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -995,11 +1787,41 @@
     "difficulty": "MEDIUM",
     "stem": "Mesin cetak A dapat mencetak satu paket soal lengkap dalam 6 jam, sedangkan mesin cetak B dapat menyelesaikannya dalam 4 jam. Jika kedua mesin dijalankan bersamaan mulai pukul 08.00, pada pukul berapakah pencetakan paket soal tersebut selesai?",
     "options": [
-      { "key": "A", "text": "10.00", "score": 0, "isCorrect": false, "rationale": "2 jam hanya menyelesaikan (2/6 + 2/4) = 5/6 bagian." },
-      { "key": "B", "text": "10.24", "score": 5, "isCorrect": true, "rationale": "Laju gabungan = 1/6 + 1/4 = 5/12 paket/jam. Waktu selesai = 12/5 jam = 2,4 jam = 2 jam 24 menit. Mulai 08.00 + 2 jam 24 menit = 10.24." },
-      { "key": "C", "text": "10.40", "score": 0, "isCorrect": false, "rationale": "0,4 jam = 24 menit, bukan 40 menit!" },
-      { "key": "D", "text": "11.00", "score": 0, "isCorrect": false, "rationale": "Terlalu lama." },
-      { "key": "E", "text": "13.00", "score": 0, "isCorrect": false, "rationale": "Salah menggunakan rata-rata (6+4)/2 = 5 jam." }
+      {
+        "key": "A",
+        "text": "10.00",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "2 jam hanya menyelesaikan (2/6 + 2/4) = 5/6 bagian."
+      },
+      {
+        "key": "B",
+        "text": "10.24",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Laju gabungan = 1/6 + 1/4 = 5/12 paket/jam. Waktu selesai = 12/5 jam = 2,4 jam = 2 jam 24 menit. Mulai 08.00 + 2 jam 24 menit = 10.24."
+      },
+      {
+        "key": "C",
+        "text": "10.40",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "0,4 jam = 24 menit, bukan 40 menit!"
+      },
+      {
+        "key": "D",
+        "text": "11.00",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu lama."
+      },
+      {
+        "key": "E",
+        "text": "13.00",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Salah menggunakan rata-rata (6+4)/2 = 5 jam."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -1022,7 +1844,10 @@
       "studyMaterialTip": "Hafalkan konversi desimal jam: 0,2=12m, 0,25=15m, 0,4=24m, 0,5=30m, 0,75=45m."
     },
     "references": [
-      { "title": "Laju Kerja Gabungan", "source": "Modul SKD Nippia" }
+      {
+        "title": "Laju Kerja Gabungan",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1036,11 +1861,41 @@
     "difficulty": "MEDIUM",
     "stem": "Rata-rata nilai tryout 18 peserta kelompok pagi adalah 340, sedangkan rata-rata nilai 12 peserta kelompok siang adalah 365. Berapakah rata-rata nilai gabungan seluruh peserta?",
     "options": [
-      { "key": "A", "text": "348", "score": 0, "isCorrect": false, "rationale": "Terlalu rendah." },
-      { "key": "B", "text": "350", "score": 5, "isCorrect": true, "rationale": "Rasio jumlah peserta = 18 : 12 = 3 : 2. Rata-rata = (3×340 + 2×365) / (3+2) = (1020 + 730) / 5 = 1750 / 5 = 350." },
-      { "key": "C", "text": "352,5", "score": 0, "isCorrect": false, "rationale": "Ini rata-rata langsung (340+365)/2 tanpa pembobotan jumlah peserta." },
-      { "key": "D", "text": "355", "score": 0, "isCorrect": false, "rationale": "Keliru menghitung bobot (tertukar 3 dan 2)." },
-      { "key": "E", "text": "360", "score": 0, "isCorrect": false, "rationale": "Terlalu tinggi." }
+      {
+        "key": "A",
+        "text": "348",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu rendah."
+      },
+      {
+        "key": "B",
+        "text": "350",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Rasio jumlah peserta = 18 : 12 = 3 : 2. Rata-rata = (3×340 + 2×365) / (3+2) = (1020 + 730) / 5 = 1750 / 5 = 350."
+      },
+      {
+        "key": "C",
+        "text": "352,5",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Ini rata-rata langsung (340+365)/2 tanpa pembobotan jumlah peserta."
+      },
+      {
+        "key": "D",
+        "text": "355",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Keliru menghitung bobot (tertukar 3 dan 2)."
+      },
+      {
+        "key": "E",
+        "text": "360",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu tinggi."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -1063,7 +1918,10 @@
       "studyMaterialTip": "Kuasai metode rata-rata sementara untuk menghitung rata-rata gabungan dalam hitungan detik."
     },
     "references": [
-      { "title": "Statistika Dasar & Rata-Rata Gabungan", "source": "Modul SKD Nippia" }
+      {
+        "title": "Statistika Dasar & Rata-Rata Gabungan",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1077,11 +1935,41 @@
     "difficulty": "HARD",
     "stem": "Mobil dinas A berangkat dari Kota P menuju Kota Q pukul 07.00 dengan kecepatan tetap 50 km/jam. Pada pukul 07.30, mobil dinas B berangkat dari Kota P melalui rute yang sama dengan kecepatan tetap 70 km/jam. Pada pukul berapakah mobil B menyusul mobil A?",
     "options": [
-      { "key": "A", "text": "08.30", "score": 0, "isCorrect": false, "rationale": "Dalam 1 jam setelah 07.30 selisih baru 20 km, padahal A sudah unggul 25 km." },
-      { "key": "B", "text": "08.45", "score": 5, "isCorrect": true, "rationale": "Selisih jarak saat B berangkat (07.30) = 50 × 0,5 jam = 25 km. Selisih kecepatan = 70 - 50 = 20 km/jam. Waktu menyusul = 25 / 20 = 1,25 jam = 1 jam 15 menit. Pukul 07.30 + 1 jam 15 menit = 08.45." },
-      { "key": "C", "text": "09.00", "score": 0, "isCorrect": false, "rationale": "Pada 09.00, B sudah menyalip sejauh 5 km." },
-      { "key": "D", "text": "09.15", "score": 0, "isCorrect": false, "rationale": "Menambahkan durasi ke jam berangkat A (07.00) atau salah selisih jarak." },
-      { "key": "E", "text": "09.30", "score": 0, "isCorrect": false, "rationale": "Terlalu lama." }
+      {
+        "key": "A",
+        "text": "08.30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Dalam 1 jam setelah 07.30 selisih baru 20 km, padahal A sudah unggul 25 km."
+      },
+      {
+        "key": "B",
+        "text": "08.45",
+        "score": 5,
+        "isCorrect": true,
+        "rationale": "Selisih jarak saat B berangkat (07.30) = 50 × 0,5 jam = 25 km. Selisih kecepatan = 70 - 50 = 20 km/jam. Waktu menyusul = 25 / 20 = 1,25 jam = 1 jam 15 menit. Pukul 07.30 + 1 jam 15 menit = 08.45."
+      },
+      {
+        "key": "C",
+        "text": "09.00",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Pada 09.00, B sudah menyalip sejauh 5 km."
+      },
+      {
+        "key": "D",
+        "text": "09.15",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Menambahkan durasi ke jam berangkat A (07.00) atau salah selisih jarak."
+      },
+      {
+        "key": "E",
+        "text": "09.30",
+        "score": 0,
+        "isCorrect": false,
+        "rationale": "Terlalu lama."
+      }
     ],
     "correctOption": "B",
     "explanation": {
@@ -1105,7 +1993,10 @@
       "studyMaterialTip": "Bedakan soal berpapasan (kecepatan DIJUMLAH) dengan soal menyusul (kecepatan DIKURANG)."
     },
     "references": [
-      { "title": "Gerak Lurus: Berpapasan dan Menyusul", "source": "Modul SKD Nippia" }
+      {
+        "title": "Gerak Lurus: Berpapasan dan Menyusul",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1121,10 +2012,62 @@
     "visualSpec": {
       "kind": "serial",
       "frames": [
-        { "shapes": [{ "type": "arrow", "angle": 0, "fill": "#1e3a8a" }, { "type": "dot", "corner": "TL", "fill": "#4f46e5" }] },
-        { "shapes": [{ "type": "arrow", "angle": 90, "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#4f46e5" }] },
-        { "shapes": [{ "type": "arrow", "angle": 180, "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#4f46e5" }] },
-        { "shapes": [{ "type": "arrow", "angle": 270, "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#4f46e5" }] }
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#4f46e5"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 90,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TR",
+              "fill": "#4f46e5"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 180,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BR",
+              "fill": "#4f46e5"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BL",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       ]
     },
     "options": [
@@ -1134,7 +2077,20 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Panah berputar 90° searah jarum jam tiap langkah (0° -> 90° -> 180° -> 270° -> 0°), dan titik bergerak searah jarum jam sudut ke sudut (TL -> TR -> BR -> BL -> TL).",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 0, "fill": "#1e3a8a" }, { "type": "dot", "corner": "TL", "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1142,7 +2098,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Arah panah salah, seharusnya kembali ke 0°.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 90, "fill": "#1e3a8a" }, { "type": "dot", "corner": "TL", "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 90,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1150,7 +2119,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Posisi titik seharusnya di kiri atas.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 0, "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TR",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1158,7 +2140,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Mengulang frame ke-3.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 180, "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 180,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BR",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1166,7 +2161,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Mengulang frame ke-4.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 270, "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BL",
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1188,7 +2196,10 @@
       "studyMaterialTip": "Latih pemisahan pola rotasi (searah/berlawanan jarum jam) dan translasi (pergeseran posisi)."
     },
     "references": [
-      { "title": "Penalaran Figural Serial", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Figural Serial",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1204,10 +2215,44 @@
     "visualSpec": {
       "kind": "serial",
       "frames": [
-        { "shapes": [{ "type": "polygon", "sides": 3, "fill": "#1e3a8a" }] },
-        { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }] },
-        { "shapes": [{ "type": "polygon", "sides": 5, "fill": "#1e3a8a" }] },
-        { "shapes": [{ "type": "polygon", "sides": 6, "fill": "none", "stroke": "#1e3a8a" }] }
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 3,
+              "fill": "#1e3a8a"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#1e3a8a"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 6,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            }
+          ]
+        }
       ]
     },
     "options": [
@@ -1217,7 +2262,16 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Pola warna bergantian penuh-kosong-penuh-kosong, sehingga ke-5 harus penuh.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 7, "fill": "none", "stroke": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 7,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1225,7 +2279,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Jumlah sisi harus bertambah menjadi 7.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 6, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 6,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1233,7 +2295,15 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Jumlah sisi bertambah +1 setiap langkah (3 -> 4 -> 5 -> 6 -> 7) dan warna bergantian (penuh -> kosong -> penuh -> kosong -> penuh).",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 7, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 7,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1241,7 +2311,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Melompati segi tujuh.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 8, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 8,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1249,7 +2327,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Jumlah sisi berkurang.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 5, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "C",
@@ -1271,7 +2357,10 @@
       "studyMaterialTip": "Ubah pola figural jumlah elemen menjadi angka agar lebih cepat dianalisis."
     },
     "references": [
-      { "title": "Pola Geometri & Jumlah Sisi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Pola Geometri & Jumlah Sisi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1287,10 +2376,62 @@
     "visualSpec": {
       "kind": "serial",
       "frames": [
-        { "shapes": [{ "type": "arrow", "angle": 0, "fill": "#1e3a8a" }, { "type": "square", "corner": "TL", "fill": "#0f766e" }] },
-        { "shapes": [{ "type": "arrow", "angle": 315, "fill": "#1e3a8a" }, { "type": "square", "corner": "TR", "fill": "#0f766e" }] },
-        { "shapes": [{ "type": "arrow", "angle": 270, "fill": "#1e3a8a" }, { "type": "square", "corner": "BR", "fill": "#0f766e" }] },
-        { "shapes": [{ "type": "arrow", "angle": 225, "fill": "#1e3a8a" }, { "type": "square", "corner": "BL", "fill": "#0f766e" }] }
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TL",
+              "fill": "#0f766e"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 315,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TR",
+              "fill": "#0f766e"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "BR",
+              "fill": "#0f766e"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 225,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "BL",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       ]
     },
     "options": [
@@ -1300,7 +2441,20 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Panah berotasi 45° berlawanan jarum jam (0° -> 315° -> 270° -> 225° -> 180°). Persegi kecil bergerak searah jarum jam sudut ke sudut (TL -> TR -> BR -> BL -> TL).",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 180, "fill": "#1e3a8a" }, { "type": "square", "corner": "TL", "fill": "#0f766e" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 180,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TL",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1308,7 +2462,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Posisi persegi salah.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 180, "fill": "#1e3a8a" }, { "type": "square", "corner": "TR", "fill": "#0f766e" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 180,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TR",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1316,7 +2483,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Panah seharusnya di 180°.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 0, "fill": "#1e3a8a" }, { "type": "square", "corner": "TL", "fill": "#0f766e" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TL",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1324,7 +2504,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Berputar terlalu jauh (90°).",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 135, "fill": "#1e3a8a" }, { "type": "square", "corner": "TL", "fill": "#0f766e" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 135,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "TL",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1332,7 +2525,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah keduanya.",
-        "visualSpec": { "shapes": [{ "type": "arrow", "angle": 270, "fill": "#1e3a8a" }, { "type": "square", "corner": "BR", "fill": "#0f766e" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "square",
+              "corner": "BR",
+              "fill": "#0f766e"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1354,7 +2560,10 @@
       "studyMaterialTip": "Uji tiap elemen secara independen terlebih dahulu."
     },
     "references": [
-      { "title": "Figural Serial Rotasi 45 Derajat", "source": "Modul SKD Nippia" }
+      {
+        "title": "Figural Serial Rotasi 45 Derajat",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1370,10 +2579,38 @@
     "visualSpec": {
       "kind": "analogy",
       "pairA": [
-        { "shapes": [{ "type": "circle", "fill": "#1e3a8a" }] },
-        { "shapes": [{ "type": "circle", "fill": "none", "stroke": "#1e3a8a" }, { "type": "dot", "corner": "CENTER", "fill": "#1e3a8a" }] }
+        {
+          "shapes": [
+            {
+              "type": "circle",
+              "fill": "#1e3a8a"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "circle",
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "CENTER",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       ],
-      "pairBStart": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "#1e3a8a" }] }
+      "pairBStart": {
+        "shapes": [
+          {
+            "type": "polygon",
+            "sides": 4,
+            "fill": "#1e3a8a"
+          }
+        ]
+      }
     },
     "options": [
       {
@@ -1382,7 +2619,21 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Transformasi: bentuk utama berubah dari terisi penuh menjadi garis luar (kosong), dan muncul titik penuh di pusatnya.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }, { "type": "dot", "corner": "CENTER", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "CENTER",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1390,7 +2641,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak mengalami transformasi.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1398,7 +2657,16 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Kurang titik di tengah.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1406,7 +2674,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Bentuk dasar harus tetap persegi.",
-        "visualSpec": { "shapes": [{ "type": "circle", "fill": "none", "stroke": "#1e3a8a" }, { "type": "dot", "corner": "CENTER", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "circle",
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "CENTER",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1414,7 +2695,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Salah bentuk dasar.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 3, "fill": "none", "stroke": "#1e3a8a" }, { "type": "dot", "corner": "CENTER", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 3,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "CENTER",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1437,7 +2732,10 @@
       "studyMaterialTip": "Pelajari jenis transformasi analogi: rotasi, pencerminan, inversi warna, perubahan ukuran/jumlah."
     },
     "references": [
-      { "title": "Penalaran Figural Analogi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Figural Analogi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1453,10 +2751,52 @@
     "visualSpec": {
       "kind": "analogy",
       "pairA": [
-        { "shapes": [{ "type": "polygon", "sides": 3, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 0, "fill": "#4f46e5" }] },
-        { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 90, "fill": "#4f46e5" }] }
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 3,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 0,
+              "fill": "#4f46e5"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 90,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       ],
-      "pairBStart": { "shapes": [{ "type": "polygon", "sides": 5, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 180, "fill": "#4f46e5" }] }
+      "pairBStart": {
+        "shapes": [
+          {
+            "type": "polygon",
+            "sides": 5,
+            "fill": "none",
+            "stroke": "#1e3a8a"
+          },
+          {
+            "type": "arrow",
+            "angle": 180,
+            "fill": "#4f46e5"
+          }
+        ]
+      }
     },
     "options": [
       {
@@ -1465,7 +2805,21 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Aturan: jumlah sisi poligon +1 (3->4, maka 5->6) dan panah berotasi +90° searah jarum jam (0°->90°, maka 180°->270°).",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 6, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 270, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 6,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1473,7 +2827,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "180° + 90° = 270° (kiri), bukan 90°.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 6, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 90, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 6,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 90,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1481,7 +2849,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Sisi seharusnya bertambah (+1 -> 6), bukan berkurang.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 270, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1489,7 +2871,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Panah tidak berotasi.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 6, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 180, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 6,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 180,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1497,7 +2893,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Sisi bertambah 2 bukan 1.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 7, "fill": "none", "stroke": "#1e3a8a" }, { "type": "arrow", "angle": 270, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 7,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            },
+            {
+              "type": "arrow",
+              "angle": 270,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1519,7 +2929,10 @@
       "studyMaterialTip": "Bayangkan jarum jam: pukul 6 (180°) diputar searah jarum jam 90° menuju pukul 9 (270°/kiri)."
     },
     "references": [
-      { "title": "Analogi Figural Dua Transformasi", "source": "Modul SKD Nippia" }
+      {
+        "title": "Analogi Figural Dua Transformasi",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
@@ -1535,10 +2948,53 @@
     "visualSpec": {
       "kind": "analogy",
       "pairA": [
-        { "shapes": [{ "type": "triangle", "fill": "#1e3a8a", "corner": "TL" }, { "type": "circle", "fill": "none", "stroke": "#4f46e5", "corner": "BR" }] },
-        { "shapes": [{ "type": "triangle", "fill": "none", "stroke": "#1e3a8a", "corner": "BR" }, { "type": "circle", "fill": "#4f46e5", "corner": "TL" }] }
+        {
+          "shapes": [
+            {
+              "type": "triangle",
+              "fill": "#1e3a8a",
+              "corner": "TL"
+            },
+            {
+              "type": "circle",
+              "fill": "none",
+              "stroke": "#4f46e5",
+              "corner": "BR"
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "type": "triangle",
+              "fill": "none",
+              "stroke": "#1e3a8a",
+              "corner": "BR"
+            },
+            {
+              "type": "circle",
+              "fill": "#4f46e5",
+              "corner": "TL"
+            }
+          ]
+        }
       ],
-      "pairBStart": { "shapes": [{ "type": "square", "fill": "#1e3a8a", "corner": "TR" }, { "type": "polygon", "sides": 5, "fill": "none", "stroke": "#4f46e5", "corner": "BL" }] }
+      "pairBStart": {
+        "shapes": [
+          {
+            "type": "square",
+            "fill": "#1e3a8a",
+            "corner": "TR"
+          },
+          {
+            "type": "polygon",
+            "sides": 5,
+            "fill": "none",
+            "stroke": "#4f46e5",
+            "corner": "BL"
+          }
+        ]
+      }
     },
     "options": [
       {
@@ -1547,7 +3003,22 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Dua objek bertukar sudut secara diagonal (TL<->BR, sehingga TR<->BL) DAN bertukar status isian (penuh menjadi kosong, kosong menjadi penuh).",
-        "visualSpec": { "shapes": [{ "type": "square", "fill": "none", "stroke": "#1e3a8a", "corner": "BL" }, { "type": "polygon", "sides": 5, "fill": "#4f46e5", "corner": "TR" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "square",
+              "fill": "none",
+              "stroke": "#1e3a8a",
+              "corner": "BL"
+            },
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#4f46e5",
+              "corner": "TR"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1555,7 +3026,22 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Bertukar posisi tetapi lupa menukar status isian penuh/kosong.",
-        "visualSpec": { "shapes": [{ "type": "square", "fill": "#1e3a8a", "corner": "BL" }, { "type": "polygon", "sides": 5, "fill": "none", "stroke": "#4f46e5", "corner": "TR" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "square",
+              "fill": "#1e3a8a",
+              "corner": "BL"
+            },
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "none",
+              "stroke": "#4f46e5",
+              "corner": "TR"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1563,7 +3049,22 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Isian bertukar tetapi posisi tidak bertukar diagonal.",
-        "visualSpec": { "shapes": [{ "type": "square", "fill": "none", "stroke": "#1e3a8a", "corner": "TR" }, { "type": "polygon", "sides": 5, "fill": "#4f46e5", "corner": "BL" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "square",
+              "fill": "none",
+              "stroke": "#1e3a8a",
+              "corner": "TR"
+            },
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#4f46e5",
+              "corner": "BL"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1571,7 +3072,22 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Diagonal yang digunakan keliru.",
-        "visualSpec": { "shapes": [{ "type": "square", "fill": "none", "stroke": "#1e3a8a", "corner": "TL" }, { "type": "polygon", "sides": 5, "fill": "#4f46e5", "corner": "BR" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "square",
+              "fill": "none",
+              "stroke": "#1e3a8a",
+              "corner": "TL"
+            },
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#4f46e5",
+              "corner": "BR"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1579,7 +3095,21 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak sesuai pola.",
-        "visualSpec": { "shapes": [{ "type": "square", "fill": "#1e3a8a", "corner": "TR" }, { "type": "polygon", "sides": 5, "fill": "#4f46e5", "corner": "BL" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "square",
+              "fill": "#1e3a8a",
+              "corner": "TR"
+            },
+            {
+              "type": "polygon",
+              "sides": 5,
+              "fill": "#4f46e5",
+              "corner": "BL"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1602,14 +3132,17 @@
       "studyMaterialTip": "Uji seluruh atribut: posisi, bentuk, ukuran, orientasi, dan isian."
     },
     "references": [
-      { "title": "Analogi Figural Pertukaran Ganda", "source": "Modul SKD Nippia" }
+      {
+        "title": "Analogi Figural Pertukaran Ganda",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
   {
     "id": "TIU-034",
     "subject": "TIU",
-    "topic": "Penalaran Matriks",
+    "topic": "Penalaran Matriks Gambar (Figural)",
     "topicSlug": "penalaran-matriks",
     "subtopic": "Matriks 3x3 Distribusi Bentuk & Isian",
     "questionType": "FIGURAL_MATRIX",
@@ -1619,18 +3152,82 @@
       "kind": "matrix",
       "grid": [
         [
-          { "shapes": [{ "type": "circle", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }] },
-          { "shapes": [{ "type": "polygon", "sides": 3, "fill": "#4f46e5" }] }
+          {
+            "shapes": [
+              {
+                "type": "circle",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "polygon",
+                "sides": 4,
+                "fill": "none",
+                "stroke": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "polygon",
+                "sides": 3,
+                "fill": "#4f46e5"
+              }
+            ]
+          }
         ],
         [
-          { "shapes": [{ "type": "polygon", "sides": 4, "fill": "#4f46e5" }] },
-          { "shapes": [{ "type": "polygon", "sides": 3, "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "circle", "fill": "none", "stroke": "#1e3a8a" }] }
+          {
+            "shapes": [
+              {
+                "type": "polygon",
+                "sides": 4,
+                "fill": "#4f46e5"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "polygon",
+                "sides": 3,
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "circle",
+                "fill": "none",
+                "stroke": "#1e3a8a"
+              }
+            ]
+          }
         ],
         [
-          { "shapes": [{ "type": "polygon", "sides": 3, "fill": "none", "stroke": "#1e3a8a" }] },
-          { "shapes": [{ "type": "circle", "fill": "#4f46e5" }] },
+          {
+            "shapes": [
+              {
+                "type": "polygon",
+                "sides": 3,
+                "fill": "none",
+                "stroke": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "circle",
+                "fill": "#4f46e5"
+              }
+            ]
+          },
           null
         ]
       ]
@@ -1642,7 +3239,15 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Setiap baris dan kolom memuat tepat satu Lingkaran, satu Persegi, dan satu Segitiga. Selain itu tiap baris memuat tepat satu biru tua penuh, satu kosong garis biru tua, dan satu ungu/indigo penuh. Baris ke-3 sudah punya Segitiga kosong dan Lingkaran indigo penuh -> tersisa Persegi biru tua penuh!",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1650,7 +3255,16 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Isian kosong sudah dipakai oleh segitiga di baris ke-3.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "none", "stroke": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "none",
+              "stroke": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1658,7 +3272,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Warna indigo sudah dipakai oleh lingkaran di baris ke-3.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 4, "fill": "#4f46e5" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 4,
+              "fill": "#4f46e5"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1666,7 +3288,14 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Lingkaran sudah ada di baris ke-3.",
-        "visualSpec": { "shapes": [{ "type": "circle", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "circle",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1674,7 +3303,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Segitiga sudah ada di baris ke-3.",
-        "visualSpec": { "shapes": [{ "type": "polygon", "sides": 3, "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "polygon",
+              "sides": 3,
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1697,14 +3334,17 @@
       "studyMaterialTip": "Kenali pola Latin Square pada matriks figural."
     },
     "references": [
-      { "title": "Penalaran Matriks Figural 3x3", "source": "Modul SKD Nippia" }
+      {
+        "title": "Penalaran Matriks Figural 3x3",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   },
   {
     "id": "TIU-035",
     "subject": "TIU",
-    "topic": "Penalaran Matriks",
+    "topic": "Penalaran Matriks Gambar (Figural)",
     "topicSlug": "penalaran-matriks",
     "subtopic": "Matriks Superposisi / XOR Garis",
     "questionType": "FIGURAL_MATRIX",
@@ -1714,18 +3354,127 @@
       "kind": "matrix",
       "grid": [
         [
-          { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "dot", "corner": "TR", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] }
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "TR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TR",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          }
         ],
         [
-          { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "dot", "corner": "BL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#1e3a8a" }] }
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BL",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "BL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "TR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "TR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          }
         ],
         [
-          { "shapes": [{ "type": "dot", "corner": "TR", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] },
-          { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TR",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
+          {
+            "shapes": [
+              {
+                "type": "dot",
+                "corner": "TL",
+                "fill": "#1e3a8a"
+              },
+              {
+                "type": "dot",
+                "corner": "BR",
+                "fill": "#1e3a8a"
+              }
+            ]
+          },
           null
         ]
       ]
@@ -1737,7 +3486,25 @@
         "score": 5,
         "isCorrect": true,
         "rationale": "Baris 3 Kolom 1: {TR, BL, BR}. Baris 3 Kolom 2: {TL, BR}. Elemen yang sama (BR) saling meniadakan. Yang tersisa: {TL, TR, BL}.",
-        "visualSpec": { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TR",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BL",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "B",
@@ -1745,7 +3512,30 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Ini gabungan biasa (OR), lupa menghilangkan BR yang muncul ganda.",
-        "visualSpec": { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "TR", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "TR",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BL",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BR",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "C",
@@ -1753,7 +3543,15 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Ini irisan (AND), kebalikan dari XOR.",
-        "visualSpec": { "shapes": [{ "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "dot",
+              "corner": "BR",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "D",
@@ -1761,7 +3559,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "TR dari kolom 1 tertinggal.",
-        "visualSpec": { "shapes": [{ "type": "dot", "corner": "TL", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BL", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "dot",
+              "corner": "TL",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BL",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       },
       {
         "key": "E",
@@ -1769,7 +3580,20 @@
         "score": 0,
         "isCorrect": false,
         "rationale": "Tidak sesuai aturan superposisi.",
-        "visualSpec": { "shapes": [{ "type": "dot", "corner": "TR", "fill": "#1e3a8a" }, { "type": "dot", "corner": "BR", "fill": "#1e3a8a" }] }
+        "visualSpec": {
+          "shapes": [
+            {
+              "type": "dot",
+              "corner": "TR",
+              "fill": "#1e3a8a"
+            },
+            {
+              "type": "dot",
+              "corner": "BR",
+              "fill": "#1e3a8a"
+            }
+          ]
+        }
       }
     ],
     "correctOption": "A",
@@ -1793,7 +3617,10 @@
       "studyMaterialTip": "Pelajari tiga operasi matriks superposisi: Gabungan (OR), Irisan (AND), dan Saling Hapus (XOR)."
     },
     "references": [
-      { "title": "Matriks Figural Operasi Logika", "source": "Modul SKD Nippia" }
+      {
+        "title": "Matriks Figural Operasi Logika",
+        "source": "Modul SKD Nippia"
+      }
     ],
     "disclaimer": "Soal latihan orisinal untuk persiapan SKD; bukan soal resmi BKN."
   }

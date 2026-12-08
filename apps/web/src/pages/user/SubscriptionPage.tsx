@@ -126,7 +126,7 @@ const COMPARISON_ROWS = [
     pro: 'Seluruh 41 Unit (TWK 9, TIU 19, TKP 13 = 410+ soal) + Milestone & bonus XP',
   },
   {
-    feature: 'Latihan Harian & 24 Topik',
+    feature: 'Latihan Harian & 26 Topik',
     free: 'Maks. 1 sesi/hari (maks. 10 soal), acak standar (MIXED), Mode Belajar',
     pro: 'Tanpa batas 420+ soal termasuk Figural Visual, filter HARD/MEDIUM, Mode EXAM, soal salah',
   },
@@ -143,7 +143,7 @@ const COMPARISON_ROWS = [
   {
     feature: 'Kartu Hafalan 3D & Pusat Materi',
     free: '15 Kartu Hafalan dasar (5 per subtes) & Paket 1 Pusat Materi (11 modul inti)',
-    pro: 'Seluruh 75 Kartu Hafalan 3D (24 topik) & semua 26 Modul Pusat Materi (Paket 1–4)',
+    pro: 'Seluruh 75 Kartu Hafalan 3D (26 topik) & semua 26 Modul Pusat Materi (Paket 1–4)',
   },
   {
     feature: 'Buku Kesalahan & Spaced Repetition',
@@ -153,7 +153,7 @@ const COMPARISON_ROWS = [
   {
     feature: 'Jadwal 14 Hari & Analitik Kelemahan',
     free: 'Ringkasan skor subtes dasar & pratinjau analitik',
-    pro: 'Generator Jadwal Belajar 14 Hari & Peta Penguasaan 24 Topik penuh',
+    pro: 'Generator Jadwal Belajar 14 Hari & Peta Penguasaan 26 Topik penuh',
   },
   {
     feature: 'Identitas Akun & Komunitas',
@@ -525,7 +525,7 @@ export function SubscriptionPage() {
                   : 'Upgrade ke Nippia Pro — Hanya Rp 25.000 / Bulan'}
               </h1>
               <p className="text-sm leading-relaxed text-slate-300">
-                Buka seluruh 41 Unit Campaign, 420+ bank soal 24 Topik termasuk Figural Visual, Simulasi CAT 110 soal tanpa batas, Live Akbar Premium gratis, Jadwal 14 Hari, dan Spaced Repetition penuh.
+                Buka seluruh 41 Unit Campaign, bank soal 26 Topik termasuk Figural Visual & Matriks Angka, Simulasi CAT 110 soal tanpa batas, Live Akbar Premium gratis, Jadwal 14 Hari, dan Spaced Repetition penuh.
               </p>
             </div>
 

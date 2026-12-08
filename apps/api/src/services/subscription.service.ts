@@ -21,7 +21,7 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
     code: 'PRO_MONTHLY',
     name: 'Nippia Pro Bulanan',
     description:
-      'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
+      'Akses penuh seluruh 41 Unit Campaign, bank soal Drilling 26 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
     priceIdr: 25000,
     originalIdr: 49000,
     durationDays: 30,
@@ -30,12 +30,12 @@ export const DEFAULT_SUBSCRIPTION_PLANS = [
     orderIndex: 1,
     features: [
       '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
-      'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
+      'Drilling 26 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
       'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
       'Gratis semua event Nippia Live Akbar Premium',
       '75 Kartu Hafalan 3D & 26 Modul Pusat Materi (Paket 1–4)',
       'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
-      'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
+      'Generator Jadwal 14 Hari & Analisis Kelemahan 26 Topik penuh',
       'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
     ],
   },

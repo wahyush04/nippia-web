@@ -1145,7 +1145,7 @@ export function FlashcardsPage() {
                 Kartu Hafalan Lanjutan ({item.topic.subject.code})
               </p>
               <p className="mx-auto max-w-md text-xs text-slate-500">
-                Paket Free membuka 15 kartu dasar (5 per subtes). Upgrade ke Nippia Pro untuk membuka seluruh {allCards.length || 75} Kartu Hafalan 3D mencakup 24 topik SKD.
+                Paket Free membuka 15 kartu dasar (5 per subtes). Upgrade ke Nippia Pro untuk membuka seluruh {allCards.length || 75} Kartu Hafalan 3D mencakup 26 topik latihan SKD.
               </p>
             </>
           ) : (

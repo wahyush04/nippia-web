@@ -57,9 +57,9 @@ export function LandingPage() {
     },
     {
       icon: Compass,
-      badge: '24 Topik + Figural SVG',
+      badge: '26 Topik + Figural SVG',
       title: 'Drilling per Topik & Soal Figural Interaktif',
-      desc: 'Latih 24 topik resmi kisi-kisi termasuk TIU Figural Serial, Analogi, dan Penalaran Matriks 3×3 yang dirender tajam secara visual di semua ukuran layar.',
+      desc: 'Latih 26 topik latihan kisi-kisi termasuk TIU Figural Serial, Analogi, Penalaran Matriks Gambar (Figural) 3×3, serta Penalaran Matriks Angka.',
     },
     {
       icon: BookMarked,
@@ -167,7 +167,7 @@ export function LandingPage() {
                   <p className="text-xs text-slate-500">Campaign 10 soal/unit</p>
                 </div>
                 <div>
-                  <p className="text-xl font-extrabold text-slate-900">24 Topik</p>
+                  <p className="text-xl font-extrabold text-slate-900">26 Topik</p>
                   <p className="text-xs text-slate-500">Kisi-kisi resmi lengkap</p>
                 </div>
                 <div>
@@ -403,7 +403,7 @@ export function LandingPage() {
                   <div className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1">
                     <p className="text-xs font-bold text-slate-900">75 Kartu Hafalan 3D</p>
                     <p className="text-xs text-slate-600">
-                      Mencakup seluruh 24 topik: pasal UUD 1945, rumus cepat TIU, figural, dan sikap skor 5 TKP.
+                      Mencakup seluruh 26 topik latihan: pasal UUD 1945, rumus cepat TIU, figural, dan sikap skor 5 TKP.
                     </p>
                   </div>
                   <div className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1">
@@ -463,7 +463,7 @@ export function LandingPage() {
             },
             {
               q: 'Apakah soal TIU Figural sudah memiliki gambar?',
-              a: 'Ya. Tersedia ratusan soal Figural (Serial, Analogi, dan Penalaran Matriks 3×3) yang tampil lengkap dengan diagram SVG presisi baik di latihan, CAT, pembahasan, maupun Buku Kesalahan.',
+              a: 'Ya. Tersedia ratusan soal Figural (Serial, Analogi, dan Penalaran Matriks Gambar 3×3) yang tampil lengkap dengan diagram SVG presisi baik di latihan, CAT, pembahasan, maupun Buku Kesalahan.',
             },
             {
               q: 'Bagaimana sistem skor Simulasi CAT dan TKP di Nippia?',
@@ -555,10 +555,10 @@ export function FeaturesPage() {
   const modules = [
     {
       badge: 'Kisi-Kisi Lengkap',
-      title: 'Cakupan 24 Topik Resmi TWK, TIU, dan TKP (420+ Soal)',
+      title: 'Cakupan 26 Topik Latihan TWK, TIU, dan TKP',
       points: [
         'TWK: Nasionalisme, Integritas, Bela Negara, Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, Bahasa Indonesia.',
-        'TIU Verbal, Numerik, dan Figural dengan diagram SVG interaktif untuk soal Serial, Analogi, dan Penalaran Matriks 3×3.',
+        'TIU Verbal, Numerik (termasuk Penalaran Matriks Angka), dan Figural dengan diagram SVG interaktif untuk soal Serial, Analogi, dan Penalaran Matriks Gambar (Figural) 3×3.',
         'TKP: Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti Radikalisme dengan pembobotan 1–5.',
       ],
     },
@@ -1109,7 +1109,7 @@ const FAQ_CATEGORIES: Array<{
     items: [
       {
         q: 'Apa perbedaan akun Gratis (Free) dan paket Nippia Pro?',
-        a: 'Pengguna Gratis sudah dapat mengakses Campaign Unit 1, 1× Simulasi CAT SKD lengkap 110 soal (100 menit + opsi waktu tambahan disabilitas), pratinjau Pusat Materi, Flashcard dasar, dan laporan topik. Sementara Nippia Pro membuka seluruh 41 unit Campaign, Simulasi CAT tanpa batas, Pusat Materi 24 topik & 75 Kartu Hafalan 3D penuh, Buku Kesalahan Pintar lengkap, serta jadwal belajar 14 hari.',
+        a: 'Pengguna Gratis sudah dapat mengakses Campaign Unit 1, 1× Simulasi CAT SKD lengkap 110 soal (100 menit + opsi waktu tambahan disabilitas), pratinjau Pusat Materi, Flashcard dasar, dan laporan topik. Sementara Nippia Pro membuka seluruh 41 unit Campaign, Simulasi CAT tanpa batas, Pusat Materi 26 topik & 75 Kartu Hafalan 3D penuh, Buku Kesalahan Pintar lengkap, serta jadwal belajar 14 hari.',
       },
       {
         q: 'Berapa harga langganan Nippia Pro dan apakah ada perpanjangan otomatis?',
@@ -1143,7 +1143,7 @@ const FAQ_CATEGORIES: Array<{
     items: [
       {
         q: 'Apakah soal TIU Figural sudah mendukung tampilan gambar SVG dan simulasi CAT 110 soal?',
-        a: 'Ya. Soal Figural (Serial, Analogi, dan Penalaran Matriks 3×3) ditampilkan menggunakan diagram SVG tajam di semua ukuran layar, lengkap dengan pembobotan CAT standar (TWK & TIU +5/0, TKP skala 1–5 per opsi).',
+        a: 'Ya. Soal Figural (Serial, Analogi, dan Penalaran Matriks Gambar 3×3) ditampilkan menggunakan diagram SVG tajam di semua ukuran layar, lengkap dengan pembobotan CAT standar (TWK & TIU +5/0, TKP skala 1–5 per opsi).',
       },
       {
         q: 'Bagaimana cara menghubungi tim dukungan jika mengalami kendala login atau soal?',

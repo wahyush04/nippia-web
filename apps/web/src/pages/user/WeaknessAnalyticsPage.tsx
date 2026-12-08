@@ -242,7 +242,7 @@ export function WeaknessAnalyticsPage() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between">
             <CardTitle className="flex items-center gap-2">
-              <span>Peta Penguasaan 24 Topik (Heatmap)</span>
+              <span>Peta Penguasaan 26 Topik (Heatmap)</span>
               {!isPro && <ProBadge size="xs" />}
             </CardTitle>
           </CardHeader>
@@ -263,8 +263,8 @@ export function WeaknessAnalyticsPage() {
                 </div>
                 <ProUpgradeBanner
                   compact
-                  title="Buka Analisis Kelemahan Lengkap 24 Topik"
-                  description="Lihat peta penguasaan & kecepatan pengerjaan per detik untuk seluruh 24 topik kisi-kisi resmi TWK, TIU, dan TKP."
+                  title="Buka Analisis Kelemahan Lengkap 26 Topik"
+                  description="Lihat peta penguasaan & kecepatan pengerjaan per detik untuk seluruh 26 topik latihan TWK, TIU, dan TKP."
                 />
               </div>
             ) : (

@@ -2565,8 +2565,8 @@
   {
     "id": "TIU-TAB-024",
     "subject": "TIU",
-    "topic": "Deret Angka",
-    "topicSlug": "deret-angka",
+    "topic": "Penalaran Matriks Angka",
+    "topicSlug": "penalaran-matriks-angka",
     "subtopic": "Tabel Matriks 3×4 Vertikal (Baris1² + Baris2)",
     "questionType": "FIGURAL",
     "difficulty": "MEDIUM",
@@ -2667,8 +2667,8 @@
   {
     "id": "TIU-TAB-025",
     "subject": "TIU",
-    "topic": "Deret Angka",
-    "topicSlug": "deret-angka",
+    "topic": "Penalaran Matriks Angka",
+    "topicSlug": "penalaran-matriks-angka",
     "subtopic": "Tabel Matriks 3×3 Selisih Kuadrat",
     "questionType": "FIGURAL",
     "difficulty": "MEDIUM",
@@ -2765,8 +2765,8 @@
   {
     "id": "TIU-TAB-026",
     "subject": "TIU",
-    "topic": "Deret Angka",
-    "topicSlug": "deret-angka",
+    "topic": "Penalaran Matriks Angka",
+    "topicSlug": "penalaran-matriks-angka",
     "subtopic": "Tabel Matriks 3×3 Operasi Linear",
     "questionType": "FIGURAL",
     "difficulty": "EASY",

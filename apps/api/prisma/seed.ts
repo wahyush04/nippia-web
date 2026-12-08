@@ -26,17 +26,19 @@ const TOPIC_SEED = [
   { subjectCode: 'TWK' as const, slug: 'bhinneka-tunggal-ika', name: 'Bhinneka Tunggal Ika', category: 'Empat Konsensus Kebangsaan', description: 'Semboyan persatuan dalam keberagaman, toleransi, inklusivitas, dan anti-etnosentrisme.', orderIndex: 7 },
   { subjectCode: 'TWK' as const, slug: 'bahasa-indonesia', name: 'Bahasa Indonesia', category: 'Kebahasaan', description: 'EYD V, kalimat efektif, kata baku KBBI, dan pemahaman teks informasi.', orderIndex: 8 },
 
-  // TIU (10)
+  // TIU (12)
   { subjectCode: 'TIU' as const, slug: 'silogisme', name: 'Silogisme', category: 'Verbal', description: 'Penalaran deduktif menghubungkan premis untuk menarik kesimpulan logis yang pasti benar.', orderIndex: 1 },
   { subjectCode: 'TIU' as const, slug: 'penalaran-induktif', name: 'Penalaran Induktif', category: 'Verbal', description: 'Identifikasi pola hubungan, tren, atau prinsip umum dari informasi terpisah.', orderIndex: 2 },
   { subjectCode: 'TIU' as const, slug: 'analitis', name: 'Analitis', category: 'Verbal', description: 'Mengurai informasi kompleks, memetakan hubungan antarvariabel, dan evaluasi kombinasi syarat.', orderIndex: 3 },
   { subjectCode: 'TIU' as const, slug: 'berhitung', name: 'Berhitung', category: 'Numerik', description: 'Operasi hitung cepat, pecahan, persentase, eksponen, dan identitas aljabar.', orderIndex: 4 },
-  { subjectCode: 'TIU' as const, slug: 'deret-angka', name: 'Deret Angka', category: 'Numerik', description: 'Melihat pola hubungan angka bertingkat, larik ganda, operasi campuran, dan variasi Fibonacci.', orderIndex: 5 },
-  { subjectCode: 'TIU' as const, slug: 'perbandingan-kuantitatif', name: 'Perbandingan Kuantitatif', category: 'Numerik', description: 'Menarik kesimpulan perbandingan dua besaran P dan Q secara presisi.', orderIndex: 6 },
-  { subjectCode: 'TIU' as const, slug: 'soal-cerita', name: 'Soal Cerita', category: 'Numerik', description: 'Analisis kuantitatif aplikatif: laju kerja, kecepatan, rata-rata, dan proporsi.', orderIndex: 7 },
-  { subjectCode: 'TIU' as const, slug: 'figural-serial', name: 'Serial', category: 'Figural', description: 'Melihat pola hubungan perubahan gambar secara berurutan.', orderIndex: 8 },
-  { subjectCode: 'TIU' as const, slug: 'figural-analogi', name: 'Analogi', category: 'Figural', description: 'Membandingkan transformasi pasangan gambar lalu menerapkannya pada pasangan lain.', orderIndex: 9 },
-  { subjectCode: 'TIU' as const, slug: 'penalaran-matriks', name: 'Penalaran Matriks', category: 'Figural', description: 'Memahami pola baris, kolom, dan superposisi logika pada matriks 3×3.', orderIndex: 10 },
+  { subjectCode: 'TIU' as const, slug: 'kesetaraan-operasi-hitung', name: 'Kesetaraan Operasi Hitung', category: 'Numerik', description: 'Membandingkan dan menyaring kesetaraan nilai dua operasi perkalian (a × b = c × d) serta pembagian atau rasio (a ÷ b = c ÷ d).', orderIndex: 5 },
+  { subjectCode: 'TIU' as const, slug: 'deret-angka', name: 'Deret Angka', category: 'Numerik', description: 'Melihat pola hubungan angka bertingkat, larik ganda, operasi campuran, tabel suku ke-n, dan variasi Fibonacci.', orderIndex: 6 },
+  { subjectCode: 'TIU' as const, slug: 'penalaran-matriks-angka', name: 'Penalaran Matriks Angka', category: 'Numerik', description: 'Menemukan pola operasi baris, kolom, diagonal, nilai rata-rata, dan bilangan negatif pada matriks angka 3×3 maupun 3×4.', orderIndex: 7 },
+  { subjectCode: 'TIU' as const, slug: 'perbandingan-kuantitatif', name: 'Perbandingan Kuantitatif', category: 'Numerik', description: 'Menarik kesimpulan perbandingan dua besaran P dan Q secara presisi.', orderIndex: 8 },
+  { subjectCode: 'TIU' as const, slug: 'soal-cerita', name: 'Soal Cerita', category: 'Numerik', description: 'Analisis kuantitatif aplikatif: laju kerja, kecepatan, rata-rata, dan proporsi.', orderIndex: 9 },
+  { subjectCode: 'TIU' as const, slug: 'figural-serial', name: 'Serial', category: 'Figural', description: 'Melihat pola hubungan perubahan gambar secara berurutan.', orderIndex: 10 },
+  { subjectCode: 'TIU' as const, slug: 'figural-analogi', name: 'Analogi', category: 'Figural', description: 'Membandingkan transformasi pasangan gambar lalu menerapkannya pada pasangan lain.', orderIndex: 11 },
+  { subjectCode: 'TIU' as const, slug: 'penalaran-matriks', name: 'Penalaran Matriks Gambar (Figural)', category: 'Figural', description: 'Memahami pola baris, kolom, dan superposisi logika pada matriks gambar/figural 3×3.', orderIndex: 12 },
 
   // TKP (6)
   { subjectCode: 'TKP' as const, slug: 'pelayanan-publik', name: 'Pelayanan Publik', category: 'Karakteristik Pribadi', description: 'Sikap ramah, respons cekatan, tanpa pamrih, dan perbaikan kualitas layanan berkesinambungan.', orderIndex: 1 },
@@ -187,10 +189,20 @@ async function main() {
           },
         });
       } else {
-        if (existingQ.packageCode !== packageCode) {
+        if (
+          existingQ.packageCode !== packageCode ||
+          existingQ.subjectId !== topicRef.subjectId ||
+          existingQ.topicId !== topicRef.id ||
+          existingQ.subtopicId !== sub.id
+        ) {
           await prisma.question.update({
             where: { id: existingQ.id },
-            data: { packageCode },
+            data: {
+              packageCode,
+              subjectId: topicRef.subjectId,
+              topicId: topicRef.id,
+              subtopicId: sub.id,
+            },
           });
         }
         if (process.env.SYNC_QUESTION_OPTIONS === 'true') {
@@ -629,7 +641,7 @@ async function main() {
     },
     {
       subjectCode: 'TIU',
-      topicSlug: 'berhitung',
+      topicSlug: 'kesetaraan-operasi-hitung',
       slug: 'trik-cepat-nilai-setara-perkalian-perbandingan',
       title: 'Trik Cepat Nilai Setara: a : b = c : d dan a × b = c × d',
       summary: 'Cara cepat memilih persamaan perkalian atau pembagian yang bernilai sama tanpa mengalikan ratusan atau membagi porogapit panjang.',
@@ -1368,7 +1380,7 @@ Diketahui suku ke-4 = **12**, ke-5 = **22**, ke-6 = **35**. Berapa **suku ke-10*
     update: {
       name: 'Nippia Pro Bulanan',
       description:
-        'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
+        'Akses penuh seluruh 41 Unit Campaign, bank soal Drilling 26 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
       priceIdr: 25000,
       originalIdr: 49000,
       durationDays: 30,
@@ -1377,12 +1389,12 @@ Diketahui suku ke-4 = **12**, ke-5 = **22**, ke-6 = **35**. Berapa **suku ke-10*
       orderIndex: 1,
       features: [
         '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
-        'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
+        'Drilling 26 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
         'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
         'Gratis semua event Nippia Live Akbar Premium',
-        '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
+        '75 Kartu Hafalan 3D & 26 Modul Pusat Materi (Paket 1–4)',
         'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
-        'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
+        'Generator Jadwal 14 Hari & Analisis Kelemahan 26 Topik penuh',
         'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
       ],
     },
@@ -1390,7 +1402,7 @@ Diketahui suku ke-4 = **12**, ke-5 = **22**, ke-6 = **35**. Berapa **suku ke-10*
       code: 'PRO_MONTHLY',
       name: 'Nippia Pro Bulanan',
       description:
-        'Akses penuh seluruh 41 Unit Campaign, 420+ soal Drilling 24 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
+        'Akses penuh seluruh 41 Unit Campaign, bank soal Drilling 26 Topik, Simulasi CAT Unlimited, Live Akbar Premium, Jadwal 14 Hari, & Spaced Repetition.',
       priceIdr: 25000,
       originalIdr: 49000,
       durationDays: 30,
@@ -1399,12 +1411,12 @@ Diketahui suku ke-4 = **12**, ke-5 = **22**, ke-6 = **35**. Berapa **suku ke-10*
       orderIndex: 1,
       features: [
         '41 Unit Campaign Belajar Harian (TWK, TIU, TKP) lengkap',
-        'Drilling 24 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
+        'Drilling 26 Topik tanpa batas + filter HARD/MEDIUM & mode EXAM',
         'Simulasi CAT 110 soal unlimited + riwayat skor lengkap',
         'Gratis semua event Nippia Live Akbar Premium',
-        '75 Kartu Hafalan 3D & 24 Modul Pusat Materi (Paket 1–4)',
+        '75 Kartu Hafalan 3D & 26 Modul Pusat Materi (Paket 1–4)',
         'Buku Kesalahan tanpa batas + Latih Ulang Spaced Repetition',
-        'Generator Jadwal 14 Hari & Analisis Kelemahan 24 Topik penuh',
+        'Generator Jadwal 14 Hari & Analisis Kelemahan 26 Topik penuh',
         'Badge eksklusif PRO di Profil, Sidebar, dan Leaderboard',
       ],
     },
