@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes, StaticRouter, useLocation } fro
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useAuthStore } from './stores/authStore';
 import { syncDocumentSeo } from './lib/seo';
+import { trackPageView } from './lib/firebase';
 import { LoadingState } from './components/ui';
 import { ErrorBoundary } from './components/ui/ErrorBoundary';
 
@@ -207,6 +208,7 @@ function RouteMetaSync() {
 
   useEffect(() => {
     syncDocumentSeo(pathname);
+    void trackPageView(pathname);
   }, [pathname]);
 
   return null;

@@ -23,6 +23,7 @@ export default defineConfig(({ isSsrBuild }) => ({
               'vendor-charts': ['recharts'],
               'vendor-socket': ['socket.io-client'],
               'vendor-icons': ['lucide-react'],
+              'vendor-firebase': ['firebase/app', 'firebase/analytics'],
             },
           },
         },
