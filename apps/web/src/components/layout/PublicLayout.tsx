@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone } from 'lucide-react';
+import { Building2, Mail, MapPin, Phone } from 'lucide-react';
 import { Button } from '../ui';
 import { NippiaLogo } from '../ui/NippiaLogo';
 import { useAuthStore } from '../../stores/authStore';
@@ -11,33 +11,36 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex min-h-screen flex-col bg-slate-50">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 text-slate-900 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
-          <Link to="/" className="flex items-center">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+          <Link to="/" className="flex shrink-0 items-center">
             <NippiaLogo variant="wordmark" size="md" showSubtitle />
           </Link>
 
-          <nav aria-label="Navigasi Utama" className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
-            <Link to="/features" className="hover:text-slate-900 transition-colors">
+          <nav aria-label="Navigasi Utama" className="hidden items-center gap-5 text-sm font-medium text-slate-600 lg:flex">
+            <Link to="/features" className="whitespace-nowrap hover:text-slate-900 transition-colors">
               Fitur
             </Link>
-            <Link to="/timeline" className="hover:text-slate-900 transition-colors">
+            <Link to="/timeline" className="whitespace-nowrap hover:text-slate-900 transition-colors">
               Timeline Tracking
             </Link>
-            <Link to="/keketatan" className="hover:text-slate-900 transition-colors">
+            <Link to="/keketatan" className="whitespace-nowrap hover:text-slate-900 transition-colors">
               Keketatan Instansi
             </Link>
-            <Link to="/about" className="hover:text-slate-900 transition-colors">
-              Tentang Kami
+            <Link to="/faq" className="whitespace-nowrap hover:text-slate-900 transition-colors">
+              FAQ
             </Link>
-            <Link to="/privacy" className="hover:text-slate-900 transition-colors">
-              Privasi
+            <Link to="/refund" className="whitespace-nowrap hover:text-slate-900 transition-colors">
+              Kebijakan Refund
             </Link>
-            <Link to="/terms" className="hover:text-slate-900 transition-colors">
-              Ketentuan
+            <Link to="/terms" className="whitespace-nowrap hover:text-slate-900 transition-colors">
+              Syarat &amp; Ketentuan
+            </Link>
+            <Link to="/contact" className="whitespace-nowrap hover:text-slate-900 transition-colors">
+              Kontak
             </Link>
           </nav>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2.5">
             {isAuthenticated ? (
               <Link to="/dashboard">
                 <Button variant="primary" size="sm">
@@ -63,7 +66,7 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
 
         <nav
           aria-label="Navigasi Mobile"
-          className="flex items-center gap-4 overflow-x-auto border-t border-slate-100 px-4 py-2 text-xs font-medium text-slate-600 md:hidden"
+          className="flex items-center gap-4 overflow-x-auto border-t border-slate-100 px-4 py-2 text-xs font-medium text-slate-600 lg:hidden"
         >
           <Link to="/features" className="shrink-0 hover:text-slate-900 transition-colors">
             Fitur
@@ -74,14 +77,23 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
           <Link to="/keketatan" className="shrink-0 text-indigo-700 font-semibold hover:text-indigo-900 transition-colors">
             Keketatan Instansi
           </Link>
+          <Link to="/faq" className="shrink-0 hover:text-slate-900 transition-colors">
+            FAQ
+          </Link>
+          <Link to="/refund" className="shrink-0 hover:text-slate-900 transition-colors">
+            Kebijakan Refund
+          </Link>
+          <Link to="/terms" className="shrink-0 hover:text-slate-900 transition-colors">
+            Syarat &amp; Ketentuan
+          </Link>
+          <Link to="/contact" className="shrink-0 hover:text-slate-900 transition-colors">
+            Kontak
+          </Link>
           <Link to="/about" className="shrink-0 hover:text-slate-900 transition-colors">
             Tentang Kami
           </Link>
           <Link to="/privacy" className="shrink-0 hover:text-slate-900 transition-colors">
             Privasi
-          </Link>
-          <Link to="/terms" className="shrink-0 hover:text-slate-900 transition-colors">
-            Ketentuan
           </Link>
         </nav>
       </header>
@@ -91,10 +103,13 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-slate-200 bg-white py-10 text-slate-600">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 space-y-6">
           <div className="grid gap-8 md:grid-cols-12 md:items-start">
-            <div className="md:col-span-5">
+            <div className="md:col-span-5 space-y-2.5">
               <NippiaLogo variant="wordmark" size="sm" showSubtitle />
-              <p className="mt-2.5 max-w-xl text-xs text-slate-500 leading-relaxed">
-                Platform persiapan mandiri CPNS SKD (TWK, TIU, TKP) berbasis analitik dan latihan adaptif.
+              <p className="max-w-xl text-xs text-slate-600 leading-relaxed">
+                Platform persiapan mandiri CPNS SKD (TWK, TIU, TKP) berbasis analitik dan latihan adaptif
+                yang dibangun dan dikelola oleh <strong className="font-semibold text-slate-800">Kulitech</strong>.
+              </p>
+              <p className="max-w-xl text-[11px] text-slate-500 leading-relaxed">
                 Nippia adalah platform persiapan independen dan tidak berafiliasi dengan BKN atau
                 KemenPAN-RB. Seluruh aturan resmi ujian mengacu pada pengumuman resmi pemerintah
                 pada tahun seleksi berjalan.
@@ -103,61 +118,94 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
 
             <div className="md:col-span-4 space-y-2">
               <p className="text-xs font-bold uppercase tracking-wide text-slate-800">
-                Informasi Kontak &amp; Dukungan
+                Pengelola &amp; Informasi Kontak
               </p>
               <div className="space-y-1.5 text-xs text-slate-600">
+                <div className="flex items-center gap-2">
+                  <Building2 className="h-3.5 w-3.5 shrink-0 text-indigo-600" />
+                  <span>
+                    Pengelola: <strong className="font-semibold text-slate-800">Kulitech</strong>
+                  </span>
+                </div>
                 <a
                   href="mailto:support@nippia.my.id"
                   className="flex items-center gap-2 hover:text-indigo-600 transition-colors"
                 >
                   <Mail className="h-3.5 w-3.5 shrink-0 text-indigo-600" />
                   <span>
-                    Email: <strong className="font-semibold text-slate-800">support@nippia.my.id</strong>
+                    Email Nippia: <strong className="font-semibold text-slate-800">support@nippia.my.id</strong>
                   </span>
                 </a>
                 <a
-                  href="tel:085737275048"
+                  href="mailto:support@kulitech.my.id"
+                  className="flex items-center gap-2 hover:text-indigo-600 transition-colors"
+                >
+                  <Mail className="h-3.5 w-3.5 shrink-0 text-indigo-600" />
+                  <span>
+                    Email Kulitech: <strong className="font-semibold text-slate-800">support@kulitech.my.id</strong>
+                  </span>
+                </a>
+                <a
+                  href="tel:083129679506"
                   className="flex items-center gap-2 hover:text-indigo-600 transition-colors"
                 >
                   <Phone className="h-3.5 w-3.5 shrink-0 text-emerald-600" />
                   <span>
                     No. Telp / WhatsApp:{' '}
-                    <strong className="font-semibold text-slate-800">085737275048</strong>
+                    <strong className="font-semibold text-slate-800">083129679506</strong>
                   </span>
                 </a>
+                <div className="flex items-start gap-2">
+                  <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-600" />
+                  <span>
+                    Alamat Usaha:{' '}
+                    <strong className="font-semibold text-slate-800">
+                      Lombok Timur, Nusa Tenggara Barat, Indonesia
+                    </strong>
+                  </span>
+                </div>
               </div>
             </div>
 
             <div className="md:col-span-3 space-y-2">
               <p className="text-xs font-bold uppercase tracking-wide text-slate-800">
-                Tautan &amp; Legal
+                Informasi &amp; Legal
               </p>
-              <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs font-medium text-slate-600">
+              <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs font-medium text-slate-600">
                 <Link to="/features" className="hover:text-slate-900 transition-colors">
                   Fitur
+                </Link>
+                <Link to="/faq" className="hover:text-slate-900 transition-colors">
+                  FAQ
                 </Link>
                 <Link to="/timeline" className="hover:text-slate-900 transition-colors">
                   Timeline Tracking
                 </Link>
+                <Link to="/contact" className="hover:text-slate-900 transition-colors">
+                  Kontak
+                </Link>
                 <Link to="/keketatan" className="hover:text-slate-900 transition-colors">
                   Keketatan Instansi
                 </Link>
-                <Link to="/about" className="hover:text-slate-900 transition-colors">
-                  Tentang
+                <Link to="/refund" className="hover:text-slate-900 transition-colors">
+                  Kebijakan Refund
                 </Link>
-                <Link to="/privacy" className="hover:text-slate-900 transition-colors">
-                  Kebijakan Privasi
+                <Link to="/about" className="hover:text-slate-900 transition-colors">
+                  Tentang &amp; Kulitech
                 </Link>
                 <Link to="/terms" className="hover:text-slate-900 transition-colors">
                   Syarat &amp; Ketentuan
+                </Link>
+                <Link to="/privacy" className="hover:text-slate-900 transition-colors">
+                  Kebijakan Privasi
                 </Link>
               </div>
             </div>
           </div>
 
           <div className="border-t border-slate-100 pt-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-            <span>© 2026 Nippia — SKD Master (nippia.my.id). Seluruh hak dilindungi.</span>
-            <span>Dukungan pelanggan: support@nippia.my.id • 085737275048</span>
+            <span>© 2026 Nippia — SKD Master oleh Kulitech (nippia.my.id). Seluruh hak dilindungi.</span>
+            <span>Lombok Timur, NTB • support@nippia.my.id • support@kulitech.my.id • 083129679506</span>
           </div>
         </div>
       </footer>

@@ -85,12 +85,72 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
   '/terms-and-conditions': {
     title: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
     description:
-      'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master (nippia.my.id).',
+      'Syarat dan Ketentuan penggunaan platform pembelajaran dan layanan langganan digital Nippia — SKD Master oleh Kulitech (nippia.my.id).',
     canonicalPath: '/terms',
     robots: 'noindex, follow',
     ogTitle: 'Syarat & Ketentuan Layanan — Nippia SKD Master',
     ogDescription:
-      'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro, dan kebijakan pengembalian layanan.',
+      'Ketentuan penggunaan akun, lisensi materi belajar, langganan Nippia Pro via iPaymu, dan kebijakan layanan.',
+  },
+  '/refund': {
+    title: 'Kebijakan Pengembalian Dana (Refund Policy) — Nippia SKD Master',
+    description:
+      'Prosedur pengajuan pengembalian dana (refund) transaksi Nippia Pro oleh Kulitech untuk kegagalan aktivasi atau pembayaran ganda.',
+    canonicalPath: '/refund',
+    robots: 'noindex, follow',
+    ogTitle: 'Kebijakan Pengembalian Dana — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Panduan lengkap syarat dan langkah pengajuan refund transaksi digital Nippia Pro.',
+  },
+  '/kebijakan-refund': {
+    title: 'Kebijakan Pengembalian Dana (Refund Policy) — Nippia SKD Master',
+    description:
+      'Prosedur pengajuan pengembalian dana (refund) transaksi Nippia Pro oleh Kulitech untuk kegagalan aktivasi atau pembayaran ganda.',
+    canonicalPath: '/refund',
+    robots: 'noindex, follow',
+    ogTitle: 'Kebijakan Pengembalian Dana — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Panduan lengkap syarat dan langkah pengajuan refund transaksi digital Nippia Pro.',
+  },
+  '/refund-policy': {
+    title: 'Kebijakan Pengembalian Dana (Refund Policy) — Nippia SKD Master',
+    description:
+      'Prosedur pengajuan pengembalian dana (refund) transaksi Nippia Pro oleh Kulitech untuk kegagalan aktivasi atau pembayaran ganda.',
+    canonicalPath: '/refund',
+    robots: 'noindex, follow',
+    ogTitle: 'Kebijakan Pengembalian Dana — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Panduan lengkap syarat dan langkah pengajuan refund transaksi digital Nippia Pro.',
+  },
+  '/faq': {
+    title: 'Pertanyaan yang Sering Diajukan (FAQ) — Nippia SKD Master',
+    description:
+      'Jawaban seputar platform Nippia — SKD Master oleh Kulitech, harga paket Pro, pembayaran online via iPaymu, kebijakan refund, dan bantuan teknis.',
+    canonicalPath: '/faq',
+    robots: 'noindex, follow',
+    ogTitle: 'FAQ — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Pusat tanya jawab seputar layanan, langganan, pembayaran iPaymu, dan refund Nippia.',
+  },
+  '/contact': {
+    title: 'Kontak Resmi & Identitas Pengelola (Kulitech) — Nippia SKD Master',
+    description:
+      'Hubungi Nippia — SKD Master & pengelola Kulitech (Lombok Timur, Nusa Tenggara Barat, Indonesia) melalui email support@nippia.my.id, support@kulitech.my.id, atau telepon 083129679506.',
+    canonicalPath: '/contact',
+    robots: 'noindex, follow',
+    ogTitle: 'Kontak Resmi — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Email support@nippia.my.id / support@kulitech.my.id, telepon 083129679506, alamat usaha Lombok Timur, NTB.',
+  },
+  '/kontak': {
+    title: 'Kontak Resmi & Identitas Pengelola (Kulitech) — Nippia SKD Master',
+    description:
+      'Hubungi Nippia — SKD Master & pengelola Kulitech (Lombok Timur, Nusa Tenggara Barat, Indonesia) melalui email support@nippia.my.id, support@kulitech.my.id, atau telepon 083129679506.',
+    canonicalPath: '/contact',
+    robots: 'noindex, follow',
+    ogTitle: 'Kontak Resmi — Nippia SKD Master by Kulitech',
+    ogDescription:
+      'Email support@nippia.my.id / support@kulitech.my.id, telepon 083129679506, alamat usaha Lombok Timur, NTB.',
   },
   '/login': {
     title: 'Masuk Akun — Nippia SKD Master',
@@ -137,6 +197,9 @@ export const PRERENDER_ROUTES = [
   '/privacy',
   '/terms',
   '/terms-and-conditions',
+  '/refund',
+  '/faq',
+  '/contact',
   '/login',
   '/register',
 ] as const;

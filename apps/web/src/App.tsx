@@ -8,10 +8,13 @@ import { ErrorBoundary } from './components/ui/ErrorBoundary';
 
 import {
   AboutPage,
+  ContactPage,
+  FaqPage,
   FeaturesPage,
   KeketatanPage,
   LandingPage,
   PrivacyPage,
+  RefundPolicyPage,
   TermsPage,
   TimelinePage,
 } from './pages/public/PublicPages';
@@ -223,6 +226,12 @@ function AppRoutes() {
               <Route path="/privacy" element={<PrivacyPage />} />
               <Route path="/terms" element={<TermsPage />} />
               <Route path="/terms-and-conditions" element={<TermsPage />} />
+              <Route path="/refund" element={<RefundPolicyPage />} />
+              <Route path="/kebijakan-refund" element={<RefundPolicyPage />} />
+              <Route path="/refund-policy" element={<RefundPolicyPage />} />
+              <Route path="/faq" element={<FaqPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+              <Route path="/kontak" element={<ContactPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/forgot-password" element={<ForgotPasswordPage />} />

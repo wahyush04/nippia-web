@@ -4,19 +4,28 @@ import {
   BarChart3,
   BookMarked,
   BookOpen,
+  Building2,
   CalendarDays,
   CheckCircle2,
+  ChevronDown,
+  Clock,
   Compass,
   Flag,
   Flame,
+  HelpCircle,
   Layers,
+  Mail,
+  MapPin,
+  Phone,
   Radio,
+  RefreshCw,
   ShieldCheck,
   Sparkles,
   Star,
   Target,
   Timer,
   Trophy,
+  Wallet,
   Zap,
 } from 'lucide-react';
 import { PublicLayout } from '../../components/layout/PublicLayout';
@@ -554,6 +563,23 @@ export function LandingPage() {
           ))}
         </div>
 
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-4">
+          <p className="text-xs sm:text-sm text-slate-600">
+            Punya pertanyaan seputar paket Pro, pembayaran iPaymu, kebijakan pengembalian dana, atau pengelola layanan (<strong className="font-semibold text-slate-800">Kulitech</strong>)?
+          </p>
+          <div className="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold text-indigo-600">
+            <Link to="/faq" className="hover:underline">
+              Lihat Semua FAQ →
+            </Link>
+            <Link to="/refund" className="hover:underline">
+              Kebijakan Refund →
+            </Link>
+            <Link to="/contact" className="hover:underline">
+              Hubungi Kontak Resmi →
+            </Link>
+          </div>
+        </div>
+
         <div className="rounded-3xl bg-indigo-600 px-6 py-10 text-center text-white shadow-xl sm:px-12">
           <Target className="mx-auto h-9 w-9 text-indigo-200" />
           <h2 className="mt-3 text-2xl font-extrabold sm:text-3xl">
@@ -666,29 +692,76 @@ export function AboutPage() {
   return (
     <PublicLayout>
       <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 space-y-6">
-        <Badge variant="indigo">Tentang Nippia</Badge>
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="indigo">Tentang Nippia &amp; Kulitech</Badge>
+          <Badge variant="neutral">Dikembangkan oleh Kulitech</Badge>
+        </div>
         <h1 className="text-3xl font-bold text-slate-900">Misi Kami untuk Calon ASN Indonesia</h1>
         <Card>
           <CardContent className="p-6 space-y-4 text-sm leading-relaxed text-slate-700">
             <p>
-              <strong>Nippia — SKD Master</strong> lahir dari kebutuhan akan platform persiapan CPNS
-              Seleksi Kompetensi Dasar yang tidak hanya menyajikan latihan soal, melainkan membimbing
-              proses belajar harian dengan data yang jujur dan pembahasan yang mendidik.
+              <strong>Nippia — SKD Master</strong> (<span className="font-medium">https://nippia.my.id</span>)
+              adalah platform edukasi digital yang <strong>dibangun dan dikelola oleh Kulitech</strong>, unit
+              pengembang perangkat lunak dan produk teknologi pendidikan yang berdomisili di{' '}
+              <strong>Lombok Timur, Nusa Tenggara Barat, Indonesia</strong>.
+            </p>
+            <p>
+              Platform ini lahir dari kebutuhan akan persiapan CPNS Seleksi Kompetensi Dasar (TWK, TIU, TKP)
+              yang tidak hanya menyajikan latihan soal, melainkan membimbing proses belajar harian dengan
+              data yang jujur, analitik kelemahan yang akurat, dan pembahasan yang mendidik.
             </p>
             <p>
               Kami percaya keberhasilan dalam ujian CAT SKD ditentukan oleh kebiasaan belajar yang
               konsisten, kesadaran atas topik kelemahan pribadi, pemahaman konsep di balik soal, serta
               ketenangan mengelola waktu ujian.
             </p>
+
+            <div className="grid gap-3 sm:grid-cols-2 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs">
+              <div className="space-y-1">
+                <p className="font-bold text-slate-900">Identitas Pengembang</p>
+                <p>Nama Usaha / Pengelola: <strong>Kulitech</strong></p>
+                <p>Alamat Usaha: <strong>Lombok Timur, Nusa Tenggara Barat, Indonesia</strong></p>
+                <p>
+                  Email Kulitech:{' '}
+                  <a href="mailto:support@kulitech.my.id" className="font-semibold text-indigo-600 hover:underline">
+                    support@kulitech.my.id
+                  </a>
+                </p>
+              </div>
+              <div className="space-y-1">
+                <p className="font-bold text-slate-900">Layanan Produk (Nippia)</p>
+                <p>
+                  Email Nippia:{' '}
+                  <a href="mailto:support@nippia.my.id" className="font-semibold text-indigo-600 hover:underline">
+                    support@nippia.my.id
+                  </a>
+                </p>
+                <p>
+                  No. Telepon / WhatsApp:{' '}
+                  <a href="tel:083129679506" className="font-semibold text-indigo-600 hover:underline">
+                    083129679506
+                  </a>
+                </p>
+                <p>
+                  Halaman Terkait:{' '}
+                  <Link to="/contact" className="font-semibold text-indigo-600 hover:underline">Kontak</Link>
+                  {' • '}
+                  <Link to="/faq" className="font-semibold text-indigo-600 hover:underline">FAQ</Link>
+                  {' • '}
+                  <Link to="/refund" className="font-semibold text-indigo-600 hover:underline">Refund</Link>
+                </p>
+              </div>
+            </div>
+
             <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-amber-950">
               <div className="flex items-center gap-2 font-semibold">
                 <ShieldCheck className="h-4 w-4 text-amber-700" />
                 Pernyataan Independensi
               </div>
               <p className="mt-1 text-xs leading-relaxed">
-                Nippia adalah platform persiapan mandiri dan <strong>bukan</strong> lembaga pemerintah
-                serta tidak berafiliasi dengan Badan Kepegawaian Negara (BKN) atau Kementerian PAN-RB.
-                Seluruh soal merupakan soal latihan orisinal untuk pembelajaran. Peraturan dan nilai
+                Nippia oleh Kulitech adalah platform persiapan mandiri dan <strong>bukan</strong> lembaga
+                pemerintah serta tidak berafiliasi dengan Badan Kepegawaian Negara (BKN) atau Kementerian
+                PAN-RB. Seluruh soal merupakan soal latihan orisinal untuk pembelajaran. Peraturan dan nilai
                 ambang batas resmi selalu mengacu pada pengumuman resmi pemerintah pada tahun seleksi terkait.
               </p>
             </div>
@@ -703,21 +776,40 @@ export function PrivacyPage() {
   return (
     <PublicLayout>
       <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 space-y-6">
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="indigo">Privasi &amp; Keamanan Data</Badge>
+          <Badge variant="neutral">Pengelola: Kulitech</Badge>
+        </div>
         <h1 className="text-3xl font-bold text-slate-900">Kebijakan Privasi</h1>
         <Card>
           <CardContent className="p-6 space-y-4 text-sm leading-relaxed text-slate-700">
             <p>
-              Kami menghargai privasi setiap pengguna Nippia — SKD Master. Data yang dikumpulkan
-              meliputi informasi akun (nama, email terenkripsi kata sandinya), preferensi belajar,
-              serta riwayat jawaban latihan dan simulasi Anda.
+              Kami menghargai privasi setiap pengguna <strong>Nippia — SKD Master</strong> yang dikelola oleh{' '}
+              <strong>Kulitech</strong> (Lombok Timur, Nusa Tenggara Barat, Indonesia). Data yang dikumpulkan
+              meliputi informasi akun (nama, alamat email, kata sandi terenkripsi), preferensi belajar,
+              riwayat jawaban latihan, serta catatan transaksi paket langganan.
+            </p>
+            <p>
+              <strong>Keamanan Transaksi Pembayaran:</strong> Pemrosesan pembayaran online dilakukan melalui
+              gerbang pembayaran resmi <strong>iPaymu</strong> yang terenkripsi. Nippia maupun Kulitech tidak
+              pernah menyimpan data sensitif kartu pembayaran atau kredensial perbankan Anda secara langsung.
             </p>
             <p>
               <strong>Kontrol Peringkat Publik:</strong> Anda memiliki kendali penuh di menu Pengaturan
               untuk menampilkan atau menyembunyikan profil Anda dari papan peringkat publik.
             </p>
             <p>
-              <strong>Keamanan Data &amp; Privasi:</strong> Kata sandi dienkripsi dengan aman di sisi
-              server. Data pribadi pengguna tidak dijual kepada pihak ketiga mana pun.
+              <strong>Keamanan Data &amp; Penghapusan Akun:</strong> Kata sandi dienkripsi dengan aman di sisi
+              server. Data pribadi pengguna tidak dijual kepada pihak ketiga mana pun. Untuk permintaan terkait
+              data pribadi, hubungi{' '}
+              <a href="mailto:support@nippia.my.id" className="font-semibold text-indigo-600 hover:underline">
+                support@nippia.my.id
+              </a>{' '}
+              atau{' '}
+              <a href="mailto:support@kulitech.my.id" className="font-semibold text-indigo-600 hover:underline">
+                support@kulitech.my.id
+              </a>{' '}
+              (Telepon: 083129679506).
             </p>
           </CardContent>
         </Card>
@@ -732,21 +824,21 @@ const TERMS_SECTIONS: Array<{
   bullets?: string[];
 }> = [
   {
-    title: '1. Ketentuan Penggunaan (Conditions of Use)',
+    title: '1. Ketentuan Penggunaan & Identitas Pengelola (Conditions of Use)',
     paragraphs: [
-      'Layanan Nippia — SKD Master ("Nippia", dapat diakses melalui https://nippia.my.id) disediakan kepada Anda sebagai pengguna dengan syarat Anda menyetujui seluruh syarat, ketentuan, dan pemberitahuan yang tercantum di halaman ini maupun ketentuan tambahan yang berlaku pada halaman atau fitur tertentu di dalam platform.',
+      'Layanan Nippia — SKD Master ("Nippia", dapat diakses melalui https://nippia.my.id) dibangun dan dikelola secara resmi oleh Kulitech (beralamat usaha di Lombok Timur, Nusa Tenggara Barat, Indonesia). Layanan disediakan kepada Anda sebagai pengguna dengan syarat Anda menyetujui seluruh syarat, ketentuan, Kebijakan Refund, dan pemberitahuan yang tercantum di halaman ini maupun halaman terkait di dalam platform.',
     ],
   },
   {
     title: '2. Gambaran Umum (Overview)',
     paragraphs: [
-      'Dengan mengakses, mendaftar, atau menggunakan layanan Nippia, Anda menyatakan telah membaca, memahami, dan menyetujui untuk terikat oleh Syarat & Ketentuan ini beserta Kebijakan Privasi kami tanpa pengecualian. Apabila Anda tidak menyetujui bagian mana pun dari Syarat & Ketentuan ini, Anda wajib menghentikan penggunaan platform Nippia.',
+      'Dengan mengakses, mendaftar, atau menggunakan layanan Nippia, Anda menyatakan telah membaca, memahami, dan menyetujui untuk terikat oleh Syarat & Ketentuan ini beserta Kebijakan Privasi dan Kebijakan Refund kami tanpa pengecualian. Apabila Anda tidak menyetujui bagian mana pun dari ketentuan ini, Anda wajib menghentikan penggunaan platform Nippia.',
     ],
   },
   {
     title: '3. Perubahan Situs & Syarat Ketentuan (Modification of Terms & Pricing)',
     paragraphs: [
-      'Nippia berhak mengubah, memperbarui, menangguhkan, atau menghentikan sebagian atau seluruh fitur, materi, harga paket langganan, dan ketentuan layanan dari waktu ke waktu. Kami berhak menyesuaikan tarif paket Pro maupun menolak atau membatalkan pesanan apabila terjadi kekeliruan teknis pencantuman harga atau indikasi penyalahgunaan promo. Penggunaan berkelanjutan setelah pembaruan berarti Anda menyetujui perubahan tersebut.',
+      'Kulitech dan Nippia berhak mengubah, memperbarui, menangguhkan, atau menghentikan sebagian atau seluruh fitur, materi, harga paket langganan, dan ketentuan layanan dari waktu ke waktu. Kami berhak menyesuaikan tarif paket Pro maupun menolak atau membatalkan pesanan apabila terjadi kekeliruan teknis pencantuman harga atau indikasi penyalahgunaan promo. Penggunaan berkelanjutan setelah pembaruan berarti Anda menyetujui perubahan tersebut.',
     ],
   },
   {
@@ -762,28 +854,28 @@ const TERMS_SECTIONS: Array<{
   {
     title: '5. Pemberian Lisensi Penggunaan (Grant of License)',
     paragraphs: [
-      'Nippia memberikan hak akses dan lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan hanya untuk keperluan belajar mandiri (non-komersial) selama akun atau masa aktif langganan Anda berlaku. Anda dilarang untuk:',
+      'Nippia oleh Kulitech memberikan hak akses dan lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan hanya untuk keperluan belajar mandiri (non-komersial) selama akun atau masa aktif langganan Anda berlaku. Anda dilarang untuk:',
     ],
     bullets: [
       'Memodifikasi, menyadur massal, mendekompilasi, membongkar (reverse engineer), atau melakukan scraping otomatis terhadap seluruh atau sebagian sistem Nippia.',
-      'Menyalin, menggandakan, menjual kembali, atau mendistribusikan soal latihan, pembahasan, flashcard, maupun modul materi Nippia tanpa izin tertulis.',
+      'Menyalin, menggandakan, menjual kembali, atau mendistribusikan soal latihan, pembahasan, flashcard, maupun modul materi Nippia tanpa izin tertulis dari Kulitech.',
     ],
   },
   {
     title: '6. Hak Cipta & Kekayaan Intelektual (Proprietary Rights & Copyrights)',
     paragraphs: [
-      'Seluruh konten, naskah soal orisinal, pembahasan, modul ringkas, ilustrasi figural, desain antarmuka, kode sumber, merek dagang, dan logo yang tampil di Nippia adalah milik Nippia — SKD Master serta dilindungi oleh peraturan hak cipta yang berlaku di Republik Indonesia dan hukum internasional.',
+      'Seluruh konten, naskah soal orisinal, pembahasan, modul ringkas, ilustrasi figural, desain antarmuka, kode sumber, merek dagang, dan logo yang tampil di Nippia — SKD Master adalah milik Kulitech serta dilindungi oleh peraturan hak cipta yang berlaku di Republik Indonesia dan hukum internasional.',
     ],
   },
   {
-    title: '7. Biaya Langganan, Pembayaran & Kebijakan Pengembalian (Fees & Refund Policy)',
+    title: '7. Biaya Langganan, Pembayaran iPaymu & Kebijakan Pengembalian (Fees & Refund Policy)',
     paragraphs: [
-      'Layanan Nippia menyediakan paket Gratis (Free) serta paket berlangganan digital Nippia Pro (seperti Nippia Pro Bulanan Rp 25.000 / 30 hari dan Nippia Pro 2 Bulan Rp 45.000 / 60 hari sesuai daftar harga terbaru di halaman Langganan).',
+      'Layanan Nippia menyediakan paket Gratis (Free) serta paket berlangganan digital prabayar Nippia Pro (seperti Nippia Pro Bulanan Rp 25.000 / 30 hari dan Nippia Pro 2 Bulan Rp 45.000 / 60 hari sesuai daftar harga terbaru di halaman Langganan). Tidak ada perpanjangan otomatis (auto-debit) tanpa persetujuan transaksi Anda.',
     ],
     bullets: [
-      'Pembayaran online diproses melalui penyedia gerbang pembayaran resmi Midtrans (QRIS, e-wallet, Virtual Account, atau metode resmi lainnya yang tersedia pada halaman checkout) maupun transfer manual terverifikasi ke rekening BCA 6000125057 a.n. Wahyu Syarif Hidayatullah.',
-      'Karena seluruh paket Nippia merupakan produk digital dengan aktivasi akses instan (digital goods), transaksi yang telah sukses dan mengaktifkan status Pro pada akun tidak dapat dibatalkan atau diuangkan kembali (non-refundable).',
-      'Pengecualian pengembalian dana atau kompensasi masa aktif hanya berlaku apabila terjadi kegagalan aktivasi sistem atau pendebitan ganda terverifikasi dalam waktu maksimal 7 (tujuh) hari sejak tanggal transaksi dengan menyertakan bukti pembayaran resmi.',
+      'Pembayaran online diproses melalui penyedia gerbang pembayaran resmi iPaymu (QRIS, Virtual Account Bank, e-wallet, gerai retail, atau metode pembayaran resmi lain yang tersedia pada halaman checkout) maupun transfer manual terverifikasi apabila dipilih.',
+      'Karena paket Nippia Pro merupakan produk digital dengan aktivasi akses instan (digital goods), transaksi yang telah sukses dan mengaktifkan status Pro pada akun pada dasarnya bersifat non-refundable.',
+      'Pengembalian dana (refund) sebesar 100% diberikan apabila terjadi kegagalan aktivasi layanan yang tidak tertangani dalam 1×24 jam kerja setelah pembayaran terkonfirmasi berhasil, atau terjadi pendebitan ganda (double payment) terverifikasi. Pengajuan dilakukan maksimal 7 (tujuh) hari kalender sejak tanggal transaksi sesuai rincian pada halaman Kebijakan Refund (/refund).',
     ],
   },
   {
@@ -795,13 +887,13 @@ const TERMS_SECTIONS: Array<{
   {
     title: '9. Dukungan Layanan & Pelaporan (Support)',
     paragraphs: [
-      'Pengguna dapat menyampaikan laporan kualitas soal melalui fitur Laporan Soal di dalam aplikasi, atau menghubungi dukungan teknis dan konfirmasi pembayaran melalui email resmi support@nippia.my.id maupun telepon / WhatsApp resmi 085737275048 pada jam operasional layanan.',
+      'Pengguna dapat menyampaikan laporan kualitas soal melalui fitur Laporan Soal di dalam aplikasi, atau menghubungi tim dukungan Nippia & Kulitech melalui email resmi support@nippia.my.id / support@kulitech.my.id maupun telepon / WhatsApp resmi 083129679506 (Lombok Timur, Nusa Tenggara Barat, Indonesia).',
     ],
   },
   {
     title: '10. Penghentian & Penangguhan Layanan (Terms of Termination)',
     paragraphs: [
-      'Nippia berhak menangguhkan sementara atau menghentikan akses akun Anda dengan segera tanpa kewajiban ganti rugi apabila:',
+      'Nippia dan Kulitech berhak menangguhkan sementara atau menghentikan akses akun Anda dengan segera tanpa kewajiban ganti rugi apabila:',
     ],
     bullets: [
       'Terdeteksi aktivitas yang membahayakan stabilitas atau keamanan server platform (termasuk serangan siber, bot otomatis, atau eksploitasi celah sistem).',
@@ -811,7 +903,7 @@ const TERMS_SECTIONS: Array<{
   {
     title: '11. Keamanan, Kerahasiaan & Kewajiban Pengguna (Security & Your Obligations)',
     paragraphs: [
-      'Nippia menerapkan langkah keamanan standar industri (enkripsi kata sandi, proteksi sesi, dan verifikasi webhook kriptografis) untuk menjaga interaksi pengguna dan tidak menyimpan nomor kartu atau kredensial pembayaran sensitif secara langsung. Di sisi lain, Anda menjamin bahwa setiap teks, laporan, atau berkas gambar yang dikirim ke platform:',
+      'Nippia menerapkan langkah keamanan standar industri (enkripsi kata sandi, proteksi sesi, dan verifikasi callback kriptografis gateway pembayaran iPaymu) untuk menjaga interaksi pengguna dan tidak menyimpan nomor kartu atau kredensial pembayaran sensitif secara langsung. Di sisi lain, Anda menjamin bahwa setiap teks, laporan, atau berkas gambar yang dikirim ke platform:',
     ],
     bullets: [
       'Bebas dari virus, worm, Trojan, atau skrip berbahaya.',
@@ -827,8 +919,8 @@ const TERMS_SECTIONS: Array<{
   {
     title: '13. Sangkalan & Ganti Rugi (Disclaimer & Indemnity)',
     paragraphs: [
-      'Nippia adalah platform persiapan mandiri independen dan tidak berafiliasi dengan Badan Kepegawaian Negara (BKN) maupun KemenPAN-RB. Skor simulasi, klasifikasi penguasaan topik, dan analitik kelemahan bersifat estimasi edukatif untuk membantu persiapan Anda serta tidak menjamin kelulusan seleksi resmi CPNS. Nippia tidak menjamin seluruh materi bebas sepenuhnya dari kesalahan tik namun terus menyediakan saluran koreksi aktif.',
-      'Anda setuju untuk membebaskan dan melindungi Nippia beserta pengelola dari segala tuntutan, kerugian, atau klaim pihak ketiga yang timbul akibat penyalahgunaan platform atau pelanggaran Syarat & Ketentuan oleh Anda.',
+      'Nippia oleh Kulitech adalah platform persiapan mandiri independen dan tidak berafiliasi dengan Badan Kepegawaian Negara (BKN) maupun KemenPAN-RB. Skor simulasi, klasifikasi penguasaan topik, dan analitik kelemahan bersifat estimasi edukatif untuk membantu persiapan Anda serta tidak menjamin kelulusan seleksi resmi CPNS. Kami terus menyediakan saluran koreksi aktif untuk penyempurnaan soal.',
+      'Anda setuju untuk membebaskan dan melindungi Nippia beserta Kulitech sebagai pengelola dari segala tuntutan, kerugian, atau klaim pihak ketiga yang timbul akibat penyalahgunaan platform atau pelanggaran Syarat & Ketentuan oleh Anda.',
     ],
   },
   {
@@ -838,10 +930,11 @@ const TERMS_SECTIONS: Array<{
     ],
   },
   {
-    title: '15. Pertanyaan, Masukan & Pemberitahuan Legal (Questions & Legal Notice)',
+    title: '15. Pertanyaan, Alamat Usaha & Pemberitahuan Legal (Questions & Legal Notice)',
     paragraphs: [
-      'Kami menyambut pertanyaan, masukan, dan klarifikasi terkait Syarat & Ketentuan, privasi, maupun transaksi melalui situs resmi https://nippia.my.id, email support@nippia.my.id, atau telepon / WhatsApp resmi 085737275048.',
-      'Legal Notice: Nippia — SKD Master (nippia.my.id). Hak Cipta © 2026 Seluruh Hak Dilindungi.',
+      'Kami menyambut pertanyaan, masukan, pengajuan refund, dan klarifikasi legal terkait Nippia — SKD Master melalui situs resmi https://nippia.my.id, email layanan support@nippia.my.id, email pengelola (Kulitech) support@kulitech.my.id, atau telepon / WhatsApp resmi 083129679506.',
+      'Alamat Usaha Pengelola: Kulitech — Lombok Timur, Nusa Tenggara Barat, Indonesia.',
+      'Legal Notice: Nippia — SKD Master by Kulitech (nippia.my.id). Hak Cipta © 2026 Seluruh Hak Dilindungi.',
     ],
   },
 ];
@@ -853,12 +946,14 @@ export function TermsPage() {
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant="indigo">Dokumen Legal &amp; Layanan Digital</Badge>
-            <Badge variant="neutral">Diperbarui: 27 November 2026</Badge>
+            <Badge variant="neutral">Dikelola oleh Kulitech</Badge>
+            <Badge variant="neutral">Diperbarui: 8 Desember 2026</Badge>
           </div>
           <h1 className="text-3xl font-bold text-slate-900">Syarat &amp; Ketentuan Layanan (Terms &amp; Conditions)</h1>
           <p className="text-sm text-slate-600">
-            Ketentuan penggunaan platform pembelajaran dan layanan langganan digital{' '}
-            <span className="font-semibold text-slate-800">Nippia — SKD Master</span> (https://nippia.my.id).
+            Aturan penggunaan layanan pembelajaran dan transaksi langganan digital{' '}
+            <span className="font-semibold text-slate-800">Nippia — SKD Master</span> (https://nippia.my.id)
+            yang dibangun dan dikelola oleh <span className="font-semibold text-slate-800">Kulitech</span>.
           </p>
         </div>
 
@@ -881,10 +976,448 @@ export function TermsPage() {
             ))}
 
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs text-slate-600">
-              <span>Butuh informasi terkait pengelolaan data pribadi?</span>
-              <Link to="/privacy" className="font-semibold text-indigo-600 hover:underline">
-                Baca Kebijakan Privasi Nippia →
-              </Link>
+              <span>Pelajari prosedur pengembalian dana, tanya jawab, atau hubungi kami secara langsung:</span>
+              <div className="flex flex-wrap items-center gap-4 font-semibold text-indigo-600">
+                <Link to="/refund" className="hover:underline">
+                  Kebijakan Refund →
+                </Link>
+                <Link to="/faq" className="hover:underline">
+                  FAQ →
+                </Link>
+                <Link to="/contact" className="hover:underline">
+                  Kontak Resmi →
+                </Link>
+                <Link to="/privacy" className="hover:underline">
+                  Kebijakan Privasi →
+                </Link>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </PublicLayout>
+  );
+}
+
+const REFUND_SECTIONS: Array<{
+  title: string;
+  paragraphs: string[];
+  bullets?: string[];
+}> = [
+  {
+    title: '1. Ruang Lingkup Produk Digital Nippia',
+    paragraphs: [
+      'Nippia — SKD Master (dikelola oleh Kulitech) menyediakan layanan akses belajar dan berlangganan produk digital prabayar berupa paket Nippia Pro (seperti paket 30 hari Rp 25.000 dan paket 2 bulan / 60 hari Rp 45.000) yang memberikan pembukaan fitur penuh secara instan pada akun pengguna setelah pembayaran terverifikasi.',
+    ],
+  },
+  {
+    title: '2. Kondisi yang Memenuhi Syarat Pengembalian Dana (100% Refund)',
+    paragraphs: [
+      'Kami menjamin hak pengembalian dana penuh (100% tanpa potongan dari pihak Nippia / Kulitech) apabila pelanggan mengalami salah satu dari kondisi berikut:',
+    ],
+    bullets: [
+      'Kegagalan Aktivasi Sistem: Pembayaran melalui gerbang pembayaran iPaymu (QRIS, Virtual Account, e-wallet, atau kanal resmi lainnya) maupun transfer manual telah berstatus berhasil (settled), namun paket Nippia Pro gagal aktif dan tidak tertangani dalam waktu maksimal 1×24 jam kerja setelah laporan diterima.',
+      'Transaksi / Pendebitan Ganda (Double Payment): Pelanggan tidak sengaja tertagih lebih dari satu kali untuk kode pesanan atau periode aktivasi yang sama dalam satu waktu transaksi.',
+      'Gangguan Layanan Berkepanjangan: Terjadi gangguan teknis kritis dari sisi server Nippia yang membuat platform tidak dapat diakses sama sekali selama lebih dari 72 jam berturut-turut tanpa pemberitahuan pemeliharaan atau kompensasi perpanjangan masa aktif yang disepakati.',
+    ],
+  },
+  {
+    title: '3. Kondisi yang Tidak Memenuhi Syarat Pengembalian Dana',
+    paragraphs: [
+      'Karena seluruh layanan Nippia bersifat produk digital dengan akses konten seketika, pengembalian dana tidak dapat diproses untuk kondisi berikut:',
+    ],
+    bullets: [
+      'Status langganan Nippia Pro sudah aktif dengan normal pada akun Anda dan layanan atau simulasi telah digunakan.',
+      'Perubahan keputusan pribadi, ketidaksesuaian perangkat pengguna, atau kekeliruan memilih durasi paket (1 bulan vs 2 bulan) setelah akses Pro berhasil diaktifkan.',
+      'Akun yang ditangguhkan atau dihentikan akibat pelanggaran Syarat & Ketentuan (seperti penyalahgunaan akun bersama, kecurangan event Live Akbar, atau aktivitas perusakan sistem).',
+    ],
+  },
+  {
+    title: '4. Prosedur & Langkah Pengajuan Refund Pelanggan',
+    paragraphs: [
+      'Untuk mengajukan pengembalian dana, silakan ikuti langkah resmi berikut selambat-lambatnya 7 (tujuh) hari kalender sejak tanggal transaksi dilakukan:',
+    ],
+    bullets: [
+      'Langkah 1 — Hubungi Saluran Resmi: Kirim permohonan refund melalui email ke support@nippia.my.id atau support@kulitech.my.id (subjek: "Permohonan Refund - [Kode Order]"), atau hubungi WhatsApp / Telepon resmi di 083129679506.',
+      'Langkah 2 — Lampirkan Data Verifikasi: Sertakan email akun Nippia yang terdaftar, Kode Order (contoh: NIP-...), tanggal serta nominal pembayaran, metode pembayaran (QRIS / Virtual Account / e-wallet via iPaymu), tangkapan layar bukti transaksi sukses, alasan refund, serta nama bank dan nomor rekening tujuan pengembalian dana.',
+      'Langkah 3 — Verifikasi Tim Dukungan (1–2 Hari Kerja): Tim layanan pelanggan Nippia / Kulitech akan mencocokkan log transaksi pada sistem kami dan gateway pembayaran iPaymu serta mengonfirmasi hasil verifikasi kepada Anda melalui email atau WhatsApp.',
+      'Langkah 4 — Pencairan Dana (3–5 Hari Kerja): Setelah permohonan disetujui, dana akan ditransfer ke rekening bank atau saluran pengembalian dana pelanggan maksimal dalam 3–5 hari kerja dan bukti transfer pengembalian dikirimkan langsung ke email Anda.',
+    ],
+  },
+  {
+    title: '5. Identitas Pengelola & Bantuan Pengembalian Dana',
+    paragraphs: [
+      'Seluruh proses verifikasi dan penyelesaian pengembalian dana ditangani langsung oleh tim operasional resmi:',
+      'Pengelola: Kulitech (Nippia — SKD Master) • Alamat Usaha: Lombok Timur, Nusa Tenggara Barat, Indonesia • Email: support@nippia.my.id / support@kulitech.my.id • Telepon / WhatsApp: 083129679506.',
+    ],
+  },
+];
+
+export function RefundPolicyPage() {
+  return (
+    <PublicLayout>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 space-y-6">
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge variant="indigo">
+              <RefreshCw className="h-3.5 w-3.5" />
+              Prosedur Resmi Pengembalian Dana
+            </Badge>
+            <Badge variant="neutral">Dikelola oleh Kulitech</Badge>
+            <Badge variant="neutral">Diperbarui: 8 Desember 2026</Badge>
+          </div>
+          <h1 className="text-3xl font-bold text-slate-900">Kebijakan Pengembalian Dana (Refund Policy)</h1>
+          <p className="text-sm text-slate-600">
+            Ketentuan dan prosedur pengajuan pengembalian dana pelanggan untuk transaksi paket digital{' '}
+            <span className="font-semibold text-slate-800">Nippia — SKD Master</span> oleh{' '}
+            <span className="font-semibold text-slate-800">Kulitech</span>.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-3">
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-4 flex items-center gap-3">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+                <Clock className="h-5 w-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500">Batas Pengajuan</p>
+                <p className="text-sm font-bold text-slate-900">Maks. 7 Hari Kalender</p>
+              </div>
+            </CardContent>
+          </Card>
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-4 flex items-center gap-3">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+                <Wallet className="h-5 w-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500">Verifikasi Transaksi</p>
+                <p className="text-sm font-bold text-slate-900">1–2 Hari Kerja</p>
+              </div>
+            </CardContent>
+          </Card>
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-4 flex items-center gap-3">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+                <CheckCircle2 className="h-5 w-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500">Proses Pencairan Dana</p>
+                <p className="text-sm font-bold text-slate-900">3–5 Hari Kerja (100%)</p>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        <Card>
+          <CardContent className="p-6 sm:p-8 space-y-6 text-sm leading-relaxed text-slate-700">
+            {REFUND_SECTIONS.map((section) => (
+              <section key={section.title} className="space-y-2.5 border-b border-slate-100 pb-5 last:border-b-0 last:pb-0">
+                <h2 className="text-base font-bold text-slate-900">{section.title}</h2>
+                {section.paragraphs.map((p, idx) => (
+                  <p key={idx}>{p}</p>
+                ))}
+                {section.bullets && section.bullets.length > 0 && (
+                  <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+                    {section.bullets.map((b, idx) => (
+                      <li key={idx}>{b}</li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            ))}
+
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-indigo-200 bg-indigo-50/70 p-4 text-xs text-slate-700">
+              <span>Perlu mengajukan refund atau verifikasi transaksi sekarang?</span>
+              <div className="flex flex-wrap items-center gap-3">
+                <a href="mailto:support@nippia.my.id?subject=Permohonan%20Refund%20Nippia%20Pro">
+                  <Button variant="indigo" size="sm">
+                    Kirim Email Pengajuan Refund <ArrowRight className="h-3.5 w-3.5" />
+                  </Button>
+                </a>
+                <Link to="/contact" className="font-semibold text-indigo-700 hover:underline">
+                  Lihat Kontak Lengkap →
+                </Link>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </PublicLayout>
+  );
+}
+
+const FAQ_CATEGORIES: Array<{
+  category: string;
+  items: Array<{ q: string; a: string }>;
+}> = [
+  {
+    category: '1. Tentang Nippia & Pengelola (Kulitech)',
+    items: [
+      {
+        q: 'Apa itu Nippia — SKD Master dan siapa yang mengelolanya?',
+        a: 'Nippia — SKD Master (https://nippia.my.id) adalah platform belajar mandiri online khusus persiapan Seleksi Kompetensi Dasar (SKD) CPNS yang mencakup subtes TWK, TIU, dan TKP. Platform ini dibangun dan dikelola secara resmi oleh Kulitech yang beralamat usaha di Lombok Timur, Nusa Tenggara Barat, Indonesia.',
+      },
+      {
+        q: 'Apakah Nippia berafiliasi resmi dengan BKN atau KemenPAN-RB?',
+        a: 'Tidak. Nippia oleh Kulitech adalah platform pendidikan mandiri independen dan bukan merupakan lembaga pemerintah. Seluruh regulasi, formasi, dan nilai ambang batas resmi tetap merujuk pada pengumuman resmi BKN dan KemenPAN-RB.',
+      },
+    ],
+  },
+  {
+    category: '2. Paket Layanan & Pembayaran Online (iPaymu)',
+    items: [
+      {
+        q: 'Apa perbedaan akun Gratis (Free) dan paket Nippia Pro?',
+        a: 'Pengguna Gratis sudah dapat mengakses Campaign Unit 1, 1× Simulasi CAT SKD lengkap 110 soal (100 menit + opsi waktu tambahan disabilitas), pratinjau Pusat Materi, Flashcard dasar, dan laporan topik. Sementara Nippia Pro membuka seluruh 41 unit Campaign, Simulasi CAT tanpa batas, Pusat Materi 24 topik & 75 Kartu Hafalan 3D penuh, Buku Kesalahan Pintar lengkap, serta jadwal belajar 14 hari.',
+      },
+      {
+        q: 'Berapa harga langganan Nippia Pro dan apakah ada perpanjangan otomatis?',
+        a: 'Harga paket resmi saat ini adalah Nippia Pro Bulanan sebesar Rp 25.000 (masa aktif 30 hari) dan Nippia Pro 2 Bulan sebesar Rp 45.000 (masa aktif 60 hari). Sistem pembayaran kami bersifat prabayar satu kali bayar sesuai durasi yang dipilih—tidak ada penagihan berulang atau auto-debit otomatis.',
+      },
+      {
+        q: 'Metode pembayaran apa saja yang tersedia saat checkout?',
+        a: 'Transaksi online diproses secara aman melalui penyedia gerbang pembayaran resmi iPaymu yang mendukung QRIS (semua e-wallet dan m-banking), Virtual Account bank nasional, e-wallet, serta opsi kanal resmi iPaymu lainnya yang tercantum di halaman checkout.',
+      },
+      {
+        q: 'Berapa lama akun Pro aktif setelah pembayaran selesai?',
+        a: 'Pembayaran melalui gerbang pembayaran iPaymu terverifikasi secara otomatis secara real-time sehingga status Nippia Pro langsung aktif dalam hitungan detik setelah transaksi berhasil. Jika status belum berubah setelah lebih dari 5 menit, Anda dapat menekan tombol cek status di Riwayat Transaksi atau menghubungi dukungan di support@nippia.my.id / 083129679506.',
+      },
+    ],
+  },
+  {
+    category: '3. Pembatalan & Kebijakan Refund',
+    items: [
+      {
+        q: 'Apakah dana pembayaran bisa dikembalikan (refund) jika terjadi masalah transaksi?',
+        a: 'Bisa. Anda berhak memperoleh pengembalian dana 100% apabila terjadi kegagalan aktivasi Nippia Pro lebih dari 1×24 jam kerja setelah pembayaran iPaymu sukses, atau terjadi pembayaran ganda (double payment). Namun untuk akun Pro yang sudah berhasil aktif dan digunakan, transaksi produk digital tidak dapat dibatalkan.',
+      },
+      {
+        q: 'Bagaimana cara mengajukan refund dan berapa lama dana cair?',
+        a: 'Ajukan permohonan maksimal 7 hari kalender setelah tanggal transaksi ke support@nippia.my.id, support@kulitech.my.id, atau WhatsApp/Telepon 083129679506 dengan melampirkan Kode Order, email akun, dan bukti bayar. Verifikasi memakan waktu 1–2 hari kerja dan pencairan dana ke rekening Anda selesai dalam 3–5 hari kerja. Selengkapnya lihat halaman Kebijakan Refund (/refund).',
+      },
+    ],
+  },
+  {
+    category: '4. Fitur Latihan & Bantuan Teknis',
+    items: [
+      {
+        q: 'Apakah soal TIU Figural sudah mendukung tampilan gambar SVG dan simulasi CAT 110 soal?',
+        a: 'Ya. Soal Figural (Serial, Analogi, dan Penalaran Matriks 3×3) ditampilkan menggunakan diagram SVG tajam di semua ukuran layar, lengkap dengan pembobotan CAT standar (TWK & TIU +5/0, TKP skala 1–5 per opsi).',
+      },
+      {
+        q: 'Bagaimana cara menghubungi tim dukungan jika mengalami kendala login atau soal?',
+        a: 'Gunakan fitur Laporan Soal (ikon bendera) untuk melaporkan soal langsung dari sesi latihan, atau hubungi layanan pelanggan Nippia (support@nippia.my.id), pengelola Kulitech (support@kulitech.my.id), serta Telepon / WhatsApp 083129679506 pada jam operasional Senin–Sabtu pukul 08.00–17.00 WITA.',
+      },
+    ],
+  },
+];
+
+export function FaqPage() {
+  return (
+    <PublicLayout>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 space-y-6">
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge variant="indigo">
+              <HelpCircle className="h-3.5 w-3.5" />
+              Pusat Bantuan &amp; Tanya Jawab
+            </Badge>
+            <Badge variant="neutral">Nippia by Kulitech</Badge>
+          </div>
+          <h1 className="text-3xl font-bold text-slate-900">Pertanyaan yang Sering Diajukan (FAQ)</h1>
+          <p className="text-sm text-slate-600">
+            Temukan jawaban cepat mengenai platform{' '}
+            <span className="font-semibold text-slate-800">Nippia — SKD Master</span> oleh{' '}
+            <span className="font-semibold text-slate-800">Kulitech</span>, pembayaran via iPaymu, prosedur
+            refund, serta penggunaan fitur latihan SKD.
+          </p>
+        </div>
+
+        <div className="space-y-6">
+          {FAQ_CATEGORIES.map((group) => (
+            <Card key={group.category}>
+              <CardContent className="p-6 space-y-4">
+                <h2 className="text-base font-bold text-slate-900">{group.category}</h2>
+                <div className="space-y-2.5">
+                  {group.items.map((item, idx) => (
+                    <details
+                      key={item.q}
+                      open={idx === 0}
+                      className="group rounded-xl border border-slate-200 bg-slate-50/60 px-4 py-3 text-sm"
+                    >
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-semibold text-slate-900 hover:text-indigo-700">
+                        <span>{item.q}</span>
+                        <ChevronDown className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-open:rotate-180" />
+                      </summary>
+                      <p className="mt-2.5 border-t border-slate-200/70 pt-2.5 text-xs sm:text-sm leading-relaxed text-slate-600">
+                        {item.a}
+                      </p>
+                    </details>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-5 text-xs sm:text-sm text-slate-600">
+          <span>Pertanyaan Anda belum terjawab di sini?</span>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link to="/contact">
+              <Button variant="indigo" size="sm">
+                Hubungi Kami <ArrowRight className="h-3.5 w-3.5" />
+              </Button>
+            </Link>
+            <Link to="/refund" className="font-semibold text-indigo-600 hover:underline">
+              Kebijakan Refund →
+            </Link>
+            <Link to="/terms" className="font-semibold text-indigo-600 hover:underline">
+              Syarat &amp; Ketentuan →
+            </Link>
+          </div>
+        </div>
+      </div>
+    </PublicLayout>
+  );
+}
+
+export function ContactPage() {
+  return (
+    <PublicLayout>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 space-y-6">
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge variant="indigo">Layanan Pelanggan &amp; Pengelola</Badge>
+            <Badge variant="neutral">Kulitech • Nippia SKD Master</Badge>
+          </div>
+          <h1 className="text-3xl font-bold text-slate-900">Hubungi Kami (Kontak Resmi)</h1>
+          <p className="text-sm text-slate-600">
+            Saluran komunikasi resmi untuk dukungan pengguna <strong className="font-semibold text-slate-800">Nippia — SKD Master</strong>,
+            verifikasi pembayaran iPaymu, pengajuan refund, maupun kemitraan bersama{' '}
+            <strong className="font-semibold text-slate-800">Kulitech</strong>.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2">
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-5 flex items-start gap-3.5">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+                <Mail className="h-5 w-5" />
+              </div>
+              <div className="space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  Email Layanan Nippia
+                </p>
+                <a
+                  href="mailto:support@nippia.my.id"
+                  className="block text-base font-bold text-indigo-700 hover:underline"
+                >
+                  support@nippia.my.id
+                </a>
+                <p className="text-xs text-slate-600">
+                  Untuk kendala akun, konfirmasi transaksi, laporan soal, dan pengajuan refund pelanggan.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-5 flex items-start gap-3.5">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
+                <Building2 className="h-5 w-5" />
+              </div>
+              <div className="space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  Email Pengelola (Kulitech)
+                </p>
+                <a
+                  href="mailto:support@kulitech.my.id"
+                  className="block text-base font-bold text-violet-700 hover:underline"
+                >
+                  support@kulitech.my.id
+                </a>
+                <p className="text-xs text-slate-600">
+                  Kontak resmi pengembang &amp; pemilik usaha Kulitech untuk administrasi, legal, dan kemitraan.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-5 flex items-start gap-3.5">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+                <Phone className="h-5 w-5" />
+              </div>
+              <div className="space-y-1.5">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  Nomor Telepon / WhatsApp
+                </p>
+                <a
+                  href="tel:083129679506"
+                  className="block text-base font-bold text-emerald-700 hover:underline"
+                >
+                  083129679506
+                </a>
+                <p className="text-xs text-slate-600">
+                  Layanan telepon &amp; WhatsApp dukungan cepat untuk pelanggan.
+                </p>
+                <a
+                  href="https://wa.me/6283129679506"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline"
+                >
+                  Chat via WhatsApp →
+                </a>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="border-slate-200 bg-white">
+            <CardContent className="p-5 flex items-start gap-3.5">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-700">
+                <MapPin className="h-5 w-5" />
+              </div>
+              <div className="space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  Alamat Usaha
+                </p>
+                <p className="text-base font-bold text-slate-900">
+                  Lombok Timur, Nusa Tenggara Barat, Indonesia
+                </p>
+                <p className="text-xs text-slate-600">
+                  Dikelola oleh <strong className="font-semibold text-slate-800">Kulitech</strong> — Pengembang Platform Edukasi Nippia (https://nippia.my.id).
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        <Card>
+          <CardContent className="p-6 space-y-4 text-sm text-slate-700">
+            <div className="flex items-start gap-3">
+              <Clock className="mt-0.5 h-5 w-5 shrink-0 text-indigo-600" />
+              <div className="space-y-1">
+                <h2 className="font-bold text-slate-900">Jam Operasional &amp; Waktu Respons</h2>
+                <p className="text-xs sm:text-sm leading-relaxed text-slate-600">
+                  Tim dukungan Nippia dan Kulitech aktif melayani pada hari{' '}
+                  <strong className="text-slate-800">Senin – Sabtu, pukul 08.00 – 17.00 WITA</strong>.
+                  Pesan email atau WhatsApp di luar jam operasional akan dibalas maksimal dalam{' '}
+                  <strong className="text-slate-800">1×24 jam kerja</strong>.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs">
+              <span className="text-slate-600">Halaman kebijakan &amp; bantuan terkait:</span>
+              <div className="flex flex-wrap items-center gap-4 font-semibold text-indigo-600">
+                <Link to="/faq" className="hover:underline">FAQ →</Link>
+                <Link to="/refund" className="hover:underline">Kebijakan Refund →</Link>
+                <Link to="/terms" className="hover:underline">Syarat &amp; Ketentuan →</Link>
+                <Link to="/privacy" className="hover:underline">Kebijakan Privasi →</Link>
+              </div>
             </div>
           </CardContent>
         </Card>

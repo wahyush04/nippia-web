@@ -165,8 +165,8 @@ const COMPARISON_ROWS = [
 const MANUAL_BANK_NAME = 'BCA';
 const MANUAL_BANK_ACCOUNT = '6000125057';
 const MANUAL_BANK_HOLDER = 'WAHYU SYARIF HIDAYATULLAH';
-const MANUAL_WA_DISPLAY = '085737275048';
-const MANUAL_WA_E164 = '6285737275048';
+const MANUAL_WA_DISPLAY = '083129679506';
+const MANUAL_WA_E164 = '6283129679506';
 
 function formatIdr(amount: number) {
   return new Intl.NumberFormat('id-ID', {
