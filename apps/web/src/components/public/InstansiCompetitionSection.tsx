@@ -34,45 +34,45 @@ export interface InstansiStatRow {
   submit: number;
 }
 
-const DATA_UPDATED_LABEL = 'Data pelamar hingga 8 Desember 2026 Pukul 09.30 WIB (BKN)';
+const DATA_UPDATED_LABEL = 'Data pelamar hingga 11 Desember 2026 Pukul 12.30 WIB (BKN)';
 
 const RAW_INSTANSI_STATS: InstansiStatRow[] = [
-  { rank: 1, instansi: 'Kementerian Kehutanan', formasi: 70000, pelamar: 146865, submit: 64802 },
-  { rank: 2, instansi: 'Kementerian Imigrasi dan Pemasyarakatan', formasi: 10629, pelamar: 114674, submit: 48644 },
-  { rank: 3, instansi: 'Kementerian Hukum', formasi: 1297, pelamar: 92694, submit: 45923 },
-  { rank: 4, instansi: 'Kementerian Hak Asasi Manusia', formasi: 1000, pelamar: 73630, submit: 36008 },
-  { rank: 5, instansi: 'Badan Pusat Statistik', formasi: 7285, pelamar: 59562, submit: 24457 },
-  { rank: 6, instansi: 'Kementerian Pertanian', formasi: 2364, pelamar: 47054, submit: 20119 },
-  { rank: 7, instansi: 'Mahkamah Agung RI', formasi: 4430, pelamar: 41532, submit: 7781 },
-  { rank: 8, instansi: 'Badan Pengawasan Keuangan dan Pembangunan', formasi: 2007, pelamar: 41156, submit: 18834 },
-  { rank: 9, instansi: 'Kementerian Pendidikan Dasar dan Menengah', formasi: 3187, pelamar: 37433, submit: 9649 },
-  { rank: 10, instansi: 'Kementerian Koperasi', formasi: 986, pelamar: 34138, submit: 16193 },
-  { rank: 11, instansi: 'Badan Gizi Nasional', formasi: 1618, pelamar: 33413, submit: 11234 },
-  { rank: 12, instansi: 'Badan Pemeriksa Keuangan', formasi: 952, pelamar: 31255, submit: 11451 },
-  { rank: 13, instansi: 'Kementerian Kelautan dan Perikanan', formasi: 2132, pelamar: 25172, submit: 11084 },
-  { rank: 14, instansi: 'Kementerian Kesehatan', formasi: 12612, pelamar: 20608, submit: 7843 },
-  { rank: 15, instansi: 'Kementerian Keuangan', formasi: 1915, pelamar: 19279, submit: 8350 },
-  { rank: 16, instansi: 'Badan Siber dan Sandi Negara', formasi: 200, pelamar: 18192, submit: 2352 },
-  { rank: 17, instansi: 'Kementerian Agama', formasi: 5840, pelamar: 15234, submit: 6748 },
-  { rank: 18, instansi: 'Kepolisian Negara', formasi: 750, pelamar: 10646, submit: 2760 },
+  { rank: 1, instansi: 'Kementerian Kehutanan', formasi: 70000, pelamar: 188965, submit: 93205 },
+  { rank: 2, instansi: 'Kementerian Imigrasi dan Pemasyarakatan', formasi: 10629, pelamar: 156041, submit: 75737 },
+  { rank: 3, instansi: 'Kementerian Hukum', formasi: 1297, pelamar: 114905, submit: 62116 },
+  { rank: 4, instansi: 'Kementerian Hak Asasi Manusia', formasi: 1000, pelamar: 91746, submit: 49375 },
+  { rank: 5, instansi: 'Badan Pusat Statistik', formasi: 7285, pelamar: 88167, submit: 42152 },
+  { rank: 6, instansi: 'Kementerian Pertanian', formasi: 2364, pelamar: 64088, submit: 31117 },
+  { rank: 7, instansi: 'Kementerian Pendidikan Dasar dan Menengah', formasi: 3187, pelamar: 51824, submit: 17266 },
+  { rank: 8, instansi: 'Mahkamah Agung RI', formasi: 4430, pelamar: 51595, submit: 13292 },
+  { rank: 9, instansi: 'Badan Pengawasan Keuangan dan Pembangunan', formasi: 2007, pelamar: 51390, submit: 26053 },
+  { rank: 10, instansi: 'Badan Gizi Nasional', formasi: 1618, pelamar: 44208, submit: 17680 },
+  { rank: 11, instansi: 'Kementerian Koperasi', formasi: 986, pelamar: 40428, submit: 21095 },
+  { rank: 12, instansi: 'Badan Pemeriksa Keuangan', formasi: 952, pelamar: 35980, submit: 15032 },
+  { rank: 13, instansi: 'Kementerian Kelautan dan Perikanan', formasi: 2132, pelamar: 32731, submit: 16144 },
+  { rank: 14, instansi: 'Kementerian Kesehatan', formasi: 12612, pelamar: 27923, submit: 12190 },
   {
-    rank: 19,
+    rank: 15,
+    instansi: 'Kementerian Pendidikan Tinggi, Sains, dan Teknologi',
+    formasi: 10456,
+    pelamar: 25658,
+    submit: 8258,
+  },
+  { rank: 16, instansi: 'Kementerian Keuangan', formasi: 1915, pelamar: 25610, submit: 12391 },
+  { rank: 17, instansi: 'Kementerian Agama', formasi: 5840, pelamar: 20514, submit: 10441 },
+  { rank: 18, instansi: 'Badan Siber dan Sandi Negara', formasi: 200, pelamar: 19605, submit: 3344 },
+  { rank: 19, instansi: 'Kepolisian Negara', formasi: 750, pelamar: 12667, submit: 4192 },
+  {
+    rank: 20,
     instansi:
       'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional (BKKBN)',
     formasi: 1049,
-    pelamar: 8549,
-    submit: 2745,
+    pelamar: 12257,
+    submit: 4736,
   },
-  {
-    rank: 20,
-    instansi: 'Kementerian Pendidikan Tinggi, Sains, dan Teknologi',
-    formasi: 10456,
-    pelamar: 4698,
-    submit: 573,
-  },
-  { rank: 21, instansi: 'Kejaksaan Republik Indonesia', formasi: 1660, pelamar: 4211, submit: 736 },
-  { rank: 22, instansi: 'Badan Intelijen Negara', formasi: 300, pelamar: 3555, submit: 399 },
-  { rank: 23, instansi: 'Kementerian Luar Negeri', formasi: 285, pelamar: 3033, submit: 766 },
+  { rank: 21, instansi: 'Kejaksaan Republik Indonesia', formasi: 1660, pelamar: 5597, submit: 1401 },
+  { rank: 22, instansi: 'Badan Intelijen Negara', formasi: 300, pelamar: 4750, submit: 784 },
+  { rank: 23, instansi: 'Kementerian Luar Negeri', formasi: 285, pelamar: 4167, submit: 1238 },
 ];
 
 const numberFmt = new Intl.NumberFormat('id-ID');

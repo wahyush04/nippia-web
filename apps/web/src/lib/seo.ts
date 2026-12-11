@@ -55,12 +55,12 @@ const ROUTE_SEO_MAP: Record<string, RouteSeoMeta> = {
   '/keketatan': {
     title: 'Formasi, Pelamar & Peluang Kelulusan Per Instansi CPNS 2026 — Nippia SKD Master',
     description:
-      'Data total formasi CPNS 2026, jumlah pelamar (886.583), jumlah submit (359.451), rasio pendaftar vs formasi, dan peluang kelulusan di 23 instansi hingga 8 Desember 2026.',
+      'Data total formasi CPNS 2026, jumlah pelamar (1.170.816 di 23 instansi terpantau), jumlah submit (539.239), rasio pendaftar vs formasi, dan peluang kelulusan hingga 11 Desember 2026 pukul 12.30 WIB.',
     canonicalPath: '/keketatan',
     robots: 'index, follow',
     ogTitle: 'Formasi & Tingkat Keketatan Instansi CPNS 2026 — Nippia SKD Master',
     ogDescription:
-      'Bandingkan kuota formasi, jumlah pendaftar, rasio keketatan, dan rasio peluang kelulusan di 23 kementerian dan lembaga negara (update BKN 8 Desember 2026).',
+      'Bandingkan kuota formasi, jumlah pendaftar, rasio keketatan, dan rasio peluang kelulusan di 23 kementerian dan lembaga negara (update BKN 11 Desember 2026 pukul 12.30 WIB).',
   },
   '/about': {
     title: 'Tentang Nippia — SKD Master | Misi & Pernyataan Independensi',
