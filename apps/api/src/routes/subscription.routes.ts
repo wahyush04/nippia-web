@@ -108,7 +108,7 @@ subscriptionRouter.post(
       .object({
         planCode: z.string().default('PRO_MONTHLY'),
         paymentMethod: z
-          .enum(['MIDTRANS_SNAP', 'QRIS', 'VIRTUAL_ACCOUNT', 'EWALLET', 'TRANSFER_MANUAL'])
+          .enum(['MIDTRANS_SNAP', 'QRIS', 'VIRTUAL_ACCOUNT', 'EWALLET'])
           .default('MIDTRANS_SNAP'),
         voucherCode: z.string().max(30).optional(),
         paymentProofNote: z.string().max(500).optional(),
@@ -117,6 +117,13 @@ subscriptionRouter.post(
       .parse(req.body ?? {});
 
     const userId = req.user!.userId;
+    if (env.nodeEnv === 'production' && body.paymentMethod !== 'MIDTRANS_SNAP') {
+      throw new AppError(
+        400,
+        'Metode pembayaran ini tidak tersedia. Gunakan Midtrans Online Checkout.',
+        'PAYMENT_METHOD_DISABLED',
+      );
+    }
     const user = await prisma.user.findUnique({
       where: { id: userId },
       select: { name: true, email: true },
@@ -174,21 +181,19 @@ subscriptionRouter.post(
       if (!env.enableSimulatedPayments) {
         throw new AppError(
           403,
-          'Aktivasi instan lokal dinonaktifkan di produksi. Gunakan Midtrans Checkout atau Transfer Manual terverifikasi.',
+          'Aktivasi instan lokal dinonaktifkan di produksi. Gunakan Midtrans Checkout.',
           'SIMULATED_PAYMENT_DISABLED',
         );
       }
-      if (body.paymentMethod !== 'TRANSFER_MANUAL') {
-        const paidOrder = await markOrderPaidAndActivate({
-          orderId: order.id,
-          note: `Aktivasi Instan (${body.paymentMethod})`,
-        });
-        const entitlement = await getUserEntitlement(userId);
-        return res.status(201).json({
-          success: true,
-          data: { order: paidOrder, entitlement, activated: true },
-        });
-      }
+      const paidOrder = await markOrderPaidAndActivate({
+        orderId: order.id,
+        note: `Aktivasi Instan (${body.paymentMethod})`,
+      });
+      const entitlement = await getUserEntitlement(userId);
+      return res.status(201).json({
+        success: true,
+        data: { order: paidOrder, entitlement, activated: true },
+      });
     }
 
     const entitlement = await getUserEntitlement(userId);
@@ -266,7 +271,7 @@ subscriptionRouter.post(
           'SIMULATED_PAYMENT_DISABLED',
         );
       }
-      if (existing.paymentMethod !== 'TRANSFER_MANUAL' && !existing.snapToken) {
+      if (!existing.snapToken) {
         const paidOrder = await markOrderPaidAndActivate({
           orderId: existing.id,
           note: `Konfirmasi Gateway (${existing.paymentMethod})`,

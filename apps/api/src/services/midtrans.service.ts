@@ -50,6 +50,22 @@ function getMidtransAuthHeader(): string {
   return `Basic ${encoded}`;
 }
 
+async function fetchMidtrans(url: string, init: RequestInit): Promise<Response> {
+  try {
+    return await fetch(url, {
+      ...init,
+      signal: init.signal ?? AbortSignal.timeout(15_000),
+    });
+  } catch (err) {
+    const reason = err instanceof Error ? err.message : 'Network error';
+    throw new AppError(
+      502,
+      `Koneksi ke gateway Midtrans gagal atau timeout (${reason}). Silakan coba lagi.`,
+      'MIDTRANS_NETWORK_ERROR',
+    );
+  }
+}
+
 export async function createMidtransSnapTransaction(params: {
   orderCode: string;
   amountIdr: number;
@@ -68,7 +84,7 @@ export async function createMidtransSnapTransaction(params: {
   }
 
   const { snapApiUrl } = getMidtransEndpoints();
-  const baseAppUrl = env.appUrl.replace(/\/$/, '');
+  const baseAppUrl = env.appUrl.trim().replace(/^['"]+|['"]+$/g, '').replace(/\/$/, '');
 
   const payload = {
     transaction_details: {
@@ -92,7 +108,7 @@ export async function createMidtransSnapTransaction(params: {
     },
   };
 
-  const resp = await fetch(snapApiUrl, {
+  const resp = await fetchMidtrans(snapApiUrl, {
     method: 'POST',
     headers: {
       Accept: 'application/json',
@@ -100,7 +116,6 @@ export async function createMidtransSnapTransaction(params: {
       Authorization: getMidtransAuthHeader(),
     },
     body: JSON.stringify(payload),
-    signal: AbortSignal.timeout(15_000),
   });
 
   const body = (await resp.json().catch(() => ({}))) as {
@@ -249,7 +264,7 @@ export async function applyMidtransNotification(payload: MidtransNotificationPay
 
 export async function syncOrderWithMidtransStatus(orderCode: string) {
   const { coreApiBase } = getMidtransEndpoints();
-  const resp = await fetch(`${coreApiBase}/v2/${encodeURIComponent(orderCode)}/status`, {
+  const resp = await fetchMidtrans(`${coreApiBase}/v2/${encodeURIComponent(orderCode)}/status`, {
     method: 'GET',
     headers: {
       Accept: 'application/json',

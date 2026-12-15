@@ -3,12 +3,9 @@ import { useSearchParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import {
   CheckCircle2,
-  Clock,
-  Copy,
   CreditCard,
   Crown,
   ExternalLink,
-  MessageCircle,
   QrCode,
   RefreshCw,
   ShieldCheck,
@@ -31,7 +28,6 @@ import {
   Input,
   LoadingState,
   Modal,
-  Textarea,
 } from '../../components/ui';
 import { ProBadge } from '../../components/ui/ProBadge';
 
@@ -162,38 +158,12 @@ const COMPARISON_ROWS = [
   },
 ];
 
-const MANUAL_BANK_NAME = 'BCA';
-const MANUAL_BANK_ACCOUNT = '6000125057';
-const MANUAL_BANK_HOLDER = 'WAHYU SYARIF HIDAYATULLAH';
-const MANUAL_WA_DISPLAY = '083129679506';
-const MANUAL_WA_E164 = '6283129679506';
-
 function formatIdr(amount: number) {
   return new Intl.NumberFormat('id-ID', {
     style: 'currency',
     currency: 'IDR',
     maximumFractionDigits: 0,
   }).format(amount);
-}
-
-function buildManualWaUrl(params: {
-  orderCode?: string;
-  planName: string;
-  amountIdr: number;
-  userEmail?: string | null;
-  note?: string | null;
-}) {
-  const lines = [
-    'Halo Admin Nippia, saya ingin konfirmasi pembayaran Nippia Pro (Transfer Bank BCA):',
-    params.orderCode ? `• Kode Order: ${params.orderCode}` : '• Status: Akan membuat/sudah membuat order',
-    params.userEmail ? `• Email Akun: ${params.userEmail}` : null,
-    `• Paket: ${params.planName}`,
-    `• Nominal Transfer: ${formatIdr(params.amountIdr)}`,
-    `• Tujuan Transfer: BCA ${MANUAL_BANK_ACCOUNT} a.n. ${MANUAL_BANK_HOLDER}`,
-    params.note ? `• Catatan Pengirim: ${params.note}` : null,
-    'Mohon bantuannya untuk verifikasi dan aktivasi Nippia Pro. Terima kasih!',
-  ].filter(Boolean);
-  return `https://wa.me/${MANUAL_WA_E164}?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
 function loadMidtransSnapScript(scriptUrl: string, clientKey: string): Promise<void> {
@@ -225,15 +195,13 @@ function loadMidtransSnapScript(scriptUrl: string, clientKey: string): Promise<v
 }
 
 export function SubscriptionPage() {
-  const { user, fetchMe } = useAuthStore();
+  const fetchMe = useAuthStore((s) => s.fetchMe);
   const qc = useQueryClient();
   const [searchParams] = useSearchParams();
   const [selectedPlan, setSelectedPlan] = useState<PlanItem | null>(null);
   const [paymentMethod, setPaymentMethod] = useState<
-    'MIDTRANS_SNAP' | 'QRIS' | 'VIRTUAL_ACCOUNT' | 'EWALLET' | 'TRANSFER_MANUAL'
+    'MIDTRANS_SNAP' | 'QRIS' | 'VIRTUAL_ACCOUNT' | 'EWALLET'
   >('MIDTRANS_SNAP');
-  const [proofNote, setProofNote] = useState('');
-  const [copiedRek, setCopiedRek] = useState(false);
   const [voucherInput, setVoucherInput] = useState(searchParams.get('voucher')?.toUpperCase() || '');
   const [appliedVoucher, setAppliedVoucher] = useState<{
     voucherCode: string;
@@ -245,7 +213,7 @@ export function SubscriptionPage() {
   const [voucherErr, setVoucherErr] = useState<string | null>(null);
   const [validatingVoucher, setValidatingVoucher] = useState(false);
   const [submittingOrder, setSubmittingOrder] = useState(false);
-  const [feedback, setFeedback] = useState<{ type: 'ok' | 'err'; text: string; waUrl?: string } | null>(null);
+  const [feedback, setFeedback] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
   const [busyOrderId, setBusyOrderId] = useState<string | null>(null);
 
   const { data: gatewayConfig } = useQuery({
@@ -272,10 +240,10 @@ export function SubscriptionPage() {
     }
   }, [midtrans?.enabled, midtrans?.clientKey, midtrans?.snapScriptUrl]);
 
-  // Default to Midtrans Snap if configured, otherwise local mode (dev) or Transfer Manual (prod)
+  // Default to Midtrans Snap if configured, otherwise local dev simulation mode
   useEffect(() => {
-    if (midtrans && !midtrans.enabled && paymentMethod === 'MIDTRANS_SNAP') {
-      setPaymentMethod(webEnv.enableDemoLogin ? 'QRIS' : 'TRANSFER_MANUAL');
+    if (midtrans && !midtrans.enabled && webEnv.enableDemoLogin && paymentMethod === 'MIDTRANS_SNAP') {
+      setPaymentMethod('QRIS');
     }
   }, [midtrans, paymentMethod]);
 
@@ -418,14 +386,11 @@ export function SubscriptionPage() {
           planCode: selectedPlan.code,
           paymentMethod,
           voucherCode: appliedVoucher?.voucherCode || undefined,
-          paymentProofNote: proofNote.trim() || undefined,
           instantActivate,
         }),
       });
 
-      const submittedProof = proofNote.trim();
       setSelectedPlan(null);
-      setProofNote('');
       setAppliedVoucher(null);
       setVoucherErr(null);
       await invalidateSubscriptionCaches();
@@ -435,23 +400,11 @@ export function SubscriptionPage() {
         return;
       }
 
-      const waUrl =
-        !res.activated
-          ? buildManualWaUrl({
-              orderCode: res.order.orderCode,
-              planName: selectedPlan.name,
-              amountIdr: res.order.amountIdr,
-              userEmail: user?.email,
-              note: submittedProof || null,
-            })
-          : undefined;
-
       setFeedback({
         type: 'ok',
         text: res.activated
           ? `Pembayaran berhasil! Paket ${selectedPlan.name} (${res.order.orderCode}) langsung aktif di akun Anda.`
-          : `Order ${res.order.orderCode} dibuat (${formatIdr(res.order.amountIdr)}). Silakan transfer ke BCA ${MANUAL_BANK_ACCOUNT} a.n. ${MANUAL_BANK_HOLDER} lalu konfirmasi via WhatsApp ${MANUAL_WA_DISPLAY}.`,
-        waUrl,
+          : `Order ${res.order.orderCode} dibuat. Silakan selesaikan pembayaran melalui Midtrans.`,
       });
     } catch (err) {
       setFeedback({
@@ -595,13 +548,6 @@ export function SubscriptionPage() {
               )}
               <span>{feedback.text}</span>
             </div>
-            {feedback.waUrl && (
-              <a href={feedback.waUrl} target="_blank" rel="noopener noreferrer">
-                <Button size="sm" className="bg-emerald-600 hover:bg-emerald-700 text-white">
-                  <MessageCircle className="h-4 w-4" /> Chat WhatsApp ({MANUAL_WA_DISPLAY})
-                </Button>
-              </a>
-            )}
           </div>
         )}
 
@@ -821,23 +767,7 @@ export function SubscriptionPage() {
                                     <RefreshCw className="h-3.5 w-3.5" /> Cek Status
                                   </Button>
                                 </>
-                              ) : ord.paymentMethod === 'TRANSFER_MANUAL' || !webEnv.enableDemoLogin ? (
-                                <a
-                                  href={buildManualWaUrl({
-                                    orderCode: ord.orderCode,
-                                    planName: ord.plan.name,
-                                    amountIdr: ord.amountIdr,
-                                    userEmail: user?.email,
-                                    note: ord.paymentProofNote,
-                                  })}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                >
-                                  <Button size="sm" className="bg-emerald-600 hover:bg-emerald-700 text-white">
-                                    <MessageCircle className="h-3.5 w-3.5" /> Konfirmasi WA
-                                  </Button>
-                                </a>
-                              ) : (
+                              ) : webEnv.enableDemoLogin ? (
                                 <Button
                                   size="sm"
                                   variant="indigo"
@@ -846,7 +776,7 @@ export function SubscriptionPage() {
                                 >
                                   Bayar & Aktifkan
                                 </Button>
-                              )}
+                              ) : null}
                               <Button
                                 size="sm"
                                 variant="outline"
@@ -935,7 +865,7 @@ export function SubscriptionPage() {
             </div>
 
             <div className="space-y-2">
-              <p className="text-xs font-semibold text-slate-700">Pilih Metode Pembayaran</p>
+              <p className="text-xs font-semibold text-slate-700">Metode Pembayaran</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {midtrans?.enabled && (
                   <button
@@ -950,10 +880,10 @@ export function SubscriptionPage() {
                     <span className="flex items-center gap-2">
                       <ShieldCheck className="h-4 w-4 shrink-0 text-indigo-600" />
                       <span>
-                        Midtrans Online Checkout (QRIS, GoPay, OVO, DANA, ShopeePay, VA Bank)
+                        Midtrans Online Checkout (Virtual Account Bank, GoPay / QRIS)
                       </span>
                     </span>
-                    <Badge variant="indigo">Rekomendasi</Badge>
+                    <Badge variant="indigo">Otomatis</Badge>
                   </button>
                 )}
 
@@ -981,23 +911,10 @@ export function SubscriptionPage() {
                       </button>
                     );
                   })}
-
-                <button
-                  type="button"
-                  onClick={() => setPaymentMethod('TRANSFER_MANUAL')}
-                  className={`flex items-center gap-2 rounded-xl border p-3 text-left text-xs font-semibold cursor-pointer ${
-                    paymentMethod === 'TRANSFER_MANUAL'
-                      ? 'border-indigo-600 bg-indigo-50 text-indigo-900'
-                      : 'border-slate-200 text-slate-700 hover:bg-slate-50'
-                  }`}
-                >
-                  <Clock className="h-4 w-4 shrink-0 text-indigo-600" />
-                  <span>Transfer Manual (Verifikasi Admin)</span>
-                </button>
               </div>
             </div>
 
-            {paymentMethod === 'MIDTRANS_SNAP' ? (
+            {midtrans?.enabled && paymentMethod === 'MIDTRANS_SNAP' ? (
               <div className="rounded-xl border border-indigo-200 bg-indigo-50/70 p-3.5 text-xs text-indigo-950 space-y-1">
                 <p className="font-semibold">
                   Pembayaran Otomatis via Midtrans
@@ -1006,61 +923,18 @@ export function SubscriptionPage() {
                   Setelah klik tombol bayar, popup resmi Midtrans Snap akan terbuka. Begitu pembayaran selesai, status Nippia Pro otomatis aktif.
                 </p>
               </div>
-            ) : paymentMethod === 'TRANSFER_MANUAL' ? (
-              <div className="space-y-3 rounded-xl border border-amber-200 bg-amber-50/70 p-3.5 text-xs text-amber-950">
-                <p className="font-semibold">Instruksi Transfer Manual:</p>
-                <p>
-                  Transfer sebesar <strong>{formatIdr(payableAmount)}</strong> ke rekening berikut:
-                </p>
-                <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-amber-300/80 bg-white px-3 py-2">
-                  <div>
-                    <p className="text-[11px] font-semibold text-slate-500">BANK {MANUAL_BANK_NAME}</p>
-                    <p className="font-mono text-sm font-extrabold text-slate-900">{MANUAL_BANK_ACCOUNT}</p>
-                    <p className="text-[11px] font-semibold text-slate-700">a.n. {MANUAL_BANK_HOLDER}</p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      await navigator.clipboard.writeText(MANUAL_BANK_ACCOUNT);
-                      setCopiedRek(true);
-                      setTimeout(() => setCopiedRek(false), 2000);
-                    }}
-                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer"
-                  >
-                    <Copy className="h-3 w-3" /> {copiedRek ? 'Tersalin ✓' : 'Salin No. Rek'}
-                  </button>
-                </div>
-                <Textarea
-                  rows={2}
-                  placeholder="Contoh: Transfer dari BCA a.n. Budi Santoso tgl 27 Nov pukul 17:10"
-                  value={proofNote}
-                  onChange={(e) => setProofNote(e.target.value)}
-                />
-                <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-emerald-200 bg-emerald-50/90 px-3 py-2 text-emerald-950">
-                  <span>
-                    Setelah kirim bukti &amp; buat order, konfirmasi juga ke WhatsApp{' '}
-                    <strong>{MANUAL_WA_DISPLAY}</strong>.
-                  </span>
-                  <a
-                    href={buildManualWaUrl({
-                      planName: selectedPlan.name,
-                      amountIdr: payableAmount,
-                      userEmail: user?.email,
-                      note: proofNote.trim() || null,
-                    })}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 rounded-lg bg-emerald-600 px-2.5 py-1 text-[11px] font-bold text-white hover:bg-emerald-700"
-                  >
-                    <MessageCircle className="h-3.5 w-3.5" /> Chat WA {MANUAL_WA_DISPLAY}
-                  </a>
-                </div>
-              </div>
-            ) : (
+            ) : !midtrans?.enabled && webEnv.enableDemoLogin ? (
               <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-3.5 text-xs text-amber-950 space-y-1">
                 <p className="font-semibold">Mode Pembayaran Instan Lokal (Development)</p>
                 <p>
                   Hanya aktif pada environment development untuk pengujian lokal tanpa kredensial Midtrans.
+                </p>
+              </div>
+            ) : (
+              <div className="rounded-xl border border-rose-200 bg-rose-50/80 p-3.5 text-xs text-rose-900 space-y-1">
+                <p className="font-semibold">Gateway Midtrans belum aktif</p>
+                <p>
+                  Pembayaran online sedang tidak tersedia sementara waktu. Silakan coba beberapa saat lagi.
                 </p>
               </div>
             )}
@@ -1069,7 +943,7 @@ export function SubscriptionPage() {
               <Button variant="outline" onClick={() => setSelectedPlan(null)}>
                 Tutup
               </Button>
-              {paymentMethod === 'MIDTRANS_SNAP' ? (
+              {midtrans?.enabled && paymentMethod === 'MIDTRANS_SNAP' ? (
                 <Button
                   variant="indigo"
                   isLoading={submittingOrder}
@@ -1078,15 +952,7 @@ export function SubscriptionPage() {
                   <Crown className="h-4 w-4" />
                   Bayar {formatIdr(payableAmount)} via Midtrans
                 </Button>
-              ) : paymentMethod === 'TRANSFER_MANUAL' || !webEnv.enableDemoLogin ? (
-                <Button
-                  variant="indigo"
-                  isLoading={submittingOrder}
-                  onClick={() => handleCheckout(false)}
-                >
-                  Kirim Bukti & Buat Order Pending
-                </Button>
-              ) : (
+              ) : !midtrans?.enabled && webEnv.enableDemoLogin ? (
                 <Button
                   variant="indigo"
                   isLoading={submittingOrder}
@@ -1095,7 +961,7 @@ export function SubscriptionPage() {
                   <Crown className="h-4 w-4" />
                   Simulasi Bayar {formatIdr(payableAmount)} & Aktifkan Pro
                 </Button>
-              )}
+              ) : null}
             </div>
           </div>
           );
