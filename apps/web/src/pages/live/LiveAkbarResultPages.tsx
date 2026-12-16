@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import {
+  ArrowLeft,
   Award,
   BookMarked,
   BookOpen,
@@ -172,6 +173,11 @@ export function LiveEventResultPage() {
                   <BookMarked className="h-4 w-4 text-indigo-600" /> Simpan Soal Salah
                 </Button>
               )}
+              <Link to="/live-events">
+                <Button variant="outline" size="sm">
+                  <ArrowLeft className="h-4 w-4" /> Kembali ke Live Akbar
+                </Button>
+              </Link>
             </div>
           </CardContent>
         </Card>

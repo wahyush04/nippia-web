@@ -1070,6 +1070,21 @@ interface PracticeSessionPayload {
   }>;
 }
 
+function getPracticeReturnTarget(sessionType: string): { to: string; label: string } {
+  switch (sessionType) {
+    case 'TOPIC_DRILL':
+      return { to: '/topics', label: 'Kembali ke Latihan per Topik' };
+    case 'DAILY':
+      return { to: '/daily-practice?mode=adaptive', label: 'Kembali ke Latihan Harian' };
+    case 'CAMPAIGN':
+      return { to: '/daily-practice#campaign', label: 'Kembali ke Campaign Harian' };
+    case 'ERROR_REVIEW':
+      return { to: '/error-notebook', label: 'Kembali ke Buku Kesalahan' };
+    default:
+      return { to: '/daily-practice', label: 'Kembali ke Latihan' };
+  }
+}
+
 export function QuestionPracticePage() {
   const { sessionId } = useParams();
   const navigate = useNavigate();
@@ -1234,6 +1249,7 @@ export function QuestionPracticePage() {
   };
 
   const isCampaign = data.session.sessionType === 'CAMPAIGN';
+  const returnTarget = getPracticeReturnTarget(data.session.sessionType);
 
   return (
     <AppLayout>
@@ -1241,12 +1257,12 @@ export function QuestionPracticePage() {
         {/* Top bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4">
           <div className="space-y-1">
-            {isCampaign && (
+            {(isCampaign || (isSubmitted && !displayedSummary)) && (
               <Link
-                to="/daily-practice#campaign"
+                to={returnTarget.to}
                 className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:underline"
               >
-                <ArrowLeft className="h-3.5 w-3.5" /> Kembali ke Peta Campaign
+                <ArrowLeft className="h-3.5 w-3.5" /> {isCampaign ? 'Kembali ke Peta Campaign' : returnTarget.label}
               </Link>
             )}
             <p className="text-xs font-semibold text-indigo-600">
@@ -1295,6 +1311,11 @@ export function QuestionPracticePage() {
                       <RotateCcw className="h-4 w-4" /> Ulangi Latihan (Soal yang Sama)
                     </Button>
                   )}
+                  <Link to={returnTarget.to}>
+                    <Button variant="outline" size="sm">
+                      <ArrowLeft className="h-4 w-4" /> {returnTarget.label}
+                    </Button>
+                  </Link>
                 </div>
               </div>
 
@@ -1559,7 +1580,13 @@ export function QuestionPracticePage() {
                       <Button variant="indigo" onClick={handleFinish} isLoading={submitting}>
                         Selesaikan &amp; Lihat Skor
                       </Button>
-                    ) : null}
+                    ) : (
+                      <Link to={returnTarget.to}>
+                        <Button variant="outline">
+                          <ArrowLeft className="h-4 w-4" /> {returnTarget.label}
+                        </Button>
+                      </Link>
+                    )}
                   </div>
                 </CardContent>
               </Card>

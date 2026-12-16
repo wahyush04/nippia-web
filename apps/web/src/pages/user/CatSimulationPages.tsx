@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query';
 import {
   AlertCircle,
+  ArrowLeft,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -775,6 +776,14 @@ export function ExamResultsPage() {
   return (
     <AppLayout>
       <div className="space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <Link to="/cat-simulation">
+            <Button variant="outline" size="sm">
+              <ArrowLeft className="h-4 w-4" /> Kembali ke Simulasi CAT
+            </Button>
+          </Link>
+        </div>
+
         {/* Header Result */}
         <div className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 md:flex-row md:items-center">
           <div>
@@ -924,6 +933,14 @@ export function ExamResultsPage() {
                 </CardContent>
               </Card>
             ))}
+          </div>
+
+          <div className="flex justify-center pt-2">
+            <Link to="/cat-simulation">
+              <Button variant="outline">
+                <ArrowLeft className="h-4 w-4" /> Kembali ke Halaman Utama Simulasi CAT
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
