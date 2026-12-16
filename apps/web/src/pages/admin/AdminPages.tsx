@@ -166,14 +166,30 @@ export function QuestionManagementPage() {
   const isContentPartner = user?.role === 'CONTENT_PARTNER';
   const [search, setSearch] = useState('');
   const [subject, setSubject] = useState('');
+  const [topicSlug, setTopicSlug] = useState('');
   const [status, setStatus] = useState('');
   const [page, setPage] = useState(1);
   const [importOpen, setImportOpen] = useState(false);
   const [importText, setImportText] = useState('');
   const [importMsg, setImportMsg] = useState('');
 
+  const { data: topics } = useQuery({
+    queryKey: ['admin-topics'],
+    queryFn: () =>
+      apiFetch<
+        Array<{
+          slug: string;
+          name: string;
+          subject: { code: 'TWK' | 'TIU' | 'TKP' };
+          _count?: { questions: number };
+        }>
+      >('/admin/topics'),
+  });
+
+  const filteredTopics = (topics || []).filter((t) => !subject || t.subject.code === subject);
+
   const { data, isLoading, refetch } = useQuery({
-    queryKey: ['admin-questions', page, subject, status, search],
+    queryKey: ['admin-questions', page, subject, topicSlug, status, search],
     queryFn: () =>
       apiFetch<{
         items: Array<{
@@ -188,7 +204,9 @@ export function QuestionManagementPage() {
           topic: { name: string };
         }>;
         pagination: { page: number; total: number; totalPages: number };
-      }>(`/admin/questions?page=${page}&pageSize=20&subject=${subject}&status=${status}&q=${encodeURIComponent(search)}`),
+      }>(
+        `/admin/questions?page=${page}&pageSize=20&subject=${subject}&topicSlug=${encodeURIComponent(topicSlug)}&status=${status}&q=${encodeURIComponent(search)}`,
+      ),
   });
 
   const handleDelete = async (id: string) => {
@@ -266,13 +284,51 @@ export function QuestionManagementPage() {
                 }}
               />
             </div>
-            <Select className="w-36" value={subject} onChange={(e) => setSubject(e.target.value)}>
+            <Select
+              className="w-36"
+              value={subject}
+              onChange={(e) => {
+                const nextSubject = e.target.value;
+                setSubject(nextSubject);
+                setPage(1);
+                if (
+                  nextSubject &&
+                  topicSlug &&
+                  !topics?.some((t) => t.slug === topicSlug && t.subject.code === nextSubject)
+                ) {
+                  setTopicSlug('');
+                }
+              }}
+            >
               <option value="">Semua Subtes</option>
               <option value="TWK">TWK</option>
               <option value="TIU">TIU</option>
               <option value="TKP">TKP</option>
             </Select>
-            <Select className="w-40" value={status} onChange={(e) => setStatus(e.target.value)}>
+            <Select
+              className="w-56"
+              value={topicSlug}
+              onChange={(e) => {
+                setTopicSlug(e.target.value);
+                setPage(1);
+              }}
+            >
+              <option value="">Semua Topik</option>
+              {filteredTopics.map((t) => (
+                <option key={t.slug} value={t.slug}>
+                  {subject ? t.name : `${t.subject.code} — ${t.name}`}
+                  {t._count?.questions !== undefined ? ` (${t._count.questions})` : ''}
+                </option>
+              ))}
+            </Select>
+            <Select
+              className="w-40"
+              value={status}
+              onChange={(e) => {
+                setStatus(e.target.value);
+                setPage(1);
+              }}
+            >
               <option value="">Semua Status</option>
               <option value="PUBLISHED">Terpublikasi</option>
               <option value="DRAFT">Draf</option>
@@ -286,7 +342,12 @@ export function QuestionManagementPage() {
         ) : (
           <Card>
             <CardContent className="p-0 divide-y divide-slate-100">
-              {(data?.items || []).map((q) => (
+              {(data?.items || []).length === 0 ? (
+                <div className="p-8 text-center text-sm text-slate-500">
+                  Tidak ada soal yang cocok dengan filter saat ini.
+                </div>
+              ) : (
+                (data?.items || []).map((q) => (
                 <div key={q.id} className="flex flex-col justify-between gap-3 p-4 sm:flex-row sm:items-center">
                   <div className="space-y-1 flex-1">
                     <div className="flex flex-wrap items-center gap-1.5">
@@ -312,7 +373,8 @@ export function QuestionManagementPage() {
                     )}
                   </div>
                 </div>
-              ))}
+                ))
+              )}
             </CardContent>
           </Card>
         )}
