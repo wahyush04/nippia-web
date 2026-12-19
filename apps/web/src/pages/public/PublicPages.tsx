@@ -224,7 +224,7 @@ export function LandingPage() {
                         <div className="h-full bg-indigo-500 rounded-full" style={{ width: `${s.pct}%` }} />
                       </div>
                       <p className="mt-1.5 text-[11px] text-slate-400">
-                        Acuan ambang batas awal: {s.pg} (dapat disesuaikan admin)
+                        Acuan ambang batas awal: {s.pg}
                       </p>
                     </div>
                   ))}
